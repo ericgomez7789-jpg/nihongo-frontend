@@ -372,7 +372,7 @@ const aparejarSentences = [
   audio: "audio/spanish/aparejar8.wav",
 
   choices: [
-    "If someone suddenly decided to attack me, I don't know if I could defend myself.",
+    "If someone decided to attack me, I don't know if I could defend myself.",
     "If someone suddenly asked me for help, I know I could help them.",
     "If someone attacked me, I am sure I would defend myself easily.",
     "If someone decided to challenge me, I would definitely win."
@@ -388,10 +388,7 @@ const aparejarSentences = [
       en: "if someone"
     },
 
-    {
-      es: "de repente",
-      en: "suddenly"
-    },
+    
 
     {
       es: "tomara la decisión",
@@ -422,7 +419,7 @@ const aparejarSentences = [
 
   chunks: [
     "si alguien",
-    "de repente",
+   
     "tomara la decisión",
     "atacarme",
     "no sé",
@@ -809,6 +806,8 @@ let aparejarSelectedChunk = null;
 window.aparejarDraggedButton = null;
 window.aparejarDraggedButton2 = null;
 
+let aparejarRoundWinner = false;
+
 
 
 function stopAllAudio() {
@@ -1060,6 +1059,10 @@ const AparejarDragModule = {
         "click",
         () => {
 
+          if (aparejarRoundWinner) {
+            return;
+          }
+
           const dragged =
             player === 1
               ? window.aparejarDraggedButton
@@ -1100,6 +1103,10 @@ const AparejarDragModule = {
 
   dropChunk(e) {
 
+    if (aparejarRoundWinner) {
+      return;
+    }
+
     e.preventDefault();
 
     console.log(
@@ -1133,6 +1140,7 @@ const AparejarDragModule = {
       );
 
       return;
+
     }
 
     console.log(
@@ -1258,6 +1266,8 @@ const AparejarDragModule = {
           "PLAYER 1 WINS"
         );
 
+        aparejarRoundWinner = true;
+
         playerWins(1);
 
       }
@@ -1282,6 +1292,8 @@ const AparejarDragModule = {
         console.log(
           "PLAYER 2 WINS"
         );
+
+        aparejarRoundWinner = true;
 
         playerWins(2);
 
@@ -1365,6 +1377,10 @@ function renderPlayerBoard(
       "dragstart",
       () => {
 
+        if (aparejarRoundWinner) {
+          return;
+        }
+
         console.log(
           "DRAG START:",
           chunk
@@ -1388,6 +1404,10 @@ function renderPlayerBoard(
     btn.addEventListener(
       "click",
       () => {
+
+        if (aparejarRoundWinner) {
+          return;
+        }
 
         console.log(
           "CHUNK CLICKED:",
@@ -1441,6 +1461,14 @@ function playerWins(player) {
   clearInterval(
     aparejarTimerInterval
   );
+
+  document
+    .querySelectorAll(".chunkBtn")
+    .forEach(btn => {
+      btn.disabled = true;
+      btn.style.opacity = "0.5";
+      btn.style.pointerEvents = "none";
+    });
 
   if (player === 1) {
     aparejarScore1++;
@@ -1726,6 +1754,8 @@ function getScrambledChunks(
 ========================================================== */
 
 function aparejarNextRound() {
+
+aparejarRoundWinner = false;
 
   correctDropsP1 = 0;
   correctDropsP2 = 0;
