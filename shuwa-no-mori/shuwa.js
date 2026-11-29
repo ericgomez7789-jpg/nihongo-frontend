@@ -1392,6 +1392,33 @@ What meaning does this sequence of gestures represent?"
 
 
 
+{
+  id: "kumori",
+  audio: "audio/kumori.wav",
+  choices: ["くもり", "ゆき", "たいふう"],
+  answer: "くもり",
+
+  summary_hiragana:
+    "はじめに、りょうてを あたまの うえに のばします。\
+それから、ひじを まげて、まるで パックマンが なにかを たべようと しているように、りょうての ゆびで みかづきの かたちを つくり、むかいあわせに ちかづけます。\
+おわりに、りょうての ゆびさきで やまなりの かたちを つくったまま、むかいあわせに した りょうてを どうじに ひらいたり とじたり しながら、はなして ひろげます。\
+この いちれんの しぐさは、どのような いみを あらわしているのでしょうか。",
+
+  summary_english:
+    "First, stretch both hands above your head.\
+Then, bend your elbows and form crescent shapes with your fingers, bringing both hands toward each other as if Pac-Man is about to eat something.\
+Next, while keeping your fingertips arched like a mountain and facing each other, simultaneously open and close both hands as you move them apart and spread them outward.\
+What meaning does this sequence of gestures represent?"
+},
+
+
+
+
+
+
+
+
+
 
 
   
