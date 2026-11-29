@@ -3029,6 +3029,71 @@ const awaseruSentences = [
 
 
 
+{
+  id: "awaseru57",
+  audio: "audio/awaseru57.wav",
+  choices: [
+    "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
+    "Because the sun came out, the other person became easier to see.",
+    "The other person turned on a flashlight and waved from a distance.",
+    "Although it became dark, the other person remained clearly visible."
+  ],
+  answer: "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
+  fun: [
+    {
+      jp: "すっかり",
+      romaji: "sukkari",
+      en: "completely; entirely"
+    },
+    {
+      jp: "くらくなる",
+      romaji: "kuraku naru",
+      en: "to become dark"
+    },
+    {
+      jp: "くらやみ",
+      romaji: "kurayami",
+      en: "darkness"
+    },
+    {
+      jp: "すっぽり",
+      romaji: "suppori",
+      en: "completely enveloped; wholly covered"
+    },
+    {
+      jp: "つつまれる",
+      romaji: "tsutsumareru",
+      en: "to be enveloped; to be wrapped in"
+    },
+    {
+      jp: "まったく",
+      romaji: "mattaku",
+      en: "not at all"
+    },
+    {
+      jp: "みえる",
+      romaji: "mieru",
+      en: "to be visible"
+    },
+    {
+      jp: "あいて",
+      romaji: "aite",
+      en: "the other person; opponent"
+    }
+  ],
+  chunks: [
+    "すっかり",
+    "くらくなったので",
+    "あいては",
+    "くらやみに",
+    "すっぽり",
+    "つつまれ",
+    "まったく",
+    "みえなかった"
+  ]
+},
+
+
 
 
 

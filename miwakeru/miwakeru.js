@@ -631,6 +631,25 @@ const miwakeruSentences = [
 },
 
 
+{
+  id: "miwakeru57",
+  audio: "audio/awaseru57.wav",
+  answer: "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
+  choices: [
+    "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
+    "Because it became completely dark, the other person remained perfectly visible the entire time."
+  ]
+},
+
+
+
+
+
+
+
+
+
+
 
 
 ];

@@ -747,6 +747,21 @@ const honyakuSentences = [
 
 
 
+{
+  id: "honyaku57",
+  audio: "audio/awaseru57.wav",
+  answer: "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
+  choices: [
+    "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
+    "Because the sun came out, the other person became easier to see.",
+    "The other person turned on a flashlight and waved from a distance.",
+    "Although it became dark, the other person remained clearly visible."
+  ]
+},
+
+
+
+
 ];
 
 
