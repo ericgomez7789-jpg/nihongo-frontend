@@ -1116,6 +1116,37 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa35",
+
+  audio: "Audio/kaiwa35.wav",
+
+  idiom:
+    "おおめにみる",
+
+  meaning:
+    "to overlook / to give someone the benefit of the doubt / to go easy on someone",
+
+  choices: [
+
+    "to overlook / to give someone the benefit of the doubt / to go easy on someone",
+
+    "to cheat on a test",
+
+    "to choose the correct answer",
+
+    "to get every question right",
+
+    "to take turns playing a game"
+  ],
+
+  example:
+    "いや、そんなに あたるなんて、おおめにみても カンニングしているとしか おもえないよ。"
+},
+
+
+
+
 
 
 

@@ -1851,6 +1851,55 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa35",
+
+  audio: "Audio/kaiwa35.wav",
+
+  speaker1: "むすめ",
+
+  line1:
+    "ねえ、せいかいを えらぶ ばんだよ。",
+
+  speaker2: "おとうさん",
+
+  line2:
+    "いや、そんなに あたるなんて、おおめにみても カンニングしているとしか おもえないよ。",
+
+  translation:
+    "Daughter: Hey, it's your turn to choose the correct answer.\n\nFather: Come on, getting that many right? Even giving you the benefit of the doubt, I can only think you're cheating.",
+
+  translationChoices: [
+
+    "Daughter: Hey, it's your turn to choose the correct answer.\n\nFather: Come on, getting that many right? Even giving you the benefit of the doubt, I can only think you're cheating.",
+
+    "Daughter: Hey, it's my turn to skip the question.\n\nFather: That's fine, let's stop playing.",
+
+    "Daughter: Hey, it's time to go to sleep.\n\nFather: You're right, I'm getting tired too.",
+
+    "Daughter: Hey, let's go shopping.\n\nFather: Sure, let's leave right away.",
+
+    "Daughter: Hey, you got every answer wrong.\n\nFather: I know, I need more practice."
+  ],
+
+  question:
+    "なぜ おとうさんは 「カンニングしているとしか おもえないよ。」と いいましたか？",
+
+  answer:
+    "むすめが たくさん せいかいしていたから",
+
+  choices: [
+    "むすめが たくさん せいかいしていたから",
+    "むすめが まったく せいかいできなかったから",
+    "おとうさんが カンニングしていたから",
+    "ゲームが こわれていたから",
+    "むすめが ねむっていたから"
+  ]
+},
+
+
+
+
 
 
 
