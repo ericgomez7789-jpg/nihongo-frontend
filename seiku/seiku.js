@@ -1155,6 +1155,24 @@ let seikuPlayer1Out = false;
 let seikuPlayer2Out = false;
 let seikuRoundOver = false;
 
+let currentSeikuAudio = null;
+
+
+function stopAllSeikuAudio() {
+
+    if (currentSeikuAudio) {
+
+        try {
+
+            currentSeikuAudio.pause();
+            currentSeikuAudio.currentTime = 0;
+
+        } catch (e) {}
+
+    }
+
+}
+
 
 
 function showScreen(id) {
@@ -1198,11 +1216,21 @@ function wireSeikuReplayButton() {
 
         if (!seikuCurrentIdiom) return;
 
-        const audio = new Audio(
-            seikuCurrentIdiom.audio
-        );
+        stopAllSeikuAudio();
 
-        audio.play();
+        currentSeikuAudio =
+            new Audio(
+                seikuCurrentIdiom.audio
+            );
+
+        currentSeikuAudio.play().catch(err => {
+
+            console.log(
+                "Audio play failed:",
+                err
+            );
+
+        });
 
     };
 
@@ -1643,6 +1671,8 @@ function seikuNextRound() {
             seikuTimerInterval
         );
 
+        stopAllSeikuAudio();
+
         alert(`Game Over!
 
 Player 1:
@@ -1669,15 +1699,20 @@ ${seikuScore2}`);
        PLAY AUDIO
     ========================================== */
 
-    const audio = new Audio(
-        seikuCurrentIdiom.audio
-    );
+    stopAllSeikuAudio();
 
-    audio.play().catch(err => {
+    currentSeikuAudio =
+        new Audio(
+            seikuCurrentIdiom.audio
+        );
+
+    currentSeikuAudio.play().catch(err => {
+
         console.log(
             "Audio play failed:",
             err
         );
+
     });
 
     seikuPlayer1Out = false;
