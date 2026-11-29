@@ -1901,6 +1901,62 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa36",
+
+  audio: "Audio/kaiwa36.wav",
+
+  speaker1: "おとうさん",
+
+  line1:
+    "ねえ、きみが えんぴつで かくと、いちぎょうを はみだすことが あとをたたないね。どうしてなの？",
+
+  speaker2: "むすめ",
+
+  line2:
+    "まあ、そりゃ わかりませんよ。",
+
+  translation:
+    "Father: Hey, when you write with a pencil, going outside the lines just keeps happening. Why is that?\n\nDaughter: Well, how should I know?",
+
+  translationChoices: [
+
+    "Father: Hey, when you write with a pencil, going outside the lines just keeps happening. Why is that?\n\nDaughter: Well, how should I know?",
+
+    "Father: Hey, when you write with a pencil, your handwriting has improved a lot recently. How did you do that?\n\nDaughter: I practiced every day until I got better.",
+
+    "Father: Hey, when you write with a pencil, you never go outside the lines anymore. What's your secret?\n\nDaughter: I carefully follow every line with great attention.",
+
+    "Father: Hey, when you draw pictures with colored pencils, everyone says they look amazing. Where did you learn that?\n\nDaughter: My teacher showed me many different drawing techniques.",
+
+    "Father: Hey, whenever you use a pencil, you seem to finish your homework very quickly. How do you manage that?\n\nDaughter: I usually start early and focus until everything is finished."
+  ],
+
+  question:
+    "なぜ むすめは 「まあ、そりゃ わかりませんよ。」と いいましたか？",
+
+  answer:
+    "じぶんでも なぜ いちぎょうを はみだすのか わからないから",
+
+  choices: [
+    "じぶんでも なぜ いちぎょうを はみだすのか わからないから",
+
+    "えんぴつの つかいかたを れんしゅうしていたので りゆうを かんがえていなかったから",
+
+    "いちぎょうを はみださないように がんばっていたけれど まだ うまくできなかったから",
+
+    "ノートの せんが みえにくかったので どこを かけばいいのか わからなかったから",
+
+    "かくことに むちゅうになっていて どうして はみだすのか きにしたことが なかったから"
+  ]
+},
+
+
+
+
+
+
+
 
 
 

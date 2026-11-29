@@ -1149,6 +1149,37 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa36",
+
+  audio: "Audio/kaiwa36.wav",
+
+  idiom:
+    "あとをたたない",
+
+  meaning:
+    "to keep occurring / to never cease / to continue happening one after another",
+
+  choices: [
+
+    "to keep occurring / to never cease / to continue happening one after another",
+
+    "to stay neatly within the lines",
+
+    "to write carefully with a pencil",
+
+    "to know the reason for something",
+
+    "to draw a straight line"
+  ],
+
+  example:
+    "ねえ、きみが えんぴつで かくと、いちぎょうを はみだすことが あとをたたないね。どうしてなの？"
+},
+
+
+
+
 
 
 
