@@ -1181,6 +1181,21 @@ const blackHoleDataset = [
 
 
 
+{
+  id: "blackhole61",
+  audio: "audio/blackhole61.wav",
+  choices: [
+    "These are words written when sending a thank-you gift. The sender says they hope the recipient will like the item that was chosen.",
+    "These are words written in a complaint letter. The sender says the product did not meet expectations.",
+    "These are words spoken at a store. The customer asks whether a different product can be exchanged."
+  ],
+  answer: "These are words written when sending a thank-you gift. The sender says they hope the recipient will like the item that was chosen.",
+  japanese: "お礼の品には、このようなものを気に入っていただけるとうれしいのですが。"
+},
+
+
+
+
 
 
 
