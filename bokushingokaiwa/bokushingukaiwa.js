@@ -1,0 +1,2087 @@
+/* ==========================================================
+   DATASET
+========================================================== */
+
+const kaiwaSentences = [
+
+{
+    id: "kaiwa1",
+
+    summary:
+    "A daughter couldn't sleep because she was worried about an exam.",
+    audio: "Audio/kaiwa1.wav",
+
+    speaker1:
+        "おかあさん",
+
+    line1:
+        "おはよう。よく ねむれましたか？",
+
+    speaker2:
+        "むすめ",
+
+    line2:
+        "おはよう。えっと、しけんの せいで よどおし そわそわして、あまり ねむれなかった。",
+
+    question:
+        "むすめは なぜ あまり ねむれませんでしたか？",
+
+    answer:
+        "しけんが しんぱいだったから",
+
+    choices: [
+
+        "しけんが しんぱいだったから",
+
+        "あさ はやく おきたから",
+
+        "おなかが すいていたから",
+
+        "びょうきだったから",
+
+        "ともだちと はなしていたから"
+
+    ]
+
+},
+
+
+{
+    id: "kaiwa2",
+
+    summary:
+    "A daughter doesn't feel like studying, but her mother tells her she must study every day.",
+
+    audio: "Audio/kaiwa2.wav",
+
+    speaker1:
+        "むすめ",
+
+    line1:
+        "おかあさん、あのね。きょうは べんきょうしなくても いいですか？ べんきょうする きに なれないから。",
+
+    speaker2:
+        "おかあさん",
+
+    line2:
+        "ううん。にちようび いがいは、まいにち べんきょうしなければ なりませんよ。",
+
+    question:
+        "むすめは なぜ べんきょうしたくないですか？",
+
+    answer:
+        "べんきょうする きに なれないから",
+
+    choices: [
+
+        "べんきょうする きに なれないから",
+
+        "ともだちと あそびたいから",
+
+        "おなかが すいているから",
+
+        "もう しゅくだいを おえたから",
+
+        "がっこうが やすみだから"
+
+    ]
+
+},
+
+
+
+
+{
+    id: "kaiwa3",
+
+    summary:
+    "A girl is upset because her phone battery died.",
+    audio: "Audio/kaiwa3.wav",
+
+    speaker1:
+        "おんなのこ",
+
+    line1:
+        "しまった。スマホの でんちが きれちゃった。",
+
+    speaker2:
+        "おとこのこ",
+
+    line2:
+        "そうか。じゅうでんするのを わすれたんだろうね。",
+
+    question:
+        "どうして おんなのこは こまっていましたか？",
+
+    answer:
+        "スマホの でんちが きれたから",
+
+    choices: [
+
+        "スマホの でんちが きれたから",
+
+        "スマホを なくしたから",
+
+        "ともだちから でんわが あったから",
+
+        "じゅうでんきを かったから",
+
+        "スマホが あたらしかったから"
+
+    ]
+
+},
+
+
+
+{
+    id: "kaiwa4",
+
+    summary:
+    "A father asks his daughter to help clean the kitchen.",
+
+    audio: "Audio/kaiwa4.wav",
+
+    speaker1:
+        "おとうさん",
+
+    line1:
+        "ひとつ おねがいが あるんだけど。だいどころの かたづけを てつだってくれない？",
+
+    speaker2:
+        "むすめ",
+
+    line2:
+        "うん、ぜひ！",
+
+    question:
+        "おとうさんは なぜ おねがいを しましたか？",
+
+    answer:
+        "だいどころの かたづけを てつだってほしかったから",
+
+    choices: [
+
+        "だいどころの かたづけを てつだってほしかったから",
+
+        "むすめと べんきょうしたかったから",
+
+        "ばんごはんを たべたかったから",
+
+        "かいものに いきたかったから",
+
+        "テレビを みたかったから"
+
+    ]
+
+},
+
+
+
+
+{
+    id: "kaiwa5",
+
+    summary:
+    "A daughter had a bad day at school because she was scolded by her teacher.",
+
+    audio: "Audio/kaiwa5.wav",
+
+    speaker1:
+        "おとうさん",
+
+    line1:
+        "きょう がっこうは どうだった？",
+
+    speaker2:
+        "むすめ",
+
+    line2:
+        "えっと、ひどかったよ。おとこのこと けんかしていて、せんせいに しかられたから。",
+
+    question:
+        "どうして むすめは がっこうが ひどかったと おもいましたか？",
+
+    answer:
+        "せんせいに しかられたから",
+
+    choices: [
+
+        "せんせいに しかられたから",
+
+        "しゅくだいを わすれたから",
+
+        "ともだちが やすんだから",
+
+        "テストが むずかしかったから",
+
+        "がっこうに おくれたから"
+
+    ]
+
+},
+
+
+{
+    id: "kaiwa6",
+
+    summary:
+    "A wife is walking slowly because she exercised hard the day before.",
+    audio: "Audio/kaiwa6.wav",
+
+    speaker1:
+        "おっと",
+
+    line1:
+        "あの、どうして そんなに ゆっくり あるいているの？",
+
+    speaker2:
+        "つま",
+
+    line2:
+        "まあ、きのう たいへん な うんどうを したから。",
+
+    question:
+        "なぜ つまは ゆっくり あるいていましたか？",
+
+    answer:
+        "きのう たいへん な うんどうを したから",
+
+    choices: [
+
+        "きのう たいへん な うんどうを したから",
+
+        "あしを けがしたから",
+
+        "みちに まよったから",
+
+        "ともだちを まっていたから",
+
+        "つかれなかったから"
+
+    ]
+
+},
+
+
+
+{
+    id: "kaiwa7",
+
+    audio: "Audio/kaiwa7.wav",
+
+    summary:
+    "A younger brother says he exercises every day for his health.",
+
+    speaker1:
+        "むすめ",
+
+    line1:
+        "なんで まいにち うんどうするの？",
+
+    speaker2:
+        "おとうと",
+
+    line2:
+        "えっと、けんこうのためだよ。",
+
+    question:
+        "なぜ おとうとは まいにち うんどうしますか？",
+
+    answer:
+        "けんこうのため",
+
+    choices: [
+
+        "けんこうのため",
+
+        "テストのため",
+
+        "おかねを かせぐため",
+
+        "ともだちに あうため",
+
+        "ひまだから"
+
+    ]
+
+},
+
+{
+    id: "kaiwa8",
+
+    audio: "Audio/kaiwa8.wav",
+
+    summary:
+    "A mother says the music next door is too loud to miss.",
+
+    speaker1:
+        "むすめ",
+
+    line1:
+        "ねえ、となりから おんがくが きこえるの。",
+
+    speaker2:
+        "おかあさん",
+
+    line2:
+        "えっ？ あんなに おおきな おとが きこえない わけが ないでしょう。",
+
+    question:
+        "なぜ おかあさんは 「きこえない わけが ない」と いいましたか？",
+
+    answer:
+        "おんがくの おとが とても おおきいから",
+
+    choices: [
+
+        "おんがくの おとが とても おおきいから",
+
+        "おんがくが とても しずかだから",
+
+        "となりの ひとが ねているから",
+
+        "おかあさんが おんがくを きらいだから",
+
+        "むすめが みみを ふさいでいたから"
+
+    ]
+},
+
+
+
+
+{
+    id: "kaiwa9",
+
+    audio: "Audio/kaiwa9.wav",
+
+    summary:
+    "A daughter got distracted talking with a friend and didn't finish her homework.",
+
+    speaker1:
+        "おかあさん",
+
+    line1:
+        "ねえ、しゅくだいを おえたの？",
+
+    speaker2:
+        "むすめ",
+
+    line2:
+        "えっと、ううん。ともだちと はなしていて、つい きが まぎれていたの。",
+
+    question:
+        "なぜ むすめは しゅくだいを おえませんでしたか？",
+
+    answer:
+        "ともだちと はなしていて きが まぎれていたから",
+
+    choices: [
+        "ともだちと はなしていて きが まぎれていたから",
+        "しゅくだいを もう おえていたから",
+        "せんせいが やすみだったから",
+        "しゅくだいが なかったから",
+        "ともだちが しゅくだいを やってくれたから"
+    ]
+},
+
+
+
+
+{
+    id: "kaiwa10",
+
+    audio: "Audio/kaiwa10.wav",
+
+    summary:
+    "A daughter is happy because she passed an exam.",
+
+    speaker1:
+        "むすめ",
+
+    line1:
+        "ちち、しけんに ごうかくしたよ。",
+
+    speaker2:
+        "おとうさん",
+
+    line2:
+        "へえ、おめでとう。どうりで よろこんでいる わけだ。",
+
+    question:
+        "なぜ むすめは よろこんでいますか？",
+
+    answer:
+        "しけんに ごうかくしたから",
+
+    choices: [
+        "しけんに ごうかくしたから",
+        "ともだちに あったから",
+        "おこづかいを もらったから",
+        "がっこうが やすみだから",
+        "あたらしい ほんを かったから"
+    ]
+},
+
+
+
+
+{
+    id: "kaiwa11",
+
+    summary:
+    "A daughter is hurrying because she wants to catch a bus.",
+
+    audio: "Audio/kaiwa11.wav",
+
+    speaker1:
+        "おとうさん",
+
+    line1:
+        "ねえ、なんで そんなに いそいでるの？",
+
+    speaker2:
+        "むすめ",
+
+    line2:
+        "えっと、バスに まにあうためだよ。",
+
+    question:
+        "なぜ むすめは いそいでいますか？",
+
+    answer:
+        "バスに まにあうため",
+
+    choices: [
+        "バスに まにあうため",
+        "ともだちと あそぶため",
+        "がっこうを やすむため",
+        "ほんを かうため",
+        "うんどうするため"
+    ]
+},
+
+
+
+
+{
+    id: "kaiwa12",
+
+    summary:
+    "A husband got lost in the forest because it became dark and he took the wrong path.",
+
+    audio: "Audio/kaiwa12.wav",
+
+    speaker1:
+        "つま",
+
+    line1:
+        "ねえ、どうやって もりで みちに まよったの？",
+
+    speaker2:
+        "おっと",
+
+    line2:
+        "まあ、くらくなってきて みちを まちがえたんだ。",
+
+    question:
+        "なぜ おっとは もりで みちに まよいましたか？",
+
+    answer:
+        "くらくなってきて みちを まちがえたため",
+
+    choices: [
+        "くらくなってきて みちを まちがえたため",
+        "ちずを みながら あるいていたため",
+        "ともだちに あんないしてもらったため",
+        "もりに いかなかったため",
+        "みちを よく しっていたため"
+    ]
+},
+
+
+
+
+
+{
+    id: "kaiwa13",
+
+    summary:
+    "A husband suggests checking the map again after getting lost in the forest.",
+
+    audio: "Audio/kaiwa13.wav",
+
+    speaker1:
+        "つま",
+
+    line1:
+        "ねえ、もりで みちに まよったんだし、あちらへ いったら どう？",
+
+    speaker2:
+        "おっと",
+
+    line2:
+        "まあ、ちずを みなおしましょうか。",
+
+    question:
+        "おっとは なにを ていあんしていますか？",
+
+    answer:
+        "ちずを みなおすこと",
+
+    choices: [
+        "ちずを みなおすこと",
+        "あちらへ いくこと",
+        "もりを はしること",
+        "ともだちを さがすこと",
+        "きゅうけいすること"
+    ]
+},
+
+
+
+
+{
+    id: "kaiwa14",
+
+    summary:
+    "A daughter was crying because her mother scolded her.",
+
+
+    audio: "Audio/kaiwa14.wav",
+
+    speaker1:
+        "おとうさん",
+
+    line1:
+        "ねえ、なんで ないているの？",
+
+    speaker2:
+        "むすめ",
+
+    line2:
+        "えっと、おかあさんの いうことを きかなかったから しかられたの。",
+
+    question:
+        "なぜ むすめは ないていましたか？",
+
+    answer:
+        "おかあさんの いうことを きかなかったから しかられた",
+
+    choices: [
+        "おかあさんの いうことを きかなかったから しかられた",
+        "ともだちと けんかしたから",
+        "しけんに おちたから",
+        "おもちゃを なくしたから",
+        "ころんで けがを したから"
+    ]
+},
+
+
+{
+    id: "kaiwa15",
+
+    summary:
+    "A daughter is excited because she is looking forward to a wonderful event.",
+
+    audio: "Audio/kaiwa15.wav",
+
+    speaker1:
+        "おとうさん",
+
+    line1:
+        "ねえ、なんで そんなに わくわくしているの？",
+
+    speaker2:
+        "むすめ",
+
+    line2:
+        "まあ、もうすぐ すばらしい もよおしに いくのが たのしみなの。",
+
+    question:
+        "なぜ むすめは こうふんしていましたか？",
+
+    answer:
+        "もうすぐ すばらしい もよおしに いくのが たのしみだから",
+
+    choices: [
+        "もうすぐ すばらしい もよおしに いくのが たのしみだから",
+        "ともだちと けんかしたから",
+        "しけんに ごうかくしたから",
+        "おもちゃを なくしたから",
+        "かぜを ひいたから"
+    ]
+},
+
+
+
+
+{
+    id: "kaiwa16",
+
+    summary:
+    "A boy teases a girl about her messy hair, and she teases him back.",
+
+    audio: "Audio/kaiwa16.wav",
+
+    speaker1:
+        "おとこのこ",
+
+    line1:
+        "はは！きみの かみのけ、ぼさぼさだし、すっかり みだれているね。ひとめを きにしていないんだろう？",
+
+    speaker2:
+        "おんなのこ",
+
+    line2:
+        "まあ、きみだって わらうと まえばが めだつし、かみのけの ながさも ふぞろいで、いっぽんだけ ぴょんと たっているよ。",
+
+    question:
+        "なぜ おとこのこは おんなのこを からかいましたか？",
+
+    answer:
+        "かみのけが ぼさぼさで、みだれていたから",
+
+    choices: [
+        "かみのけが ぼさぼさで、みだれていたから",
+        "まえばが めだったから",
+        "しけんに おちたから",
+        "かぜを ひいていたから",
+        "おもちゃを なくしたから"
+    ]
+},
+
+
+
+{
+    id: "kaiwa17",
+
+    summary:
+    "A boy teases a girl about snoring and drooling, and she insults him in return.",
+
+    audio: "Audio/kaiwa17.wav",
+
+    speaker1:
+        "おとこのこ",
+
+    line1:
+        "はは！きみ、ねむりながら いびきを かくし、あかんぼうみたいに よだれを だらだら たらすんだね。ひとめなんて きにしていないのかもね？",
+
+    speaker2:
+        "おんなのこ",
+
+    line2:
+        "まあ、きみだって えがおが そんなに ぶきみで ほかの こどもを こわがらせるし、あまつさえ つかいを たのまれても いつも きたいを うらぎるよ。",
+
+    question:
+        "なぜ おとこのこは おんなのこを からかいましたか？",
+
+    answer:
+        "ねむりながら いびきを かき、よだれを だらだら たらしていたから",
+
+    choices: [
+        "ねむりながら いびきを かき、よだれを だらだら たらしていたから",
+        "えがおが ぶきみだったから",
+        "つかいを たのまれていたから",
+        "しけんに おちたから",
+        "おもちゃを なくしたから"
+    ]
+},
+
+
+
+
+
+
+{
+    id: "kaiwa18",
+
+    summary:
+    "A daughter promises to work hard and not disappoint people's expectations.",
+
+    audio: "Audio/kaiwa18.wav",
+
+    speaker1:
+        "おとうさん",
+
+    line1:
+        "ねえ、あぶらをうるくらいなら、ひとはだぬいでくれるとうれしいな。",
+
+    speaker2:
+        "むすめ",
+
+    line2:
+        "うん、じかんを むだにしないで、きたいを うらぎらないように するよ。",
+
+    question:
+        "なぜ むすめは ひとはだを ぬぐことに しましたか？",
+
+    answer:
+        "じかんを むだにせず、きたいを うらぎらないように したかったから",
+
+    choices: [
+        "じかんを むだにせず、きたいを うらぎらないように したかったから",
+        "もっと あぶらを うりたかったから",
+        "ともだちと あそびたかったから",
+        "ねむかったから",
+        "しゅくだいが おわったから"
+    ]
+},
+
+
+
+
+
+
+
+
+{
+    id: "kaiwa19",
+
+    summary:
+    "A daughter struggles to settle down and focus when studying.",
+    audio: "Audio/kaiwa19.wav",
+
+    speaker1: "おとうさん",
+    line1: "ねえ、なんで べんきょうするように たのまれると、いつも たいざんめいどう みたいな さわぎを おこすの？",
+
+    speaker2: "むすめ",
+    line2: "まあ、からだを おしんでいる わけじゃないけど、こしを すえて とりくむのに てを やいているんだ。",
+
+    question: "なぜ むすめは べんきょうするように たのまれると さわぎを おこしてしまいますか？",
+
+    answer: "こしを すえて とりくむのに てを やいているから",
+
+    choices: [
+        "こしを すえて とりくむのに てを やいているから",
+        "からだを おしみたかったから",
+        "べんきょうが だいすきだから",
+        "ともだちと あそびたかったから",
+        "もう べんきょうが おわっていたから"
+    ]
+},
+
+
+
+
+{
+    id: "kaiwa20",
+
+    summary:
+    "A girl seems lost, but she is actually watching carefully for her bus.",
+
+    audio: "Audio/kaiwa20.wav",
+
+    speaker1: "おとこのこ",
+    line1: "ねえ、なんで きみを みるたびに、うろうろして みちに まよっている みたいに みえるの？",
+
+    speaker2: "おんなのこ",
+    line2: "まあ、おおげさだなあ。バスを みのがさないように、めを ひからせているだけだよ。",
+
+    question: "なぜ おんなのこは うろうろしているように みえましたか？",
+
+    answer: "バスを みのがさないように、めを ひからせていたから",
+
+    choices: [
+        "バスを みのがさないように、めを ひからせていたから",
+        "ほんとうに みちに まよっていたから",
+        "ともだちを さがしていたから",
+        "うんどうを していたから",
+        "かいものに いく ところだったから"
+    ]
+},
+
+
+
+
+
+{
+    id: "kaiwa21",
+
+    summary:
+    "A father thought a hide-and-seek story would be funnier if his daughter stayed hidden longer.",
+
+    audio: "Audio/kaiwa21.wav",
+
+    speaker1: "むすめ",
+    line1: "ええ、なんで かくれんぼじゅう、さがしに こなかったの？",
+
+    speaker2: "おとうさん",
+    line2: "まあ、きみが ひとつの ところに ながいあいだ みをひそめていたら、あとで おもしろおかしい はなしに なると おもったんだ。",
+
+    question: "なぜ おとうさんは さがしに いかなかったのですか？",
+
+    answer: "あとで おもしろおかしい はなしに なると おもったから",
+
+    choices: [
+        "あとで おもしろおかしい はなしに なると おもったから",
+        "むすめが すぐに みつかると おもったから",
+        "かくれんぼを やめたと おもったから",
+        "べつの あそびを していたから",
+        "むすめが さがしに くると おもったから"
+    ]
+},
+
+
+
+
+
+{
+    id: "kaiwa22",
+
+    summary:
+    "A father says there was no way he could have missed such a bright light.",
+
+    audio: "Audio/kaiwa22.wav",
+
+    speaker1: "むすめ",
+    line1: "ねえ、きゅうに きえる ひかりを みたの？",
+
+    speaker2: "おとうさん",
+    line2: "ええ、あんな ひかり、みない わけが ないでしょう。",
+
+    question: "なぜ おとうさんは その ひかりを みたと いいましたか？",
+
+    answer: "あんな ひかりを みない わけが ないと おもったから",
+
+    choices: [
+        "あんな ひかりを みない わけが ないと おもったから",
+        "くらくて よく みえなかったから",
+        "だれかに おしえて もらったから",
+        "しゃしんで みたから",
+        "とおくに いて みえなかったから"
+    ]
+},
+
+
+{
+    id: "kaiwa23",
+
+    summary:
+    "A girl complains about a boy following her around, and he complains about her farting in class.",
+
+    audio: "Audio/kaiwa23.wav",
+
+    speaker1: "おんなのこ",
+    line1: "ねえ、きみは はえみたいに つきまとってきて、ほんとうに しゃくにさわるんだけど。",
+
+    speaker2: "おとこのこ",
+    line2: "へえ。でも、じゅぎょうちゅうの きみの おならも ぼくには めにあまるよう。",
+
+    question: "なぜ おとこのこは 「めに あまる」と いいましたか？",
+
+    answer: "おんなのこの おならが がまんできないほど ひどいと おもったから",
+
+    choices: [
+        "おんなのこの おならが がまんできないほど ひどいと おもったから",
+        "おならを きいて うれしかったから",
+        "おならに きづかなかったから",
+        "おならの おとか すくなかったから",
+        "おならを ほめたかったから"
+    ]
+},
+
+
+
+
+
+{
+    id: "kaiwa24",
+
+    summary:
+    "A girl tells a boy he is overreacting after a bad smell disappears.",
+
+    audio: "Audio/kaiwa24.wav",
+
+    speaker1: "おとこのこ",
+    line1: "くさい おならの においが きえて、ほっと むねを なでおろした。",
+
+    speaker2: "おんなのこ",
+    line2: "ねえ、むねが いっぱいに なるほどの ことじゃ ないよ。きを とりなおして。いつも きみは おおげさだよ。",
+
+    question: "なぜ おんなのこは 「むねが いっぱいに なるほどの ことじゃ ない」と いいましたか？",
+
+    answer: "おとこのこが おならの においが きえたことに おおげさに はんのうしていたと おもったから",
+
+    choices: [
+        "おとこのこが おならの においが きえたことに おおげさに はんのうしていたと おもったから",
+        "おんなのこも おならの においに かんどうしたから",
+        "おとこのこが おならの においを もっと たのしんでほしかったから",
+        "おとこのこが おならの においに きづかなかったから",
+        "おんなのこが おならの においを ほめたかったから"
+    ]
+},
+
+
+
+
+
+
+{
+    id: "kaiwa25",
+
+    summary:
+    "A husband says he becomes inconsiderate when he gets too absorbed in something.",
+
+    audio: "Audio/kaiwa25.wav",
+
+    speaker1: "つま",
+    line1: "ねえ、なんで いそがしい ときって ぶさほうに なっちゃうの？",
+
+    speaker2: "おっと",
+    line2: "うーん、いいわけに なるかも しれないけど、なにかに むちゅうに なっていると、まわりへの きくばりにまで きを つかえなく なってしまうような きが するんだよ。",
+
+    question: "なぜ おっとは ぶさほうに なってしまうことが あると いいましたか？",
+
+    answer: "なにかに むちゅうに なると、まわりへの きくばりにまで きを つかえなく なってしまうと おもっているから",
+
+    choices: [
+        "なにかに むちゅうに なると、まわりへの きくばりにまで きを つかえなく なってしまうと おもっているから",
+        "わざと まわりの ひとに しつれいな たいどを とりたいから",
+        "いそがしい ときほど ひとに やさしく したいと おもっているから",
+        "まわりの ひとが じぶんを たすけて くれないから",
+        "ぶさほうでいるほうが しごとが はやく おわると おもっているから"
+    ]
+},
+
+
+
+
+
+{
+    id: "kaiwa26",
+
+    summary:
+    "A father admits he enjoys watching his daughter's funny reactions when he scares her.",
+
+    audio: "Audio/kaiwa26.wav",
+
+    speaker1: "むすめ",
+    line1: "おとうさん、なんで どうぶつみたいに じめんを コツンと たたいて、いつも わたしを こわがらせるのが すきなの？",
+
+    speaker2: "ちち",
+    line2: "うーん、その はんのうを みるのが おもしろおかしいと おもっちゃうんだよね。",
+
+    question: "なぜ ちちは むすめを こわがらせるのが すきなのですか？",
+
+    answer: "むすめの はんのうを みるのが おもしろおかしいと おもっているから",
+
+    choices: [
+        "むすめの はんのうを みるのが おもしろおかしいと おもっているから",
+        "どうぶつの まねを する れんしゅうを しているから",
+        "じめんが こわれていないか たしかめたいから",
+        "むすめに もっと ゆうきを つけてほしいから",
+        "コツンという おとが きらいだから"
+    ]
+},
+
+
+
+
+
+
+
+{
+    id: "kaiwa27",
+
+    summary:
+    "A husband asks his wife to stay out of his embarrassing late-night study troubles.",
+
+    audio: "Audio/kaiwa27.wav",
+
+    speaker1: "つま",
+
+    line1:
+        "ねえ、きのう よふかししていたせいで、だいじな かいぎに まにあわないかもって、あさから うおうさおうしていたじゃない。おまけに、あわてていて ひに あぶらを そそぐような ことまで していたわよ。",
+
+    speaker2: "おっと",
+
+    line2:
+        "うーん、その はなしには くびを つっこまないで、みてみぬふりを しておいてよ。つまり、しらぬぞんぜぬで いるってこと。",
+
+    question:
+        "なぜ おっとは 「みてみぬふりを しておいてよ」と いいましたか？",
+
+    answer:
+        "その はなしに くびを つっこむと、さらに ややこしく なるかも しれないと おもったから",
+
+    choices: [
+        "その はなしに くびを つっこむと、さらに ややこしく なるかも しれないと おもったから",
+        "つまに もっと はやく おきてほしかったから",
+        "よふかしを つづけることが たいせつだと おもったから",
+        "うおうさおうすることが たのしいと おもったから",
+        "ひに あぶらを そそぐことを すすめたかったから"
+    ]
+},
+
+
+
+
+
+
+{
+    id: "kaiwa28",
+
+    summary:
+    "A daughter doesn't want to waste her effort after finally motivating herself to study.",
+
+    audio: "Audio/kaiwa28.wav",
+
+    speaker1: "おとうさん",
+
+    line1:
+        "まさか、よふけまで おもいがけず べんきょうしているとはね！",
+
+    speaker2: "むすめ",
+
+    line2:
+        "まあ、やっとの おもいで べんきょうするために おもいこしを あげたんだから、きたいを うらぎりたくないよ。",
+
+    question:
+        "なぜ むすめは 「きたいを うらぎりたくない」と いいましたか？",
+
+    answer:
+        "やっとの おもいで べんきょうを はじめたので、その どりょくを むだに したくないと おもったから",
+
+    choices: [
+        "やっとの おもいで べんきょうを はじめたので、その どりょくを むだに したくないと おもったから",
+        "よふけを することが いちばん たいせつだと おもったから",
+        "おとうさんに おこられたかったから",
+        "べんきょうを もう やめようと おもったから",
+        "きたいを うらぎることが よいことだと おもったから"
+    ]
+},
+
+
+
+{
+    id: "kaiwa29",
+
+    summary:
+    "A girl doesn't care that she couldn't solve a problem.",
+
+    audio: "Audio/kaiwa29.wav",
+
+    speaker1: "おとこのこ",
+
+    line1:
+        "あや、もんだいを とけないとはね。",
+
+    speaker2: "おんなのこ",
+
+    line2:
+        "ううん、それが どうしたの？",
+
+    question:
+        "なぜ おんなのこは 「それが どうしたの？」と いいましたか？",
+
+    answer:
+        "もんだいを とけないことを きにしていないから",
+
+    choices: [
+        "もんだいを とけないことを きにしていないから",
+        "もんだいを かんたんに とけたから",
+        "おとこのこに ほめられたと おもったから",
+        "もんだいを みるのが はじめてだったから",
+        "もんだいを とくのを あきらめたかったから"
+    ]
+},
+
+
+
+
+
+{
+    id: "kaiwa30",
+
+    summary:
+    "A girl tells a boy to either help with her homework or stop interfering.",
+
+    audio: "Audio/kaiwa30.wav",
+
+    speaker1: "おとこのこ",
+
+    line1:
+        "ねえ、きみ、なんで しゅくだいが おわってないの？ どういうこと？ なんで そんなに やるきが ないの？",
+
+    speaker2: "おんなのこ",
+
+    line2:
+        "ていうか、なんで いつも きみが くびを つっこむの？ できるなら、ひとはだ ぬいでよ。 じゃなきゃ、だまってて。",
+
+    question:
+        "なぜ おんなのこは 「ひとはだ ぬいでよ。じゃなきゃ、だまってて。」と いいましたか？",
+
+    answer:
+        "てつだえないなら くちを ださないで ほしいから",
+
+    choices: [
+        "てつだえないなら くちを ださないで ほしいから",
+        "おとこのこに もっと しゅくだいを だして ほしいから",
+        "おとこのこが しゅくだいを おわらせてくれたから",
+        "しゅくだいが もう かんぺきに おわっているから",
+        "おとこのこに しゅくだいを おしえて あげたいから"
+    ]
+},
+
+
+
+
+{
+    id: "kaiwa31",
+
+    summary:
+    "A girl says that taking part in a competition is important, even if she loses.",
+
+    audio: "Audio/kaiwa31.wav",
+
+    speaker1: "おとこのこ",
+
+    line1:
+        "ねえ、このままじゃ しあいに まけて ひとまえで かおむけできないよ。",
+
+    speaker2: "おんなのこ",
+
+    line2:
+        "ていうか、すくなくとも、しあいには たずさわったよ。",
+
+    question:
+        "なぜ おんなのこは 「すくなくとも、しあいには たずさわったよ。」と いいましたか？",
+
+    answer:
+        "まけるかもしれないけれど さんかしたことは たいせつだと おもっているから",
+
+    choices: [
+        "まけるかもしれないけれど さんかしたことは たいせつだと おもっているから",
+        "しあいに まだ さんかしていないから",
+        "しあいに かならず かてると おもっているから",
+        "おとこのこが かわりに しあいに でるから",
+        "しあいが もう ちゅうしに なったから"
+    ]
+},
+
+
+
+
+{
+    id: "kaiwa32",
+
+    summary:
+    "A daughter advises her father to drink something before he becomes dehydrated.",
+
+    audio: "Audio/kaiwa32.wav",
+
+    speaker1: "おとうさん",
+
+    line1:
+        "ねえ、けさから なにも たべても のんでも いないから、だっすいしょうじょうに なりそうだよ。",
+
+    speaker2: "むすめ",
+
+    line2:
+        "それじゃ、けんこうに ひがいを こうむるまえに、なにか のみものを のんだほうが いいよ。",
+
+    question:
+        "なぜ むすめは 「けんこうに ひがいを こうむるまえに、なにか のみものを のんだほうが いいよ。」と いいましたか？",
+
+    answer:
+        "おとうさんが だっすいしょうじょうに なるかもしれないと おもったから",
+
+    choices: [
+        "おとうさんが だっすいしょうじょうに なるかもしれないと おもったから",
+        "おとうさんが たくさん のみものを のんでいたから",
+        "おとうさんが けんこうだったから",
+        "おとうさんが もう びょういんに いったから",
+        "おとうさんが たべすぎていたから"
+    ]
+},
+
+
+
+
+{
+    id: "kaiwa33",
+
+    summary:
+    "A daughter says she has no idea where the cat is.",
+
+    audio: "Audio/kaiwa33.wav",
+
+    speaker1: "おとうさん",
+
+    line1:
+        "ねえ、ねこが どこにいるか しっている？",
+
+    speaker2: "むすめ",
+
+    line2:
+        "そりゃ わかりませんよ。",
+
+    question:
+        "なぜ むすめは 「そりゃ わかりませんよ。」と いいましたか？",
+
+    answer:
+        "ねこが どこにいるか しらないから",
+
+    choices: [
+        "ねこが どこにいるか しらないから",
+        "ねこが いえに いることを しっているから",
+        "ねこを さがしたくないから",
+        "ねこが そとに いると きめつけているから",
+        "おとうさんが もう ねこを みつけたから"
+    ]
+},
+
+
+
+
+
+{
+    id: "kaiwa34",
+
+    summary:
+    "A daughter tells her father she had a great time with relatives at the theater.",
+
+    audio: "Audio/kaiwa34.wav",
+
+    speaker1: "おとうさん",
+
+    line1:
+        "ねえ、げきじょうで しんせきと たのしい じかんを すごせた？",
+
+    speaker2: "むすめ",
+
+    line2:
+        "ううん、そりゃ とても たのしかったよ。",
+
+    question:
+        "なぜ むすめは 「そりゃ とても たのしかったよ。」と いいましたか？",
+
+    answer:
+        "しんせきと げきじょうで たのしい じかんを すごしたから",
+
+    choices: [
+        "しんせきと げきじょうで たのしい じかんを すごしたから",
+        "げきじょうに いかなかったから",
+        "しんせきと けんかを したから",
+        "げきじょうが しまっていたから",
+        "えんげきを みるまえに かえったから"
+    ]
+},
+
+
+
+{
+  id: "kaiwa35",
+
+  summary:
+    "A father jokingly accuses his daughter of cheating because she keeps getting the answers right.",
+
+  audio: "Audio/kaiwa35.wav",
+
+  speaker1: "むすめ",
+
+  line1:
+    "ねえ、せいかいを えらぶ ばんだよ。",
+
+  speaker2: "おとうさん",
+
+  line2:
+    "いや、そんなに あたるなんて、おおめにみても カンニングしているとしか おもえないよ。",
+
+  question:
+    "なぜ おとうさんは 「カンニングしているとしか おもえないよ。」と いいましたか？",
+
+  answer:
+    "むすめが たくさん せいかいしていたから",
+
+  choices: [
+    "むすめが たくさん せいかいしていたから",
+    "むすめが まったく せいかいできなかったから",
+    "おとうさんが カンニングしていたから",
+    "ゲームが こわれていたから",
+    "むすめが ねむっていたから"
+  ]
+},
+
+
+
+
+{
+  id: "kaiwa36",
+
+  summary:
+    "A daughter says she doesn't know why she keeps writing outside the lines.",
+
+  audio: "Audio/kaiwa36.wav",
+
+  speaker1: "おとうさん",
+
+  line1:
+    "ねえ、きみが えんぴつで かくと、いちぎょうを はみだすことが あとをたたないね。どうしてなの？",
+
+  speaker2: "むすめ",
+
+  line2:
+    "まあ、そりゃ わかりませんよ。",
+
+  question:
+    "なぜ むすめは 「まあ、そりゃ わかりませんよ。」と いいましたか？",
+
+  answer:
+    "じぶんでも なぜ いちぎょうを はみだすのか わからないから",
+
+  choices: [
+    "じぶんでも なぜ いちぎょうを はみだすのか わからないから",
+
+    "えんぴつが わるいのかと おもったことは あったけれど ほんとうの りゆうは わからなかったから",
+
+    "ノートの せんが みえにくかったことも あったけれど それだけが げんいんでは なかったから",
+
+    "かくときに べつのことを かんがえていたことが あったので それが げんいんなのかも しれないから",
+
+    "いちぎょうを はみださないように れんしゅうしていたけれど まだ うまく できていなかったから"
+  ]
+},
+
+
+
+
+
+];
+
+
+/* ==========================================================
+   STATE
+========================================================== */
+const BokushinguKaiwa = {
+
+    dataset: kaiwaSentences,
+
+    currentItem: null,
+
+    fighter1HP: 5,
+    fighter2HP: 5,
+
+    timer: null,
+
+    audio: null,
+
+    locked: false,
+
+    round: 0
+
+};
+
+/* ==========================================================
+   AUDIO
+========================================================== */
+
+function stopBokushinguAudio() {
+
+    if (BokushinguKaiwa.audio) {
+
+        try {
+
+            BokushinguKaiwa.audio.pause();
+            BokushinguKaiwa.audio.currentTime = 0;
+
+        } catch (e) {}
+
+    }
+
+}
+
+function playBokushinguAudio(file) {
+
+    stopBokushinguAudio();
+
+    BokushinguKaiwa.audio =
+        new Audio(file);
+
+    BokushinguKaiwa.audio.play()
+        .catch(() => {});
+
+}
+
+/* ==========================================================
+   REPLAY
+========================================================== */
+
+function wireReplayButton() {
+
+    const btn =
+        document.getElementById(
+            "bokushinguReplayBtn"
+        );
+
+    if (!btn) return;
+
+    btn.onclick = () => {
+
+        if (
+            BokushinguKaiwa.currentItem
+        ) {
+
+            playBokushinguAudio(
+                BokushinguKaiwa.currentItem.audio
+            );
+
+        }
+
+    };
+
+}
+
+/* ==========================================================
+   HEALTH
+========================================================== */
+
+function updateHealthBars() {
+
+    const p1 =
+        document.getElementById(
+            "fighter1Health"
+        );
+
+    const p2 =
+        document.getElementById(
+            "fighter2Health"
+        );
+
+    if (!p1 || !p2) return;
+
+    p1.style.width =
+        (
+            BokushinguKaiwa.fighter1HP /
+            5
+        ) * 100 + "%";
+
+    p2.style.width =
+        (
+            BokushinguKaiwa.fighter2HP /
+            5
+        ) * 100 + "%";
+
+}
+
+/* ==========================================================
+   SHUFFLE
+========================================================== */
+
+function shuffleArray(arr) {
+
+    const copy = [...arr];
+
+    for (
+        let i =
+            copy.length - 1;
+        i > 0;
+        i--
+    ) {
+
+        const j =
+            Math.floor(
+                Math.random() *
+                (i + 1)
+            );
+
+        [copy[i], copy[j]] =
+        [copy[j], copy[i]];
+
+    }
+
+    return copy;
+
+}
+
+/* ==========================================================
+   PLAYER BOARDS
+========================================================== */
+
+function renderPlayerBoard(player) {
+
+    const container =
+        document.getElementById(
+
+            player === 1
+                ? "bokushinguContainer1"
+                : "bokushinguContainer2"
+
+        );
+
+    if (!container) return;
+
+    container.innerHTML = "";
+
+    const choices =
+        shuffleArray(
+            [
+                ...BokushinguKaiwa
+                    .currentItem
+                    .choices
+            ]
+        );
+
+    choices.forEach(choice => {
+
+        const btn =
+            document.createElement(
+                "button"
+            );
+
+        btn.className =
+            "answerBtn";
+
+        btn.textContent =
+            choice;
+
+        btn.onclick = () =>
+            answerQuestion(
+                player,
+                choice,
+                btn
+            );
+
+        container.appendChild(
+            btn
+        );
+
+    });
+
+}
+
+/* ==========================================================
+   REVEAL
+========================================================== */
+
+function showReveal() {
+
+    const reveal =
+        document.getElementById(
+            "bokushinguReveal"
+        );
+
+    if (!reveal) return;
+
+    reveal.innerHTML = `
+
+        <div style="
+            color:gold;
+            font-size:28px;
+            font-weight:bold;
+            margin-bottom:12px;
+            text-align:center;
+        ">
+            What was the dialogue about?
+        </div>
+
+        <div style="
+            color:#7CFC00;
+            font-size:24px;
+            font-weight:bold;
+            margin-bottom:25px;
+            text-align:center;
+        ">
+            ${BokushinguKaiwa.currentItem.summary}
+        </div>
+
+        <hr style="
+            border:1px solid #555;
+            margin:20px 0;
+        ">
+
+        <div style="
+            color:#87ceeb;
+            font-size:24px;
+            font-weight:bold;
+            margin-bottom:8px;
+        ">
+            ${BokushinguKaiwa.currentItem.speaker1}
+        </div>
+
+        <div style="
+            font-size:22px;
+            margin-bottom:20px;
+        ">
+            ${BokushinguKaiwa.currentItem.line1}
+        </div>
+
+        <div style="
+            color:#87ceeb;
+            font-size:24px;
+            font-weight:bold;
+            margin-bottom:8px;
+        ">
+            ${BokushinguKaiwa.currentItem.speaker2}
+        </div>
+
+        <div style="
+            font-size:22px;
+            margin-bottom:20px;
+        ">
+            ${BokushinguKaiwa.currentItem.line2}
+        </div>
+
+        <hr style="
+            border:1px solid #555;
+            margin:20px 0;
+        ">
+
+        <div style="
+            color:gold;
+            font-size:24px;
+            margin-bottom:12px;
+            font-weight:bold;
+        ">
+            ${BokushinguKaiwa.currentItem.question}
+        </div>
+
+        <div style="
+            color:#7CFC00;
+            font-size:24px;
+            font-weight:bold;
+        ">
+            ${BokushinguKaiwa.currentItem.answer}
+        </div>
+
+    `;
+
+    reveal.style.display =
+        "block";
+
+}
+
+function hideReveal() {
+
+    const reveal =
+        document.getElementById(
+            "bokushinguReveal"
+        );
+
+    if (!reveal) return;
+
+    reveal.style.display =
+        "none";
+
+    reveal.innerHTML = "";
+
+}
+
+/* ==========================================================
+   TIMER
+========================================================== */
+
+function startTimer() {
+
+    let timeLeft = 60;
+
+    const timer =
+        document.getElementById(
+            "bokushinguTimer"
+        );
+
+    timer.textContent =
+        timeLeft;
+
+    clearInterval(
+        BokushinguKaiwa.timer
+    );
+
+    BokushinguKaiwa.timer =
+        setInterval(() => {
+
+            timeLeft--;
+
+            timer.textContent =
+                timeLeft;
+
+            if (
+                timeLeft <= 0
+            ) {
+
+                clearInterval(
+                    BokushinguKaiwa.timer
+                );
+
+                nextRound();
+
+            }
+
+        }, 1000);
+
+}
+
+/* ==========================================================
+   PUNCH ANIMATION
+========================================================== */
+
+function playPunchAnimation(player) {
+
+    const fighter1 =
+        document.getElementById(
+            "fighter1"
+        );
+
+    const fighter2 =
+        document.getElementById(
+            "fighter2"
+        );
+
+    if (player === 1) {
+
+        fighter1.classList.add(
+            "punchLeft"
+        );
+
+        fighter2.classList.add(
+            "hit"
+        );
+
+    }
+    else {
+
+        fighter2.classList.add(
+            "punchRight"
+        );
+
+        fighter1.classList.add(
+            "hit"
+        );
+
+    }
+
+    setTimeout(() => {
+
+        fighter1.classList.remove(
+            "punchLeft",
+            "hit"
+        );
+
+        fighter2.classList.remove(
+            "punchRight",
+            "hit"
+        );
+
+    }, 500);
+
+}
+
+/* ==========================================================
+   ANSWERS
+========================================================== */
+
+function answerQuestion(
+    player,
+    choice,
+    btn
+) {
+
+    if (
+        BokushinguKaiwa.locked
+    ) {
+        return;
+    }
+
+    if (
+        choice ===
+        BokushinguKaiwa.currentItem.answer
+    ) {
+
+        BokushinguKaiwa.locked =
+            true;
+
+        btn.classList.add(
+            "correct"
+        );
+
+        landPunch(player);
+
+    }
+    else {
+
+        btn.classList.add(
+            "wrong"
+        );
+
+        btn.disabled = true;
+
+        if (player === 1) {
+
+            player1Out = true;
+
+        }
+        else {
+
+            player2Out = true;
+
+        }
+
+        const container =
+            document.getElementById(
+
+                player === 1
+                    ? "bokushinguContainer1"
+                    : "bokushinguContainer2"
+
+            );
+
+        container
+            .querySelectorAll(
+                "button"
+            )
+            .forEach(btn => {
+
+                btn.disabled = true;
+
+            });
+
+        if (
+            player1Out &&
+            player2Out
+        ) {
+
+            clearInterval(
+                BokushinguKaiwa.timer
+            );
+
+            document
+                .getElementById(
+                    "bokushinguStatus"
+                )
+                .textContent =
+                "😵 BOTH FIGHTERS MISSED!";
+
+            setTimeout(
+                nextRound,
+                1500
+            );
+
+        }
+
+    }
+
+}
+
+/* ==========================================================
+   LAND PUNCH
+========================================================== */
+
+function landPunch(player) {
+
+    clearInterval(
+        BokushinguKaiwa.timer
+    );
+
+    const status =
+        document.getElementById(
+            "bokushinguStatus"
+        );
+
+    if (player === 1) {
+
+        BokushinguKaiwa.fighter2HP--;
+
+        status.textContent =
+            "🥊 PLAYER 1 PUNCHES!";
+
+    }
+    else {
+
+        BokushinguKaiwa.fighter1HP--;
+
+        status.textContent =
+            "🥊 PLAYER 2 PUNCHES!";
+
+    }
+
+    playPunchAnimation(
+        player
+    );
+
+    updateHealthBars();
+
+    showReveal();
+
+    checkKO();
+
+}
+
+/* ==========================================================
+   KO CHECK
+========================================================== */
+
+function checkKO() {
+
+    const fighter1 =
+        document.getElementById(
+            "fighter1"
+        );
+
+    const fighter2 =
+        document.getElementById(
+            "fighter2"
+        );
+
+    const status =
+        document.getElementById(
+            "bokushinguStatus"
+        );
+
+    if (
+        BokushinguKaiwa.fighter1HP <= 0
+    ) {
+
+        fighter1.classList.add(
+            "knockout"
+        );
+
+        fighter2.classList.add(
+            "victory"
+        );
+
+        status.textContent =
+            "🥊 PLAYER 2 WINS!";
+
+        setTimeout(
+            bokushinguKaiwa,
+            5000
+        );
+
+        return;
+
+    }
+
+    if (
+        BokushinguKaiwa.fighter2HP <= 0
+    ) {
+
+        fighter2.classList.add(
+            "knockout"
+        );
+
+        fighter1.classList.add(
+            "victory"
+        );
+
+        status.textContent =
+            "🥊 PLAYER 1 WINS!";
+
+        setTimeout(
+            bokushinguKaiwa,
+            5000
+        );
+
+        return;
+
+    }
+
+    setTimeout(
+        nextRound,
+        20000
+    );
+
+}
+
+/* ==========================================================
+   NEXT ROUND
+========================================================== */
+
+function nextRound() {
+
+    clearInterval(
+        BokushinguKaiwa.timer
+    );
+
+    BokushinguKaiwa.locked =
+        false;
+
+    player1Out = false;
+    player2Out = false;
+
+    hideReveal();
+
+    BokushinguKaiwa.round++;
+
+    BokushinguKaiwa.currentItem =
+        BokushinguKaiwa.dataset[
+            Math.floor(
+                Math.random() *
+                BokushinguKaiwa.dataset.length
+            )
+        ];
+
+    document
+        .getElementById(
+            "bokushinguStatus"
+        )
+        .textContent =
+        "🥊 FIGHT!";
+
+    renderPlayerBoard(1);
+    renderPlayerBoard(2);
+
+    playBokushinguAudio(
+        BokushinguKaiwa.currentItem.audio
+    );
+
+    startTimer();
+
+}
+
+/* ==========================================================
+   GAME START
+========================================================== */
+
+function bokushinguKaiwa() {
+
+    clearInterval(
+        BokushinguKaiwa.timer
+    );
+
+    BokushinguKaiwa.fighter1HP = 5;
+    BokushinguKaiwa.fighter2HP = 5;
+
+    BokushinguKaiwa.round = 0;
+
+    BokushinguKaiwa.locked = false;
+
+    document
+        .getElementById(
+            "fighter1"
+        )
+        .classList.remove(
+            "knockout",
+            "victory"
+        );
+
+    document
+        .getElementById(
+            "fighter2"
+        )
+        .classList.remove(
+            "knockout",
+            "victory"
+        );
+
+    updateHealthBars();
+
+    wireReplayButton();
+
+    nextRound();
+
+}
+
+/* ==========================================================
+   AUTO START
+========================================================== */
+
+document.addEventListener(
+    "DOMContentLoaded",
+    () => {
+
+        bokushinguKaiwa();
+
+    }
+);

@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Bokushingu Kaiwa</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:20px;
+    background:#111;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+#bokushinguScreen{
+    width:100%;
+}
+
+.hidden{
+    display:none;
+}
+
+/* =========================
+   TOP
+========================= */
+
+.topPanel{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+#bokushinguTimer{
+    font-size:52px;
+    font-weight:bold;
+    color:#ff5050;
+}
+
+#bokushinguReplayBtn{
+    padding:12px 24px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+#bokushinguStatus{
+
+    font-size:34px;
+    font-weight:bold;
+    text-align:center;
+    color:gold;
+
+}
+
+/* =========================
+   RING
+========================= */
+
+.fightArena{
+
+    position:relative;
+
+    width:100%;
+    height:420px;
+
+    border:4px solid #555;
+    border-radius:15px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            #222,
+            #181818
+        );
+
+    overflow:hidden;
+
+    margin-bottom:20px;
+
+}
+
+/* =========================
+   HEALTH
+========================= */
+
+.healthWrap{
+
+    position:absolute;
+
+    width:280px;
+
+}
+
+.p1Health{
+    left:20px;
+    top:20px;
+}
+
+.p2Health{
+    right:20px;
+    top:20px;
+}
+
+.healthOuter{
+
+    width:100%;
+    height:28px;
+
+    background:#333;
+
+    border:2px solid white;
+    border-radius:8px;
+
+}
+
+.healthInner{
+
+    width:100%;
+    height:100%;
+
+    background:
+        linear-gradient(
+            to right,
+            #00ff44,
+            #88ff44
+        );
+
+}
+
+/* =========================
+   FIghters
+========================= */
+
+.fighter{
+
+    position:absolute;
+
+    width:120px;
+    height:240px;
+
+    bottom:30px;
+}
+
+.fighterLeft{
+    left:20%;
+}
+
+.fighterRight{
+    right:20%;
+}
+
+.fighterRight{
+    transform:scaleX(-1);
+}
+
+/* HEAD */
+
+.head{
+
+    position:absolute;
+
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    background:#ffd8b5;
+
+    left:50%;
+    transform:translateX(-50%);
+}
+
+/* BODY */
+
+.bodyPart{
+
+    position:absolute;
+
+    width:25px;
+    height:90px;
+
+    background:white;
+
+    top:55px;
+    left:50%;
+
+    transform:translateX(-50%);
+}
+
+/* ARMS */
+
+.arm{
+
+    position:absolute;
+
+    width:65px;
+    height:12px;
+
+    background:white;
+
+    top:85px;
+}
+
+.armLeft{
+    left:0;
+}
+
+.armRight{
+    right:0;
+}
+
+/* LEGS */
+
+.leg{
+
+    position:absolute;
+
+    width:14px;
+    height:75px;
+
+    background:white;
+
+    top:140px;
+}
+
+.legLeft{
+    left:40px;
+}
+
+.legRight{
+    right:40px;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes idle{
+
+    0%{
+        translate:0 0;
+    }
+
+    50%{
+        translate:0 -5px;
+    }
+
+    100%{
+        translate:0 0;
+    }
+}
+
+.fighter{
+
+    animation:
+        idle .5s infinite;
+
+}
+
+@keyframes jabLeft{
+
+    0%{
+        translate:0 0;
+    }
+
+    50%{
+        translate:80px 0;
+    }
+
+    100%{
+        translate:0 0;
+    }
+}
+
+@keyframes jabRight{
+
+    0%{
+        translate:0 0;
+    }
+
+    50%{
+        translate:-80px 0;
+    }
+
+    100%{
+        translate:0 0;
+    }
+}
+
+.punchLeft{
+
+    animation:
+        jabLeft .35s;
+
+}
+
+.punchRight{
+
+    animation:
+        jabRight .35s;
+
+}
+
+@keyframes hitReact{
+
+    0%{
+        translate:0 0;
+    }
+
+    20%{
+        translate:-15px 0;
+    }
+
+    40%{
+        translate:15px 0;
+    }
+
+    60%{
+        translate:-10px 0;
+    }
+
+    100%{
+        translate:0 0;
+    }
+}
+
+.hit{
+
+    animation:
+        hitReact .4s;
+
+}
+
+@keyframes knockout{
+
+    100%{
+
+        transform:
+            rotate(90deg)
+            translateY(100px);
+
+        opacity:.2;
+    }
+}
+
+.knockout{
+
+    animation:
+        knockout 1.2s forwards;
+}
+
+@keyframes victory{
+
+    0%{
+        translate:0 0;
+    }
+
+    50%{
+        translate:0 -25px;
+    }
+
+    100%{
+        translate:0 0;
+    }
+}
+
+.victory{
+
+    animation:
+        victory .5s infinite;
+}
+
+/* =========================
+   REVEAL
+========================= */
+
+#bokushinguReveal{
+
+    display:none;
+
+    background:#222;
+
+    border:2px solid gold;
+
+    border-radius:12px;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    text-align:center;
+}
+
+/* =========================
+   ANSWERS
+========================= */
+
+.answerGrid{
+
+    display:grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap:20px;
+}
+
+.playerPanel{
+
+    background:#1f1f1f;
+
+    border:2px solid #444;
+
+    border-radius:12px;
+
+    padding:15px;
+}
+
+.playerTitle{
+
+    text-align:center;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+}
+
+.answerContainer{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+}
+
+.answerBtn{
+
+    width:100%;
+
+    padding:16px;
+
+    font-size:20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+.answerBtn.correct{
+
+    background:#4caf50;
+    color:white;
+}
+
+.answerBtn.wrong{
+
+    background:#f44336;
+    color:white;
+}
+
+#bokushinguPrompt{
+
+    background:#002244;
+
+    border:2px solid #66ccff;
+
+    border-radius:12px;
+
+    padding:12px 20px;
+
+    color:white;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    text-align:center;
+
+    box-shadow:
+        0 0 10px #66ccff;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="bokushinguScreen">
+
+    <div class="topPanel">
+
+        <div id="bokushinguTimer">
+            30
+        </div>
+
+        <button id="bokushinguReplayBtn">
+            🔁 Replay Audio
+        </button>
+
+
+<div id="bokushinguPrompt">
+
+    What is the dialogue about?
+
+</div>
+
+
+
+        <div id="bokushinguStatus">
+            🥊 FIGHT!
+        </div>
+
+    </div>
+
+    <div class="fightArena">
+
+        <div class="healthWrap p1Health">
+
+            <div class="healthOuter">
+
+                <div
+                    id="fighter1Health"
+                    class="healthInner">
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="healthWrap p2Health">
+
+            <div class="healthOuter">
+
+                <div
+                    id="fighter2Health"
+                    class="healthInner">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Fighter 1 -->
+
+        <div
+            id="fighter1"
+            class="fighter fighterLeft">
+
+            <div class="head"></div>
+
+            <div class="bodyPart"></div>
+
+            <div class="arm armLeft"></div>
+            <div class="arm armRight"></div>
+
+            <div class="leg legLeft"></div>
+            <div class="leg legRight"></div>
+
+        </div>
+
+        <!-- Fighter 2 -->
+
+        <div
+            id="fighter2"
+            class="fighter fighterRight">
+
+            <div class="head"></div>
+
+            <div class="bodyPart"></div>
+
+            <div class="arm armLeft"></div>
+            <div class="arm armRight"></div>
+
+            <div class="leg legLeft"></div>
+            <div class="leg legRight"></div>
+
+        </div>
+
+    </div>
+
+    <div id="bokushinguReveal">
+    </div>
+
+    <div class="answerGrid">
+
+        <div class="playerPanel">
+
+            <div class="playerTitle">
+                👧 Player 1
+            </div>
+
+            <div
+                id="bokushinguContainer1"
+                class="answerContainer">
+            </div>
+
+        </div>
+
+        <div class="playerPanel">
+
+            <div class="playerTitle">
+                👨 Player 2
+            </div>
+
+            <div
+                id="bokushinguContainer2"
+                class="answerContainer">
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="bokushingukaiwa.js"></script>
+
+</body>
+</html>
