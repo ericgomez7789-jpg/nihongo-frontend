@@ -1414,6 +1414,27 @@ What meaning does this sequence of gestures represent?"
 
 
 
+{
+  id: "kaze",
+  audio: "audio/kaze.wav",
+  choices: ["かぜ", "あめ", "たいよう"],
+  answer: "かぜ",
+
+  summary_hiragana:
+    "はじめに、むねの まえに りょうてを のばします。\
+それから、りょうての ひらを まえに みせながら、ひじを まげて、みぎの かたへ むけて りょうてを うごかします。\
+おわりに、そのまま ななめ したへ、りょうてを にど うごかします。\
+この いちれんの しぐさは、どのような いみを あらわしているのでしょうか。",
+
+  summary_english:
+    "First, stretch both hands out in front of your chest.\
+Then, while showing your palms forward, bend your elbows and move both hands toward your right shoulder.\
+Finally, keeping that position, move both hands diagonally downward twice.\
+What meaning does this sequence of gestures represent?"
+}
+
+
+
 
 
 
