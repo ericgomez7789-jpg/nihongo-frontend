@@ -1181,6 +1181,38 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa37",
+
+  audio: "Audio/kaiwa37.wav",
+
+  idiom:
+    "じかんどおり",
+
+  meaning:
+    "on time / according to schedule",
+
+  choices: [
+
+    "on time / according to schedule",
+
+    "to be delayed",
+
+    "to miss school",
+
+    "to take the bus",
+
+    "to arrive early"
+
+  ],
+
+  example:
+    "ねえ、なんで がっこうに じかんどおりに まにあわなかったの？"
+}
+
+
+
+
 
 
 

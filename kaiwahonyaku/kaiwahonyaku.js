@@ -1955,6 +1955,58 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa37",
+
+  audio: "Audio/kaiwa37.wav",
+
+  speaker1: "おとうさん",
+
+  line1:
+    "ねえ、なんで がっこうに じかんどおりに まにあわなかったの？",
+
+  speaker2: "むすめ",
+
+  line2:
+    "まあ、バスが おくれたのだよ。",
+
+  translation:
+    "Father: Hey, why didn't you make it to school on time?\n\nDaughter: Well, the bus was delayed.",
+
+  translationChoices: [
+
+    "Father: Hey, why didn't you make it to school on time?\n\nDaughter: Well, the bus was delayed.",
+
+    "Father: Hey, why did you arrive at school so early today?\n\nDaughter: Well, the bus came earlier than usual.",
+
+    "Father: Hey, why didn't you take the bus to school today?\n\nDaughter: Well, I decided to walk instead.",
+
+    "Father: Hey, why were you waiting so long at the bus stop?\n\nDaughter: Well, I was talking with a friend.",
+
+    "Father: Hey, why did you miss the bus this morning?\n\nDaughter: Well, I woke up too late."
+  ],
+
+  question:
+    "なぜ むすめは 「まあ、バスが おくれたのだよ。」と いいましたか？",
+
+  answer:
+    "バスが おくれたので がっこうに じかんどおりに まにあわなかったから",
+
+  choices: [
+    "バスが おくれたので がっこうに じかんどおりに まにあわなかったから",
+
+    "はやく いえを でたけれど とちゅうで みちに まよってしまったから",
+
+    "がっこうへ いくまえに ともだちと はなしていて おそくなったから",
+
+    "じてんしゃで いこうと おもったけれど こわれていたから",
+
+    "じかんどおりに つくつもりだったけれど とちゅうで わすれものに きづいて もどったから"
+  ]
+},
+
+
+
 
 
 
