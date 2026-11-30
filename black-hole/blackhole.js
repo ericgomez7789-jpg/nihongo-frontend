@@ -1195,6 +1195,31 @@ const blackHoleDataset = [
 
 
 
+{
+  id: "blackhole62",
+  audio: "audio/blackhole62.wav",
+  choices: [
+    "These are words spoken to an acquaintance serving as a receptionist at a wedding. The guest thanks them for handling reception, acknowledges their effort, and says they will see them later.",
+    "These are words spoken by the bride and groom. They thank all of the guests for attending the wedding ceremony.",
+    "These are words spoken at a hotel front desk. The customer thanks the staff and asks for the room key."
+  ],
+  answer: "These are words spoken to an acquaintance serving as a receptionist at a wedding. The guest thanks them for handling reception, acknowledges their effort, and says they will see them later.",
+  japanese: "けっこんしきのうけつけがかりがちじんのばあい、受付ありがとうございます。お疲れさまです。では、のちほど。といいます。"
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
