@@ -762,6 +762,43 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar15",
+
+  audio: "audio/spanish/aparejar15.wav",
+
+  choices: [
+    "It is raining cats and dogs.",
+    "It is drizzling lightly.",
+    "The rain stopped suddenly.",
+    "The clouds are moving away."
+  ],
+
+  answer:
+    "It is raining cats and dogs.",
+
+  fun: [
+
+    {
+      es: "está lloviendo",
+      en: "it is raining"
+    },
+
+    {
+      es: "a cántaros",
+      en: "cats and dogs / very heavily"
+    }
+
+  ],
+
+  chunks: [
+    "está lloviendo",
+    "a cántaros"
+  ]
+},
+
+
+
 
 
 
