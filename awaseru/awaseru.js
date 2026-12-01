@@ -3097,6 +3097,264 @@ const awaseruSentences = [
 
 
 
+{
+  id: "awaseru58",
+  audio: "audio/awaseru58.wav",
+  choices: [
+    "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
+    "I asked you to help, and together we achieved a tremendous success.",
+    "You immediately solved the problem and exceeded all expectations.",
+    "I decided not to ask for help because the situation was already under control."
+  ],
+  answer: "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
+  fun: [
+    {
+      jp: "きみ",
+      romaji: "kimi",
+      en: "you"
+    },
+    {
+      jp: "ひとはだをぬぐ",
+      romaji: "hitohada o nugu",
+      en: "to go out of one's way to help; to lend a hand"
+    },
+    {
+      jp: "たのむ",
+      romaji: "tanomu",
+      en: "to ask; to request"
+    },
+    {
+      jp: "が",
+      romaji: "ga",
+      en: "but"
+    },
+    {
+      jp: "たいざんめいどうしてねずみいっぴき",
+      romaji: "taizan meidou shite nezumi ippiki",
+      en: "much ado about nothing; a huge buildup leading to a tiny result"
+    },
+    {
+      jp: "けっか",
+      romaji: "kekka",
+      en: "result"
+    },
+    {
+      jp: "ちいさい",
+      romaji: "chiisai",
+      en: "small"
+    },
+    {
+      jp: "だった",
+      romaji: "datta",
+      en: "was"
+    }
+  ],
+  chunks: [
+    "きみに",
+    "ひとはだをぬぐように",
+    "たのんだが",
+    "たいざんめいどうして",
+    "ねずみいっぴきだった"
+  ]
+},
+
+
+
+
+{
+  id: "awaseru59",
+  audio: "audio/awaseru59.wav",
+  choices: [
+    "He keeps making a big fuss over every little thing.",
+    "He stays calm and never overreacts.",
+    "He carefully avoids drawing attention to problems.",
+    "He quietly handles everything without complaining."
+  ],
+  answer: "He keeps making a big fuss over every little thing.",
+  fun: [
+    {
+      jp: "いちいち",
+      romaji: "ichiichi",
+      en: "over every little thing; one by one"
+    },
+    {
+      jp: "おおげさ",
+      romaji: "oogesa",
+      en: "exaggeration; making a big deal out of something"
+    },
+    {
+      jp: "さわぐ",
+      romaji: "sawagu",
+      en: "to make a fuss; to create a commotion"
+    },
+    {
+      jp: "ばかり",
+      romaji: "bakari",
+      en: "nothing but; only"
+    },
+    {
+      jp: "いる",
+      romaji: "iru",
+      en: "to be; to continue doing"
+    },
+    {
+      jp: "いちいちおおげさに",
+      romaji: "ichiichi oogesa ni",
+      en: "over every little thing; in an exaggerated way"
+    },
+    {
+      jp: "さわいでばかりいる",
+      romaji: "sawaide bakari iru",
+      en: "to do nothing but make a fuss"
+    },
+    {
+      jp: "いちいちおおげさにさわいでばかりいる",
+      romaji: "ichiichi oogesa ni sawaide bakari iru",
+      en: "He keeps making a big fuss over every little thing."
+    }
+  ],
+  chunks: [
+    "いちいち",
+    "おおげさに",
+    "さわいで",
+    "ばかりいる"
+  ]
+},
+
+
+
+
+
+{
+  id: "awaseru60",
+  audio: "audio/awaseru60.wav",
+  choices: [
+    "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
+    "Upon hearing the good news, he became even more worried and anxious.",
+    "After receiving the news, he immediately forgot about it and left.",
+    "The news was disappointing, so he became angry and complained."
+  ],
+  answer: "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
+  fun: [
+    {
+      jp: "うれしいたより",
+      romaji: "ureshii tayori",
+      en: "good news; welcome news"
+    },
+    {
+      jp: "きく",
+      romaji: "kiku",
+      en: "to hear"
+    },
+    {
+      jp: "ためいきをつく",
+      romaji: "tameiki o tsuku",
+      en: "to sigh"
+    },
+    {
+      jp: "ほっと",
+      romaji: "hotto",
+      en: "with relief"
+    },
+    {
+      jp: "むね",
+      romaji: "mune",
+      en: "chest; heart"
+    },
+    {
+      jp: "むねをなでおろす",
+      romaji: "mune o nadeorosu",
+      en: "to breathe a sigh of relief"
+    },
+    {
+      jp: "うれしいたよりをきくと",
+      romaji: "ureshii tayori o kiku to",
+      en: "upon hearing the good news"
+    },
+    {
+      jp: "ためいきをついてほっとむねをなでおろした",
+      romaji: "tameiki o tsuite hotto mune o nadeoroshita",
+      en: "let out a sigh of relief and breathed easy"
+    }
+  ],
+  chunks: [
+    "うれしいたよりを",
+    "きくと",
+    "ためいきをついて",
+    "ほっと",
+    "むねを",
+    "なでおろした"
+  ]
+},
+
+
+{
+  id: "awaseru61",
+  audio: "audio/awaseru61.wav",
+  choices: [
+    "The more you make a huge fuss over every little thing, the more annoyed I become.",
+    "The more calmly you explain the situation, the more I understand it.",
+    "Even though you were making a fuss, I found it amusing and relaxing.",
+    "You stayed quiet the whole time, so nobody became upset."
+  ],
+  answer: "The more you make a huge fuss over every little thing, the more annoyed I become.",
+  fun: [
+    {
+      jp: "きみ",
+      romaji: "kimi",
+      en: "you"
+    },
+    {
+      jp: "いちいち",
+      romaji: "ichiichi",
+      en: "over every little thing; one by one"
+    },
+    {
+      jp: "おおげさ",
+      romaji: "oogesa",
+      en: "exaggerated; dramatic"
+    },
+    {
+      jp: "さわぐ",
+      romaji: "sawagu",
+      en: "to make a fuss; to cause a commotion"
+    },
+    {
+      jp: "〜ば〜ほど",
+      romaji: "~ba ~ hodo",
+      en: "the more... the more..."
+    },
+    {
+      jp: "はらがたつ",
+      romaji: "hara ga tatsu",
+      en: "to get annoyed; to get angry"
+    },
+    {
+      jp: "きみがいちいちおおげさにさわげばさわぐほど",
+      romaji: "kimi ga ichiichi oogesa ni sawageba sawagu hodo",
+      en: "the more you make a huge fuss over every little thing"
+    },
+    {
+      jp: "はらがたつ",
+      romaji: "hara ga tatsu",
+      en: "I get annoyed"
+    }
+  ],
+  chunks: [
+    "きみが",
+    "いちいち",
+    "おおげさに",
+    "さわげば",
+    "さわぐほど",
+    "はらがたつ"
+  ]
+},
+
+
+
+
+
+
 
 
 

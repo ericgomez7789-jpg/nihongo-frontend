@@ -760,6 +760,69 @@ const honyakuSentences = [
 },
 
 
+{
+  id: "honyaku58",
+  audio: "audio/awaseru58.wav",
+  answer: "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
+  choices: [
+    "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
+    "I asked you to help, and together we achieved a tremendous success.",
+    "You immediately solved the problem and exceeded all expectations.",
+    "I decided not to ask for help because the situation was already under control."
+  ]
+},
+
+
+
+{
+  id: "honyaku59",
+  audio: "audio/awaseru59.wav",
+  answer: "He keeps making a big fuss over every little thing.",
+  choices: [
+    "He keeps making a big fuss over every little thing.",
+    "He stays calm and never overreacts.",
+    "He carefully avoids drawing attention to problems.",
+    "He quietly handles everything without complaining."
+  ]
+},
+
+
+
+
+{
+  id: "honyaku60",
+  audio: "audio/awaseru60.wav",
+  answer: "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
+  choices: [
+    "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
+    "Upon hearing the good news, he became even more worried and anxious.",
+    "After receiving the news, he immediately forgot about it and left.",
+    "The news was disappointing, so he became angry and complained."
+  ]
+},
+
+
+
+
+
+{
+  id: "honyaku61",
+  audio: "audio/awaseru61.wav",
+  answer: "The more you make a huge fuss over every little thing, the more annoyed I become.",
+  choices: [
+    "The more you make a huge fuss over every little thing, the more annoyed I become.",
+    "The more calmly you explain the situation, the more I understand it.",
+    "Even though you were making a fuss, I found it amusing and relaxing.",
+    "You stayed quiet the whole time, so nobody became upset."
+  ]
+},
+
+
+
+
+
+
+
 
 
 ];
