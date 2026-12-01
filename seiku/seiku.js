@@ -1208,9 +1208,41 @@ const seikuData = [
 
   example:
     "ねえ、なんで がっこうに じかんどおりに まにあわなかったの？"
+},
+
+
+
+
+
+
+{
+  id: "kaiwa38",
+
+  audio: "Audio/kaiwa38.wav",
+
+  idiom:
+    "きにさわる",
+
+  meaning:
+    "to get on one's nerves / to be irritating",
+
+  choices: [
+
+    "to get on one's nerves / to be irritating",
+
+    "to become friends",
+
+    "to arrive on time",
+
+    "to study hard",
+
+    "to be absent from school"
+
+  ],
+
+  example:
+    "まあ、いじわるな おとこのこが いて、いやなんだよ。それに、そのこの いうことが きにさわるんだよ。"
 }
-
-
 
 
 

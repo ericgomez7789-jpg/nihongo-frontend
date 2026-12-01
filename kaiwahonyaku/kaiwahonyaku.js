@@ -2009,6 +2009,59 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa38",
+
+  audio: "Audio/kaiwa38.wav",
+
+  speaker1: "おとうさん",
+
+  line1:
+    "ねえ、なんで がっこうに いく きに なれないの？",
+
+  speaker2: "むすめ",
+
+  line2:
+    "まあ、いじわるな おとこのこが いて、いやなんだよ。それに、そのこの いうことが きにさわるんだよ。",
+
+  translation:
+    "Father: Hey, why can't you bring yourself to go to school?\n\nDaughter: Well, there's a mean boy there, and I don't like it. On top of that, the things he says get on my nerves.",
+
+  translationChoices: [
+
+    "Father: Hey, why can't you bring yourself to go to school?\n\nDaughter: Well, there's a mean boy there, and I don't like it. On top of that, the things he says get on my nerves.",
+
+    "Father: Hey, why do you enjoy going to school so much?\n\nDaughter: Well, everyone is kind to me and I have lots of friends.",
+
+    "Father: Hey, why didn't you finish your homework?\n\nDaughter: Well, I forgot my notebook at school.",
+
+    "Father: Hey, why don't you want to ride the bus anymore?\n\nDaughter: Well, it takes too long to arrive.",
+
+    "Father: Hey, why are you studying so hard lately?\n\nDaughter: Well, I want to get better grades."
+  ],
+
+  question:
+    "なぜ むすめは 「まあ、いじわるな おとこのこが いて、いやなんだよ。それに、そのこの いうことが きにさわるんだよ。」と いいましたか？",
+
+  answer:
+    "いじわるな おとこのこが いて、そのこの いうことが きにさわるので がっこうに いきたくないから",
+
+  choices: [
+    "いじわるな おとこのこが いて、そのこの いうことが きにさわるので がっこうに いきたくないから",
+
+    "がっこうの べんきょうが むずかしすぎて ついていけないと おもったから",
+
+    "あした テストが あるので しんぱいに なっているから",
+
+    "ともだちと けんかをしてしまい はずかしい きもちに なったから",
+
+    "あさ おきるのが おそくなって がっこうへ いく じゅんびが できなかったから"
+  ]
+},
+
+
+
+
 
 
 
