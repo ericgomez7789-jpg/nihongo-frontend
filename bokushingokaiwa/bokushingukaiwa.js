@@ -1432,6 +1432,54 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa39",
+
+  summary:
+    "A father suspects that his daughter is pretending not to know where the recently purchased candy is.",
+
+  audio: "Audio/kaiwa39.wav",
+
+  speaker1: "おとうさん",
+
+  line1:
+    "ねえ、かったばかりの あめだま、どこに あるか しっているの？",
+
+  speaker2: "むすめ",
+
+  line2:
+    "えっと、しらないよ。",
+
+  speaker3: "おとうさん",
+
+  line3:
+    "へえ、また しらをきってるでしょう。",
+
+  question:
+    "なぜ おとうさんは 「へえ、また しらをきってるでしょう。」と いいましたか？",
+
+  answer:
+    "むすめが あめだまの ありかを しっているのに しらないふりを していると おもったから",
+
+  choices: [
+    "むすめが あめだまの ありかを しっているのに しらないふりを していると おもったから",
+
+    "むすめが あめだまを かってきてほしいと いったから",
+
+    "むすめが あめだまを ともだちに あげたと いったから",
+
+    "むすめが あめだまを たべたことを しょうじきに はなしたから",
+
+    "むすめが あめだまの ありかを しらないので さがすのを てつだったから"
+  ]
+},
+
+
+
+
+
+
+
 
 
 

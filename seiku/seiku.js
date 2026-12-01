@@ -1242,7 +1242,49 @@ const seikuData = [
 
   example:
     "まあ、いじわるな おとこのこが いて、いやなんだよ。それに、そのこの いうことが きにさわるんだよ。"
-}
+},
+
+
+
+{
+  id: "kaiwa39",
+
+  audio: "Audio/kaiwa39.wav",
+
+  idiom:
+    "しらをきる",
+
+  meaning:
+    "to play dumb / to feign ignorance / to pretend not to know",
+
+  choices: [
+
+    "to play dumb / to feign ignorance / to pretend not to know",
+
+    "to tell the truth honestly",
+
+    "to hide something carefully",
+
+    "to buy something recently",
+
+    "to look for something that was lost"
+
+  ],
+
+  example:
+    "へえ、また しらをきってるでしょう。"
+},
+
+
+
+
+
+
+
+
+
+
+
 
 
 

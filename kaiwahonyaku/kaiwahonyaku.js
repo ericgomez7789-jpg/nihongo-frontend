@@ -2065,6 +2065,70 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa39",
+
+  audio: "Audio/kaiwa39.wav",
+
+  speaker1: "おとうさん",
+
+  line1:
+    "ねえ、かったばかりの あめだま、どこに あるか しっているの？",
+
+  speaker2: "むすめ",
+
+  line2:
+    "えっと、しらないよ。",
+
+  speaker3: "おとうさん",
+
+  line3:
+    "へえ、また しらをきってるでしょう。",
+
+  translation:
+    "Father: Hey, do you know where the candy we just bought is?\n\nDaughter: Um, I don't know.\n\nFather: Huh, you're playing dumb again, aren't you?",
+
+  translationChoices: [
+
+    "Father: Hey, do you know where the candy we just bought is?\n\nDaughter: Um, I don't know.\n\nFather: Huh, you're playing dumb again, aren't you?",
+
+    "Father: Hey, did you buy some candy today?\n\nDaughter: Yes, I bought a lot.\n\nFather: Great, let's eat it together.",
+
+    "Father: Hey, where did you put your homework?\n\nDaughter: I left it at school.\n\nFather: Then go get it tomorrow.",
+
+    "Father: Hey, do you know where my keys are?\n\nDaughter: They're on the table.\n\nFather: Thanks for helping me find them.",
+
+    "Father: Hey, why didn't you buy any candy?\n\nDaughter: I forgot.\n\nFather: That's too bad."
+  ],
+
+  question:
+    "なぜ おとうさんは 「へえ、また しらをきってるでしょう。」と いいましたか？",
+
+  answer:
+    "むすめが あめだまの ありかを しっているのに しらないふりを していると おもったから",
+
+  choices: [
+    "むすめが あめだまの ありかを しっているのに しらないふりを していると おもったから",
+
+    "むすめが あめだまを かってきてほしいと いったから",
+
+    "むすめが あめだまを ともだちに あげたと いったから",
+
+    "むすめが あめだまを たべたことを しょうじきに はなしたから",
+
+    "むすめが あめだまの ありかを しらないので さがすのを てつだったから"
+  ]
+},
+
+
+
+
+
+
+
+
+
+
 
 
 
