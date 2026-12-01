@@ -802,6 +802,50 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar16",
+
+  audio: "audio/spanish/aparejar16.wav",
+
+  choices: [
+    "The snow is falling in a swirling motion.",
+    "The snow melted quickly.",
+    "The snow is piled up on the ground.",
+    "The snow stopped falling."
+  ],
+
+  answer:
+    "The snow is falling in a swirling motion.",
+
+  fun: [
+
+    {
+      es: "la nieve",
+      en: "the snow"
+    },
+
+    {
+      es: "cae",
+      en: "falls / is falling"
+    },
+
+    {
+      es: "revoloteando",
+      en: "fluttering / swirling around"
+    }
+
+  ],
+
+  chunks: [
+    "la nieve",
+    "cae",
+    "revoloteando"
+  ]
+},
+
+
+
+
 
 
 ];
