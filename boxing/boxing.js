@@ -1725,6 +1725,22 @@ const blackHoleDataset = [
 
 
 
+{
+  id: "blackhole63",
+  audio: "audio/blackhole63.wav",
+  choices: [
+    "These are words used when greeting the reception staff at a wedding ceremony. As a friend of the bride and groom, the speaker expresses their congratulations.",
+    "These are words used by the reception staff to welcome guests and explain the wedding schedule.",
+    "These are words spoken at a family birthday party when greeting relatives and thanking them for their gifts."
+  ],
+  answer: "These are words used when greeting the reception staff at a wedding ceremony. As a friend of the bride and groom, the speaker expresses their congratulations.",
+  japanese: "けっこんしきの うけつけで、うけつけがかりに あいさつするときの ことばです。しんろうしんぷの ゆうじんとして、おいわいの きもちを つたえる ことばです。",
+  hiragana: "けっこんしきの うけつけで、うけつけがかりに あいさつするときの ことばです。しんろうしんぷの ゆうじんとして、おいわいの きもちを つたえる ことばです。"
+},
+
+
+
+
 
 
 

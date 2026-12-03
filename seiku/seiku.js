@@ -1310,6 +1310,36 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa41",
+
+  audio: "Audio/kaiwa41.wav",
+
+  idiom:
+    "～ように",
+
+  meaning:
+    "so that / in order that",
+
+  choices: [
+
+    "so that / in order that",
+
+    "should / ought to",
+
+    "to pretend not to know",
+
+    "to become easier than before",
+
+    "to make a request politely"
+  ],
+
+  example:
+    "たまごが フライパンに くっつかないように。"
+},
+
+
+
 
 
 

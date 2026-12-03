@@ -1535,6 +1535,61 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa41",
+
+  summary:
+    "A daughter asks why her father puts oil in a frying pan, and he explains that it helps keep the egg from sticking.",
+
+  audio: "Audio/kaiwa41.wav",
+
+  speaker1: "むすめ",
+
+  line1:
+    "ちち、なんで フライパンに あぶらを ひくの？",
+
+  speaker2: "ちち",
+
+  line2:
+    "えっと、たまごが フライパンに くっつかないように。",
+
+  translation:
+    "Daughter: Dad, why do you put oil in the frying pan?\n\nFather: Um, so the egg won't stick to the frying pan.",
+
+  question:
+    "なぜ ちちは フライパンに あぶらを ひくと いいましたか？",
+
+  answer:
+    "たまごが フライパンに くっつかないように するため",
+
+  choices: [
+    "たまごが フライパンに くっつかないように するため",
+
+    "たまごを あつく するため",
+
+    "フライパンを あらうため",
+
+    "たまごの いろを かえるため",
+
+    "フライパンを つめたく するため"
+  ],
+
+  translationChoices: [
+
+    "Daughter: Dad, why do you put oil in the frying pan?\n\nFather: Um, so the egg won't stick to the frying pan.",
+
+    "Daughter: Dad, why are you washing the frying pan?\n\nFather: Um, because the egg is already cooked.",
+
+    "Daughter: Dad, why are you buying eggs?\n\nFather: Um, because we don't have any at home.",
+
+    "Daughter: Dad, why is the frying pan hot?\n\nFather: Um, because I forgot to turn off the stove.",
+
+    "Daughter: Dad, why are you making soup?\n\nFather: Um, because everyone is hungry."
+  ]
+},
+
+
+
 
 
 
