@@ -1343,6 +1343,72 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa42",
+
+  audio: "Audio/kaiwa42.wav",
+
+  idiom:
+    "てが はなせない",
+
+  meaning:
+    "to be unable to stop what one is doing / to have one's hands full",
+
+  choices: [
+
+    "to be unable to stop what one is doing / to have one's hands full",
+
+    "had better / should",
+
+    "so that / in order that",
+
+    "to make a polite request",
+
+    "to spread butter on bread"
+  ],
+
+  example:
+    "わるいけど、いまは ちょっと てが はなせないんだ。"
+},
+
+
+
+
+
+
+{
+  id: "kaiwa43",
+
+  audio: "Audio/kaiwa43.wav",
+
+  idiom:
+    "すっぽり",
+
+  meaning:
+    "completely / entirely / snugly covering something",
+
+  choices: [
+
+    "completely / entirely / snugly covering something",
+
+    "to be unable to stop what one is doing because one is busy",
+
+    "to ask someone for help with preparing food",
+
+    "to give advice about what someone should do",
+
+    "to spread butter on bread and prepare a salad"
+  ],
+
+  example:
+    "カーテンで まどを すっぽり おおうの？"
+},
+
+
+
+
+
+
 
 
 

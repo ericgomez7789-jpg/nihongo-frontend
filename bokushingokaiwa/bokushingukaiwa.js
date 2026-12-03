@@ -1593,6 +1593,126 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa42",
+
+  summary:
+    "A daughter asks her father to help butter bread and toss a salad, but he is busy and recommends asking her mother for help instead.",
+
+  audio: "Audio/kaiwa42.wav",
+
+  speaker1: "むすめ",
+
+  line1:
+    "ちち、パンに バターを ぬって、サラダを ドレッシングで あえるのを てつだってくれませんか？",
+
+  speaker2: "ちち",
+
+  line2:
+    "わるいけど、いまは ちょっと てが はなせないんだ。おかあさんに てつだってもらったほうが いいよ。",
+
+  translation:
+    "Daughter: Dad, could you help me spread butter on the bread and toss the salad with dressing?\n\nFather: Sorry, but my hands are full right now. It would be better to have Mom help you.",
+
+  question:
+    "なぜ ちちは 「おかあさんに てつだってもらったほうが いいよ。」と いいましたか？",
+
+  answer:
+    "いまは てが はなせないので、おかあさんに てつだってもらうことを すすめたから",
+
+  choices: [
+    "いまは てが はなせないので、おかあさんに てつだってもらうことを すすめたから",
+
+    "おかあさんの りょうりが きらいなので、てつだってほしく なかったから",
+
+    "むすめに じぶんひとりで りょうりを させたいと おもったから",
+
+    "サラダや パンの じゅんびの しかたが よく わからなかったから",
+
+    "おかあさんが もう しょくじの じゅんびを おえていたから"
+  ],
+
+  translationChoices: [
+
+    "Daughter: Dad, could you help me spread butter on the bread and toss the salad with dressing?\n\nFather: Sorry, but my hands are full right now. It would be better to have Mom help you.",
+
+    "Daughter: Dad, could you make breakfast for everyone and prepare the table as well?\n\nFather: Of course. I'll take care of everything right away.",
+
+    "Daughter: Dad, where is Mom? I need help making lunch today.\n\nFather: She went shopping a little while ago and should be back soon.",
+
+    "Daughter: Dad, how do I make salad dressing and prepare the vegetables?\n\nFather: Let me explain the recipe and show you how to do it.",
+
+    "Daughter: Dad, can we start eating now, or do we need to wait a little longer?\n\nFather: Everything is already ready, so let's sit down and eat."
+  ]
+},
+
+
+
+
+
+
+{
+  id: "kaiwa43",
+
+  summary:
+    "A daughter asks why her father completely covers the window with a curtain while changing clothes, and he explains that it is so nobody can see him.",
+
+  audio: "Audio/kaiwa43.wav",
+
+  speaker1: "むすめ",
+
+  line1:
+    "ちち、なんで きがえているとき、カーテンで まどを すっぽり おおうの？",
+
+  speaker2: "ちち",
+
+  line2:
+    "まあ、だれにも みえないように。",
+
+  translation:
+    "Daughter: Dad, why do you completely cover the window with a curtain when you're changing clothes?\n\nFather: Well, so that nobody can see me.",
+
+  question:
+    "なぜ ちちは カーテンで まどを すっぽり おおうと いいましたか？",
+
+  answer:
+    "きがえているところを だれにも みえないように するため",
+
+  choices: [
+    "きがえているところを だれにも みえないように するため",
+
+    "へやの なかを もっと あかるく みせるために カーテンを つかったから",
+
+    "まどの そとに ある けしきを ゆっくり ながめたかったから",
+
+    "カーテンの あけしめを れんしゅうして みたかったから",
+
+    "まどや カーテンを そうじしたあとで しっかり かわかしたかったから"
+  ],
+
+  translationChoices: [
+
+    "Daughter: Dad, why do you completely cover the window with a curtain when you're changing clothes?\n\nFather: Well, so that nobody can see me.",
+
+    "Daughter: Dad, why do you use the curtain to let more sunlight into the room when you're changing clothes?\n\nFather: Well, I want the room to be much brighter.",
+
+    "Daughter: Dad, why do you keep looking out the window while you're getting dressed?\n\nFather: Well, I like watching the scenery outside.",
+
+    "Daughter: Dad, why are you cleaning the curtains and the window today?\n\nFather: Well, they were both dirty and needed to be washed.",
+
+    "Daughter: Dad, why do you stand by the window before changing clothes?\n\nFather: Well, I'm waiting for someone to arrive at the house."
+  ]
+},
+
+
+
+
+
+
+
+
+
+
 
 
 ];
