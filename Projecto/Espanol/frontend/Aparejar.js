@@ -847,6 +847,52 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar17",
+
+  audio: "audio/spanish/aparejar17.wav",
+
+  choices: [
+    "The grass sways gently.",
+    "The grass is drying out in the sun.",
+    "The grass is being cut.",
+    "The grass is growing very quickly."
+  ],
+
+  answer:
+    "The grass sways gently.",
+
+  fun: [
+    {
+      es: "el pasto",
+      en: "the grass"
+    },
+
+    {
+      es: "se mece",
+      en: "sways"
+    },
+
+    {
+      es: "suavemente",
+      en: "gently"
+    }
+  ],
+
+  chunks: [
+    "el pasto",
+    "se mece",
+    "suavemente"
+  ]
+},
+
+
+
+
+
+
+
+
 
 ];
 
