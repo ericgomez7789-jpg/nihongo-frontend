@@ -1431,9 +1431,28 @@ What meaning does this sequence of gestures represent?"
 Then, while showing your palms forward, bend your elbows and move both hands toward your right shoulder.\
 Finally, keeping that position, move both hands diagonally downward twice.\
 What meaning does this sequence of gestures represent?"
-}
+},
 
 
+
+
+
+{
+  id: "atsui",
+  audio: "audio/atsui.wav",
+  choices: ["あつい", "さむい", "あき"],
+  answer: "あつい",
+
+  summary_hiragana:
+    "はじめに、みぎてを あごの そばに もちあげます。\
+それから、まるで うちわを もつように、みぎてを かわりがわり こうごに ふります。\
+この いちれんの しぐさは、どのような いみを あらわしているのでしょうか。",
+
+  summary_english:
+    "First, raise your right hand beside your chin.\
+Then, as if holding a fan, wave your right hand back and forth repeatedly.\
+What meaning does this sequence of gestures represent?"
+},
 
 
 

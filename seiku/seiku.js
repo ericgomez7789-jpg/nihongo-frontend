@@ -1278,6 +1278,36 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa40",
+
+  audio: "Audio/kaiwa40.wav",
+
+  idiom:
+    "～はずだ",
+
+  meaning:
+    "should / ought to / be expected to",
+
+  choices: [
+
+    "should / ought to / be expected to",
+
+    "to pretend not to know",
+
+    "to ask someone for a favor",
+
+    "to cook something carefully",
+
+    "to become older than someone"
+  ],
+
+  example:
+    "きみくらいの としなら、いりたまごくらい じぶんで つくれる はずだよ。"
+},
+
+
+
 
 
 

@@ -1478,6 +1478,61 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa40",
+
+  summary:
+    "A daughter asks her father to make scrambled eggs, but he thinks she is old enough to make them herself.",
+
+  audio: "Audio/kaiwa40.wav",
+
+  speaker1: "むすめ",
+
+  line1:
+    "ちち、いりたまごを つくってくれませんか？",
+
+  speaker2: "ちち",
+
+  line2:
+    "まあ、きみくらいの としなら、いりたまごくらい じぶんで つくれる はずだよ。",
+
+  translation:
+    "Daughter: Dad, could you make some scrambled eggs for me?\n\nFather: Well, if you're about your age, you should be able to make something as simple as scrambled eggs yourself.",
+
+  question:
+    "なぜ ちちは 「きみくらいの としなら、いりたまごくらい じぶんで つくれる はずだよ。」と いいましたか？",
+
+  answer:
+    "むすめなら もう じぶんで いりたまごを つくれると おもったから",
+
+  choices: [
+    "むすめなら もう じぶんで いりたまごを つくれると おもったから",
+
+    "ちちが いりたまごの つくりかたを しらなかったから",
+
+    "ちちが いりたまごを たべたく なかったから",
+
+    "むすめが いりたまごを たべては いけなかったから",
+
+    "むすめが いりたまごを かいに いきたいと いったから"
+  ],
+
+  translationChoices: [
+
+    "Daughter: Dad, could you make some scrambled eggs for me?\n\nFather: Well, if you're about your age, you should be able to make something as simple as scrambled eggs yourself.",
+
+    "Daughter: Dad, could you buy some eggs for me?\n\nFather: Sure, I'll go buy some right now.",
+
+    "Daughter: Dad, can you teach me how to cook?\n\nFather: Of course, let's start tomorrow.",
+
+    "Daughter: Dad, are there any eggs left?\n\nFather: No, we used them all yesterday.",
+
+    "Daughter: Dad, I don't like scrambled eggs.\n\nFather: Then let's make pancakes instead."
+  ]
+},
+
+
+
 
 
 

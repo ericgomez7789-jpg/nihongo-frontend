@@ -2124,6 +2124,58 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa40",
+
+  audio: "Audio/kaiwa40.wav",
+
+  speaker1: "むすめ",
+
+  line1:
+    "ちち、いりたまごを つくってくれませんか？",
+
+  speaker2: "ちち",
+
+  line2:
+    "まあ、きみくらいの としなら、いりたまごくらい じぶんで つくれる はずだよ。",
+
+  translation:
+    "Daughter: Dad, could you make some scrambled eggs for me?\n\nFather: Well, if you're about my age, you should be able to make scrambled eggs yourself.",
+
+  translationChoices: [
+
+    "Daughter: Dad, could you make some scrambled eggs for me?\n\nFather: Well, if you're about my age, you should be able to make scrambled eggs yourself.",
+
+    "Daughter: Dad, could you buy some eggs for me?\n\nFather: Sure, I'll go to the store right now.",
+
+    "Daughter: Dad, can we have fried rice tonight?\n\nFather: That's a good idea.",
+
+    "Daughter: Dad, I don't know how to cook.\n\nFather: Then I'll teach you tomorrow.",
+
+    "Daughter: Dad, did you make breakfast?\n\nFather: No, I forgot to cook today."
+  ],
+
+  question:
+    "なぜ ちちは 「きみくらいの としなら、いりたまごくらい じぶんで つくれる はずだよ。」と いいましたか？",
+
+  answer:
+    "むすめなら もう じぶんで いりたまごを つくれると おもったから",
+
+  choices: [
+    "むすめなら もう じぶんで いりたまごを つくれると おもったから",
+
+    "ちちが いりたまごの つくりかたを しらなかったから",
+
+    "ちちが いりたまごを たべたく なかったから",
+
+    "むすめが いりたまごを たべては いけなかったから",
+
+    "むすめが いりたまごを かいに いきたいと いったから"
+  ]
+},
+
+
+
 
 
 
