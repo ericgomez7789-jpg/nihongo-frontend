@@ -890,6 +890,11 @@ L0.screen2 = function () {
   const kataDrop = document.getElementById("L0kataDrop");
 
   /* -------------------------------------------------------------
+   TOUCH SUPPORT (ANDROID / iOS)
+------------------------------------------------------------- */
+let selectedTile = null;
+
+  /* -------------------------------------------------------------
      RESET UI
   ------------------------------------------------------------- */
   leftBox.innerHTML = "";
@@ -962,33 +967,41 @@ L0.screen2 = function () {
   /* -------------------------------------------------------------
      DROP ZONES
   ------------------------------------------------------------- */
-  function wireDropZone(zoneEl, expectedType, expectedValue) {
-    zoneEl.ondragover = e => {
-      e.preventDefault();
-      zoneEl.classList.add("dragover");
-    };
+function wireDropZone(zoneEl, expectedType, expectedValue) {
 
-    zoneEl.ondragleave = () => {
-      zoneEl.classList.remove("dragover");
-    };
+  zoneEl.ondragover = e => {
+    e.preventDefault();
+    zoneEl.classList.add("dragover");
+  };
 
-    zoneEl.ondrop = e => {
-      e.preventDefault();
-      zoneEl.classList.remove("dragover");
-      if (L0.columnLocked) return;
+  zoneEl.ondragleave = () => {
+    zoneEl.classList.remove("dragover");
+  };
 
-      const type = e.dataTransfer.getData("kanaType");
-      const value = e.dataTransfer.getData("kanaValue");
+  zoneEl.ondrop = e => {
+    e.preventDefault();
+    zoneEl.classList.remove("dragover");
 
-      if (type === expectedType && value === expectedValue) {
-        zoneEl.classList.add("correct");
-        zoneEl.textContent = value;
-        L0.checkCompletion();
-      } else {
-        alert("Try again");
-      }
-    };
-  }
+    if (L0.columnLocked) return;
+
+    const type = e.dataTransfer.getData("kanaType");
+    const value = e.dataTransfer.getData("kanaValue");
+
+    alert(
+      "DROP FIRED\n\n" +
+      "type=" + type +
+      "\nvalue=" + value
+    );
+
+    if (type === expectedType && value === expectedValue) {
+      zoneEl.classList.add("correct");
+      zoneEl.textContent = value;
+      L0.checkCompletion();
+    } else {
+      alert("Try again");
+    }
+  };
+}
 
   wireDropZone(hiraDrop, "hiragana", pair.hiragana);
   wireDropZone(kataDrop, "katakana", pair.katakana);
