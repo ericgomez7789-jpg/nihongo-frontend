@@ -926,10 +926,15 @@ let selectedTile = null;
     btn.textContent = h;
     btn.draggable = true;
 
-    btn.ondragstart = e => {
-      e.dataTransfer.setData("kanaType", "hiragana");
-      e.dataTransfer.setData("kanaValue", h);
-    };
+   btn.ondragstart = e => {
+  selectedTile = {
+    type: "hiragana",
+    value: h
+  };
+
+  e.dataTransfer.setData("kanaType", "hiragana");
+  e.dataTransfer.setData("kanaValue", h);
+};
 
     leftBox.appendChild(btn);
   });
@@ -957,9 +962,14 @@ let selectedTile = null;
     btn.draggable = true;
 
     btn.ondragstart = e => {
-      e.dataTransfer.setData("kanaType", "katakana");
-      e.dataTransfer.setData("kanaValue", k);
-    };
+  selectedTile = {
+    type: "katakana",
+    value: k
+  };
+
+  e.dataTransfer.setData("kanaType", "katakana");
+  e.dataTransfer.setData("kanaValue", k);
+};
 
     rightBox.appendChild(btn);
   });
@@ -984,18 +994,20 @@ function wireDropZone(zoneEl, expectedType, expectedValue) {
 
     if (L0.columnLocked) return;
 
-    const type = e.dataTransfer.getData("kanaType");
-    const value = e.dataTransfer.getData("kanaValue");
+    const type =
+      e.dataTransfer.getData("kanaType") ||
+      selectedTile?.type;
 
-    alert(
-      "DROP FIRED\n\n" +
-      "type=" + type +
-      "\nvalue=" + value
-    );
+    const value =
+      e.dataTransfer.getData("kanaValue") ||
+      selectedTile?.value;
 
     if (type === expectedType && value === expectedValue) {
       zoneEl.classList.add("correct");
       zoneEl.textContent = value;
+
+      selectedTile = null;
+
       L0.checkCompletion();
     } else {
       alert("Try again");
