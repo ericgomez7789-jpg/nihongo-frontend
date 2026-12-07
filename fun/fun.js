@@ -2356,7 +2356,7 @@ const funDataset = [
     {
       jp: "あや",
       romaji: "aya",
-      en: "well, well! / my, my!"
+      en: "well, well!"
     },
     {
       jp: "よふけまで",
@@ -2376,16 +2376,10 @@ const funDataset = [
     {
       jp: "とはね",
       romaji: "to wa ne",
-      en: "to think that... / I didn't expect that"
-    },
-    {
-      jp: "あや、よふけまで、ひまにあかせて べんきょうするとはね",
-      romaji: "aya, yofuke made, hima ni akasete benkyou suru to wa ne",
-      en: "wow, to think you'd spend your free time studying until late at night"
+      en: "to think that..."
     }
   ]
 },
-
 
 
 
@@ -2405,17 +2399,17 @@ const funDataset = [
     {
       jp: "あれくるう",
       romaji: "arekuruu",
-      en: "to rage violently"
+      en: "raging"
     },
     {
-      jp: "あらし",
-      romaji: "arashi",
-      en: "storm"
+      jp: "あらしのなかで",
+      romaji: "arashi no naka de",
+      en: "in the storm"
     },
     {
-      jp: "あしを くじく",
-      romaji: "ashi o kujiku",
-      en: "to sprain one's ankle"
+      jp: "あしを くじき",
+      romaji: "ashi o kujiki",
+      en: "spraining my ankle"
     },
     {
       jp: "もう さんざん",
@@ -2426,11 +2420,6 @@ const funDataset = [
       jp: "だった",
       romaji: "datta",
       en: "was"
-    },
-    {
-      jp: "あれくるう あらしのなかで、あしを くじき、もう さんざんだった",
-      romaji: "arekuruu arashi no naka de, ashi o kujiki, mou sanzan datta",
-      en: "I sprained my ankle in the raging storm and had a terrible time."
     }
   ]
 },
@@ -2450,54 +2439,29 @@ const funDataset = [
   answer: "After nocking the arrow, drawing the bowstring tight, and releasing it, the arrow struck the target with a thud.",
   fun: [
     {
-      jp: "やを つがえる",
-      romaji: "ya o tsugaeru",
-      en: "to nock an arrow"
+      jp: "やを かちりと つがえ",
+      romaji: "ya o kachiri to tsugae",
+      en: "nocking the arrow with a click"
     },
     {
-      jp: "かちり",
-      romaji: "kachiri",
-      en: "click"
+      jp: "ゆみを ぎりぎりと ひきしぼり",
+      romaji: "yumi o girigiri to hikishibori",
+      en: "drawing the bowstring tight"
     },
     {
-      jp: "ゆみを ひきしぼる",
-      romaji: "yumi o hikishiboru",
-      en: "to draw the bow taut"
+      jp: "やを ぴゅっと はなつと",
+      romaji: "ya o pyutto hanatsu to",
+      en: "when the arrow was released"
     },
     {
-      jp: "ぎりぎり",
-      romaji: "girigiri",
-      en: "under tight tension"
+      jp: "まとに",
+      romaji: "mato ni",
+      en: "into the target"
     },
     {
-      jp: "やを はなつ",
-      romaji: "ya o hanatsu",
-      en: "to release an arrow"
-    },
-    {
-      jp: "ぴゅっ",
-      romaji: "pyu",
-      en: "whoosh"
-    },
-    {
-      jp: "まと",
-      romaji: "mato",
-      en: "target"
-    },
-    {
-      jp: "どすっ",
-      romaji: "dosu",
-      en: "thud"
-    },
-    {
-      jp: "ささる",
-      romaji: "sasaru",
-      en: "to stick into"
-    },
-    {
-      jp: "やを かちりと つがえ、ゆみを ぎりぎりと ひきしぼり、やを ぴゅっと はなつと、まとに どすっと ささった",
-      romaji: "ya o kachiri to tsugae, yumi o girigiri to hikishibori, ya o pyutto hanatsu to, mato ni dosutto sasatta",
-      en: "After nocking the arrow, drawing the bowstring tight, and releasing it, the arrow struck the target with a thud."
+      jp: "どすっと ささった",
+      romaji: "dosutto sasatta",
+      en: "struck with a thud"
     }
   ]
 },
@@ -2517,29 +2481,19 @@ const funDataset = [
   answer: "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
   fun: [
     {
-      jp: "すっかり",
-      romaji: "sukkari",
-      en: "completely; entirely"
+      jp: "すっかり くらくなったので",
+      romaji: "sukkari kuraku natta node",
+      en: "because it became completely dark"
     },
     {
-      jp: "くらくなる",
-      romaji: "kuraku naru",
-      en: "to become dark"
+      jp: "あいては",
+      romaji: "aite wa",
+      en: "the other person"
     },
     {
-      jp: "くらやみ",
-      romaji: "kurayami",
-      en: "darkness"
-    },
-    {
-      jp: "すっぽり",
-      romaji: "suppori",
-      en: "completely enveloped; wholly covered"
-    },
-    {
-      jp: "つつまれる",
-      romaji: "tsutsumareru",
-      en: "to be enveloped; to be wrapped in"
+      jp: "くらやみに すっぽり つつまれ",
+      romaji: "kurayami ni suppori tsutsumare",
+      en: "was completely enveloped in darkness"
     },
     {
       jp: "まったく",
@@ -2547,23 +2501,12 @@ const funDataset = [
       en: "not at all"
     },
     {
-      jp: "みえる",
-      romaji: "mieru",
-      en: "to be visible"
-    },
-    {
-      jp: "あいて",
-      romaji: "aite",
-      en: "the other person; opponent"
-    },
-    {
-      jp: "すっかりくらくなったので、あいてはくらやみにすっぽりつつまれ、まったくみえなかった",
-      romaji: "sukkari kuraku natta node, aite wa kurayami ni suppori tsutsumare, mattaku mienakatta",
-      en: "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all."
+      jp: "みえなかった",
+      romaji: "mienakatta",
+      en: "could not be seen"
     }
   ]
 },
-
 
 
 
@@ -2580,44 +2523,29 @@ const funDataset = [
   answer: "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
   fun: [
     {
-      jp: "きみ",
-      romaji: "kimi",
+      jp: "きみに",
+      romaji: "kimi ni",
       en: "you"
     },
     {
-      jp: "ひとはだをぬぐ",
-      romaji: "hitohada o nugu",
-      en: "to go out of one's way to help; to lend a hand"
+      jp: "ひとはだをぬぐように",
+      romaji: "hitohada o nugu you ni",
+      en: "to lend a hand"
     },
     {
-      jp: "たのむ",
-      romaji: "tanomu",
-      en: "to ask; to request"
+      jp: "たのんだが",
+      romaji: "tanonda ga",
+      en: "I asked, but"
     },
     {
       jp: "たいざんめいどうしてねずみいっぴき",
       romaji: "taizan meidou shite nezumi ippiki",
-      en: "much ado about nothing; a huge buildup leading to a tiny result"
+      en: "much ado about nothing"
     },
     {
-      jp: "けっきょく",
-      romaji: "kekkyoku",
-      en: "in the end; after all"
-    },
-    {
-      jp: "けっか",
-      romaji: "kekka",
-      en: "result"
-    },
-    {
-      jp: "ちいさい",
-      romaji: "chiisai",
-      en: "small"
-    },
-    {
-      jp: "きみにひとはだをぬぐようにたのんだが、たいざんめいどうしてねずみいっぴきだった",
-      romaji: "kimi ni hitohada o nugu you ni tanonda ga, taizan meidou shite nezumi ippiki datta",
-      en: "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small."
+      jp: "だった",
+      romaji: "datta",
+      en: "was"
     }
   ]
 },
@@ -2638,46 +2566,25 @@ const funDataset = [
     {
       jp: "いちいち",
       romaji: "ichiichi",
-      en: "over every little thing; one by one"
+      en: "over every little thing"
     },
     {
-      jp: "おおげさ",
-      romaji: "oogesa",
-      en: "exaggeration; making a big deal out of something"
+      jp: "おおげさに",
+      romaji: "oogesa ni",
+      en: "in an exaggerated way"
     },
     {
-      jp: "さわぐ",
-      romaji: "sawagu",
-      en: "to make a fuss; to create a commotion"
+      jp: "さわいで",
+      romaji: "sawaide",
+      en: "making a fuss"
     },
     {
-      jp: "ばかり",
-      romaji: "bakari",
-      en: "nothing but; only"
-    },
-    {
-      jp: "いる",
-      romaji: "iru",
-      en: "to be; to continue doing"
-    },
-    {
-      jp: "いちいちおおげさに",
-      romaji: "ichiichi oogesa ni",
-      en: "over every little thing; in an exaggerated way"
-    },
-    {
-      jp: "さわいでばかりいる",
-      romaji: "sawaide bakari iru",
-      en: "to do nothing but make a fuss"
-    },
-    {
-      jp: "いちいちおおげさにさわいでばかりいる",
-      romaji: "ichiichi oogesa ni sawaide bakari iru",
-      en: "He keeps making a big fuss over every little thing."
+      jp: "ばかりいる",
+      romaji: "bakari iru",
+      en: "does nothing but"
     }
   ]
 },
-
 
 
 
@@ -2694,19 +2601,14 @@ const funDataset = [
   answer: "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
   fun: [
     {
-      jp: "うれしいたより",
-      romaji: "ureshii tayori",
-      en: "good news; welcome news"
+      jp: "うれしいたよりをきくと",
+      romaji: "ureshii tayori o kiku to",
+      en: "upon hearing the good news"
     },
     {
-      jp: "きく",
-      romaji: "kiku",
-      en: "to hear"
-    },
-    {
-      jp: "ためいきをつく",
-      romaji: "tameiki o tsuku",
-      en: "to sigh"
+      jp: "ためいきをついて",
+      romaji: "tameiki o tsuite",
+      en: "letting out a sigh"
     },
     {
       jp: "ほっと",
@@ -2714,28 +2616,12 @@ const funDataset = [
       en: "with relief"
     },
     {
-      jp: "むね",
-      romaji: "mune",
-      en: "chest; heart"
-    },
-    {
-      jp: "むねをなでおろす",
-      romaji: "mune o nadeorosu",
-      en: "to breathe a sigh of relief"
-    },
-    {
-      jp: "うれしいたよりをきくと",
-      romaji: "ureshii tayori o kiku to",
-      en: "upon hearing the good news"
-    },
-    {
-      jp: "うれしいたよりをきくと、ためいきをついてほっとむねをなでおろした",
-      romaji: "ureshii tayori o kiku to, tameiki o tsuite hotto mune o nadeoroshita",
-      en: "Upon hearing the good news, he let out a sigh of relief and breathed easy."
+      jp: "むねをなでおろした",
+      romaji: "mune o nadeoroshita",
+      en: "breathed a sigh of relief"
     }
   ]
 },
-
 
 
 
@@ -2753,44 +2639,24 @@ const funDataset = [
   answer: "The more you make a huge fuss over every little thing, the more annoyed I become.",
   fun: [
     {
-      jp: "きみ",
-      romaji: "kimi",
+      jp: "きみが",
+      romaji: "kimi ga",
       en: "you"
     },
     {
-      jp: "いちいち",
-      romaji: "ichiichi",
+      jp: "いちいち おおげさに",
+      romaji: "ichiichi oogesa ni",
       en: "over every little thing"
     },
     {
-      jp: "おおげさ",
-      romaji: "oogesa",
-      en: "exaggerated; dramatic"
-    },
-    {
-      jp: "さわぐ",
-      romaji: "sawagu",
-      en: "to make a fuss; to cause a commotion"
-    },
-    {
-      jp: "〜ば〜ほど",
-      romaji: "~ba ~ hodo",
-      en: "the more... the more..."
+      jp: "さわげば さわぐほど",
+      romaji: "sawageba sawagu hodo",
+      en: "the more you make a fuss"
     },
     {
       jp: "はらがたつ",
       romaji: "hara ga tatsu",
-      en: "to get annoyed; to get angry"
-    },
-    {
-      jp: "きみがいちいちおおげさにさわげばさわぐほど",
-      romaji: "kimi ga ichiichi oogesa ni sawageba sawagu hodo",
-      en: "the more you make a huge fuss over every little thing"
-    },
-    {
-      jp: "きみがいちいちおおげさにさわげばさわぐほど、はらがたつ",
-      romaji: "kimi ga ichiichi oogesa ni sawageba sawagu hodo, hara ga tatsu",
-      en: "The more you make a huge fuss over every little thing, the more annoyed I become."
+      en: "I get annoyed"
     }
   ]
 },
