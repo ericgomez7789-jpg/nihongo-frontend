@@ -23,6 +23,11 @@ android/capacitor-cordova-android-plugins/
 android/capacitor-cordova-ios-plugins/
 
 ###############################################
+# ANDROID SIGNING KEYS
+###############################################
+android/*.jks
+
+###############################################
 # GRADLE
 ###############################################
 *.iml
