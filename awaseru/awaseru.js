@@ -4240,7 +4240,7 @@ const blackHoleDataset = [
   {
   id: "blackhole1",
 
-  audio: "audio/blackhole1.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole1.wav",
 
   choices: [
     "I greeted my boss politely in the morning.",
@@ -4293,7 +4293,7 @@ const blackHoleDataset = [
 {
   id: "blackhole2",
 
-  audio: "audio/blackhole2.wav",
+audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole2.wav",
 
   choices: [
     "I introduced myself politely to the department chief for the first time.",
@@ -4354,7 +4354,7 @@ const blackHoleDataset = [
 {
   id: "blackhole3",
 
-  audio: "audio/blackhole3.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole3.wav",
 
   choices: [
     "At the end of the formal event, I politely took my leave.",
@@ -4405,7 +4405,7 @@ const blackHoleDataset = [
 {
   id: "blackhole4",
 
-  audio: "audio/blackhole4.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole4.wav",
 
   choices: [
     "I expressed appreciation to a coworker for their hard work.",
@@ -4450,7 +4450,7 @@ const blackHoleDataset = [
 {
   id: "blackhole5",
 
-  audio: "audio/blackhole5.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole5.wav",
 
   choices: [
     "I greeted my department chief politely after not seeing him for a long time.",
@@ -4495,7 +4495,7 @@ const blackHoleDataset = [
 {
   id: "blackhole6",
 
-  audio: "audio/blackhole6.wav",
+   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole6.wav",
 
   choices: [
     "I introduced myself politely to someone connected to my husband.",
@@ -4546,7 +4546,7 @@ const blackHoleDataset = [
 {
   id: "blackhole7",
 
-  audio: "audio/blackhole7.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole7.wav",
 
   choices: [
     "I politely thanked a stranger at my company for opening the door for me.",
@@ -4598,7 +4598,7 @@ const blackHoleDataset = [
 {
   id: "blackhole8",
 
-  audio: "audio/blackhole8.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole8.wav",
 
   choices: [
     "I apologized formally after accidentally stepping on someone's foot at the company.",
@@ -4649,7 +4649,7 @@ const blackHoleDataset = [
 {
   id: "blackhole9",
 
-  audio: "audio/blackhole9.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole9.wav",
 
   choices: [
     "I politely directed someone to the end of the line after they cut in.",
@@ -4706,7 +4706,7 @@ const blackHoleDataset = [
 {
   id: "blackhole10",
 
-  audio: "audio/blackhole10.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole10.wav",
 
   choices: [
     "I expressed formal gratitude after someone kindly lent me money when I was in need.",
@@ -4770,7 +4770,7 @@ const blackHoleDataset = [
 {
   id: "blackhole11",
 
-  audio: "audio/blackhole11.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole11.wav",
 
   choices: [
     "I expressed gratitude to a nurse for kindly taking care of my mother.",
@@ -4821,7 +4821,7 @@ const blackHoleDataset = [
 {
   id: "blackhole12",
 
-  audio: "audio/blackhole12.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole12.wav",
 
   choices: [
     "I offered my seat to my grandmother when I saw her passing by.",
@@ -4872,7 +4872,7 @@ const blackHoleDataset = [
 {
   id: "blackhole13",
 
-  audio: "audio/blackhole13.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole13.wav",
 
   choices: [
     "I humbly told a stranger that I did not know the area when asked for directions.",
@@ -4931,7 +4931,7 @@ const blackHoleDataset = [
 {
   id: "blackhole14",
 
-  audio: "audio/blackhole14.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole14.wav",
 
   choices: [
     "I politely explained that the new clothes did not fit me when someone asked me to try them on.",
@@ -4982,7 +4982,7 @@ const blackHoleDataset = [
 {
   id: "blackhole15",
 
-  audio: "audio/blackhole15.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole15.wav",
 
   choices: [
     "I politely asked a person who looked unwell if something was wrong.",
@@ -5027,7 +5027,7 @@ const blackHoleDataset = [
 {
   id: "blackhole16",
 
-  audio: "audio/blackhole16.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole16.wav",
 
   choices: [
     "I politely explained the directions while mentioning that it takes about fifteen minutes from here.",
@@ -5078,7 +5078,7 @@ const blackHoleDataset = [
 {
   id: "blackhole17",
 
-  audio: "audio/blackhole17.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole17.wav",
 
   choices: [
     "I politely asked whether takeout was allowed, and the employee confirmed that it was.",
@@ -5135,7 +5135,7 @@ const blackHoleDataset = [
 {
   id: "blackhole18",
 
-  audio: "audio/blackhole18.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole18.wav",
 
   choices: [
     "I offered my heartfelt congratulations on their children's successful employment and wished them continued success.",
@@ -5186,7 +5186,7 @@ const blackHoleDataset = [
 {
   id: "blackhole19",
 
-  audio: "audio/blackhole19.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole19.wav",
 
   choices: [
     "I offered birthday congratulations and politely remarked that they looked young.",
@@ -5231,7 +5231,7 @@ const blackHoleDataset = [
 {
   id: "blackhole20",
 
-  audio: "audio/blackhole20.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole20.wav",
 
   choices: [
     "I congratulated them on their birthday and politely remarked that their formal attire suited them beautifully and their smile was truly lovely.",
@@ -5282,7 +5282,7 @@ const blackHoleDataset = [
 {
   id: "blackhole21",
 
-  audio: "audio/blackhole21.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole21.wav",
 
   choices: [
     "I congratulated them on their child's school entrance and expressed that their child's future growth is something to look forward to.",
@@ -5333,7 +5333,7 @@ const blackHoleDataset = [
 {
   id: "blackhole22",
 
-  audio: "audio/blackhole22.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole22.wav",
 
   choices: [
     "I congratulated them on the birth of their baby and mentioned that she is a healthy and lively girl.",
@@ -5384,7 +5384,7 @@ const blackHoleDataset = [
 {
   id: "blackhole23",
 
-  audio: "audio/blackhole23.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole23.wav",
 
   choices: [
     "I expressed my gratitude to my supervisor for kindly lending me money.",
@@ -5441,7 +5441,7 @@ const blackHoleDataset = [
 {
   id: "blackhole24",
 
-  audio: "audio/blackhole24.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole24.wav",
 
   choices: [
     "I thanked them sincerely for taking the trouble to deliver the goods so carefully.",
@@ -5492,7 +5492,7 @@ const blackHoleDataset = [
 {
   id: "blackhole25",
 
-  audio: "audio/blackhole25.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole25.wav",
 
   choices: [
     "I thanked them politely for taking the trouble to look after my dog and for all their help.",
@@ -5550,7 +5550,7 @@ const blackHoleDataset = [
 {
   id: "blackhole26",
 
-  audio: "audio/blackhole26.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole26.wav",
 
   choices: [
     "I congratulated them on their new home and commented that it is a lovely place rich in nature.",
@@ -5595,7 +5595,7 @@ const blackHoleDataset = [
 {
   id: "blackhole27",
 
-  audio: "audio/blackhole27.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole27.wav",
 
   choices: [
     "I understand you have been through a difficult experience because of this disaster, and I offer my heartfelt sympathies.",
@@ -5646,7 +5646,7 @@ const blackHoleDataset = [
 {
   id: "blackhole28",
 
-  audio: "audio/blackhole28.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole28.wav",
 
   choices: [
     "As I was leaving after visiting the sick person, I respectfully said, 'Please take good care of yourself.'",
@@ -5697,7 +5697,7 @@ const blackHoleDataset = [
 {
   id: "blackhole29",
 
-  audio: "audio/blackhole29.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole29.wav",
 
   choices: [
     "I expressed gratitude for their daily caregiving and told them to take care of their own health as well.",
@@ -5748,7 +5748,7 @@ const blackHoleDataset = [
 {
   id: "blackhole30",
 
-  audio: "audio/blackhole30.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole30.wav",
 
   choices: [
     "When entering the hospital room during a visit, I respectfully said, 'Excuse my intrusion.'",
@@ -5793,7 +5793,7 @@ const blackHoleDataset = [
 {
   id: "blackhole31",
 
-  audio: "audio/blackhole31.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole31.wav",
 
   choices: [
     "During a hospital visit, I encouraged the patient by saying, 'You seem to be doing well, which puts me at ease.'",
@@ -5844,7 +5844,7 @@ const blackHoleDataset = [
 {
   id: "blackhole32",
 
-  audio: "audio/blackhole32.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole32.wav",
 
   choices: [
     "During a hospital visit, I politely asked about the patient's condition by saying, 'How have you been feeling?'",
@@ -5895,7 +5895,7 @@ const blackHoleDataset = [
 {
   id: "blackhole33",
 
-  audio: "audio/blackhole33.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole33.wav",
 
   choices: [
     "At a restaurant, since my ordered food had not arrived for quite some time, I politely asked how much longer it would take.",
@@ -5946,7 +5946,7 @@ const blackHoleDataset = [
 {
   id: "blackhole34",
 
-  audio: "audio/blackhole34.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole34.wav",
 
   choices: [
     "My supervisor took me out for a meal and treated me. At the end of the meal, I respectfully thanked them and told them the food was very delicious.",
@@ -6003,7 +6003,7 @@ const blackHoleDataset = [
 {
   id: "blackhole35",
 
-  audio: "audio/blackhole35.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole35.wav",
 
   choices: [
     "At a restaurant, when I was ready to place an order, I politely called the server and said, 'Excuse me, may I place an order?'",
@@ -6060,7 +6060,7 @@ const blackHoleDataset = [
 {
   id: "blackhole36",
 
-  audio: "audio/blackhole36.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole36.wav",
 
   choices: [
     "At a restaurant, when the other person's meal arrived before mine, I politely said, 'Please go ahead and eat before it gets cold.'",
@@ -6123,7 +6123,7 @@ const blackHoleDataset = [
 {
   id: "blackhole37",
 
-  audio: "audio/blackhole37.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole37.wav",
 
   choices: [
     "At a restaurant, when my meal arrived before the other person's and they politely encouraged me to begin first, I respectfully said, 'Please excuse me, I'll start first.'",
@@ -6193,7 +6193,7 @@ const blackHoleDataset = [
 {
   id: "blackhole38",
 
-  audio: "audio/blackhole38.wav",
+   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole38.wav",
 
   choices: [
     "At a drinking gathering, when I began to feel intoxicated, I politely said, 'I've already had enough, so I'll stop here.'",
@@ -6244,7 +6244,7 @@ const blackHoleDataset = [
 {
   id: "blackhole39",
 
-  audio: "audio/blackhole39.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole39.wav",
 
   choices: [
     "When offering someone a drink, I politely said, 'Would you like one?'",
@@ -6295,7 +6295,7 @@ const blackHoleDataset = [
 {
   id: "blackhole40",
 
-  audio: "audio/blackhole40.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole40.wav",
 
   choices: [
     "When I noticed the other person's glass was empty, I politely said, 'My apologies for not noticing. Would you like a refill?'",
@@ -6352,7 +6352,7 @@ const blackHoleDataset = [
 {
   id: "blackhole41",
 
-  audio: "audio/blackhole41.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole41.wav",
 
   choices: [
     "When offered alcohol, I politely said, 'I am not much of a drinker.'",
@@ -6403,7 +6403,7 @@ const blackHoleDataset = [
 {
   id: "blackhole42",
 
-  audio: "audio/blackhole42.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole42.wav",
 
   choices: [
     "When inviting two people, I warmly said, 'If you'd like, please come.'",
@@ -6460,7 +6460,7 @@ const blackHoleDataset = [
 {
   id: "blackhole43",
 
-  audio: "audio/blackhole43.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole43.wav",
 
   choices: [
     "When inviting three people, I warmly said, 'I cannot offer much hospitality, but please do come.'",
@@ -6517,7 +6517,7 @@ const blackHoleDataset = [
 {
   id: "blackhole44",
 
-  audio: "audio/blackhole44.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole44.wav",
 
   choices: [
     "When inviting others warmly, I said, 'Please do come. We are looking forward to seeing everyone.'",
@@ -6581,7 +6581,7 @@ const blackHoleDataset = [
 {
   id: "blackhole45",
 
-  audio: "audio/blackhole45.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole45.wav",
 
   choices: [
     "At the reception of a formal event, I said, 'Thank you very much for inviting me today.'",
@@ -6638,7 +6638,7 @@ const blackHoleDataset = [
 {
   id: "blackhole46",
 
-  audio: "audio/blackhole46.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole46.wav",
 
   choices: [
     "When complimenting the flavor of a dish, I said, 'It has a rich depth of flavor and is very mellow.'",
@@ -6689,7 +6689,7 @@ const blackHoleDataset = [
 {
   id: "blackhole47",
 
-  audio: "audio/blackhole47.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole47.wav",
 
   choices: [
     "When complimenting someone's cooking, I said, 'This is so delicious. Would you mind telling me how to make it?'",
@@ -6746,7 +6746,7 @@ const blackHoleDataset = [
 {
   id: "blackhole48",
 
-  audio: "audio/blackhole48.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole48.wav",
 
   choices: [
     "After we had already been talking for a while, I said, 'I should introduce myself. My name is Gomez. If you don't mind, may I ask your name?'",
@@ -6809,7 +6809,7 @@ const blackHoleDataset = [
 {
   id: "blackhole49",
 
-  audio: "audio/blackhole49.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole49.wav",
 
   choices: [
     "When greeting someone I haven't seen in a long time, it is good to say, 'It's been a while. Have you been well?'",
@@ -6860,7 +6860,7 @@ const blackHoleDataset = [
 {
   id: "blackhole50",
 
-  audio: "audio/blackhole50.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole50.wav",
 
   choices: [
     "When introducing yourself, it is good to say, 'Nice to meet you. My name is Gomez.'",
@@ -6905,7 +6905,7 @@ const blackHoleDataset = [
 {
   id: "blackhole51",
 
-  audio: "audio/blackhole51.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole51.wav",
 
   choices: [
     "When guiding a guest at a company, it is appropriate to say, 'I will show you to the reception room. This way, please.'",
@@ -6962,7 +6962,7 @@ const blackHoleDataset = [
 {
   id: "blackhole52",
 
-  audio: "audio/blackhole52.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole52.wav",
 
   choices: [
     "When informing the person in charge that a visitor has arrived, it is appropriate to say, 'Mr. Gomez has arrived.'",
@@ -7013,7 +7013,7 @@ const blackHoleDataset = [
 {
   id: "blackhole53",
 
-  audio: "audio/blackhole53.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole53.wav",
 
   choices: [
     "I understand you must be very busy with your wedding preparations, but please take good care of yourself.",
@@ -7064,7 +7064,7 @@ const blackHoleDataset = [
 {
   id: "blackhole54",
 
-  audio: "audio/blackhole54.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole54.wav",
 
   choices: [
     "These are words to include in a reply message for a wedding invitation. I sincerely pray for the lifelong happiness of the couple who are getting married.",
@@ -7115,7 +7115,7 @@ const blackHoleDataset = [
 {
   id: "blackhole55",
 
-  audio: "audio/blackhole55.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole55.wav",
 
   choices: [
     "These are words to include in a reply message for a wedding invitation. Allow me to express my gratitude once again.",
@@ -7160,7 +7160,7 @@ const blackHoleDataset = [
 {
   id: "blackhole56",
 
-  audio: "audio/blackhole56.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole56.wav",
 
   choices: [
     "These are words to explain why you chose a thank-you gift. I wasn't sure what would be best, but after giving it a lot of thought, I decided on this.",
@@ -7217,7 +7217,7 @@ const blackHoleDataset = [
 {
   id: "blackhole57",
 
-  audio: "audio/blackhole57.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole57.wav",
 
   choices: [
     "These are words used when giving a practical gift as a thank-you present. I thought this was something you could use no matter how many you have.",
@@ -7274,7 +7274,7 @@ const blackHoleDataset = [
 {
   id: "blackhole58",
 
-  audio: "audio/blackhole58.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole58.wav",
 
   choices: [
     "These are words used when handing someone a congratulatory gift. The speaker is giving a small celebratory present.",
@@ -7331,7 +7331,7 @@ const blackHoleDataset = [
 {
   id: "blackhole59",
 
-  audio: "audio/blackhole59.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole59.wav",
 
   choices: [
     "These are words used when introducing yourself to someone for the first time at a wedding. The speaker says they attended university with the bride.",
@@ -7388,7 +7388,7 @@ const blackHoleDataset = [
 {
   id: "blackhole60",
 
-  audio: "audio/blackhole60.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole60.wav",
 
   choices: [
     "These are words written in a thank-you letter. The sender explains that they chose to send cash because they felt it was the best way to express their gratitude.",
@@ -7451,7 +7451,7 @@ const blackHoleDataset = [
 {
   id: "blackhole61",
 
-  audio: "audio/blackhole61.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole61.wav",
 
   choices: [
     "These are words written when sending a thank-you gift. The sender says they hope the recipient will like the item they selected.",
@@ -7496,7 +7496,7 @@ const blackHoleDataset = [
 {
   id: "blackhole62",
 
-  audio: "audio/blackhole62.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole62.wav",
 
   choices: [
     "These are words spoken to an acquaintance serving as a receptionist at a wedding. The guest thanks them for handling reception, acknowledges their effort, and says they will see them later.",
@@ -7553,7 +7553,7 @@ const blackHoleDataset = [
 {
   id: "blackhole63",
 
-  audio: "audio/blackhole63.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole63.wav",
 
   choices: [
     "These are words used when greeting the reception staff at a wedding ceremony. As a friend of the bride and groom, the speaker expresses their congratulations.",

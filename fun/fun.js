@@ -7,7 +7,7 @@ const funDataset = [
 {
   id: "fun1",
 
-   audio: "audio/fun1.wav",
+     audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru2.wav",
 
   choices: [
     "On that particular day, he did not show up.",
@@ -59,7 +59,7 @@ const funDataset = [
 {
   id: "fun2",
 
-  audio: "audio/fun2.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru3.wav",
 
   choices: [
     "I visited that town for the first time in ten years.",
@@ -97,7 +97,7 @@ const funDataset = [
 {
   id: "fun3",
 
-  audio: "audio/fun3.wav",
+   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru1.wav",
 
   choices: [
     "Even in a dangerous situation, he did not lose his composure.",
@@ -140,7 +140,7 @@ const funDataset = [
 {
   id: "fun4",
 
-  audio: "audio/fun4.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru4.wav",
 
   choices: [
     "I was eating a snack while watching TV.",
@@ -184,7 +184,7 @@ const funDataset = [
 {
   id: "fun5",
 
-  audio: "audio/fun5.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru5.wav",
 
   choices: [
     "After exercising, he was completely soaked in sweat.",
@@ -227,7 +227,7 @@ const funDataset = [
 {
   id: "fun6",
 
-  audio: "audio/fun6.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru6.wav",
 
   choices: [
     "In the end, only one package ended up arriving.",
@@ -264,7 +264,7 @@ const funDataset = [
 {
   id: "fun7",
 
-  audio: "audio/fun7.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru7.wav",
 
   choices: [
     "Winning a match is out of the question. I don't even practice enough, so I lose every time I compete.",
@@ -322,7 +322,7 @@ const funDataset = [
 {
   id: "fun8",
 
-  audio: "audio/fun8.wav",
+ audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru8.wav",
 
   choices: [
     "If someone suddenly made up their mind and attacked me, I don't know whether I could protect myself.",
@@ -380,7 +380,7 @@ const funDataset = [
 {
   id: "fun9",
 
-  audio: "audio/fun9.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru9.wav",
 
   choices: [
     "I dote on my cat, and it's basically family to me.",
@@ -422,7 +422,7 @@ const funDataset = [
 {
   id: "fun10",
 
-  audio: "audio/fun10.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru10.wav",
 
   choices: [
     "Before going to the gathering, I plan to wait until the rain stops.",
@@ -458,7 +458,7 @@ const funDataset = [
 {
   id: "fun11",
 
-  audio: "audio/fun11.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru11.wav",
 
   choices: [
     "Someone your age should have more good judgment.",
@@ -502,7 +502,7 @@ const funDataset = [
 {
   id: "fun12",
 
-  audio: "audio/fun12.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru12.wav",
 
   choices: [
     "The rain is falling softly.",
@@ -540,7 +540,7 @@ const funDataset = [
 {
   id: "fun13",
 
-  audio: "audio/fun13.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru13.wav",
 
   choices: [
     "The stars are sparkling.",
@@ -580,7 +580,7 @@ const funDataset = [
 {
   id: "fun14",
 
-  audio: "audio/fun14.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru14.wav",
 
   choices: [
     "The leaves rustle softly in the wind.",
@@ -624,7 +624,7 @@ const funDataset = [
 {
   id: "fun15",
 
-  audio: "audio/fun15.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru15.wav",
 
   choices: [
     "The rain is pouring down.",
@@ -665,7 +665,7 @@ const funDataset = [
 {
   id: "fun16",
 
-  audio: "audio/fun16.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru16.wav",
 
   choices: [
     "The snow is fluttering down.",
@@ -706,7 +706,7 @@ const funDataset = [
 {
   id: "fun17",
 
-  audio: "audio/fun17.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru17.wav",
 
   choices: [
     "The grass is swaying gently.",
@@ -747,7 +747,7 @@ const funDataset = [
 {
   id: "fun18",
 
-  audio: "audio/fun18.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru18.wav",
 
   choices: [
     "The wind is blowing gently.",
@@ -789,7 +789,7 @@ const funDataset = [
 {
   id: "fun19",
 
-  audio: "audio/fun19.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru19.wav",
 
   choices: [
     "At the water's edge, the waves crash against the shore.",
@@ -835,7 +835,7 @@ const funDataset = [
 {
   id: "fun20",
 
-  audio: "audio/fun20.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru20.wav",
 
   choices: [
     "The waterfall came cascading down with a mighty roar.",
@@ -872,7 +872,7 @@ const funDataset = [
 {
   id: "fun21",
 
-  audio: "audio/fun21.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru21.wav",
 
   choices: [
     "He slammed the door shut with a bang.",
@@ -910,7 +910,7 @@ const funDataset = [
 {
   id: "fun22",
 
-  audio: "audio/fun22.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru22.wav",
 
   choices: [
     "The candle flame flickers.",
@@ -949,7 +949,7 @@ const funDataset = [
 {
   id: "fun23",
 
-  audio: "audio/fun23.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru23.wav",
 
   choices: [
     "At the water's edge, I was splashing seawater around.",
@@ -997,7 +997,7 @@ const funDataset = [
 {
   id: "fun24",
 
-  audio: "audio/fun24.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru24.wav",
 
   choices: [
     "Steam from the bath rises in thick billowing clouds.",
@@ -1035,7 +1035,7 @@ const funDataset = [
 {
   id: "fun25",
 
-  audio: "audio/fun25.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru25.wav",
 
   choices: [
     "Droplets keep dripping from my soaking-wet clothes.",
@@ -1083,7 +1083,7 @@ const funDataset = [
 {
   id: "fun26",
 
-  audio: "audio/fun26.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru26.wav",
 
   choices: [
     "The sunlight begins to shine warmly and serenely.",
@@ -1122,7 +1122,7 @@ const funDataset = [
 {
   id: "fun27",
 
-  audio: "audio/fun27.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru27.wav",
 
   choices: [
     "Lightning flashed in an instant.",
@@ -1165,7 +1165,7 @@ const funDataset = [
 {
   id: "fun28",
 
-  audio: "audio/fun28.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru28.wav",
 
   choices: [
     "Thunder rumbled across the sky.",
@@ -1201,7 +1201,7 @@ const funDataset = [
 {
   id: "fun29",
 
-  audio: "audio/fun29.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru29.wav",
 
   choices: [
     "Are you ready to study?",
@@ -1236,7 +1236,7 @@ const funDataset = [
 {
   id: "fun30",
 
-  audio: "audio/fun30.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru30.wav",
 
   choices: [
     "I want you to prepare for studying.",
@@ -1285,7 +1285,7 @@ const funDataset = [
 {
   id: "fun31",
 
-  audio: "audio/fun31.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru31.wav",
 
   choices: [
     "Who lit the light?",
@@ -1331,7 +1331,7 @@ const funDataset = [
 {
   id: "fun32",
 
-  audio: "audio/fun32.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru32.wav",
 
   choices: [
     "Water came gushing out of the faucet, gradually flowed smoothly, and eventually became a trickle.",
@@ -1403,7 +1403,7 @@ const funDataset = [
 {
   id: "fun33",
 
-  audio: "audio/fun33.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru33.wav",
 
   choices: [
     "If you insist, I'll go on a trip with you.",
@@ -1452,7 +1452,7 @@ const funDataset = [
 {
   id: "fun34",
 
-  audio: "audio/fun34.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru34.wav",
 
   choices: [
     "The clothes are scattered all over the room.",
@@ -1499,7 +1499,7 @@ const funDataset = [
 {
   id: "fun35",
 
-  audio: "audio/fun35.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru35.wav",
 
   choices: [
     "Since we're already together, shall we play tag?",
@@ -1541,7 +1541,7 @@ const funDataset = [
 {
   id: "fun36",
 
-  audio: "audio/fun36.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru36.wav",
 
   choices: [
     "When you look in a mirror, you can always see your reflection clearly through it.",
@@ -1587,7 +1587,7 @@ const funDataset = [
 {
   id: "fun37",
 
-  audio: "audio/fun37.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru37.wav",
 
   choices: [
     "The bottle looked obviously fragile, so it shattered into pieces as soon as it fell.",
@@ -1632,7 +1632,7 @@ const funDataset = [
 {
   id: "fun38",
 
-  audio: "audio/fun38.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru38.wav",
 
   choices: [
     "No matter how much I try to groom myself, my appearance ends up extremely disheveled.",
@@ -1683,7 +1683,7 @@ const funDataset = [
 {
   id: "fun39",
 
-  audio: "audio/fun39.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru39.wav",
 
   choices: [
     "The wind was howling fiercely with a whistling sound and raging wildly.",
@@ -1724,7 +1724,7 @@ const funDataset = [
 {
   id: "fun40",
 
-  audio: "audio/fun40.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru40.wav",
 
   choices: [
     "I was whispering at a gathering.",
@@ -1765,7 +1765,7 @@ const funDataset = [
 {
   id: "fun41",
 
-  audio: "audio/fun41.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru41.wav",
 
   choices: [
     "After pulling an all-nighter, I was utterly exhausted and fed up with studying, but I finally managed to finish it through sheer effort.",
@@ -1810,7 +1810,7 @@ const funDataset = [
 {
   id: "fun42",
 
-  audio: "audio/fun42.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru42.wav",
 
   choices: [
     "You do nothing but watch television, laze around, and avoid exerting yourself.",
@@ -1858,7 +1858,7 @@ const funDataset = [
 {
   id: "fun43",
 
-  audio: "audio/fun43.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru43.wav",
 
   choices: [
     "Solving the problem put me through a hard time, but I somehow barely managed to overcome it.",
@@ -1904,7 +1904,7 @@ const funDataset = [
 {
   id: "fun44",
 
-  audio: "audio/fun44.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru44.wav",
 
   choices: [
     "After getting lost in the forest, we finally reached an empty log cabin, and the windows started rattling from the roaring wind blowing against it.",
@@ -1963,7 +1963,7 @@ const funDataset = [
 {
   id: "fun45",
 
-  audio: "audio/fun45.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru45.wav",
 
   choices: [
     "An airplane passing through the sky was making a roaring sound.",
@@ -2004,7 +2004,7 @@ const funDataset = [
 {
   id: "fun46",
 
-  audio: "audio/fun46.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru46.wav",
 
   choices: [
     "When the wooden door closed, it made a clunking sound.",
@@ -2045,7 +2045,7 @@ const funDataset = [
 {
   id: "fun47",
 
-  audio: "audio/fun47.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru47.wav",
 
   choices: [
     "I can hear the sound of someone breathing heavily, going 'huff, huff.'",
@@ -2088,7 +2088,7 @@ const funDataset = [
 
 {
   id: "fun48",
-  audio: "audio/fun48.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru48.wav",
   choices: [
     "When I was standing at the edge of the cliff, my heart was pounding with nervousness.",
     "When I was walking through the flower field, I felt completely relaxed.",
@@ -2130,7 +2130,7 @@ const funDataset = [
 
 {
   id: "fun49",
-  audio: "audio/fun49.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru49.wav",
   choices: [
     "Instead of loafing around, I wish you would lend a hand and help out.",
     "Instead of helping everyone, I wish you would take a long break.",
@@ -2170,7 +2170,7 @@ const funDataset = [
 
 {
   id: "fun50",
-  audio: "audio/fun50.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru50.wav",
   choices: [
     "While playing hide-and-seek, I listened carefully and stayed hidden, but nobody came to look for me.",
     "While playing hide-and-seek, I shouted loudly and immediately ran out of my hiding place.",
@@ -2212,7 +2212,7 @@ const funDataset = [
 
 {
   id: "fun51",
-  audio: "audio/fun51.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru51.wav",
   choices: [
     "Instead of ringing the bell, the man lightly knocked on the door.",
     "Instead of opening the door, the man rang the bell over and over.",
@@ -2256,7 +2256,7 @@ const funDataset = [
 
 {
   id: "fun52",
-  audio: "audio/fun52.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru52.wav",
   choices: [
     "The cat meowed.",
     "The cat barked loudly.",
@@ -2300,7 +2300,7 @@ const funDataset = [
 
 {
   id: "fun53",
-  audio: "audio/fun53.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru53.wav",
   choices: [
     "The tiger roared.",
     "The tiger meowed softly.",
@@ -2344,7 +2344,7 @@ const funDataset = [
 
 {
   id: "fun54",
-  audio: "audio/fun54.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru54.wav",
   choices: [
     "Wow, to think you'd spend your free time studying until late at night.",
     "Wow, to think you'd sleep all day because you were tired.",
@@ -2387,7 +2387,7 @@ const funDataset = [
 
 {
   id: "fun55",
-  audio: "audio/fun55.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru55.wav",
   choices: [
     "I sprained my ankle in the raging storm and had a terrible time.",
     "I enjoyed walking through the calm weather all day.",
@@ -2429,7 +2429,7 @@ const funDataset = [
 
 {
   id: "fun56",
-  audio: "audio/fun56.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru56.wav",
   choices: [
     "After nocking the arrow, drawing the bowstring tight, and releasing it, the arrow struck the target with a thud.",
     "After dropping the bow, he picked up the arrow and walked toward the target.",
@@ -2471,7 +2471,7 @@ const funDataset = [
 
 {
   id: "fun57",
-  audio: "audio/fun57.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru57.wav",
   choices: [
     "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
     "Because the sun came out, the other person became easier to see.",
@@ -2513,7 +2513,7 @@ const funDataset = [
 
 {
   id: "fun58",
-  audio: "audio/fun58.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru58.wav",
   choices: [
     "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
     "I asked you to help, and together we achieved a tremendous success.",
@@ -2554,7 +2554,7 @@ const funDataset = [
 
 {
   id: "fun59",
-  audio: "audio/fun59.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru59.wav",
   choices: [
     "He keeps making a big fuss over every little thing.",
     "He stays calm and never overreacts.",
@@ -2591,7 +2591,7 @@ const funDataset = [
 
 {
   id: "fun60",
-  audio: "audio/fun60.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru60.wav",
   choices: [
     "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
     "Upon hearing the good news, he became even more worried and anxious.",
@@ -2629,7 +2629,7 @@ const funDataset = [
 
 {
   id: "fun61",
-  audio: "audio/fun61.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru61.wav",
   choices: [
     "The more you make a huge fuss over every little thing, the more annoyed I become.",
     "The more calmly you explain the situation, the more I understand it.",
