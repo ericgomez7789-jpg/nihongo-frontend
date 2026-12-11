@@ -1,7 +1,7 @@
 const miwakeruSentences = [
 {
     id: "miwakeru1",
-    audio: "audio/awaseru1.wav",
+   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru1.wav",
     answer: "Even in a dangerous situation, he did not lose his composure.",
     choices: [
         "Even in a dangerous situation, he did not lose his composure.",
@@ -11,7 +11,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru2",
-    audio: "audio/awaseru2.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru2.wav",
     answer: "Only on that day, he did not show up.",
     choices: [
         "Only on that day, he did not show up.",
@@ -21,7 +21,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru3",
-    audio: "audio/awaseru3.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru3.wav",
     answer: "I visited that town for the first time in ten years.",
     choices: [
         "I visited that town for the first time in ten years.",
@@ -31,7 +31,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru4",
-    audio: "audio/awaseru4.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru4.wav",
     answer: "I was eating snacks while watching TV.",
     choices: [
         "I was eating snacks while watching TV.",
@@ -41,7 +41,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru5",
-    audio: "audio/awaseru5.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru5.wav",
     answer: "After exercising, he was completely soaked in sweat.",
     choices: [
         "After exercising, he was completely soaked in sweat.",
@@ -51,7 +51,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru6",
-    audio: "audio/awaseru6.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru6.wav",
     answer: "In the end, only one package ended up arriving.",
     choices: [
         "In the end, only one package ended up arriving.",
@@ -61,7 +61,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru7",
-    audio: "audio/awaseru7.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru7.wav",
     answer: "Winning a match is out of the question.",
     choices: [
         "Winning a match is out of the question.",
@@ -71,7 +71,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru8",
-    audio: "audio/awaseru8.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru8.wav",
     answer: "I don't know whether I could protect myself.",
     choices: [
         "I don't know whether I could protect myself.",
@@ -81,7 +81,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru9",
-    audio: "audio/awaseru9.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru9.wav",
     answer: "I dote on my cat.",
     choices: [
         "I dote on my cat.",
@@ -91,7 +91,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru10",
-    audio: "audio/awaseru10.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru10.wav",
     answer: "I plan to wait until the rain stops.",
     choices: [
         "I plan to wait until the rain stops.",
@@ -101,7 +101,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru11",
-    audio: "audio/awaseru11.wav",
+   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru11.wav",
     answer: "Someone your age should have more good judgment.",
     choices: [
         "Someone your age should have more good judgment.",
@@ -111,7 +111,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru12",
-    audio: "audio/awaseru12.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru12.wav",
     answer: "The rain is falling softly.",
     choices: [
         "The rain is falling softly.",
@@ -121,7 +121,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru13",
-    audio: "audio/awaseru13.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru13.wav",
     answer: "The stars are sparkling.",
     choices: [
         "The stars are sparkling.",
@@ -131,7 +131,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru14",
-    audio: "audio/awaseru14.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru14.wav",
     answer: "The leaves rustle softly in the wind.",
     choices: [
         "The leaves rustle softly in the wind.",
@@ -141,7 +141,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru15",
-    audio: "audio/awaseru15.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru15.wav",
     answer: "The rain is pouring down.",
     choices: [
         "The rain is pouring down.",
@@ -151,7 +151,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru16",
-    audio: "audio/awaseru16.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru16.wav",
     answer: "The snow is fluttering down.",
     choices: [
         "The snow is fluttering down.",
@@ -161,7 +161,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru17",
-    audio: "audio/awaseru17.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru17.wav",
     answer: "The grass is swaying gently.",
     choices: [
         "The grass is swaying gently.",
@@ -171,7 +171,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru18",
-    audio: "audio/awaseru18.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru18.wav",
     answer: "The wind is blowing gently.",
     choices: [
         "The wind is blowing gently.",
@@ -181,7 +181,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru19",
-    audio: "audio/awaseru19.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru19.wav",
     answer: "The waves crash against the shore.",
     choices: [
         "The waves crash against the shore.",
@@ -191,7 +191,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru20",
-    audio: "audio/awaseru20.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru20.wav",
     answer: "The waterfall came cascading down with a mighty roar.",
     choices: [
         "The waterfall came cascading down with a mighty roar.",
@@ -201,7 +201,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru21",
-    audio: "audio/awaseru21.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru21.wav",
     answer: "He slammed the door shut with a bang.",
     choices: [
         "He slammed the door shut with a bang.",
@@ -211,7 +211,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru22",
-    audio: "audio/awaseru22.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru22.wav",
     answer: "The candle flame flickers.",
     choices: [
         "The candle flame flickers.",
@@ -221,7 +221,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru23",
-    audio: "audio/awaseru23.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru23.wav",
     answer: "I was splashing seawater around.",
     choices: [
         "I was splashing seawater around.",
@@ -231,7 +231,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru24",
-    audio: "audio/awaseru24.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru24.wav",
     answer: "Steam from the bath rises in thick billowing clouds.",
     choices: [
         "Steam from the bath rises in thick billowing clouds.",
@@ -241,7 +241,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru25",
-    audio: "audio/awaseru25.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru25.wav",
     answer: "Droplets keep dripping from soaking-wet clothes.",
     choices: [
         "Droplets keep dripping from soaking-wet clothes.",
@@ -251,7 +251,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru26",
-    audio: "audio/awaseru26.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru26.wav",
     answer: "The sunlight begins to shine warmly and serenely.",
     choices: [
         "The sunlight begins to shine warmly and serenely.",
@@ -261,7 +261,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru27",
-    audio: "audio/awaseru27.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru27.wav",
     answer: "Lightning flashed in an instant.",
     choices: [
         "Lightning flashed in an instant.",
@@ -271,7 +271,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru28",
-    audio: "audio/awaseru28.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru28.wav",
     answer: "Thunder rumbled across the sky.",
     choices: [
         "Thunder rumbled across the sky.",
@@ -281,7 +281,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru29",
-    audio: "audio/awaseru29.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru29.wav",
     answer: "Are you ready to study?",
     choices: [
         "Are you ready to study?",
@@ -291,7 +291,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru30",
-    audio: "audio/awaseru30.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru30.wav",
     answer: "I want you to prepare for studying.",
     choices: [
         "I want you to prepare for studying.",
@@ -301,7 +301,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru31",
-    audio: "audio/awaseru31.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru31.wav",
     answer: "Who lit the light?",
     choices: [
         "Who lit the light?",
@@ -313,7 +313,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru32",
-    audio: "audio/awaseru32.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru32.wav",
     answer: "Water came gushing out of the faucet, gradually flowed smoothly, and eventually became a trickle.",
     choices: [
         "Water came gushing out of the faucet, gradually flowed smoothly, and eventually became a trickle.",
@@ -325,7 +325,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru33",
-    audio: "audio/awaseru33.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru33.wav",
     answer: "If you insist, I'll go on a trip with you.",
     choices: [
         "If you insist, I'll go on a trip with you.",
@@ -337,7 +337,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru34",
-    audio: "audio/awaseru34.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru34.wav",
     answer: "The clothes are scattered all over the room.",
     choices: [
         "The clothes are scattered all over the room.",
@@ -348,7 +348,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru35",
-    audio: "audio/awaseru35.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru35.wav",
     answer: "Since we're already together, shall we play tag?",
     choices: [
         "Since we're already together, shall we play tag?",
@@ -360,7 +360,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru36",
-    audio: "audio/awaseru36.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru36.wav",
     answer: "When you look in a mirror, your reflection always appears clearly through it.",
     choices: [
         "When you look in a mirror, your reflection always appears clearly through it.",
@@ -372,7 +372,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru37",
-    audio: "audio/awaseru37.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru37.wav",
     answer: "The bottle looked obviously fragile, so it shattered into pieces as soon as it fell.",
     choices: [
         "The bottle looked obviously fragile, so it shattered into pieces as soon as it fell.",
@@ -383,7 +383,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru38",
-    audio: "audio/awaseru38.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru38.wav",
     answer: "No matter how much I groom myself, my appearance ends up extremely disheveled.",
     choices: [
         "No matter how much I groom myself, my appearance ends up extremely disheveled.",
@@ -396,7 +396,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru39",
-    audio: "audio/awaseru39.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru39.wav",
     answer: "The wind was howling fiercely with a whistling sound and raging wildly.",
     choices: [
         "The wind was howling fiercely with a whistling sound and raging wildly.",
@@ -408,7 +408,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru40",
-    audio: "audio/awaseru40.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru40.wav",
     answer: "I was whispering at a gathering.",
     choices: [
         "I was whispering at a gathering.",
@@ -421,7 +421,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru41",
-    audio: "audio/awaseru41.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru41.wav",
     answer: "After pulling an all-nighter, I was utterly exhausted and fed up with studying, but I finally managed to finish it through sheer effort.",
     choices: [
         "After pulling an all-nighter, I was utterly exhausted and fed up with studying, but I finally managed to finish it through sheer effort.",
@@ -432,7 +432,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru42",
-    audio: "audio/awaseru42.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru42.wav",
     answer: "You do nothing but watch television, laze around, and avoid exerting yourself.",
     choices: [
         "You do nothing but watch television, laze around, and avoid exerting yourself.",
@@ -445,7 +445,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru43",
-    audio: "audio/awaseru43.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru43.wav",
     answer: "Solving the problem put me through a hard time, but I somehow barely managed to overcome it.",
     choices: [
         "Solving the problem put me through a hard time, but I somehow barely managed to overcome it.",
@@ -458,7 +458,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru44",
-    audio: "audio/awaseru44.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru44.wav",
     answer: "After getting lost in the forest, I finally reached an empty log cabin, and the windows began rattling from the roaring wind blowing against it.",
     choices: [
         "After getting lost in the forest, I finally reached an empty log cabin, and the windows began rattling from the roaring wind blowing against it.",
@@ -472,7 +472,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru45",
-    audio: "audio/awaseru45.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru45.wav",
     answer: "An airplane passing through the sky was making a roaring sound.",
     choices: [
         "An airplane passing through the sky was making a roaring sound.",
@@ -485,7 +485,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru46",
-    audio: "audio/awaseru46.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru46.wav",
     answer: "When the wooden door closed, it made a clunking sound.",
     choices: [
         "When the wooden door closed, it made a clunking sound.",
@@ -500,7 +500,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru47",
-    audio: "audio/awaseru47.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru47.wav",
     answer: "I can hear the sound of someone breathing heavily, going 'huff, huff.'",
     choices: [
         "I can hear the sound of someone breathing heavily, going 'huff, huff.'",
@@ -515,7 +515,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru48",
-    audio: "audio/awaseru48.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru48.wav",
     answer: "When I was standing at the edge of the cliff, my heart was pounding with nervousness.",
     choices: [
         "When I was standing at the edge of the cliff, my heart was pounding with nervousness.",
@@ -528,7 +528,7 @@ const miwakeruSentences = [
 
 {
     id: "miwakeru49",
-    audio: "audio/awaseru49.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru49.wav",
     answer: "Instead of loafing around, I wish you would lend a hand and help out.",
     choices: [
         "Instead of loafing around, I wish you would lend a hand and help out.",
@@ -540,7 +540,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru50",
-  audio: "audio/awaseru50.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru50.wav",
   answer: "While playing hide-and-seek, I listened carefully and stayed hidden, but nobody came to look for me.",
   choices: [
     "While playing hide-and-seek, I listened carefully and stayed hidden, but nobody came to look for me.",
@@ -554,7 +554,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru51",
-  audio: "audio/awaseru51.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru51.wav",
   answer: "Instead of ringing the bell, the man lightly knocked on the door.",
   choices: [
     "Instead of ringing the bell, the man lightly knocked on the door.",
@@ -568,7 +568,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru52",
-  audio: "audio/awaseru52.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru52.wav",
   answer: "The cat meowed.",
   choices: [
     "The cat meowed.",
@@ -582,7 +582,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru53",
-  audio: "audio/awaseru53.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru53.wav",
   answer: "The tiger roared.",
   choices: [
     "The tiger roared.",
@@ -596,7 +596,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru54",
-  audio: "audio/awaseru54.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru54.wav",
   answer: "Wow, to think you'd spend your free time studying until late at night.",
   choices: [
     "Wow, to think you'd spend your free time studying until late at night.",
@@ -609,7 +609,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru55",
-  audio: "audio/awaseru55.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru55.wav",
   answer: "I sprained my ankle in the raging storm and had a terrible time.",
   choices: [
     "I sprained my ankle in the raging storm and had a terrible time.",
@@ -622,7 +622,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru56",
-  audio: "audio/awaseru56.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru56.wav",
   answer: "After nocking the arrow, drawing the bowstring tight, and releasing it, the arrow struck the target with a thud.",
   choices: [
     "After nocking the arrow, drawing the bowstring tight, and releasing it, the arrow struck the target with a thud.",
@@ -633,7 +633,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru57",
-  audio: "audio/awaseru57.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru57.wav",
   answer: "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
   choices: [
     "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
@@ -646,7 +646,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru58",
-  audio: "audio/awaseru58.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru58.wav",
   answer: "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
   choices: [
     "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
@@ -659,7 +659,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru59",
-  audio: "audio/awaseru59.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru59.wav",
   answer: "He keeps making a big fuss over every little thing.",
   choices: [
     "He keeps making a big fuss over every little thing.",
@@ -672,7 +672,7 @@ const miwakeruSentences = [
 
 {
   id: "miwakeru60",
-  audio: "audio/awaseru60.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru60.wav",
   answer: "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
   choices: [
     "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
@@ -686,7 +686,7 @@ const miwakeruSentences = [
 
 
 {
-  id: "miwakeru61",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru61.wav",
   audio: "audio/awaseru61.wav",
   answer: "The more you make a huge fuss over every little thing, the more annoyed I become.",
   choices: [

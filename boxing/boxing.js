@@ -2,7 +2,7 @@
 const awaseruHonyaku = [
 {
     id: "honyaku1",
-    audio: "audio/awaseru1.wav",
+   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru1.wav",
     japanese: "彼は危険な状況にあっても、冷静さを失わなかった。",
     hiragana: "かれは きけんな じょうきょうに あっても、れいせいさを うしなわなかった。",
     answer: "Even in a dangerous situation, he did not lose his composure.",
@@ -16,7 +16,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku2",
-    audio: "audio/awaseru2.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru2.wav",
     japanese: "その日に限って、彼は出てこなかった。",
     hiragana: "その ひ に かぎって、かれは でてこなかった。",
     answer: "Only on that day, he did not show up.",
@@ -30,7 +30,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku3",
-    audio: "audio/awaseru3.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru3.wav",
     japanese: "その町を十年ぶりに訪れた。",
     hiragana: "そのまちを じゅうねんぶりに おとずれた。",
     answer: "I visited that town for the first time in ten years.",
@@ -44,7 +44,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku4",
-    audio: "audio/awaseru4.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru4.wav",
     japanese: "テレビを見ながらお菓子を食べていた。",
     hiragana: "テレビを みながら おかしを たべていた。",
     answer: "I was eating snacks while watching TV.",
@@ -58,7 +58,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku5",
-    audio: "audio/awaseru5.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru5.wav",
     japanese: "運動してから、彼はぐっしょり汗まみれだった。",
     hiragana: "うんどうしてから、かれは ぐっしょり あせまみれだった。",
     answer: "After exercising, he was completely soaked in sweat.",
@@ -72,7 +72,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku6",
-    audio: "audio/awaseru6.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru6.wav",
     japanese: "結局、一つの包みだけ届くことになった。",
     hiragana: "けっきょく、ひとつ の つつみ だけ とどくことに なった。",
     answer: "In the end, only one package ended up arriving.",
@@ -87,7 +87,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku7",
-    audio: "audio/awaseru7.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru7.wav",
     japanese: "試合に勝つどころじゃない。練習さえ足りないんだ。だから勝負をするたびに負ける。",
     hiragana: "しあい に かつ どころじゃない。れんしゅう さえ たりない んだ。だから しょうぶ を する たびに まける。",
     answer: "Winning a match is out of the question. I don't even practice enough, so I lose every time I compete.",
@@ -101,7 +101,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku8",
-    audio: "audio/awaseru8.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru8.wav",
     japanese: "突然誰かが決意を固めて襲いかかってきたら、自分を守れるかどうかわからない。",
     hiragana: "とつぜん だれかが けついを かためて おそいかかってきたら、じぶんを まもれるかどうか わからない。",
     answer: "If someone suddenly made up their mind and attacked me, I don't know whether I could protect myself.",
@@ -115,7 +115,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku9",
-    audio: "audio/awaseru9.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru9.wav",
     japanese: "猫をかわいがっているし、家族みたいなもんだしね。",
     hiragana: "ねこを かわいがっているし、かぞくみたいな もんだしね。",
     answer: "I dote on my cat, and it's basically family to me.",
@@ -129,7 +129,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku10",
-    audio: "audio/awaseru10.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru10.wav",
     japanese: "集まりへ行く前に、雨がやむまで待つつもりだ。",
     hiragana: "あつまりへ いくまえに、あめが やむまで まつつもりだ。",
     answer: "Before going to the gathering, I plan to wait until the rain stops.",
@@ -145,7 +145,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku11",
-    audio: "audio/awaseru11.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru11.wav",
     japanese: "君の年頃では、もっと分別があって然るべきだ。",
     hiragana: "きみ の としごろ では、もっと ふんべつ が あって しかるべき だ。",
     answer: "Someone your age should have more good judgment.",
@@ -159,7 +159,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku12",
-    audio: "audio/awaseru12.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru12.wav",
     japanese: "雨がしとしと降っている。",
     hiragana: "あめが しとしと ふっている。",
     answer: "The rain is falling softly.",
@@ -173,7 +173,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku13",
-    audio: "audio/awaseru13.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru13.wav",
     japanese: "星がきらきら輝いている。",
     hiragana: "ほしが きらきら かがやいている。",
     answer: "The stars are sparkling.",
@@ -187,7 +187,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku14",
-    audio: "audio/awaseru14.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru14.wav",
     japanese: "風に吹かれた木の葉がさらさら音を立てる。",
     hiragana: "かぜに ふかれた このはが さらさら おとを たてる。",
     answer: "The leaves rustle softly in the wind.",
@@ -201,7 +201,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku15",
-    audio: "audio/awaseru15.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru15.wav",
     japanese: "雨がざあざあ降っている。",
     hiragana: "あめが ざあざあ ふっている。",
     answer: "The rain is pouring down.",
@@ -215,7 +215,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku16",
-    audio: "audio/awaseru16.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru16.wav",
     japanese: "雪がひらひら舞い落ちている。",
     hiragana: "ゆきが ひらひら まいおちている。",
     answer: "The snow is fluttering down.",
@@ -229,7 +229,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku17",
-    audio: "audio/awaseru17.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru17.wav",
     japanese: "草がゆらゆら揺れている。",
     hiragana: "くさが ゆらゆら ゆれている。",
     answer: "The grass is swaying gently.",
@@ -243,7 +243,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku18",
-    audio: "audio/awaseru18.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru18.wav",
     japanese: "風がそよそよ吹いている。",
     hiragana: "かぜが そよそよ ふいている。",
     answer: "The wind is blowing gently.",
@@ -257,7 +257,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku19",
-    audio: "audio/awaseru19.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru19.wav",
     japanese: "波打ち際では波がざぶざぶ打ち寄せる。",
     hiragana: "なみうちぎわでは なみが ざぶざぶ うちよせる。",
     answer: "At the water's edge, the waves crash against the shore.",
@@ -271,7 +271,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku20",
-    audio: "audio/awaseru20.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru20.wav",
     japanese: "滝がごうごうと流れ落ちてきました。",
     hiragana: "たきが ごうごうと ながれおちて きました。",
     answer: "The waterfall came cascading down with a mighty roar.",
@@ -285,7 +285,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku21",
-    audio: "audio/awaseru21.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru21.wav",
     japanese: "ドアをばたんと叩きつける。",
     hiragana: "どあを ばたんと たたきつける。",
     answer: "He slammed the door shut with a bang.",
@@ -300,7 +300,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku22",
-    audio: "audio/awaseru22.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru22.wav",
     japanese: "ろうそくの火がちらちらと揺れる。",
     hiragana: "ろうそく の ひが ちらちらと ゆれる。",
     answer: "The candle flame flickers.",
@@ -314,7 +314,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku23",
-    audio: "audio/awaseru23.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru23.wav",
     japanese: "渚では僕が海の水をばしゃばしゃとはね上げていました。",
     hiragana: "なぎさでは ぼくが うみの みずを ばしゃばしゃと はねあげていました。",
     answer: "At the water's edge, I was splashing seawater around.",
@@ -328,7 +328,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku24",
-    audio: "audio/awaseru24.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru24.wav",
     japanese: "お風呂の湯気がもくもくと立ちのぼっていく。",
     hiragana: "おふろ の ゆげが もくもく と たちのぼって いく。",
     answer: "Steam from the bath rises in thick billowing clouds.",
@@ -342,7 +342,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku25",
-    audio: "audio/awaseru25.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru25.wav",
     japanese: "びしょびしょ水まみれの服から、しずくがぽろぽろ垂れてくる。",
     hiragana: "びしょびしょ みずまみれ の ふくから、しずくが ぽろぽろ たれてくる。",
     answer: "Droplets keep dripping from soaking-wet clothes.",
@@ -356,7 +356,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku26",
-    audio: "audio/awaseru26.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru26.wav",
     japanese: "日がうらうら輝いてくる。",
     hiragana: "ひ が うらうら かがやいてくる。",
     answer: "The sunlight begins to shine warmly and serenely.",
@@ -370,7 +370,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku27",
-    audio: "audio/awaseru27.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru27.wav",
     japanese: "稲妻があっという間にぴかっと光ってきた。",
     hiragana: "いなずまが あっというまに ぴかっと ひかってきた。",
     answer: "Lightning flashed in an instant.",
@@ -384,7 +384,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku28",
-    audio: "audio/awaseru28.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru28.wav",
     japanese: "雷がごろごろと鳴りました。",
     hiragana: "かみなりが ごろごろと なりました。",
     answer: "Thunder rumbled across the sky.",
@@ -398,7 +398,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku29",
-    audio: "audio/awaseru29.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru29.wav",
     japanese: "勉強の準備はできた？",
     hiragana: "べんきょう の じゅんび は できた？",
     answer: "Are you ready to study?",
@@ -412,7 +412,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku30",
-    audio: "audio/awaseru30.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru30.wav",
     japanese: "君に勉強の準備をしてほしい。",
     hiragana: "きみに べんきょうの じゅんびを して ほしい。",
     answer: "I want you to prepare for studying.",
@@ -428,7 +428,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku31",
-    audio: "audio/awaseru31.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru31.wav",
     japanese: "光を灯したのは誰ですか。",
     hiragana: "ひかりを ともした のは だれ ですか。",
     answer: "Who lit the light?",
@@ -442,7 +442,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku32",
-    audio: "audio/awaseru32.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru32.wav",
     japanese: "蛇口から水がどばどばと吹き出してきて、だんだんさらさらと流れるようになり、やがてちょろちょろになってきた。",
     hiragana: "じゃぐち から みず が どばどばと ふきだしてきて、だんだん さらさらと ながれる ように なり、やがて ちょろちょろに なってきた。",
     answer: "Water came gushing out of the faucet, gradually flowed smoothly, and eventually became a trickle.",
@@ -455,7 +455,7 @@ const awaseruHonyaku = [
 },
 {
     id: "honyaku33",
-    audio: "audio/awaseru33.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru33.wav",
     japanese: "どうしてもと言うのなら、一緒に旅行に行きます。",
     hiragana: "どうしても と いう の なら、いっしょ に りょこう に いきます。",
     answer: "If you insist, I'll go on a trip with you.",
@@ -469,7 +469,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku34",
-    audio: "audio/awaseru34.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru34.wav",
     japanese: "部屋では服が至る所にばらばらに散らかっています。",
     hiragana: "へやでは ふくが いたる ところに ばらばらに ちらかっています。",
     answer: "The clothes are scattered all over the room.",
@@ -483,7 +483,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku35",
-    audio: "audio/awaseru35.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru35.wav",
     japanese: "せっかく一緒にいるんだから、鬼ごっこしましょうか。",
     hiragana: "せっかく いっしょに いるんだから、おにごっこ しましょうか。",
     answer: "Since we're already together, shall we play tag?",
@@ -497,7 +497,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku36",
-    audio: "audio/awaseru36.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru36.wav",
     japanese: "鏡を見る時は、いつでも鏡を通して自分の姿がはっきり映ります。",
     hiragana: "かがみを みる ときは、いつでも かがみを とおして じぶんの すがたが はっきり うつります。",
     answer: "When you look in a mirror, your reflection always appears clearly through it.",
@@ -511,7 +511,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku37",
-    audio: "audio/awaseru37.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru37.wav",
     japanese: "見るからに割れやすそうな瓶だったので、落ちるとすぐに粉々に砕けた。",
     hiragana: "みるからに われやすそうな びん だったので、おちると すぐに こなごなに くだけた。",
     answer: "The bottle looked obviously fragile, so it shattered into pieces as soon as it fell.",
@@ -525,7 +525,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku38",
-    audio: "audio/awaseru38.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru38.wav",
     japanese: "どんなに身だしなみを整えても、身なりがめちゃくちゃ乱れてしまいます。",
     hiragana: "どんなに みだしなみを ととのえても、みなりが めちゃくちゃ みだれて しまいます。",
     answer: "No matter how much I groom myself, my appearance ends up extremely disheveled.",
@@ -539,7 +539,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku39",
-    audio: "audio/awaseru39.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru39.wav",
     japanese: "風がひゅうひゅうと吹きすさび、荒れ狂っていた。",
     hiragana: "かぜが ひゅうひゅうと ふきすさび、あれくるっていた。",
     answer: "The wind was howling fiercely with a whistling sound and raging wildly.",
@@ -553,7 +553,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku40",
-    audio: "audio/awaseru40.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru40.wav",
     japanese: "集まりで、私はひそひそと話していました。",
     hiragana: "あつまりで、わたしは ひそひそと はなしていました。",
     answer: "I was whispering at a gathering.",
@@ -569,7 +569,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku41",
-    audio: "audio/awaseru41.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru41.wav",
     japanese: "夜を明かして、へとへとに疲れ、勉強にうんざりしていましたが、やっとの思いで終えました。",
     hiragana: "よ を あかして、へとへと に つかれ、べんきょう に うんざりして いました が、やっと の おもい で おえました。",
     answer: "After pulling an all-nighter, I was utterly exhausted and fed up with studying, but I finally managed to finish it through sheer effort.",
@@ -583,7 +583,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku42",
-    audio: "audio/awaseru42.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru42.wav",
     japanese: "あなたはテレビを見てばかりいて、だらだらしながら体を惜しんでいる。",
     hiragana: "あなたは テレビを みてばかりいて、だらだら しながら からだを おしんでいる。",
     answer: "You do nothing but watch television, laze around, and avoid exerting yourself.",
@@ -597,7 +597,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku43",
-    audio: "audio/awaseru43.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru43.wav",
     japanese: "問題を解くのは辛い目に遭ったが、ぎりぎりどうにか乗り越えた。",
     hiragana: "もんだいを とくのは つらい めに あったが、ぎりぎり どうにか のりこえた。",
     answer: "Solving the problem put me through a hard time, but I somehow barely managed to overcome it.",
@@ -611,7 +611,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku44",
-    audio: "audio/awaseru44.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru44.wav",
     japanese: "森で道に迷ったあと、やっとがらんとした丸太小屋に行き着くと、ごうごうと吹き付ける風で、窓ががたがたとがたついてきました。",
     hiragana: "もりで みちに まよったあと、やっと がらんとした まるたごやに いきつくと、ごうごうと ふきつける かぜで、まどが がたがたと がたついてきました。",
     answer: "After getting lost in the forest, I finally reached an empty log cabin, and the windows began rattling from the roaring wind blowing against it.",
@@ -625,7 +625,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku45",
-    audio: "audio/awaseru45.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru45.wav",
     japanese: "空を通り抜ける飛行機が、ごうごうと音を立てていた。",
     hiragana: "そらを とおりぬける ひこうきが、ごうごうと おとを たてていた。",
     answer: "An airplane passing through the sky was making a roaring sound.",
@@ -639,7 +639,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku46",
-    audio: "audio/awaseru46.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru46.wav",
     japanese: "木のドアが閉まった時、がたんと音を立てました。",
     hiragana: "きの ドアが しまった とき、がたんと おとを たてました。",
     answer: "When the wooden door closed, it made a clunking sound.",
@@ -653,7 +653,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku47",
-    audio: "audio/awaseru47.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru47.wav",
     japanese: "はあはあという息遣いの音がする。",
     hiragana: "はあはあと いう いきづかいの おとが する。",
     answer: "I can hear the sound of someone breathing heavily, going 'huff, huff.'",
@@ -667,7 +667,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku48",
-    audio: "audio/awaseru48.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru48.wav",
     japanese: "崖の際に立っていると、どきどきした。",
     hiragana: "がけの きわに たっていると、どきどきした。",
     answer: "When I was standing at the edge of the cliff, my heart was pounding with nervousness.",
@@ -682,7 +682,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku49",
-    audio: "audio/awaseru49.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru49.wav",
     japanese: "油を売るくらいなら、一肌脱いでくれるとうれしいな。",
     hiragana: "あぶらを うる くらいなら、ひとはだ ぬいで くれると うれしいな。",
     answer: "Instead of loafing around, I wish you would lend a hand and help out.",
@@ -696,7 +696,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku50",
-    audio: "audio/awaseru50.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru50.wav",
     japanese: "かくれんぼ中、耳を澄ませて隠れていたが、誰も探しに来なかった。",
     hiragana: "かくれんぼちゅう、みみを すませて かくれていたが、だれも さがしに こなかった。",
     answer: "While playing hide-and-seek, I listened carefully and stayed hidden, but nobody came to look for me.",
@@ -710,7 +710,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku51",
-    audio: "audio/awaseru51.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru51.wav",
     japanese: "鐘をりんりんと鳴らす代わりに、男の人がコツンとドアをたたきました。",
     hiragana: "かねを りんりんと ならす かわりに、おとこのひとが コツンと ドアを たたきました。",
     answer: "Instead of ringing the bell, the man lightly knocked on the door.",
@@ -724,7 +724,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku52",
-    audio: "audio/awaseru52.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru52.wav",
     japanese: "猫がにゃあと鳴いた。",
     hiragana: "ねこが にゃあと ないた。",
     answer: "The cat meowed.",
@@ -738,7 +738,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku53",
-    audio: "audio/awaseru53.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru53.wav",
     japanese: "虎ががおーとほえた。",
     hiragana: "とらが がおーと ほえた。",
     answer: "The tiger roared.",
@@ -752,7 +752,7 @@ const awaseruHonyaku = [
 
 {
     id: "honyaku54",
-    audio: "audio/awaseru54.wav",
+    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru54.wav",
     japanese: "あや、夜更けまで暇にあかせて勉強するとはね。",
     hiragana: "あや、よふけまで ひまに あかせて べんきょうする とはね。",
     answer: "Wow, to think you'd spend your free time studying until late at night.",
@@ -768,7 +768,7 @@ const awaseruHonyaku = [
 
 {
   id: "honyaku55",
-  audio: "audio/awaseru55.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru55.wav",
   japanese: "荒れ狂う嵐の中で足をくじき、もう散々だった。",
   hiragana: "あれくるう あらしのなかで あしを くじき、もう さんざんだった。",
   answer: "I sprained my ankle in the raging storm and had a terrible time.",
@@ -784,7 +784,7 @@ const awaseruHonyaku = [
 
 {
   id: "honyaku56",
-  audio: "audio/awaseru56.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru56.wav",
   japanese: "矢をかちりと番え、弓をぎりぎりと引き絞り、矢をぴゅっと放つと、的にどすっと刺さった。",
   hiragana: "やを かちりと つがえ、ゆみを ぎりぎりと ひきしぼり、やを ぴゅっと はなつと、まとに どすっと ささった。",
   answer: "After nocking the arrow, drawing the bowstring tight, and releasing it, the arrow struck the target with a thud.",
@@ -802,7 +802,7 @@ const awaseruHonyaku = [
 
 {
   id: "honyaku57",
-  audio: "audio/awaseru57.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru57.wav",
   japanese: "すっかり暗くなったので、相手は暗闇にすっぽり包まれ、まったく見えなかった。",
   hiragana: "すっかり くらくなったので、あいては くらやみに すっぽり つつまれ、まったく みえなかった。",
   answer: "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
@@ -819,7 +819,7 @@ const awaseruHonyaku = [
 
 {
   id: "honyaku58",
-  audio: "audio/awaseru58.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru58.wav",
   japanese: "君に一肌を脱ぐように頼んだが、泰山鳴動して鼠一匹だった。",
   hiragana: "きみに ひとはだを ぬぐように たのんだが、たいざんめいどうして ねずみいっぴきだった。",
   answer: "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
@@ -838,7 +838,7 @@ const awaseruHonyaku = [
 
 {
   id: "honyaku59",
-  audio: "audio/awaseru59.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru59.wav",
   japanese: "いちいち大げさに騒いでばかりいる。",
   hiragana: "いちいち おおげさに さわいで ばかりいる。",
   answer: "He keeps making a big fuss over every little thing.",
@@ -853,7 +853,7 @@ const awaseruHonyaku = [
 
 {
   id: "honyaku60",
-  audio: "audio/awaseru60.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru60.wav",
   japanese: "うれしい便りを聞くと、ため息をついてほっと胸をなでおろした。",
   hiragana: "うれしい たよりを きくと、ためいきを ついて ほっと むねを なでおろした。",
   answer: "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
@@ -870,7 +870,7 @@ const awaseruHonyaku = [
 
 {
   id: "honyaku61",
-  audio: "audio/awaseru61.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru61.wav",
   japanese: "君がいちいち大げさに騒げば騒ぐほど、腹が立つ。",
   hiragana: "きみが いちいち おおげさに さわげば さわぐほど、はらが たつ。",
   answer: "The more you make a huge fuss over every little thing, the more annoyed I become.",
@@ -895,7 +895,7 @@ const awaseruHonyaku = [
 const blackHoleDataset = [
  {
   id: "blackhole1",
-  audio: "audio/blackhole1.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole1.wav",
   choices: [
     "I greeted my boss politely in the morning.",
     "I casually said good morning to a friend.",
@@ -908,7 +908,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole2",
-  audio: "audio/blackhole2.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole2.wav",
   choices: [
     "I introduced myself politely to the department chief for the first time.",
     "I casually greeted a coworker I already knew.",
@@ -921,7 +921,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole3",
-  audio: "audio/blackhole3.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole3.wav",
   choices: [
     "At the end of the formal event, I politely took my leave.",
     "I interrupted the speaker in the middle of the presentation.",
@@ -934,7 +934,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole4",
-  audio: "audio/blackhole4.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole4.wav",
   choices: [
     "I expressed appreciation to a coworker for their hard work.",
     "I casually joked with a friend after the event.",
@@ -947,7 +947,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole5",
-  audio: "audio/blackhole5.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole5.wav",
   choices: [
     "I greeted my department chief politely after not seeing him for a long time.",
     "I casually chatted with a coworker I see every day.",
@@ -960,7 +960,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole6",
-  audio: "audio/blackhole6.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole6.wav",
   choices: [
     "I introduced myself politely to someone connected to my husband.",
     "I casually greeted a neighbor I see every day.",
@@ -973,7 +973,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole7",
-  audio: "audio/blackhole7.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole7.wav",
   choices: [
     "I politely thanked a stranger at my company for opening the door for me.",
     "I casually greeted a coworker I already knew well.",
@@ -986,7 +986,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole8",
-  audio: "audio/blackhole8.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole8.wav",
   choices: [
     "I apologized formally after accidentally stepping on someone's foot at the company.",
     "I casually bumped into a friend and laughed it off.",
@@ -999,7 +999,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole9",
-  audio: "audio/blackhole9.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole9.wav",
   choices: [
     "I politely directed someone to the end of the line after they cut in.",
     "I ignored someone who stepped ahead of me in line.",
@@ -1012,7 +1012,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole10",
-  audio: "audio/blackhole10.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole10.wav",
   choices: [
     "I expressed formal gratitude after someone kindly lent me money when I was in need.",
     "I casually borrowed money from a friend without thanking them.",
@@ -1027,7 +1027,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole11",
-  audio: "audio/blackhole11.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole11.wav",
   choices: [
     "I expressed gratitude to a nurse for kindly taking care of my mother.",
     "I ignored the nurse who was caring for my mother.",
@@ -1040,7 +1040,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole12",
-  audio: "audio/blackhole12.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole12.wav",
   choices: [
     "I offered my seat to my grandmother when I saw her passing by.",
     "I refused to give up my seat even when my grandmother walked past.",
@@ -1053,7 +1053,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole13",
-  audio: "audio/blackhole13.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole13.wav",
   choices: [
     "I humbly told a stranger that I did not know the area when asked for directions.",
     "I gave incorrect directions even though I wasn’t sure.",
@@ -1066,7 +1066,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole14",
-  audio: "audio/blackhole14.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole14.wav",
   choices: [
     "I politely explained that the new clothes did not fit me when someone asked me to try them on.",
     "I agreed to try on the new clothes even though I knew they didn’t fit.",
@@ -1079,7 +1079,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole15",
-  audio: "audio/blackhole15.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole15.wav",
   choices: [
     "I politely asked a person who looked unwell if something was wrong.",
     "I walked past a person who looked unwell without saying anything.",
@@ -1092,7 +1092,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole16",
-  audio: "audio/blackhole16.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole16.wav",
   choices: [
     "I politely explained the directions while mentioning that it takes about fifteen minutes from here.",
     "I refused to give directions and walked away without helping.",
@@ -1105,7 +1105,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole17",
-  audio: "audio/blackhole17.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole17.wav",
   choices: [
     "I politely asked whether takeout was allowed, and the employee confirmed that it was.",
     "I demanded takeout rudely without asking first.",
@@ -1118,7 +1118,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole18",
-  audio: "audio/blackhole18.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole18.wav",
   choices: [
     "I offered my heartfelt congratulations on their children's successful employment and wished them continued success.",
     "I ignored their children's achievement and said nothing about their future.",
@@ -1131,7 +1131,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole19",
-  audio: "audio/blackhole19.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole19.wav",
   choices: [
     "I offered birthday congratulations and politely remarked that they looked young.",
     "I ignored their birthday entirely and changed the subject.",
@@ -1144,7 +1144,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole20",
-  audio: "audio/blackhole20.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole20.wav",
   choices: [
     "I congratulated them on their birthday and politely remarked that their formal attire suited them beautifully and their smile was truly lovely.",
     "I made no comment about their appearance and simply ended the conversation.",
@@ -1160,7 +1160,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole21",
-  audio: "audio/blackhole21.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole21.wav",
   choices: [
     "I congratulated them on their child's school entrance and expressed that their child's future growth is something to look forward to.",
     "I ignored their child's school entrance and changed the topic abruptly.",
@@ -1173,7 +1173,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole22",
-  audio: "audio/blackhole22.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole22.wav",
   choices: [
     "I congratulated them on the birth of their baby and mentioned that she is a healthy and lively girl.",
     "I ignored the news of their baby's birth and talked about something unrelated.",
@@ -1186,7 +1186,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole23",
-  audio: "audio/blackhole23.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole23.wav",
   choices: [
     "I expressed my gratitude to my supervisor for kindly lending me money.",
     "I refused to acknowledge my supervisor’s help and acted as if nothing happened.",
@@ -1199,7 +1199,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole24",
-  audio: "audio/blackhole24.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole24.wav",
   choices: [
     "I thanked them sincerely for taking the trouble to deliver the goods so carefully.",
     "I ignored the delivery and acted as if it was not important.",
@@ -1212,7 +1212,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole25",
-  audio: "audio/blackhole25.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole25.wav",
   choices: [
     "I thanked them politely for taking the trouble to look after my dog and for all their help.",
     "I acted as if they had not helped with my dog at all.",
@@ -1225,7 +1225,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole26",
-  audio: "audio/blackhole26.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole26.wav",
   choices: [
     "I congratulated them on their new home and commented that it is a lovely place rich in nature.",
     "I criticized their new home for being in an area with too much nature.",
@@ -1238,7 +1238,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole27",
-  audio: "audio/blackhole27.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole27.wav",
   choices: [
     "I understand you have been through a difficult experience because of this disaster, and I offer my heartfelt sympathies.",
     "I congratulated them on successfully overcoming the disaster without any problems.",
@@ -1251,7 +1251,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole28",
-  audio: "audio/blackhole28.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole28.wav",
   choices: [
     "As I was leaving after visiting the sick person, I respectfully said, 'Please take good care of yourself.'",
     "Before visiting the sick person, I asked whether they needed anything from me.",
@@ -1264,7 +1264,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole29",
-  audio: "audio/blackhole29.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole29.wav",
   choices: [
     "I expressed gratitude for their daily caregiving and told them to take care of their own health as well.",
     "I apologized for not being able to visit the patient more often.",
@@ -1277,7 +1277,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole30",
-  audio: "audio/blackhole30.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole30.wav",
   choices: [
     "When entering the hospital room during a visit, I respectfully said, 'Excuse my intrusion.'",
     "When leaving the hospital room after a visit, I apologized for staying too long.",
@@ -1290,7 +1290,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole31",
-  audio: "audio/blackhole31.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole31.wav",
   choices: [
     "During a hospital visit, I encouraged the patient by saying, 'You seem to be doing well, which puts me at ease.'",
     "I asked the patient whether they were ready to leave the hospital soon.",
@@ -1303,7 +1303,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole32",
-  audio: "audio/blackhole32.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole32.wav",
   choices: [
     "During a hospital visit, I politely asked about the patient's condition by saying, 'How have you been feeling?'",
     "During a hospital visit, I asked whether the patient would like a larger hospital room.",
@@ -1316,7 +1316,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole33",
-  audio: "audio/blackhole33.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole33.wav",
   choices: [
     "At a restaurant, since my ordered food had not arrived for quite some time, I politely asked how much longer it would take.",
     "At a restaurant, I complained that the food tasted bad and asked for a refund.",
@@ -1329,7 +1329,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole34",
-  audio: "audio/blackhole34.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole34.wav",
   choices: [
     "My supervisor took me out for a meal and treated me. At the end of the meal, I respectfully thanked them and told them the food was very delicious.",
     "My supervisor asked me to pay for everyone's meal, so I apologized and left early.",
@@ -1342,7 +1342,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole35",
-  audio: "audio/blackhole35.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole35.wav",
   choices: [
     "At a restaurant, when I was ready to place an order, I politely called the server and said, 'Excuse me, may I place an order?'",
     "At a restaurant, I accidentally ordered the wrong meal and asked the server to cancel it.",
@@ -1360,7 +1360,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole36",
-  audio: "audio/blackhole36.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole36.wav",
   choices: [
     "At a restaurant, when the other person's meal arrived before mine, I politely said, 'Please go ahead and eat before it gets cold.'",
     "At a restaurant, when my meal arrived first, I immediately started eating without saying anything.",
@@ -1373,7 +1373,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole37",
-  audio: "audio/blackhole37.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole37.wav",
   choices: [
     "At a restaurant, when my meal arrived before the other person's and they politely encouraged me to begin first, I respectfully said, 'Please excuse me, I'll start first.'",
     "At a restaurant, when my meal arrived first, I waited silently without responding until the other person's meal arrived.",
@@ -1386,7 +1386,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole38",
-  audio: "audio/blackhole38.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole38.wav",
   choices: [
     "At a drinking gathering, when I began to feel intoxicated, I politely said, 'I've already had enough, so I'll stop here.'",
     "At a drinking gathering, even after becoming intoxicated, I encouraged everyone to continue pouring me more drinks.",
@@ -1399,7 +1399,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole39",
-  audio: "audio/blackhole39.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole39.wav",
   choices: [
     "When offering someone a drink, I politely said, 'Would you like one?'",
     "When offering someone a drink, I politely said, 'You must drink this immediately.'",
@@ -1412,7 +1412,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole40",
-  audio: "audio/blackhole40.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole40.wav",
   choices: [
     "When I noticed the other person's glass was empty, I politely said, 'My apologies for not noticing. Would you like a refill?'",
     "When I noticed the other person's glass was empty, I immediately took their drink for myself.",
@@ -1425,7 +1425,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole41",
-  audio: "audio/blackhole41.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole41.wav",
   choices: [
     "When offered alcohol, I politely said, 'I am not much of a drinker.'",
     "When offered alcohol, I demanded the strongest drink available.",
@@ -1438,7 +1438,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole42",
-  audio: "audio/blackhole42.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole42.wav",
   choices: [
     "When inviting two people, I warmly said, 'If you'd like, please come.'",
     "When inviting two people, I ordered them to come immediately.",
@@ -1451,7 +1451,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole43",
-  audio: "audio/blackhole43.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole43.wav",
   choices: [
     "When inviting three people, I warmly said, 'I cannot offer much hospitality, but please do come.'",
     "When inviting three people, I told them that the event had been cancelled.",
@@ -1464,7 +1464,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole44",
-  audio: "audio/blackhole44.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole44.wav",
   choices: [
     "When inviting others warmly, I said, 'Please do come. We are looking forward to seeing everyone.'",
     "When inviting others, I explained that I would not be attending.",
@@ -1477,7 +1477,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole45",
-  audio: "audio/blackhole45.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole45.wav",
   choices: [
     "At the reception of a formal event, I said, 'Thank you very much for inviting me today.'",
     "At the reception of a formal event, I apologized for arriving late.",
@@ -1490,7 +1490,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole46",
-  audio: "audio/blackhole46.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole46.wav",
   choices: [
     "When complimenting the flavor of a dish, I said, 'It has a rich depth of flavor and is very mellow.'",
     "When complimenting the appearance of a dish, I said, 'The presentation is very beautiful.'",
@@ -1503,7 +1503,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole47",
-  audio: "audio/blackhole47.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole47.wav",
   choices: [
     "When complimenting someone's cooking, I said, 'This is so delicious. Would you mind telling me how to make it?'",
     "When complimenting someone's cooking, I said, 'Your knife skills are impressive.'",
@@ -1520,7 +1520,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole48",
-  audio: "audio/blackhole48.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole48.wav",
   choices: [
     "After we had already been talking for a while, I said, 'I should introduce myself. My name is Gomez. If you don't mind, may I ask your name?'",
     "After we had already been talking for a while, I said, 'What kind of work do you do?'",
@@ -1533,7 +1533,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole49",
-  audio: "audio/blackhole49.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole49.wav",
   choices: [
     "When greeting someone I haven't seen in a long time, it is good to say, 'It's been a while. Have you been well?'",
     "When greeting someone I haven't seen in a long time, it is good to say, 'What kind of work do you do?'",
@@ -1546,7 +1546,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole50",
-  audio: "audio/blackhole50.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole50.wav",
   choices: [
     "When introducing yourself, it is good to say, 'Nice to meet you. My name is Gomez.'",
     "When introducing yourself, it is good to say, 'How long have you lived here?'",
@@ -1559,7 +1559,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole51",
-  audio: "audio/blackhole51.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole51.wav",
   choices: [
     "When guiding a guest at a company, it is appropriate to say, 'I will show you to the reception room. This way, please.'",
     "When guiding a guest at a company, it is appropriate to say, 'Please wait outside until the meeting begins.'",
@@ -1572,7 +1572,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole52",
-  audio: "audio/blackhole52.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole52.wav",
   choices: [
     "When informing the person in charge that a visitor has arrived, it is appropriate to say, 'Mr. Gomez has arrived.'",
     "When informing the person in charge that a visitor has arrived, it is appropriate to say, 'Mr. Gomez came.'",
@@ -1585,7 +1585,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole53",
-  audio: "audio/blackhole53.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole53.wav",
   choices: [
     "I understand you must be very busy with your wedding preparations, but please take good care of yourself.",
     "I understand you must be very busy with your wedding preparations, but please work harder.",
@@ -1598,7 +1598,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole54",
-  audio: "audio/blackhole54.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole54.wav",
   choices: [
     "These are words to include in a reply message for a wedding invitation. I sincerely pray for the lifelong happiness of the couple who are getting married.",
     "These are words to include in a reply message for a wedding invitation. I hope the couple finishes their wedding preparations soon.",
@@ -1611,7 +1611,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole55",
-  audio: "audio/blackhole55.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole55.wav",
   choices: [
     "These are words to include in a reply message for a wedding invitation. Allow me to express my gratitude once again.",
     "These are words to include in a reply message for a wedding invitation. I look forward to meeting everyone at the reception.",
@@ -1624,7 +1624,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole56",
-  audio: "audio/blackhole56.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole56.wav",
   choices: [
     "These are words to explain why you chose a thank-you gift. I wasn't sure what would be best, but after giving it a lot of thought, I decided on this.",
     "These are words to explain why you chose a thank-you gift. I didn't know what to buy, so I picked this without much thought.",
@@ -1637,7 +1637,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole57",
-  audio: "audio/blackhole57.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole57.wav",
   choices: [
     "These are words used when giving a practical gift as a thank-you present. I thought this was something you could use no matter how many you have.",
     "These are words used when giving a practical gift as a thank-you present. I chose this because it was inexpensive.",
@@ -1650,7 +1650,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole58",
-  audio: "audio/blackhole58.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole58.wav",
   choices: [
     "These are words used when handing someone a congratulatory gift. The speaker is giving a small celebratory present.",
     "These are words used when handing someone a thank-you gift. The speaker is apologizing because the gift is not very expensive.",
@@ -1663,7 +1663,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole59",
-  audio: "audio/blackhole59.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole59.wav",
   choices: [
     "These are words used when introducing yourself to someone for the first time at a wedding. The speaker says they attended university with the bride.",
     "These are words used when meeting a business client. The speaker says they currently work with the groom.",
@@ -1677,7 +1677,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole60",
-  audio: "audio/blackhole60.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole60.wav",
   choices: [
     "These are words written in a thank-you letter. The sender explains that they chose to send cash because they felt it was the best way to express their gratitude.",
     "These are words used when returning borrowed money. The sender apologizes for being unable to repay the full amount.",
@@ -1693,7 +1693,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole61",
-  audio: "audio/blackhole61.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole61.wav",
   choices: [
     "These are words written when sending a thank-you gift. The sender says they hope the recipient will like the item they selected.",
     "These are words written to apologize for sending an unsuitable gift. The sender worries the recipient may be disappointed.",
@@ -1710,7 +1710,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole62",
-  audio: "audio/blackhole62.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole62.wav",
   choices: [
     "These are words spoken to an acquaintance serving as a receptionist at a wedding. The guest thanks them for handling reception, acknowledges their effort, and says they will see them later.",
     "These are words spoken to the bride and groom. The guest congratulates them and thanks them for inviting everyone to the wedding.",
@@ -1727,7 +1727,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole63",
-  audio: "audio/blackhole63.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole63.wav",
   choices: [
     "These are words used when greeting the reception staff at a wedding ceremony. As a friend of the bride and groom, the speaker expresses their congratulations.",
     "These are words used by the reception staff to welcome guests and explain the wedding schedule.",
