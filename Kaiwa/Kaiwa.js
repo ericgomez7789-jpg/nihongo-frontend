@@ -7,7 +7,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa1",
 
-    audio: "Audio/kaiwa1.wav",
+   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa1.wav",
 
     speaker1:
         "おかあさん",
@@ -47,7 +47,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa2",
 
-    audio: "Audio/kaiwa2.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa2.wav",
 
     speaker1:
         "むすめ",
@@ -89,7 +89,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa3",
 
-    audio: "Audio/kaiwa3.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa3.wav",
 
     speaker1:
         "おんなのこ",
@@ -130,7 +130,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa4",
 
-    audio: "Audio/kaiwa4.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa4.wav",
 
     speaker1:
         "おとうさん",
@@ -172,7 +172,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa5",
 
-    audio: "Audio/kaiwa5.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa5.wav",
 
     speaker1:
         "おとうさん",
@@ -212,7 +212,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa6",
 
-    audio: "Audio/kaiwa6.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa6.wav",
 
     speaker1:
         "おっと",
@@ -253,7 +253,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa7",
 
-    audio: "Audio/kaiwa7.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa7.wav",
 
     speaker1:
         "むすめ",
@@ -292,7 +292,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa8",
 
-    audio: "Audio/kaiwa8.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa8.wav",
 
     speaker1:
         "むすめ",
@@ -333,7 +333,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa9",
 
-    audio: "Audio/kaiwa9.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa9.wav",
 
     speaker1:
         "おかあさん",
@@ -368,7 +368,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa10",
 
-    audio: "Audio/kaiwa10.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa10.wav",
 
     speaker1:
         "むすめ",
@@ -403,7 +403,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa11",
 
-    audio: "Audio/kaiwa11.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa11.wav",
 
     speaker1:
         "おとうさん",
@@ -438,7 +438,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa12",
 
-    audio: "Audio/kaiwa12.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa12.wav",
 
     speaker1:
         "つま",
@@ -474,7 +474,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa13",
 
-    audio: "Audio/kaiwa13.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa13.wav",
 
     speaker1:
         "つま",
@@ -509,7 +509,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa14",
 
-    audio: "Audio/kaiwa14.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa14.wav",
 
     speaker1:
         "おとうさん",
@@ -542,7 +542,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa15",
 
-    audio: "Audio/kaiwa15.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa15.wav",
 
     speaker1:
         "おとうさん",
@@ -577,7 +577,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa16",
 
-    audio: "Audio/kaiwa16.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa16.wav",
 
     speaker1:
         "おとこのこ",
@@ -611,7 +611,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa17",
 
-    audio: "Audio/kaiwa17.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa17.wav",
 
     speaker1:
         "おとこのこ",
@@ -648,7 +648,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa18",
 
-    audio: "Audio/kaiwa18.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa18.wav",
 
     speaker1:
         "おとうさん",
@@ -686,7 +686,7 @@ const kaiwaSentences = [
 
 {
     id: "kaiwa19",
-    audio: "Audio/kaiwa19.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa19.wav",
 
     speaker1: "おとうさん",
     line1: "ねえ、なんで べんきょうするように たのまれると、いつも たいざんめいどう みたいな さわぎを おこすの？",
@@ -713,7 +713,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa20",
 
-    audio: "Audio/kaiwa20.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa20.wav",
 
     speaker1: "おとこのこ",
     line1: "ねえ、なんで きみを みるたびに、うろうろして みちに まよっている みたいに みえるの？",
@@ -741,7 +741,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa21",
 
-    audio: "Audio/kaiwa21.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa21.wav",
 
     speaker1: "むすめ",
     line1: "ええ、なんで かくれんぼじゅう、さがしに こなかったの？",
@@ -769,7 +769,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa22",
 
-    audio: "Audio/kaiwa22.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa22.wav",
 
     speaker1: "むすめ",
     line1: "ねえ、きゅうに きえる ひかりを みたの？",
@@ -794,7 +794,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa23",
 
-    audio: "Audio/kaiwa23.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa23.wav",
 
     speaker1: "おんなのこ",
     line1: "ねえ、きみは はえみたいに つきまとってきて、ほんとうに しゃくにさわるんだけど。",
@@ -822,7 +822,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa24",
 
-    audio: "Audio/kaiwa24.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa24.wav",
 
     speaker1: "おとこのこ",
     line1: "くさい おならの においが きえて、ほっと むねを なでおろした。",
@@ -851,7 +851,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa25",
 
-    audio: "Audio/kaiwa25.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa25.wav",
 
     speaker1: "つま",
     line1: "ねえ、なんで いそがしい ときって ぶさほうに なっちゃうの？",
@@ -879,7 +879,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa26",
 
-    audio: "Audio/kaiwa26.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa26.wav",
 
     speaker1: "むすめ",
     line1: "おとうさん、なんで どうぶつみたいに じめんを コツンと たたいて、いつも わたしを こわがらせるのが すきなの？",
@@ -909,7 +909,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa27",
 
-    audio: "Audio/kaiwa27.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa27.wav",
 
     speaker1: "つま",
 
@@ -944,7 +944,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa28",
 
-    audio: "Audio/kaiwa28.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa28.wav",
 
     speaker1: "おとうさん",
 
@@ -976,7 +976,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa29",
 
-    audio: "Audio/kaiwa29.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa29.wav",
 
     speaker1: "おとこのこ",
 
@@ -1010,7 +1010,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa30",
 
-    audio: "Audio/kaiwa30.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa30.wav",
 
     speaker1: "おとこのこ",
 
@@ -1043,7 +1043,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa31",
 
-    audio: "Audio/kaiwa31.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa31.wav",
 
     speaker1: "おとこのこ",
 
@@ -1076,7 +1076,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa32",
 
-    audio: "Audio/kaiwa32.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa32.wav",
 
     speaker1: "おとうさん",
 
@@ -1109,7 +1109,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa33",
 
-    audio: "Audio/kaiwa33.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa33.wav",
 
     speaker1: "おとうさん",
 
@@ -1143,7 +1143,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa34",
 
-    audio: "Audio/kaiwa34.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa34.wav",
 
     speaker1: "おとうさん",
 
@@ -1175,7 +1175,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa35",
 
-  audio: "Audio/kaiwa35.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa35.wav",
 
   speaker1: "むすめ",
 
@@ -1208,7 +1208,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa36",
 
-  audio: "Audio/kaiwa36.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa36.wav",
 
   speaker1: "おとうさん",
 
@@ -1244,7 +1244,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa37",
 
-  audio: "Audio/kaiwa37.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa37.wav",
 
   speaker1: "おとうさん",
 
@@ -1283,7 +1283,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa38",
 
-  audio: "Audio/kaiwa38.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa38.wav",
 
   speaker1: "おとうさん",
 
@@ -1322,7 +1322,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa39",
 
-  audio: "Audio/kaiwa39.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa39.wav",
 
   speaker1: "おとうさん",
 
@@ -1365,7 +1365,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa40",
 
-  audio: "Audio/kaiwa40.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa40.wav",
 
   speaker1: "むすめ",
 
@@ -1403,7 +1403,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa41",
 
-  audio: "Audio/kaiwa41.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa41.wav",
 
   speaker1: "むすめ",
 
@@ -1440,7 +1440,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa42",
 
-  audio: "Audio/kaiwa42.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa42.wav",
 
   speaker1: "むすめ",
 
@@ -1477,7 +1477,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa43",
 
-  audio: "Audio/kaiwa43.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa43.wav",
 
   speaker1: "むすめ",
 

@@ -7,9 +7,11 @@ const kaiwaSentences = [
 {
     id: "kaiwa1",
 
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa1.wav",
+
     summary:
     "A daughter couldn't sleep because she was worried about an exam.",
-    audio: "Audio/kaiwa1.wav",
+   
 
     speaker1:
         "おかあさん",
@@ -49,10 +51,12 @@ const kaiwaSentences = [
 {
     id: "kaiwa2",
 
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa2.wav",
+
     summary:
     "A daughter doesn't feel like studying, but her mother tells her she must study every day.",
 
-    audio: "Audio/kaiwa2.wav",
+    
 
     speaker1:
         "むすめ",
@@ -96,7 +100,7 @@ const kaiwaSentences = [
 
     summary:
     "A girl is upset because her phone battery died.",
-    audio: "Audio/kaiwa3.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa3.wav",
 
     speaker1:
         "おんなのこ",
@@ -140,7 +144,7 @@ const kaiwaSentences = [
     summary:
     "A father asks his daughter to help clean the kitchen.",
 
-    audio: "Audio/kaiwa4.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa4.wav",
 
     speaker1:
         "おとうさん",
@@ -185,7 +189,7 @@ const kaiwaSentences = [
     summary:
     "A daughter had a bad day at school because she was scolded by her teacher.",
 
-    audio: "Audio/kaiwa5.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa5.wav",
 
     speaker1:
         "おとうさん",
@@ -227,7 +231,7 @@ const kaiwaSentences = [
 
     summary:
     "A wife is walking slowly because she exercised hard the day before.",
-    audio: "Audio/kaiwa6.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa6.wav",
 
     speaker1:
         "おっと",
@@ -268,7 +272,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa7",
 
-    audio: "Audio/kaiwa7.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa7.wav",
 
     summary:
     "A younger brother says he exercises every day for his health.",
@@ -310,7 +314,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa8",
 
-    audio: "Audio/kaiwa8.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa8.wav",
 
     summary:
     "A mother says the music next door is too loud to miss.",
@@ -354,7 +358,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa9",
 
-    audio: "Audio/kaiwa9.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa9.wav",
 
     summary:
     "A daughter got distracted talking with a friend and didn't finish her homework.",
@@ -392,7 +396,7 @@ const kaiwaSentences = [
 {
     id: "kaiwa10",
 
-    audio: "Audio/kaiwa10.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa10.wav",
 
     summary:
     "A daughter is happy because she passed an exam.",
@@ -433,7 +437,7 @@ const kaiwaSentences = [
     summary:
     "A daughter is hurrying because she wants to catch a bus.",
 
-    audio: "Audio/kaiwa11.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa11.wav",
 
     speaker1:
         "おとうさん",
@@ -471,7 +475,7 @@ const kaiwaSentences = [
     summary:
     "A husband got lost in the forest because it became dark and he took the wrong path.",
 
-    audio: "Audio/kaiwa12.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa12.wav",
 
     speaker1:
         "つま",
@@ -510,7 +514,7 @@ const kaiwaSentences = [
     summary:
     "A husband suggests checking the map again after getting lost in the forest.",
 
-    audio: "Audio/kaiwa13.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa13.wav",
 
     speaker1:
         "つま",
@@ -549,7 +553,7 @@ const kaiwaSentences = [
     "A daughter was crying because her mother scolded her.",
 
 
-    audio: "Audio/kaiwa14.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa14.wav",
 
     speaker1:
         "おとうさん",
@@ -585,7 +589,7 @@ const kaiwaSentences = [
     summary:
     "A daughter is excited because she is looking forward to a wonderful event.",
 
-    audio: "Audio/kaiwa15.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa15.wav",
 
     speaker1:
         "おとうさん",
@@ -623,7 +627,7 @@ const kaiwaSentences = [
     summary:
     "A boy teases a girl about her messy hair, and she teases him back.",
 
-    audio: "Audio/kaiwa16.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa16.wav",
 
     speaker1:
         "おとこのこ",
@@ -660,7 +664,7 @@ const kaiwaSentences = [
     summary:
     "A boy teases a girl about snoring and drooling, and she insults him in return.",
 
-    audio: "Audio/kaiwa17.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa17.wav",
 
     speaker1:
         "おとこのこ",
@@ -700,7 +704,7 @@ const kaiwaSentences = [
     summary:
     "A daughter promises to work hard and not disappoint people's expectations.",
 
-    audio: "Audio/kaiwa18.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa18.wav",
 
     speaker1:
         "おとうさん",
@@ -741,7 +745,7 @@ const kaiwaSentences = [
 
     summary:
     "A daughter struggles to settle down and focus when studying.",
-    audio: "Audio/kaiwa19.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa19.wav",
 
     speaker1: "おとうさん",
     line1: "ねえ、なんで べんきょうするように たのまれると、いつも たいざんめいどう みたいな さわぎを おこすの？",
@@ -771,7 +775,7 @@ const kaiwaSentences = [
     summary:
     "A girl seems lost, but she is actually watching carefully for her bus.",
 
-    audio: "Audio/kaiwa20.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa20.wav",
 
     speaker1: "おとこのこ",
     line1: "ねえ、なんで きみを みるたびに、うろうろして みちに まよっている みたいに みえるの？",
@@ -802,7 +806,7 @@ const kaiwaSentences = [
     summary:
     "A father thought a hide-and-seek story would be funnier if his daughter stayed hidden longer.",
 
-    audio: "Audio/kaiwa21.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa21.wav",
 
     speaker1: "むすめ",
     line1: "ええ、なんで かくれんぼじゅう、さがしに こなかったの？",
@@ -833,7 +837,7 @@ const kaiwaSentences = [
     summary:
     "A father says there was no way he could have missed such a bright light.",
 
-    audio: "Audio/kaiwa22.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa22.wav",
 
     speaker1: "むすめ",
     line1: "ねえ、きゅうに きえる ひかりを みたの？",
@@ -861,7 +865,7 @@ const kaiwaSentences = [
     summary:
     "A girl complains about a boy following her around, and he complains about her farting in class.",
 
-    audio: "Audio/kaiwa23.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa23.wav",
 
     speaker1: "おんなのこ",
     line1: "ねえ、きみは はえみたいに つきまとってきて、ほんとうに しゃくにさわるんだけど。",
@@ -892,7 +896,7 @@ const kaiwaSentences = [
     summary:
     "A girl tells a boy he is overreacting after a bad smell disappears.",
 
-    audio: "Audio/kaiwa24.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa24.wav",
 
     speaker1: "おとこのこ",
     line1: "くさい おならの においが きえて、ほっと むねを なでおろした。",
@@ -924,7 +928,7 @@ const kaiwaSentences = [
     summary:
     "A husband says he becomes inconsiderate when he gets too absorbed in something.",
 
-    audio: "Audio/kaiwa25.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa25.wav",
 
     speaker1: "つま",
     line1: "ねえ、なんで いそがしい ときって ぶさほうに なっちゃうの？",
@@ -955,7 +959,7 @@ const kaiwaSentences = [
     summary:
     "A father admits he enjoys watching his daughter's funny reactions when he scares her.",
 
-    audio: "Audio/kaiwa26.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa26.wav",
 
     speaker1: "むすめ",
     line1: "おとうさん、なんで どうぶつみたいに じめんを コツンと たたいて、いつも わたしを こわがらせるのが すきなの？",
@@ -988,7 +992,7 @@ const kaiwaSentences = [
     summary:
     "A husband asks his wife to stay out of his embarrassing late-night study troubles.",
 
-    audio: "Audio/kaiwa27.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa27.wav",
 
     speaker1: "つま",
 
@@ -1026,7 +1030,7 @@ const kaiwaSentences = [
     summary:
     "A daughter doesn't want to waste her effort after finally motivating herself to study.",
 
-    audio: "Audio/kaiwa28.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa28.wav",
 
     speaker1: "おとうさん",
 
@@ -1061,7 +1065,7 @@ const kaiwaSentences = [
     summary:
     "A girl doesn't care that she couldn't solve a problem.",
 
-    audio: "Audio/kaiwa29.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa29.wav",
 
     speaker1: "おとこのこ",
 
@@ -1098,7 +1102,7 @@ const kaiwaSentences = [
     summary:
     "A girl tells a boy to either help with her homework or stop interfering.",
 
-    audio: "Audio/kaiwa30.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa30.wav",
 
     speaker1: "おとこのこ",
 
@@ -1134,7 +1138,7 @@ const kaiwaSentences = [
     summary:
     "A girl says that taking part in a competition is important, even if she loses.",
 
-    audio: "Audio/kaiwa31.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa31.wav",
 
     speaker1: "おとこのこ",
 
@@ -1170,7 +1174,7 @@ const kaiwaSentences = [
     summary:
     "A daughter advises her father to drink something before he becomes dehydrated.",
 
-    audio: "Audio/kaiwa32.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa32.wav",
 
     speaker1: "おとうさん",
 
@@ -1206,7 +1210,7 @@ const kaiwaSentences = [
     summary:
     "A daughter says she has no idea where the cat is.",
 
-    audio: "Audio/kaiwa33.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa33.wav",
 
     speaker1: "おとうさん",
 
@@ -1243,7 +1247,7 @@ const kaiwaSentences = [
     summary:
     "A daughter tells her father she had a great time with relatives at the theater.",
 
-    audio: "Audio/kaiwa34.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa34.wav",
 
     speaker1: "おとうさん",
 
@@ -1278,7 +1282,7 @@ const kaiwaSentences = [
   summary:
     "A father jokingly accuses his daughter of cheating because she keeps getting the answers right.",
 
-  audio: "Audio/kaiwa35.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa35.wav",
 
   speaker1: "むすめ",
 
@@ -1314,7 +1318,7 @@ const kaiwaSentences = [
   summary:
     "A daughter says she doesn't know why she keeps writing outside the lines.",
 
-  audio: "Audio/kaiwa36.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa36.wav",
 
   speaker1: "おとうさん",
 
@@ -1353,7 +1357,7 @@ const kaiwaSentences = [
   summary:
     "A daughter explains that she was late to school because the bus was delayed.",
 
-  audio: "Audio/kaiwa37.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa37.wav",
 
   speaker1: "おとうさん",
 
@@ -1396,7 +1400,7 @@ const kaiwaSentences = [
   summary:
     "A daughter explains that she does not want to go to school because a mean boy says things that get on her nerves.",
 
-  audio: "Audio/kaiwa38.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa38.wav",
 
   speaker1: "おとうさん",
 
@@ -1438,7 +1442,7 @@ const kaiwaSentences = [
   summary:
     "A father suspects that his daughter is pretending not to know where the recently purchased candy is.",
 
-  audio: "Audio/kaiwa39.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa39.wav",
 
   speaker1: "おとうさん",
 
@@ -1484,7 +1488,7 @@ const kaiwaSentences = [
   summary:
     "A daughter asks her father to make scrambled eggs, but he thinks she is old enough to make them herself.",
 
-  audio: "Audio/kaiwa40.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa40.wav",
 
   speaker1: "むすめ",
 
@@ -1541,7 +1545,7 @@ const kaiwaSentences = [
   summary:
     "A daughter asks why her father puts oil in a frying pan, and he explains that it helps keep the egg from sticking.",
 
-  audio: "Audio/kaiwa41.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa41.wav",
 
   speaker1: "むすめ",
 
@@ -1599,7 +1603,7 @@ const kaiwaSentences = [
   summary:
     "A daughter asks her father to help butter bread and toss a salad, but he is busy and recommends asking her mother for help instead.",
 
-  audio: "Audio/kaiwa42.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa42.wav",
 
   speaker1: "むすめ",
 
@@ -1657,7 +1661,7 @@ const kaiwaSentences = [
   summary:
     "A daughter asks why her father completely covers the window with a curtain while changing clothes, and he explains that it is so nobody can see him.",
 
-  audio: "Audio/kaiwa43.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa43.wav",
 
   speaker1: "むすめ",
 

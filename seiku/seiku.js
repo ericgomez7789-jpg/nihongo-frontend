@@ -7,7 +7,7 @@ const seikuData = [
 {
     id: "kaiwa1",
 
-    audio: "Audio/kaiwa1.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa1.wav",
 
     idiom:
         "そわそわする",
@@ -37,7 +37,7 @@ const seikuData = [
 {
     id: "kaiwa2",
 
-    audio: "Audio/kaiwa2.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa2.wav",
 
     idiom:
         "きに なれない",
@@ -68,7 +68,7 @@ const seikuData = [
 {
     id: "kaiwa3",
 
-    audio: "Audio/kaiwa3.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa3.wav",
 
     idiom:
         "しまった",
@@ -101,7 +101,7 @@ const seikuData = [
 {
     id: "kaiwa4",
 
-    audio: "Audio/kaiwa4.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa4.wav",
 
     idiom:
         "おねがいが ある",
@@ -134,7 +134,7 @@ const seikuData = [
 {
     id: "kaiwa5",
 
-    audio: "Audio/kaiwa5.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa5.wav",
 
     idiom:
         "しかられる",
@@ -167,7 +167,7 @@ const seikuData = [
 {
     id: "kaiwa6",
 
-    audio: "Audio/kaiwa6.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa6.wav",
 
     idiom:
         "そんなに",
@@ -200,7 +200,7 @@ const seikuData = [
 {
     id: "kaiwa7",
 
-    audio: "Audio/kaiwa7.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa7.wav",
 
     idiom:
         "〜のため",
@@ -233,7 +233,7 @@ const seikuData = [
 {
     id: "kaiwa8",
 
-    audio: "Audio/kaiwa8.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa8.wav",
 
     idiom:
         "わけが ない",
@@ -266,7 +266,7 @@ const seikuData = [
 {
     id: "kaiwa9",
 
-    audio: "Audio/kaiwa9.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa9.wav",
 
     idiom:
         "きが まぎれる",
@@ -301,7 +301,7 @@ const seikuData = [
 {
     id: "kaiwa10",
 
-    audio: "Audio/kaiwa10.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa10.wav",
 
     idiom:
         "どうりで",
@@ -332,7 +332,7 @@ const seikuData = [
 {
     id: "kaiwa11",
 
-    audio: "Audio/kaiwa11.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa11.wav",
 
     idiom:
         "まにあう",
@@ -365,7 +365,7 @@ const seikuData = [
 {
     id: "kaiwa12",
 
-    audio: "Audio/kaiwa12.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa12.wav",
 
     idiom:
         "みちに まよう",
@@ -399,7 +399,7 @@ const seikuData = [
 {
     id: "kaiwa13",
 
-    audio: "Audio/kaiwa13.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa13.wav",
 
     idiom:
         "〜たら どう",
@@ -432,7 +432,7 @@ const seikuData = [
 {
     id: "kaiwa14",
 
-    audio: "Audio/kaiwa14.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa14.wav",
 
     idiom:
         "いうことを きく",
@@ -465,7 +465,7 @@ const seikuData = [
 {
     id: "kaiwa15",
 
-    audio: "Audio/kaiwa15.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa15.wav",
 
     idiom:
         "わくわくする",
@@ -499,7 +499,7 @@ const seikuData = [
 {
     id: "kaiwa16",
 
-    audio: "Audio/kaiwa16.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa16.wav",
 
     idiom:
         "ひとめを きにする",
@@ -532,7 +532,7 @@ const seikuData = [
 {
     id: "kaiwa17",
 
-    audio: "Audio/kaiwa17.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa17.wav",
 
     idiom:
         "きたいを うらぎる",
@@ -565,7 +565,7 @@ const seikuData = [
 {
     id: "kaiwa18",
 
-    audio: "Audio/kaiwa18.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa18.wav",
 
     idiom:
         "ひとはだ ぬぐ",
@@ -598,7 +598,7 @@ const seikuData = [
 {
     id: "kaiwa19",
 
-    audio: "Audio/kaiwa19.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa19.wav",
 
     idiom:
         "こしを すえる",
@@ -631,7 +631,7 @@ const seikuData = [
 {
     id: "kaiwa20",
 
-    audio: "Audio/kaiwa20.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa20.wav",
 
     idiom:
         "めを ひからせる",
@@ -664,7 +664,7 @@ const seikuData = [
 {
     id: "kaiwa21",
 
-    audio: "Audio/kaiwa21.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa21.wav",
 
     idiom:
         "みを ひそめる",
@@ -697,7 +697,7 @@ const seikuData = [
 {
     id: "kaiwa22",
 
-    audio: "Audio/kaiwa22.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa22.wav",
 
     idiom:
         "わけが ない",
@@ -730,7 +730,7 @@ const seikuData = [
 {
     id: "kaiwa23",
 
-    audio: "Audio/kaiwa23.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa23.wav",
 
     idiom:
         "しゃくに さわる",
@@ -763,7 +763,7 @@ const seikuData = [
 {
     id: "kaiwa24",
 
-    audio: "Audio/kaiwa24.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa24.wav",
 
     idiom:
         "むねを なでおろす",
@@ -796,7 +796,7 @@ const seikuData = [
 {
     id: "kaiwa25",
 
-    audio: "Audio/kaiwa25.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa25.wav",
 
     idiom:
         "きを つかう",
@@ -830,7 +830,7 @@ const seikuData = [
 {
     id: "kaiwa26",
 
-    audio: "Audio/kaiwa26.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa26.wav",
 
     idiom:
         "おもしろおかしい",
@@ -865,7 +865,7 @@ const seikuData = [
 {
     id: "kaiwa27",
 
-    audio: "Audio/kaiwa27.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa27.wav",
 
     idiom:
         "うおうさおう",
@@ -898,7 +898,7 @@ const seikuData = [
 {
     id: "kaiwa28",
 
-    audio: "Audio/kaiwa28.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa28.wav",
 
     idiom:
         "まさか ～ とはね",
@@ -931,7 +931,7 @@ const seikuData = [
 {
     id: "kaiwa29",
 
-    audio: "Audio/kaiwa29.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa29.wav",
 
     idiom:
         "あや ～ とはね",
@@ -962,7 +962,7 @@ const seikuData = [
 {
     id: "kaiwa30",
 
-    audio: "Audio/kaiwa30.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa30.wav",
 
     idiom:
         "ひとはだぬぐ",
@@ -994,7 +994,7 @@ const seikuData = [
 {
     id: "kaiwa31",
 
-    audio: "Audio/kaiwa31.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa31.wav",
 
     idiom:
         "たずさわる",
@@ -1026,7 +1026,7 @@ const seikuData = [
 {
     id: "kaiwa32",
 
-    audio: "Audio/kaiwa32.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa32.wav",
 
     idiom:
         "こうむる",
@@ -1057,7 +1057,7 @@ const seikuData = [
 {
     id: "kaiwa33",
 
-    audio: "Audio/kaiwa33.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa33.wav",
 
     idiom:
         "そりゃ",
@@ -1087,7 +1087,7 @@ const seikuData = [
 {
     id: "kaiwa34",
 
-    audio: "Audio/kaiwa34.wav",
+    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa34.wav",
 
     idiom:
         "ううん",
@@ -1119,7 +1119,7 @@ const seikuData = [
 {
   id: "kaiwa35",
 
-  audio: "Audio/kaiwa35.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa35.wav",
 
   idiom:
     "おおめにみる",
@@ -1152,7 +1152,7 @@ const seikuData = [
 {
   id: "kaiwa36",
 
-  audio: "Audio/kaiwa36.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa36.wav",
 
   idiom:
     "あとをたたない",
@@ -1184,7 +1184,7 @@ const seikuData = [
 {
   id: "kaiwa37",
 
-  audio: "Audio/kaiwa37.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa37.wav",
 
   idiom:
     "じかんどおり",
@@ -1218,7 +1218,7 @@ const seikuData = [
 {
   id: "kaiwa38",
 
-  audio: "Audio/kaiwa38.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa38.wav",
 
   idiom:
     "きにさわる",
@@ -1249,7 +1249,7 @@ const seikuData = [
 {
   id: "kaiwa39",
 
-  audio: "Audio/kaiwa39.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa39.wav",
 
   idiom:
     "しらをきる",
@@ -1281,7 +1281,7 @@ const seikuData = [
 {
   id: "kaiwa40",
 
-  audio: "Audio/kaiwa40.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa40.wav",
 
   idiom:
     "～はずだ",
@@ -1313,7 +1313,7 @@ const seikuData = [
 {
   id: "kaiwa41",
 
-  audio: "Audio/kaiwa41.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa41.wav",
 
   idiom:
     "～ように",
@@ -1346,7 +1346,7 @@ const seikuData = [
 {
   id: "kaiwa42",
 
-  audio: "Audio/kaiwa42.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa42.wav",
 
   idiom:
     "てが はなせない",
@@ -1379,7 +1379,7 @@ const seikuData = [
 {
   id: "kaiwa43",
 
-  audio: "Audio/kaiwa43.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa43.wav",
 
   idiom:
     "すっぽり",
