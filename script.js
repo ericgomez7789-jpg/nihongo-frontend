@@ -35872,7 +35872,7 @@ Level 7
 
     english: {
       text: "If it rains, I will stay home.",
-      audio: "audio/sentences/english1.wav"
+      audio: "audio/full-sentences/english1.wav"
     },
 
     japaneseOptions: [
@@ -35921,7 +35921,7 @@ Level 7
 
   english: {
     text: "If you're hungry, I can make something.",
-    audio: "audio/sentences/english2.wav"
+    audio: "audio/full-sentences/english2.wav"
   },
 
   japaneseOptions: [
@@ -35970,7 +35970,7 @@ Level 7
 
   english: {
     text: "If you practice every day, you'll get better.",
-    audio: "audio/sentences/english3.wav"
+    audio: "audio/full-sentences/english3.wav"
   },
 
   japaneseOptions: [
@@ -36005,7 +36005,7 @@ Level 7
 
   english: {
     text: "If you heat water, it boils.",
-    audio: "audio/sentences/english4.wav"
+    audio: "audio/full-sentences/english4.wav"
   },
 
   japaneseOptions: [
@@ -36040,7 +36040,7 @@ Level 7
 
   english: {
     text: "If the TV doesn't turn on, I'll check the batteries.",
-    audio: "audio/sentences/english5.wav"
+    audio: "audio/full-sentences/english5.wav"
   },
 
   japaneseOptions: [
@@ -36075,7 +36075,7 @@ Level 7
 
   english: {
     text: "If you sleep well, you'll feel better.",
-    audio: "audio/sentences/english6.wav"
+    audio: "audio/full-sentences/english6.wav"
   },
 
   japaneseOptions: [
@@ -36110,7 +36110,7 @@ Level 7
 
   english: {
     text: "If you're going to Japan, you'll need a travel permit.",
-    audio: "audio/sentences/english7.wav"
+    audio: "audio/full-sentences/english7.wav"
   },
 
   japaneseOptions: [
@@ -36160,7 +36160,7 @@ Level 7
 
   english: {
     text: "If you move the phone screen lightly, the screen will change.",
-    audio: "audio/sentences/english8.wav"
+    audio: "audio/full-sentences/english8.wav"
   },
 
   japaneseOptions: [
@@ -36209,7 +36209,7 @@ Level 7
 
   english: {
     text: "If you don't put forth any effort into studying, you will not move forward.",
-    audio: "audio/sentences/english9.wav"
+    audio: "audio/full-sentences/english9.wav"
   },
 
   japaneseOptions: [
@@ -36260,7 +36260,7 @@ Level 7
 
   english: {
     text: "If you study with a positive attitude, moving forward will be easy.",
-    audio: "audio/sentences/english10.wav"
+    audio: "audio/full-sentences/english10.wav"
   },
 
   japaneseOptions: [
@@ -36315,7 +36315,7 @@ Level 7
 
   english: {
     text: "If you spill juice on the floor, mom will get mad.",
-    audio: "audio/sentences/english11.wav"
+    audio: "audio/full-sentences/english11.wav"
   },
 
   japaneseOptions: [
@@ -36365,7 +36365,7 @@ Level 7
 
   english: {
     text: "If you keep complaining, dad will get angry.",
-    audio: "audio/sentences/english12.wav"
+    audio: "audio/full-sentences/english12.wav"
   },
 
   japaneseOptions: [
@@ -36417,7 +36417,7 @@ Level 7
 
   english: {
     text: "If you want to relax and play, first you must finish your studies.",
-    audio: "audio/sentences/english13.wav"
+    audio: "audio/full-sentences/english13.wav"
   },
 
   japaneseOptions: [
@@ -36468,7 +36468,7 @@ Level 7
 
   english: {
     text: "If you want to enjoy your vacation, first handle your obligations at home.",
-    audio: "audio/sentences/english14.wav"
+    audio: "audio/full-sentences/english14.wav"
   },
 
   japaneseOptions: [
@@ -36517,7 +36517,7 @@ Level 7
 
   english: {
     text: "If you show an attitude toward mom, she will get mad.",
-    audio: "audio/sentences/english15.wav"
+    audio: "audio/full-sentences/english15.wav"
   },
 
   japaneseOptions: [
@@ -36571,7 +36571,7 @@ Level 7
 
   english: {
     text: "If you raise the music volume, dad will get annoyed.",
-    audio: "audio/sentences/english16.wav"
+    audio: "audio/full-sentences/english16.wav"
   },
 
   japaneseOptions: [
@@ -36623,7 +36623,7 @@ Level 7
 
   english: {
     text: "If you talk back, mom will get mad.",
-    audio: "audio/sentences/english17.wav"
+    audio: "audio/full-sentences/english17.wav"
   },
 
   japaneseOptions: [
@@ -36675,7 +36675,7 @@ Level 7
 
   english: {
     text: "Whenever my daughter goes to the store with me, she asks to buy candy.",
-    audio: "audio/sentences/english18.wav"
+    audio: "audio/full-sentences/english18.wav"
   },
 
   japaneseOptions: [
@@ -36725,7 +36725,7 @@ Level 7
 
   english: {
     text: "When we all went camping, we all had fun.",
-    audio: "audio/sentences/english19.wav"
+    audio: "audio/full-sentences/english19.wav"
   },
 
   japaneseOptions: [
@@ -36775,7 +36775,7 @@ Level 7
 
   english: {
     text: "If you litter on the beach, it will look messy.",
-    audio: "audio/sentences/english20.wav"
+    audio: "audio/full-sentences/english20.wav"
   },
 
   japaneseOptions: [
@@ -36825,7 +36825,7 @@ Level 7
 
   english: {
     text: "If I stay up late, I will feel tired the next day.",
-    audio: "audio/sentences/english21.wav"
+    audio: "audio/full-sentences/english21.wav"
   },
 
   japaneseOptions: [
@@ -36876,7 +36876,7 @@ Level 7
 
   english: {
     text: "If you want to enjoy your day, you must pull yourself together and finish studying.",
-    audio: "audio/sentences/english22.wav"
+    audio: "audio/full-sentences/english22.wav"
   },
 
   japaneseOptions: [
@@ -36929,7 +36929,7 @@ Level 7
 
   english: {
     text: "If you need help, please ask.",
-    audio: "audio/sentences/english23.wav"
+    audio: "audio/full-sentences/english23.wav"
   },
 
   japaneseOptions: [
@@ -36979,7 +36979,7 @@ Level 7
 
   english: {
     text: "If you show up late to work, you may get a lecture from your boss.",
-    audio: "audio/sentences/english24.wav"
+    audio: "audio/full-sentences/english24.wav"
   },
 
   japaneseOptions: [
@@ -37030,7 +37030,7 @@ Level 7
 
   english: {
     text: "If I don't hurry, I will not finish my work.",
-    audio: "audio/sentences/english25.wav"
+    audio: "audio/full-sentences/english25.wav"
   },
 
   japaneseOptions: [
@@ -37079,7 +37079,7 @@ Level 7
 
   english: {
     text: "If you don't control your emotions, you will be taken advantage of by the other person.",
-    audio: "audio/sentences/english26.wav"
+    audio: "audio/full-sentences/english26.wav"
   },
 
   japaneseOptions: [
@@ -38049,7 +38049,7 @@ const level8 = [
     level: 8,
 
     japanese: "うーん、つぎにどのほんをよもうかまよってる。",
-    audio: "audio/sentences/paraphrase1.wav",
+    audio: "audio/full-sentences/paraphrase1.wav",
 
     paraphraseOptions: [
       { text: "つぎによむほんをどうしようかかんがえていたんだ.", correct: true },
@@ -38085,7 +38085,7 @@ const level8 = [
   level: 8,
 
   japanese: "えっと、うみべにいきたいけどしごとにいかなきゃ。",
-  audio: "audio/sentences/paraphrase2.wav",
+  audio: "audio/full-sentences/paraphrase2.wav",
 
   paraphraseOptions: [
     { text: "うみべにいきたいけどしごとにいかなきゃいけないんだ。", correct: true },
@@ -38124,7 +38124,7 @@ const level8 = [
   level: 8,
 
   japanese: "あの、きをつけて。もしグラスをおとすと、こなごなにくだけるかもしれません。",
-  audio: "audio/sentences/paraphrase3.wav",
+  audio: "audio/full-sentences/paraphrase3.wav",
 
   paraphraseOptions: [
     { text: "もしグラスをおとしたらこなごなにくだけるかもしれないから、きをつけてね。", correct: true },
@@ -38163,7 +38163,7 @@ const level8 = [
   level: 8,
 
   japanese: "キャーしまった。くだりかいだんではしりおりないほうがよいね。さもないと、きっとつまずいてふみはずしておちるよ。",
-  audio: "audio/sentences/paraphrase4.wav",
+  audio: "audio/full-sentences/paraphrase4.wav",
 
   paraphraseOptions: [
     { text: "くだりかいだんではしりおりるとつまずいておちるかもしれないから、やめたほうがいいよ.", correct: true },
@@ -38212,10 +38212,8 @@ const level8 = [
   id: "L8-005",
   level: 8,
 
-  japanese: {
-    text: "ほら、だれかがおそったら、かかとをあげて、くさむらをはうへびのようにぜんごさゆうにすべるようにして、けいかいなあしどりをたもってひらりとうけながすとか、がっとうけとめるとか、さっとよけるとか、ひょいっとみをかわすとか、ぐっとくびをちぢこめるとか、ぱっとうしろにさがるとかしてみをまもればいいんだよ。",
-    audio: "audio/sentences/paraphrase5.wav"
-  },
+  japanese: "だれかにおそわれたら、かかとをあげて、くさむらをはうへびのようにすばやくうごきながら、けいかいなあしどりをたもちつつ、ひらりとうけながしたり、がっとうけとめたり、さっとよけたり、ひょいっとみをかわしたり、ぐっとくびをちぢこめたり、ぱっとうしろにさがったりしてみをまもればいいんだよ。",
+audio: "audio/full-sentences/paraphrase5.wav",
 
   paraphraseOptions: [
     {
@@ -38290,7 +38288,7 @@ const level8 = [
   level: 8,
 
   japanese: "むすめといっしょにほんをよんでいるとき、ぼくにみえないようにむすめはほんをかたむけたんだ。そのけっか、なんでよってきいちゃった。",
-  audio: "audio/sentences/paraphrase6.wav",
+  audio: "audio/full-sentences/paraphrase6.wav",
 
   paraphraseOptions: [
     { text: "むすめがほんをかたむけてぼくにみえなくしたから、なんでってきいちゃったんだ。", correct: true },
@@ -38329,7 +38327,7 @@ const level8 = [
   level: 8,
 
   japanese: "ぼくがゆかをはいていると、むすめがちりとりをかくしちゃったんだ。ぼくはふりかえって「えっ？」っていって、あたまをかりかりかいたよ。",
-  audio: "audio/sentences/paraphrase7.wav",
+  audio: "audio/full-sentences/paraphrase7.wav",
 
   paraphraseOptions: [
     { text: "ゆかをはいていたら、むすめがちりとりをかくしたから、ぼくはふりかえってえっ？ってあたまをかいたんだ。", correct: true },
@@ -38370,7 +38368,7 @@ const level8 = [
   level: 8,
 
   japanese: "ぼくがべんきょうしようっていうと、むすめはニヤニヤしながら「いや」っていうんだ。",
-  audio: "audio/sentences/paraphrase8.wav",
+  audio: "audio/full-sentences/paraphrase8.wav",
 
   paraphraseOptions: [
     { text: "べんきょうしようっていうと、むすめはニヤニヤしていやってこたえるんだよ。", correct: true },
@@ -38411,7 +38409,7 @@ const level8 = [
   level: 8,
 
   japanese: "むすめはこうえんにつれていってってたのんできたんだ。ぼくは「えっと…」っていいながら、あたまをかるくうなずいたよ。",
-  audio: "audio/sentences/paraphrase9.wav",
+  audio: "audio/full-sentences/paraphrase9.wav",
 
   paraphraseOptions: [
     { text: "むすめにこうえんにつれていってってたのまれて、ぼくはえっとっていいながらうなずいたんだ。", correct: true },
@@ -38452,7 +38450,7 @@ const level8 = [
   level: 8,
 
   japanese: "ぼくにかいだんをはこんでもらうには、いたずらなむすめはあしがいたいってふりをしたんだ。",
-  audio: "audio/sentences/paraphrase10.wav",
+  audio: "audio/full-sentences/paraphrase10.wav",
 
   paraphraseOptions: [
     { text: "かいだんをだっこしてはこんでもらうために、むすめはあしがいたいってふりをしたんだよ。", correct: true },
@@ -38493,7 +38491,7 @@ const level8 = [
   level: 8,
 
   japanese: "むすめとこうえんにいくとき、むすめはどうにかすいとうみたいなものをみつけてみずでみたして、ぼくにぶっかけてくるんだ。ぼくは「えーっ！」っていいながらゲームにはいるよ。",
-  audio: "audio/sentences/paraphrase11.wav",
+  audio: "audio/full-sentences/paraphrase11.wav",
 
   paraphraseOptions: [
     { text: "こうえんにいくと、むすめはすいとうみたいなものをみつけてみずをいれてぼくにぶっかけてくるから、ぼくはえーっていいながらあそびにはいるんだ。", correct: true },
@@ -38535,7 +38533,7 @@ const level8 = [
   level: 8,
 
   japanese: "むすめとふくやにいったら、ふくをしらべるかわりに、むすめは「わあ！」ってどうにかさけんで、つうろでぼくとおにごっこをはじめちゃったんだ。",
-  audio: "audio/sentences/paraphrase12.wav",
+  audio: "audio/full-sentences/paraphrase12.wav",
 
   paraphraseOptions: [
     { text: "ふくやにいったのに、むすめはわあってさけんでつうろでおにごっこをはじめたんだよ。", correct: true },
@@ -38570,7 +38568,7 @@ const level8 = [
   level: 8,
 
   japanese: "むすめはいぬを見るたびに、なでたがる気がするんだ。だけどぼくはつい「あぶない！」っていっちゃうんだよね。",
-  audio: "audio/sentences/paraphrase13.wav",
+  audio: "audio/full-sentences/paraphrase13.wav",
 
   paraphraseOptions: [
     { text: "むすめはいぬを見るとすぐになでたがる気がするから、ぼくはあぶないってついさけんじゃうんだ。", correct: true },
@@ -38611,7 +38609,7 @@ const level8 = [
   level: 8,
 
   japanese: "むすめとじゃれあっていたら、ぼくがおならしちゃったんだ。そしたらむすめが「うわあ！」ってさけんだよ。",
-  audio: "audio/sentences/paraphrase14.wav",
+  audio: "audio/full-sentences/paraphrase14.wav",
 
   paraphraseOptions: [
     { text: "むすめとあそんでいたときにぼくがおならしちゃって、むすめがうわあってさけんだんだ。", correct: true },
@@ -38651,7 +38649,7 @@ const level8 = [
   level: 8,
 
   japanese: "どうぶつのあしおとみたいなおとをだすために、ぼくはよつんばいであるいたんだ。そしたらむすめがびくびくして「ひえー…」ってつぶやいたよ。",
-  audio: "audio/sentences/paraphrase15.wav",
+  audio: "audio/full-sentences/paraphrase15.wav",
 
   paraphraseOptions: [
     { text: "どうぶつのあしおとみたいにしたくてよつんばいであるいたら、むすめがびくびくしてひえーってつぶやいたんだ。", correct: true },
@@ -38693,7 +38691,7 @@ const level8 = [
   level: 8,
 
   japanese: "むすめとふたりであおむけになってはなしていると、むすめはスマホをみていて、めをそらしたんだ。そこでぼくはうでをのばして、こゆびをぶらぶらゆらしてきをそらしたら、むすめが「あはは」ってわらったよ。",
-  audio: "audio/sentences/paraphrase16.wav",
+  audio: "audio/full-sentences/paraphrase16.wav",
 
   paraphraseOptions: [
     { text: "あおむけになってむすめとはなしていたら、スマホをみてめをそらしたので、ぼくがこゆびをぶらぶらさせてきをそらしたら、むすめがあははってわらったんだ。", correct: true },
@@ -38735,7 +38733,7 @@ const level8 = [
   level: 8,
 
   japanese: "むすめにふくをきせるとき、こうしてくつしたのはきかたをせつめいするんだけど、なぜかおやゆびだけしかおおいかぶせられないんだ。そこでむすめは「あはは」ってわらうんだよ。",
-  audio: "audio/sentences/paraphrase17.wav",
+  audio: "audio/full-sentences/paraphrase17.wav",
 
   paraphraseOptions: [
     { text: "くつしたのはきかたをせつめいしながらきせようとすると、おやゆびだけしかはいらなくて、むすめがあははってわらうんだ。", correct: true },
@@ -38776,7 +38774,7 @@ const level8 = [
   level: 8,
 
   japanese: "ひこうちゅうではじぶんのまえのあかんぼうがうんちしていたところだったんだ。そしてぼくは「うげ…」ってなって、めっちゃくさかったよ。",
-  audio: "audio/sentences/paraphrase18.wav",
+  audio: "audio/full-sentences/paraphrase18.wav",
 
   paraphraseOptions: [
     {
@@ -38832,7 +38830,7 @@ const level8 = [
   level: 8,
 
   japanese: "ときどきむすめがなにかをはなそうとしたところだったんだ。そしたらぼくがくちをさえぎって「ちょっとまって、まずぼくのはなしをおわらせて」といったんだ。そうするとむすめがあははとわらいだしたんだ。",
-  audio: "audio/sentences/paraphrase19.wav",
+  audio: "audio/full-sentences/paraphrase19.wav",
 
   paraphraseOptions: [
     {
@@ -38887,7 +38885,7 @@ const level8 = [
   level: 8,
 
   japanese: "ぼくがあおむけにねころびながら、片足をあげて足もとをじゆうにゆらゆらゆらゆらしていたら、むすめが「うわあ」ってなって、とくべつなわらいを出しました。",
-  audio: "audio/sentences/paraphrase20.wav",
+  audio: "audio/full-sentences/paraphrase20.wav",
 
   paraphraseOptions: [
     {
@@ -38941,7 +38939,7 @@ const level8 = [
   level: 8,
 
   japanese: "ある夜、むすめとかわりばんこでベッドの上を飛び跳ねていたら、いきなりベッドの脚が折れて、むすめは「わー！」ってなって笑い出した。",
-  audio: "audio/sentences/paraphrase21.wav",
+  audio: "audio/full-sentences/paraphrase21.wav",
 
   paraphraseOptions: [
     {
@@ -38996,7 +38994,7 @@ const level8 = [
   level: 8,
 
   japanese: "ある日、むすめといっしょに二階建ての家の二階で遊んでいた。ふたりは時間におくれていて、いそいで学校へ行くふりをして道として廊下をつかった。わたる前に左となりしか見なくて歩きはじめたら、車みたいな感じで壁をつかって向こうへぶつかって穴をあけてしまった。むすめは身をみはって「へえ…」ってなり、ぼくもおどろいた。",
-  audio: "audio/sentences/paraphrase22.wav",
+  audio: "audio/full-sentences/paraphrase22.wav",
 
   paraphraseOptions: [
     {
@@ -40056,7 +40054,7 @@ const level9Data = [
 
   japanese: {
     text: "このけいかくについてどうしてもうきうきします。",
-    audio: "audio/sentences/nuance1.wav"
+    audio: "audio/full-sentences/nuance1.wav"
   },
 
   // ⭐ Correct nuance = ならない
@@ -40084,7 +40082,7 @@ const level9Data = [
 
   japanese: {
     text: "あのにゅーすをきくと こころがどうしても ざわざわとかんじる。",
-    audio: "audio/sentences/nuance2.wav"
+    audio: "audio/full-sentences/nuance2.wav"
   },
 
   // ⭐ LEFT SIDE: plain paraphrase, NO nuance grammar
@@ -40113,7 +40111,7 @@ const level9Data = [
 
   japanese: {
     text: "あのてがみをよむと むねがじんわり あたたかくなる。",
-    audio: "audio/sentences/nuance3.wav"
+    audio: "audio/full-sentences/nuance3.wav"
   },
 
   // ⭐ LEFT SIDE: plain paraphrase, NO nuance grammar
@@ -40141,7 +40139,7 @@ const level9Data = [
 
   japanese: {
     text: "あのしらせをきくと どうしても しんぱいになってしまう。",
-    audio: "audio/sentences/nuance4.wav"
+    audio: "audio/full-sentences/nuance4.wav"
   },
 
   // ⭐ LEFT SIDE: plain paraphrase, NO nuance grammar
@@ -40169,7 +40167,7 @@ const level9Data = [
 
   japanese: {
     text: "むすめは べんきょうのことをかんがえると どうしても むねがぎゅっとなる。",
-    audio: "audio/sentences/nuance5.wav"
+    audio: "audio/full-sentences/nuance5.wav"
   },
 
   // ⭐ LEFT SIDE: plain paraphrase, NO nuance grammar
@@ -40205,7 +40203,7 @@ const level9Data = [
 
   japanese: {
     text: "かれは あしたのめんせつのことをかんがえると ふあんでしかたがない。",
-    audio: "audio/sentences/nuance6.wav"
+    audio: "audio/full-sentences/nuance6.wav"
   },
 
   // ⭐ LEFT SIDE: plain paraphrase, NO nuance grammar
@@ -40243,7 +40241,7 @@ const level9Data = [
 
   japanese: {
     text: "かれのようすをみると むねがきゅっとして どうしても かなしくなってしまう。",
-    audio: "audio/sentences/nuance11.wav"
+    audio: "audio/full-sentences/nuance11.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -40308,7 +40306,7 @@ const level9Data = [
 
   japanese: {
     text: "かれのえがおをみると どうしても ほっとしてしまう。",
-    audio: "audio/sentences/nuance8.wav"
+    audio: "audio/full-sentences/nuance8.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -40335,7 +40333,7 @@ const level9Data = [
 
   japanese: {
     text: "このじょうきょうをみると どうしても けつだんをのばせない。",
-    audio: "audio/sentences/nuance9.wav"
+    audio: "audio/full-sentences/nuance9.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -40362,7 +40360,7 @@ const level9Data = [
 
   japanese: {
     text: "あのこどものことをかんがえると どうしても きになってしまう。",
-    audio: "audio/sentences/nuance10.wav"
+    audio: "audio/full-sentences/nuance10.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -40398,7 +40396,7 @@ const level9Data = [
 
   japanese: {
     text: "ながいあいだ にほんごを べんきょうしてきたので、どうしても にほんに いきたい。",
-    audio: "audio/sentences/nuance12.wav"
+    audio: "audio/full-sentences/nuance12.wav"
   },
 
   // ⭐ LEFT SIDE: plain paraphrase, NO nuance grammar
@@ -40436,7 +40434,7 @@ const level9Data = [
 
   japanese: {
     text: "しごとを やすみたい くらい、いやいや しごとに いくしか ありません。",
-    audio: "audio/sentences/nuance13.wav"
+    audio: "audio/full-sentences/nuance13.wav"
   },
 
   // ⭐ LEFT SIDE: plain paraphrase, NO nuance grammar
@@ -40477,7 +40475,7 @@ const level9Data = [
 
   japanese: {
     text: "のじゅくの あとに、うちに かえると どうしても あたたかい おゆを あびたい。",
-    audio: "audio/sentences/nuance14.wav"
+    audio: "audio/full-sentences/nuance14.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -40517,7 +40515,7 @@ const level9Data = [
 
   japanese: {
     text: "のじゅくちゅうでは むしあつい テントに ねむりながら、びしょびしょ あせを かかざるを えない。",
-    audio: "audio/sentences/nuance15.wav"
+    audio: "audio/full-sentences/nuance15.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -40556,7 +40554,7 @@ const level9Data = [
 
   japanese: {
     text: "ひやけが そんなに いたいので、むすめが どうしても しくしく なきたい。",
-    audio: "audio/sentences/nuance16.wav"
+    audio: "audio/full-sentences/nuance16.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -40593,7 +40591,7 @@ const level9Data = [
 
   japanese: {
     text: "てんまくの なかでは ねながら あせを かいてから、みずに どうしても はいりたい。",
-    audio: "audio/sentences/nuance17.wav"
+    audio: "audio/full-sentences/nuance17.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -40631,7 +40629,7 @@ const level9Data = [
 
   japanese: {
     text: "おんがくを きくと、こころが ぬくもりと よろこびを どうしても かんじてしまう。",
-    audio: "audio/sentences/nuance18.wav"
+    audio: "audio/full-sentences/nuance18.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -40671,7 +40669,7 @@ const level9Data = [
 
   japanese: {
     text: "がっこうで むすめが しょうを もらうのを みると、ぼくは こころが どうしても ほこりに おもってしまう。",
-    audio: "audio/sentences/nuance19.wav"
+    audio: "audio/full-sentences/nuance19.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -40709,7 +40707,7 @@ const level9Data = [
 
   japanese: {
     text: "むすめを すくすくと はえていくのを ながめると、ぼくは こころが ぬくもりを どうしても かんじてしまう。",
-    audio: "audio/sentences/nuance20.wav"
+    audio: "audio/full-sentences/nuance20.wav"
   },
 
   paraphraseOptions: buildNuanceOptions(
@@ -41969,12 +41967,12 @@ const level10Data = [
     polite: {
       text:
         "きょうは じゅぎょうが はじまるまえ きょうしつで せんせいと がくせいが あいました。せんせいは「おはよう。しゅくだいは やってきましたか」と ききました。つぎに なにを いいますか。",
-      audio: "audio/sentences/register1.wav"
+      audio: "audio/full-sentences/register1.wav"
     },
     honorific: {
       text:
         "きょうは じゅぎょうが はじまるまえ きょうしつで せんせいと がくせいが あいました。せんせいは「おはよう。しゅくだいは やってきましたか」と おききに なりました。つぎに なにを もうしますか。",
-      audio: "audio/sentences/register8.wav"
+      audio: "audio/full-sentences/register8.wav"
     }
   },
 
@@ -42027,7 +42025,7 @@ const level10Data = [
     polite: {
       text:
         "きょう としょかんで しずかに べんきょうしていると、しょくいんさんが「こんにちは、ここで さがしている ほんは ありますか」と きいてきました。つぎに なにを いいますか。",
-      audio: "audio/sentences/register2.wav"
+      audio: "audio/full-sentences/register2.wav"
     },
     honorific: {
       text:
@@ -42088,12 +42086,12 @@ const level10Data = [
     polite: {
       text:
         "あさ に かいしゃ に はいる と すぐ しょちょう に あいました。しょちょう が「しゅうまつ は どう でしたか」と ききました。つぎ に なに を いいますか。",
-      audio: "audio/sentences/register3.wav"
+      audio: "audio/full-sentences/register3.wav"
     },
     honorific: {
       text:
         "あさ に かいしゃ に はいる と すぐ しょちょう に あいました。しょちょう が「しゅうまつ は どう でしたか」と おききに なりました。つぎ に なに を もうしますか。",
-      audio: "audio/sentences/register6.wav"
+      audio: "audio/full-sentences/register6.wav"
     }
   },
 
@@ -42150,12 +42148,12 @@ const level10Data = [
     polite: {
       text:
         "けさ かいぎの まえに ぶちょうが わたしの つくえの まえに きて「きのう おねがいした しりょうは もう できて いますか」と ききました。つぎに なにを いいますか。",
-      audio: "audio/sentences/register4.wav"
+      audio: "audio/full-sentences/register4.wav"
     },
     honorific: {
       text:
         "けさ かいぎの まえに ぶちょうが わたしの つくえの まえに いらっしゃって「きのう おねがいした しりょうは もう できて いますか」と おききに なりました。つぎに なにを もうしますか。",
-      audio: "audio/sentences/register5.wav"
+      audio: "audio/full-sentences/register5.wav"
     }
   },
 
@@ -42206,12 +42204,12 @@ const level10Data = [
     polite: {
       text:
         "かいしゃいんは ぶちょうに なにかを ききたくて よりついて、こう いいます。きょうの よていについて、すこしだけ へんこうを おねがいしたいのですが、ぶちょう、いま おはなししても よろしいでしょうか。",
-      audio: "audio/sentences/register9.wav"
+      audio: "audio/full-sentences/register9.wav"
     },
     honorific: {
       text:
         "かいしゃいんは ぶちょうに なにかを ききたくて よりついて、こう もうしあげます。きょうの ごよていについて、すこしだけ へんこうを おねがいしたく、ぶちょう、いま おはなしさせて いただいても よろしいでしょうか。",
-      audio: "audio/sentences/register10.wav"
+      audio: "audio/full-sentences/register10.wav"
     }
   },
 
@@ -42271,13 +42269,13 @@ const level10Data = [
     polite: {
       text:
         "かいしゃいんは ぶちょうに そうだんしたくて ちかよって、こう いいます。ながいあいだ にほんごを べんきょうしてきたので、こんどのれんきゅうに にほんに いっても よろしいでしょうか。",
-      audio: "audio/sentences/register11.wav"
+      audio: "audio/full-sentences/register11.wav"
     },
 
     honorific: {
       text:
         "かいしゃいんは ぶちょうに そうだんしたくて ちかよって、こう いいます。ながいあいだ にほんごを べんきょうしてまいりましたので、こんどのれんきゅうに にほんに まいっても よろしいでしょうか。",
-      audio: "audio/sentences/register12.wav"
+      audio: "audio/full-sentences/register12.wav"
     }
   },
 
@@ -42332,13 +42330,13 @@ const level10Data = [
     polite: {
       text:
         "わたしは さーびすがかりです。おきゃくさまに おあいすると、すぐに ごあんないして ごちゅうもんを うかがいます。",
-      audio: "audio/sentences/register13.wav"
+      audio: "audio/full-sentences/register13.wav"
     },
 
     honorific: {
       text:
         "わたくしは さーびすがかりでございます。おきゃくさまに おめに かかりましたら、すぐに ごあんないいたし、ごちゅうもんを うけたまわります。",
-      audio: "audio/sentences/register14.wav"
+      audio: "audio/full-sentences/register14.wav"
     }
   },
 
@@ -42389,13 +42387,13 @@ const level10Data = [
     polite: {
       text:
         "かんじゃは いしゃに そうだんしたくて ちかづいて、こう いいます。たいちょうが だいぶ よくなってきましたので、きょう たいいんしても よろしいでしょうか。",
-      audio: "audio/sentences/register15.wav"
+      audio: "audio/full-sentences/register15.wav"
     },
 
     honorific: {
       text:
         "かんじゃは いしゃに ごそうだんしたくて ちかづいて、こう もうしあげます。たいちょうが だいぶ よくなってまいりましたので、きょう たいいんさせて いただいても よろしいでしょうか。",
-      audio: "audio/sentences/register16.wav"
+      audio: "audio/full-sentences/register16.wav"
     }
   },
 
@@ -42451,13 +42449,13 @@ const level10Data = [
     polite: {
       text:
         "おやは せんせいに はなしを したくて ちかづいて、こう いいます。むすめが さいきん とても がんばっていますので、すこし おはなしする じかんを いただけますか。",
-      audio: "audio/sentences/register17.wav"
+      audio: "audio/full-sentences/register17.wav"
     },
 
     honorific: {
       text:
         "おやは せんせいに ごはなしを したくて ちかづいて、こう もうしあげます。むすめが さいきん とても がんばっておりますので、すこし おはなしする じかんを いただけませんでしょうか。",
-      audio: "audio/sentences/register18.wav"
+      audio: "audio/full-sentences/register18.wav"
     }
   },
 
@@ -42512,13 +42510,13 @@ const level10Data = [
     polite: {
       text:
         "しゃいんは ぶちょうに はなしを したくて ちかづいて、こう いいます。きのうの ぷろじぇくとの しりょうが まとまりましたので、すこし ごてんけん いただけますか。",
-      audio: "audio/sentences/register19.wav"
+      audio: "audio/full-sentences/register19.wav"
     },
 
     honorific: {
       text:
         "しゃいんは ぶちょうに ごはなしを したくて ちかづいて、こう もうしあげます。きのうの ぷろじぇくとの しりょうが まとまりましたので、すこし ごてんけん いただけませんでしょうか。",
-      audio: "audio/sentences/register20.wav"
+      audio: "audio/full-sentences/register20.wav"
     }
   },
 
@@ -42572,13 +42570,13 @@ const level10Data = [
     polite: {
       text:
         "おきゃくさまは ホテルのスタッフに はなしを したくて ちかづいて、こう いいます。もし かのうでしたら、へやを もうすこし ひろいタイプに かえて いただけますか。",
-      audio: "audio/sentences/register21.wav"
+      audio: "audio/full-sentences/register21.wav"
     },
 
     honorific: {
       text:
         "おきゃくさまは ホテルのスタッフに ごはなしを したくて ちかづいて、こう 申し上げます。もし かのうでございましたら、へやを もうすこし ひろいタイプに おかえいただけませんでしょうか。",
-      audio: "audio/sentences/register22.wav"
+      audio: "audio/full-sentences/register22.wav"
     }
   },
 
@@ -42640,13 +42638,13 @@ const level10Data = [
     polite: {
       text:
         "うぇいたーは おきゃくさまに はなしを したくて ちかづいて、こう いいます。すこし おまちいただいて おりましたが、もし よろしければ、こちらの せきに うつって いただけますか。",
-      audio: "audio/sentences/register23.wav"
+      audio: "audio/full-sentences/register23.wav"
     },
 
     honorific: {
       text:
         "うぇいたーは おきゃくさまに ごはなしを したくて ちかづいて、こう もうしあげます。すこし おまちいただいて おりましたが、もし よろしければ、こちらの せきに おうつりいただけませんでしょうか。",
-      audio: "audio/sentences/register24.wav"
+      audio: "audio/full-sentences/register24.wav"
     }
   },
 
@@ -42706,13 +42704,13 @@ const level10Data = [
     polite: {
       text:
         "てんいんは おきゃくさまに おねがいが あって ちかづいて、こう いいます。こちらの しょうひんを ごらんいただいて おりましたが、もし よろしければ、さいごに かくにんを させて いただけますか。",
-      audio: "audio/sentences/register25.wav"
+      audio: "audio/full-sentences/register25.wav"
     },
 
     honorific: {
       text:
         "てんいんは お客様に お願いが ございまして ちかづき、こう もうしあげます。こちらの 商品を ご覧いただいて おりましたが、もし よろしければ、さいごに ご確認を させていただけませんでしょうか。",
-      audio: "audio/sentences/register26.wav"
+      audio: "audio/full-sentences/register26.wav"
     }
   },
 
@@ -42770,13 +42768,13 @@ const level10Data = [
     polite: {
       text:
         "てんいんは おきゃくさまに はなしかけたくて ちかづいて、こう いいます。しょうひんを ごらんいただいて おりましたが、もし よろしければ、こちらの べつの しょうひんを しょうかい させて いただけますか。",
-      audio: "audio/sentences/register27.wav"
+      audio: "audio/full-sentences/register27.wav"
     },
 
     honorific: {
       text:
         "てんいんは おきゃくさまに はなしかけたくて ちかづき、こう もうしあげます。しょうひんを ごらんいただいて おりましたが、もし よろしければ、こちらの べつの しょうひんを ごしょうかい させて いただけませんでしょうか。",
-      audio: "audio/sentences/register28.wav"
+      audio: "audio/full-sentences/register28.wav"
     }
   },
 
@@ -42828,13 +42826,13 @@ const level10Data = [
     polite: {
       text:
         "てんいんは おきゃくさまに はなしかけたくて ちかづいて、こう いいます。ながいあいだ おまちいただいて おりましたが、もし よろしければ、こちらで てつづきを つづけさせて いただけますか。",
-      audio: "audio/sentences/register29.wav"
+      audio: "audio/full-sentences/register29.wav"
     },
 
     honorific: {
       text:
         "てんいんは おきゃくさまに はなしかけたくて ちかづき、こう もうしあげます。ながいあいだ おまちいただいて おりましたが、もし よろしければ、こちらで ごてつづきを つづけさせて いただけませんでしょうか。",
-      audio: "audio/sentences/register30.wav"
+      audio: "audio/full-sentences/register30.wav"
     }
   },
 
