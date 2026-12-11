@@ -352,20 +352,62 @@ sb.auth.onAuthStateChange(async (event, session) => {
 
 
 
-  async function login() {
-    const email = document.getElementById("email").value.trim();
-    const password = document.getElementById("password").value.trim();
-    const { error } = await sb.auth.signInWithPassword({ email, password });
-    if (error) alert(error.message);
+async function login() {
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value.trim();
+
+  const { data, error } =
+    await sb.auth.signInWithPassword({ email, password });
+
+  console.log("LOGIN DATA:", data);
+  console.error("LOGIN ERROR:", error);
+
+  if (error) {
+    alert(error.message);
+    return;
   }
 
-  async function signup() {
-    const email = document.getElementById("email").value.trim();
-    const password = document.getElementById("password").value.trim();
-    const { error } = await sb.auth.signUp({ email, password });
-    if (error) alert(error.message);
-    else alert("Signup successful. You can log in now.");
+  window.location.replace("japanese-home.html");
+}
+
+
+async function resetPassword() {
+  const email = document.getElementById("email").value.trim();
+
+  const { error } = await sb.auth.resetPasswordForEmail(email, {
+    redirectTo: window.location.origin + "/reset-password.html"
+  });
+
+  if (error) {
+    alert(error.message);
+  } else {
+    alert("Password reset email sent.");
   }
+}
+
+window.resetPassword = resetPassword;
+
+
+
+  async function signup() {
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value.trim();
+
+  const { data, error } =
+    await sb.auth.signUp({ email, password });
+
+  console.log("SIGNUP DATA:", data);
+  console.error("SIGNUP ERROR:", error);
+
+  if (error) {
+    alert(error.message);
+    return;
+  }
+
+  alert("Signup successful.");
+}
+
+
 
   async function logout() {
     await sb.auth.signOut();
@@ -537,6 +579,10 @@ function startRandomMusic() {
 }
 
 </script>
+
+<button onclick="resetPassword()">
+  Reset Password
+</button>
 
 </body>
 </html>

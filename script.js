@@ -28824,8 +28824,8 @@ const level6 = [
 
   // ⭐ NEW: full sentence audio
   fullAudio: {
-    daughter: "audio/sentences/inference1.wav",
-    me:       "audio/sentences/inference1.wav"
+    daughter: "audio/full-sentences/inference1.wav",
+    me:       "audio/full-sentences/inference1.wav"
   },
 
   // MCQ audio stays the same
@@ -28903,10 +28903,10 @@ const level6 = [
   optionsEN: ["clean up", "exercise", "take a walk", "relax"],
   correct: "そうじする",
 
-  // ⭐ NEW: full sentence audio
+   // ⭐ NEW: full sentence audio
   fullAudio: {
-    daughter: "audio/sentences/inference2.wav",
-    me:       "audio/sentences/inference2.wav"
+    daughter: "audio/full-sentences/inference2.wav",
+    me:       "audio/full-sentences/inference2.wav"
   },
 
   choiceAudio: {
@@ -28985,8 +28985,8 @@ const level6 = [
 
   // ⭐ NEW: full sentence audio
   fullAudio: {
-    daughter: "audio/sentences/inference3.wav",
-    me:       "audio/sentences/inference3.wav"
+    daughter: "audio/full-sentences/inference3.wav",
+    me:       "audio/full-sentences/inference3.wav"
   },
 
   choiceAudio: {
@@ -29079,8 +29079,8 @@ const level6 = [
 
   // ⭐ NEW: full sentence audio
   fullAudio: {
-    daughter: "audio/sentences/inference4.wav",
-    me:       "audio/sentences/inference4.wav"
+    daughter: "audio/full-sentences/inference4.wav",
+    me:       "audio/full-sentences/inference4.wav"
   },
 
   choiceAudio: {
@@ -29165,8 +29165,8 @@ const level6 = [
 
   // ⭐ NEW: full sentence audio
   fullAudio: {
-    daughter: "audio/sentences/inference5.wav",
-    me:       "audio/sentences/inference5.wav"
+    daughter: "audio/full-sentences/inference5.wav",
+    me:       "audio/full-sentences/inference5.wav"
   },
 
   choiceAudio: {
@@ -29245,8 +29245,8 @@ const level6 = [
 
   // ⭐ NEW: full sentence audio
   fullAudio: {
-    daughter: "audio/sentences/inference6.wav",
-    me:       "audio/sentences/inference6.wav"
+    daughter: "audio/full-sentences/inference6.wav",
+    me:       "audio/full-sentences/inference6.wav"
   },
 
   choiceAudio: {
@@ -29323,8 +29323,8 @@ const level6 = [
 
   // ⭐ NEW: full sentence audio
   fullAudio: {
-    daughter: "audio/sentences/inference7.wav",
-    me:       "audio/sentences/inference7.wav"
+    daughter: "audio/full-sentences/inference7.wav",
+    me:       "audio/full-sentences/inference7.wav"
   },
 
   choiceAudio: {
@@ -29395,8 +29395,8 @@ const level6 = [
 
   // ⭐ NEW: full sentence audio
   fullAudio: {
-    daughter: "audio/sentences/inference8.wav",
-    me:       "audio/sentences/inference8.wav"
+    daughter: "audio/full-sentences/inference8.wav",
+    me:       "audio/full-sentences/inference8.wav"
   },
 
   choiceAudio: {
@@ -29468,8 +29468,8 @@ const level6 = [
   correct: "さがす",
 
   fullAudio: {
-    daughter: "audio/sentences/inference9.wav",
-    me:       "audio/sentences/inference9.wav"
+    daughter: "audio/full-sentences/inference9.wav",
+    me:       "audio/full-sentences/inference9.wav"
   },
 
   choiceAudio: {
@@ -29552,8 +29552,8 @@ const level6 = [
   correct: "あたたまる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference10.wav",
-    me:       "audio/sentences/inference10.wav"
+    daughter: "audio/full-sentences/inference10.wav",
+    me:       "audio/full-sentences/inference10.wav"
   },
 
   choiceAudio: {
@@ -29618,8 +29618,8 @@ const level6 = [
   correct: "はいる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference11.wav",
-    me:       "audio/sentences/inference11.wav"
+    daughter: "audio/full-sentences/inference11.wav",
+    me:       "audio/full-sentences/inference11.wav"
   },
 
   choiceAudio: {
@@ -29682,8 +29682,8 @@ const level6 = [
   correct: "テレビがつく",
 
   fullAudio: {
-    daughter: "audio/sentences/inference12.wav",
-    me:       "audio/sentences/inference12.wav"
+    daughter: "audio/full-sentences/inference12.wav",
+    me:       "audio/full-sentences/inference12.wav"
   },
 
   choiceAudio: {
@@ -29748,7 +29748,7 @@ const level6 = [
   correct: "すずしくなる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference13.wav",
+    daughter: "audio/full-sentences/inference13.wav",
     me:       "audio/sentences/inference13.wav"
   },
 
@@ -29813,8 +29813,8 @@ const level6 = [
   correct: "かおがあかくなる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference14.wav",
-    me:       "audio/sentences/inference14.wav"
+    daughter: "audio/full-sentences/inference14.wav",
+    me:       "audio/full-sentences/inference14.wav"
   },
 
   choiceAudio: {
@@ -29874,8 +29874,8 @@ const level6 = [
   correct: "ふりむく",
 
   fullAudio: {
-    daughter: "audio/sentences/inference15.wav",
-    me:       "audio/sentences/inference15.wav"
+    daughter: "audio/full-sentences/inference15.wav",
+    me:       "audio/full-sentences/inference15.wav"
   },
 
   choiceAudio: {
@@ -29935,7 +29935,7 @@ const level6 = [
   correct: "ほほえむ",
 
   fullAudio: {
-    daughter: "audio/sentences/inference16.wav",
+    daughter: "audio/full-sentences/inference16.wav",
     me:       "audio/sentences/inference16.wav"
   },
 
@@ -29996,8 +29996,8 @@ const level6 = [
   correct: "ひろう",
 
   fullAudio: {
-    daughter: "audio/sentences/inference17.wav",
-    me:       "audio/sentences/inference17.wav"
+    daughter: "audio/full-sentences/inference17.wav",
+    me:       "audio/full-sentences/inference17.wav"
   },
 
   choiceAudio: {
@@ -30056,8 +30056,8 @@ const level6 = [
   correct: "いいなおす",
 
   fullAudio: {
-    daughter: "audio/sentences/inference18.wav",
-    me:       "audio/sentences/inference18.wav"
+    daughter: "audio/full-sentences/inference18.wav",
+    me:       "audio/full-sentences/inference18.wav"
   },
 
   choiceAudio: {
@@ -30119,8 +30119,8 @@ const level6 = [
   correct: "たしかめる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference19.wav",
-    me:       "audio/sentences/inference19.wav"
+    daughter: "audio/full-sentences/inference19.wav",
+    me:       "audio/full-sentences/inference19.wav"
   },
 
   choiceAudio: {
@@ -30182,8 +30182,8 @@ const level6 = [
   correct: "ふりむく",
 
   fullAudio: {
-    daughter: "audio/sentences/inference20.wav",
-    me:       "audio/sentences/inference20.wav"
+    daughter: "audio/full-sentences/inference20.wav",
+    me:       "audio/full-sentences/inference20.wav"
   },
 
   choiceAudio: {
@@ -30247,8 +30247,8 @@ const level6 = [
   correct: "そうじする",
 
   fullAudio: {
-    daughter: "audio/sentences/inference21.wav",
-    me:       "audio/sentences/inference21.wav"
+    daughter: "audio/full-sentences/inference21.wav",
+    me:       "audio/full-sentences/inference21.wav"
   },
 
   choiceAudio: {
@@ -30308,8 +30308,8 @@ const level6 = [
   correct: "そうじする",
 
   fullAudio: {
-    daughter: "audio/sentences/inference22.wav",
-    me:       "audio/sentences/inference22.wav"
+    daughter: "audio/full-sentences/inference22.wav",
+    me:       "audio/full-sentences/inference22.wav"
   },
 
   choiceAudio: {
@@ -30373,8 +30373,8 @@ const level6 = [
   correct: "ひをとめる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference23.wav",
-    me:       "audio/sentences/inference23.wav"
+    daughter: "audio/full-sentences/inference23.wav",
+    me:       "audio/full-sentences/inference23.wav"
   },
 
   choiceAudio: {
@@ -30430,8 +30430,8 @@ const level6 = [
   correct: "どなる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference24.wav",
-    me:       "audio/sentences/inference24.wav"
+    daughter: "audio/full-sentences/inference24.wav",
+    me:       "audio/full-sentences/inference24.wav"
   },
 
   choiceAudio: {
@@ -30486,8 +30486,8 @@ const level6 = [
   correct: "しょんぼりする",
 
   fullAudio: {
-    daughter: "audio/sentences/inference25.wav",
-    me:       "audio/sentences/inference25.wav"
+    daughter: "audio/full-sentences/inference25.wav",
+    me:       "audio/full-sentences/inference25.wav"
   },
 
   choiceAudio: {
@@ -30550,8 +30550,8 @@ const level6 = [
   correct: "ひやけする",
 
   fullAudio: {
-    daughter: "audio/sentences/inference26.wav",
-    me:       "audio/sentences/inference26.wav"
+    daughter: "audio/full-sentences/inference26.wav",
+    me:       "audio/full-sentences/inference26.wav"
   },
 
   choiceAudio: {
@@ -30611,8 +30611,8 @@ const level6 = [
   correct: "あせをかく",
 
   fullAudio: {
-    daughter: "audio/sentences/inference27.wav",
-    me:       "audio/sentences/inference27.wav"
+    daughter: "audio/full-sentences/inference27.wav",
+    me:       "audio/full-sentences/inference27.wav"
   },
 
   choiceAudio: {
@@ -30673,8 +30673,8 @@ const level6 = [
   correct: "ねむくなる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference28.wav",
-    me:       "audio/sentences/inference28.wav"
+    daughter: "audio/full-sentences/inference28.wav",
+    me:       "audio/full-sentences/inference28.wav"
   },
 
   choiceAudio: {
@@ -30729,8 +30729,8 @@ const level6 = [
   correct: "ほっとする",   // ← updated
 
   fullAudio: {
-    daughter: "audio/sentences/inference29.wav",
-    me:       "audio/sentences/inference29.wav"
+    daughter: "audio/full-sentences/inference29.wav",
+    me:       "audio/full-sentences/inference29.wav"
   },
 
   choiceAudio: {
@@ -30787,8 +30787,8 @@ const level6 = [
   correct: "かたづけはじめる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference30.wav",
-    me:       "audio/sentences/inference30.wav"
+    daughter: "audio/full-sentences/inference30.wav",
+    me:       "audio/full-sentences/inference30.wav"
   },
 
   choiceAudio: {
@@ -30846,8 +30846,8 @@ const level6 = [
   correct: "びっくりする",
 
   fullAudio: {
-    daughter: "audio/sentences/inference31.wav",
-    me:       "audio/sentences/inference31.wav"
+    daughter: "audio/full-sentences/inference31.wav",
+    me:       "audio/full-sentences/inference31.wav"
   },
 
   choiceAudio: {
@@ -30906,8 +30906,8 @@ const level6 = [
   correct: "ねむれない",
 
   fullAudio: {
-    daughter: "audio/sentences/inference32.wav",
-    me:       "audio/sentences/inference32.wav"
+    daughter: "audio/full-sentences/inference32.wav",
+    me:       "audio/full-sentences/inference32.wav"
   },
 
   choiceAudio: {
@@ -30963,8 +30963,8 @@ const level6 = [
   correct: "けっきょく ひが きえる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference33.wav",
-    me:       "audio/sentences/inference33.wav"
+    daughter: "audio/full-sentences/inference33.wav",
+    me:       "audio/full-sentences/inference33.wav"
   },
 
   choiceAudio: {
@@ -31026,8 +31026,8 @@ const level6 = [
   correct: "むしが ちかづく",
 
   fullAudio: {
-    daughter: "audio/sentences/inference34.wav",
-    me:       "audio/sentences/inference34.wav"
+    daughter: "audio/full-sentences/inference34.wav",
+    me:       "audio/full-sentences/inference34.wav"
   },
 
   choiceAudio: {
@@ -31089,8 +31089,8 @@ const level6 = [
   correct: "むしが ちかづく",
 
   fullAudio: {
-    daughter: "audio/sentences/inference35.wav",
-    me:       "audio/sentences/inference35.wav"
+    daughter: "audio/full-sentences/inference35.wav",
+    me:       "audio/full-sentences/inference35.wav"
   },
 
   choiceAudio: {
@@ -31147,8 +31147,8 @@ const level6 = [
   correct: "くるまが まえに すすむ",
 
   fullAudio: {
-    daughter: "audio/sentences/inference36.wav",
-    me:       "audio/sentences/inference36.wav"
+    daughter: "audio/full-sentences/inference36.wav",
+    me:       "audio/full-sentences/inference36.wav"
   },
 
   choiceAudio: {
@@ -31202,8 +31202,8 @@ const level6 = [
   correct: "ぼくが さけぶ",
 
   fullAudio: {
-    daughter: "audio/sentences/inference37.wav",
-    me:       "audio/sentences/inference37.wav"
+    daughter: "audio/full-sentences/inference37.wav",
+    me:       "audio/full-sentences/inference37.wav"
   },
 
   choiceAudio: {
@@ -31262,8 +31262,8 @@ const level6 = [
   correct: "つまが あきれる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference38.wav",
-    me:       "audio/sentences/inference38.wav"
+    daughter: "audio/full-sentences/inference38.wav",
+    me:       "audio/full-sentences/inference38.wav"
   },
 
   choiceAudio: {
@@ -31333,8 +31333,8 @@ const level6 = [
   correct: "ひやけに なる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference39.wav",
-    me:       "audio/sentences/inference39.wav"
+    daughter: "audio/full-sentences/inference39.wav",
+    me:       "audio/full-sentences/inference39.wav"
   },
 
   choiceAudio: {
@@ -31402,8 +31402,8 @@ const level6 = [
   correct: "ふとってくる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference40.wav",
-    me:       "audio/sentences/inference40.wav"
+    daughter: "audio/full-sentences/inference40.wav",
+    me:       "audio/full-sentences/inference40.wav"
   },
 
   choiceAudio: {
@@ -31468,8 +31468,8 @@ const level6 = [
   correct: "かぜが はいって ふく",
 
   fullAudio: {
-    daughter: "audio/sentences/inference41.wav",
-    me:       "audio/sentences/inference41.wav"
+    daughter: "audio/full-sentences/inference41.wav",
+    me:       "audio/full-sentences/inference41.wav"
   },
 
   choiceAudio: {
@@ -31538,8 +31538,8 @@ const level6 = [
   correct: "はずかしくなる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference42.wav",
-    me:       "audio/sentences/inference42.wav"
+    daughter: "audio/full-sentences/inference42.wav",
+    me:       "audio/full-sentences/inference42.wav"
   },
 
   choiceAudio: {
@@ -31587,8 +31587,8 @@ const level6 = [
   correct: "かなしくなる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference43.wav",
-    me:       "audio/sentences/inference43.wav"
+    daughter: "audio/full-sentences/inference43.wav",
+    me:       "audio/full-sentences/inference43.wav"
   },
 
   choiceAudio: {
@@ -31637,8 +31637,8 @@ const level6 = [
   correct: "しんぱいする",
 
   fullAudio: {
-    daughter: "audio/sentences/inference44.wav",
-    me:       "audio/sentences/inference44.wav"
+    daughter: "audio/full-sentences/inference44.wav",
+    me:       "audio/full-sentences/inference44.wav"
   },
 
   choiceAudio: {
@@ -31687,8 +31687,8 @@ const level6 = [
   correct: "おこってくる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference45.wav",
-    me:       "audio/sentences/inference45.wav"
+    daughter: "audio/full-sentences/inference45.wav",
+    me:       "audio/full-sentences/inference45.wav"
   },
 
   choiceAudio: {
@@ -31760,8 +31760,8 @@ const level6 = [
   correct: "ねむくなる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference46.wav",
-    me:       "audio/sentences/inference46.wav"
+    daughter: "audio/full-sentences/inference46.wav",
+    me:       "audio/full-sentences/inference46.wav"
   },
 
   choiceAudio: {
@@ -31830,8 +31830,8 @@ const level6 = [
   correct: "うっとりする",
 
   fullAudio: {
-    daughter: "audio/sentences/inference47.wav",
-    me:       "audio/sentences/inference47.wav"
+    daughter: "audio/full-sentences/inference47.wav",
+    me:       "audio/full-sentences/inference47.wav"
   },
 
   choiceAudio: {
@@ -31899,8 +31899,8 @@ const level6 = [
   correct: "あめが ふる",
 
   fullAudio: {
-    daughter: "audio/sentences/inference48.wav",
-    me:       "audio/sentences/inference48.wav"
+    daughter: "audio/full-sentences/inference48.wav",
+    me:       "audio/full-sentences/inference48.wav"
   },
 
   choiceAudio: {
@@ -31968,8 +31968,8 @@ const level6 = [
   "correct": "ひ を つける",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference49.wav",
-    "me":       "audio/sentences/inference49.wav"
+    "daughter": "audio/full-sentences/inference49.wav",
+    "me":       "audio/full-sentences/inference49.wav"
   },
 
   "choiceAudio": {
@@ -32040,8 +32040,8 @@ const level6 = [
   "correct": "ひ が おおきく なる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference50.wav",
-    "me":       "audio/sentences/inference50.wav"
+    "daughter": "audio/full-sentences/inference50.wav",
+    "me":       "audio/full-sentences/inference50.wav"
   },
 
   "choiceAudio": {
@@ -32107,8 +32107,8 @@ const level6 = [
   "correct": "けむり が ふえる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference51.wav",
-    "me":       "audio/sentences/inference51.wav"
+    "daughter": "audio/full-sentences/inference51.wav",
+    "me":       "audio/full-sentences/inference51.wav"
   },
 
   "choiceAudio": {
@@ -32175,8 +32175,8 @@ const level6 = [
   "correct": "か が にげる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference52.wav",
-    "me":       "audio/sentences/inference52.wav"
+    "daughter": "audio/full-sentences/inference52.wav",
+    "me":       "audio/full-sentences/inference52.wav"
   },
 
   "choiceAudio": {
@@ -32245,8 +32245,8 @@ const level6 = [
   "correct": "あり が パンくず の みち を たどる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference53.wav",
-    "me":       "audio/sentences/inference53.wav"
+    "daughter": "audio/full-sentences/inference53.wav",
+    "me":       "audio/full-sentences/inference53.wav"
   },
 
   "choiceAudio": {
@@ -32317,8 +32317,8 @@ const level6 = [
   "correct": "かみ が もっと ゆれる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference54.wav",
-    "me":       "audio/sentences/inference54.wav"
+    "daughter": "audio/full-sentences/inference54.wav",
+    "me":       "audio/full-sentences/inference54.wav"
   },
 
   "choiceAudio": {
@@ -32385,8 +32385,8 @@ const level6 = [
   "correct": "みち に まよう",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference55.wav",
-    "me":       "audio/sentences/inference55.wav"
+    "daughter": "audio/full-sentences/inference55.wav",
+    "me":       "audio/full-sentences/inference55.wav"
   },
 
   "choiceAudio": {
@@ -32455,8 +32455,8 @@ const level6 = [
   "correct": "しぜん の うつくしさ が みえなくなる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference56.wav",
-    "me":       "audio/sentences/inference56.wav"
+    "daughter": "audio/full-sentences/inference56.wav",
+    "me":       "audio/full-sentences/inference56.wav"
   },
 
   "choiceAudio": {
@@ -32523,8 +32523,8 @@ const level6 = [
   "correct": "だれか が とおった と わかる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference57.wav",
-    "me":       "audio/sentences/inference57.wav"
+    "daughter": "audio/full-sentences/inference57.wav",
+    "me":       "audio/full-sentences/inference57.wav"
   },
 
   "choiceAudio": {
@@ -32590,8 +32590,8 @@ const level6 = [
   "correct": "だれか が まえ に とおった と わかる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference58.wav",
-    "me":       "audio/sentences/inference58.wav"
+    "daughter": "audio/full-sentences/inference58.wav",
+    "me":       "audio/full-sentences/inference58.wav"
   },
 
   "choiceAudio": {
@@ -32658,8 +32658,8 @@ const level6 = [
   "correct": "かなしくなる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference59.wav",
-    "me":       "audio/sentences/inference59.wav"
+    "daughter": "audio/full-sentences/inference59.wav",
+    "me":       "audio/full-sentences/inference59.wav"
   },
 
   "choiceAudio": {
@@ -32728,8 +32728,8 @@ const level6 = [
   "correct": "びっくりして おきる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference60.wav",
-    "me":       "audio/sentences/inference60.wav"
+    "daughter": "audio/full-sentences/inference60.wav",
+    "me":       "audio/full-sentences/inference60.wav"
   },
 
   "choiceAudio": {
@@ -32802,8 +32802,8 @@ const level6 = [
   "correct": "こわくて うごけなくなる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference61.wav",
-    "me":       "audio/sentences/inference61.wav"
+    "daughter": "audio/full-sentences/inference61.wav",
+    "me":       "audio/full-sentences/inference61.wav"
   },
 
   "choiceAudio": {
@@ -32873,8 +32873,8 @@ const level6 = [
   "correct": "こわくて にげたくなる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference62.wav",
-    "me":       "audio/sentences/inference62.wav"
+    "daughter": "audio/full-sentences/inference62.wav",
+    "me":       "audio/full-sentences/inference62.wav"
   },
 
   "choiceAudio": {
@@ -32945,8 +32945,8 @@ const level6 = [
   "correct": "つかれて ひかげ に はいりたくなる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference63.wav",
-    "me":       "audio/sentences/inference63.wav"
+    "daughter": "audio/full-sentences/inference63.wav",
+    "me":       "audio/full-sentences/inference63.wav"
   },
 
   "choiceAudio": {
@@ -33018,8 +33018,8 @@ const level6 = [
   "correct": "いたみ が おさまる まで まって ホッと する",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference64.wav",
-    "me":       "audio/sentences/inference64.wav"
+    "daughter": "audio/full-sentences/inference64.wav",
+    "me":       "audio/full-sentences/inference64.wav"
   },
 
   "choiceAudio": {
@@ -33098,7 +33098,7 @@ const level6 = [
   "correct": "むすっと して くち を とがらせる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference65.wav",
+    "daughter": "audio/full-sentences/inference65.wav",
     "me":       "audio/sentences/inference65.wav"
   },
 
@@ -33182,8 +33182,8 @@ const level6 = [
   "correct": "おだやか な きもち に なって にっこり する",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference66.wav",
-    "me":       "audio/sentences/inference66.wav"
+    "daughter": "audio/full-sentences/inference66.wav",
+    "me":       "audio/full-sentences/inference66.wav"
   },
 
   "choiceAudio": {
@@ -33254,8 +33254,8 @@ const level6 = [
   "correct": "びっくり しながら も うれしく なって わらう",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference67.wav",
-    "me":       "audio/sentences/inference67.wav"
+    "daughter": "audio/full-sentences/inference67.wav",
+    "me":       "audio/full-sentences/inference67.wav"
   },
 
   "choiceAudio": {
@@ -33331,8 +33331,8 @@ const level6 = [
   "correct": "あきらめて すこし おちつく",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference68.wav",
-    "me":       "audio/sentences/inference68.wav"
+    "daughter": "audio/full-sentences/inference68.wav",
+    "me":       "audio/full-sentences/inference68.wav"
   },
 
   "choiceAudio": {
@@ -33403,8 +33403,8 @@ const level6 = [
   "correct": "すな の あたたかさ に ほっと する",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference69.wav",
-    "me":       "audio/sentences/inference69.wav"
+    "daughter": "audio/full-sentences/inference69.wav",
+    "me":       "audio/full-sentences/inference69.wav"
   },
 
   "choiceAudio": {
@@ -33476,8 +33476,8 @@ const level6 = [
   "correct": "あつさ に なれて ほっと する",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference70.wav",
-    "me":       "audio/sentences/inference70.wav"
+    "daughter": "audio/full-sentences/inference70.wav",
+    "me":       "audio/full-sentences/inference70.wav"
   },
 
   "choiceAudio": {
@@ -33547,8 +33547,8 @@ const level6 = [
   "correct": "はずかしく なる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference71.wav",
-    "me":       "audio/sentences/inference71.wav"
+    "daughter": "audio/full-sentences/inference71.wav",
+    "me":       "audio/full-sentences/inference71.wav"
   },
 
   "choiceAudio": {
@@ -33620,8 +33620,8 @@ const level6 = [
   "correct": "ぐったり して つかれきる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference72.wav",
-    "me":       "audio/sentences/inference72.wav"
+    "daughter": "audio/full-sentences/inference72.wav",
+    "me":       "audio/full-sentences/inference72.wav"
   },
 
   "choiceAudio": {
@@ -33694,8 +33694,8 @@ const level6 = [
   "correct": "いらいら して くる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference73.wav",
-    "me":       "audio/sentences/inference73.wav"
+    "daughter": "audio/full-sentences/inference73.wav",
+    "me":       "audio/full-sentences/inference73.wav"
   },
 
   "choiceAudio": {
@@ -33772,8 +33772,8 @@ const level6 = [
   "correct": "がっかり して くる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference74.wav",
-    "me":       "audio/sentences/inference74.wav"
+    "daughter": "audio/full-sentences/inference74.wav",
+    "me":       "audio/full-sentences/inference74.wav"
   },
 
   "choiceAudio": {
@@ -33850,8 +33850,8 @@ const level6 = [
   "correct": "こわく なりすぎて うごけなく なる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference75.wav",
-    "me":       "audio/sentences/inference75.wav"
+    "daughter": "audio/full-sentences/inference75.wav",
+    "me":       "audio/full-sentences/inference75.wav"
   },
 
   "choiceAudio": {
@@ -33927,8 +33927,8 @@ const level6 = [
   "correct": "しあわせ に ひたりはじめる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference76.wav",
-    "me":       "audio/sentences/inference76.wav"
+    "daughter": "audio/full-sentences/inference76.wav",
+    "me":       "audio/full-sentences/inference76.wav"
   },
 
   "choiceAudio": {
@@ -34005,8 +34005,8 @@ const level6 = [
   "correct": "がまん が かぜ に とけて らく に なる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference77.wav",
-    "me":       "audio/sentences/inference77.wav"
+    "daughter": "audio/full-sentences/inference77.wav",
+    "me":       "audio/full-sentences/inference77.wav"
   },
 
   "choiceAudio": {
@@ -34104,8 +34104,8 @@ const level6 = [
   "correct": "こわさ が すーっと ひいて ほっと しはじめる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference78.wav",
-    "me":       "audio/sentences/inference78.wav"
+    "daughter": "audio/full-sentences/inference78.wav",
+    "me":       "audio/full-sentences/inference78.wav"
   },
 
   "choiceAudio": {
@@ -34212,8 +34212,8 @@ const level6 = [
   "correct": "あたたかさ に つつまれて ほっと して くる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference79.wav",
-    "me":       "audio/sentences/inference79.wav"
+    "daughter": "audio/full-sentences/inference79.wav",
+    "me":       "audio/full-sentences/inference79.wav"
   },
 
   "choiceAudio": {
@@ -34315,8 +34315,8 @@ const level6 = [
   "correct": "びっくり しすぎて なみだ が でて くる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference80.wav",
-    "me":       "audio/sentences/inference80.wav"
+    "daughter": "audio/full-sentences/inference80.wav",
+    "me":       "audio/full-sentences/inference80.wav"
   },
 
   "choiceAudio": {
@@ -34415,8 +34415,8 @@ const level6 = [
   "correct": "じわじわ と あたたかさ が ひろがって ほっと して くる",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference81.wav",
-    "me":       "audio/sentences/inference81.wav"
+    "daughter": "audio/full-sentences/inference81.wav",
+    "me":       "audio/full-sentences/inference81.wav"
   },
 
   "choiceAudio": {
@@ -34515,8 +34515,8 @@ const level6 = [
   "correct": "にく を あらう",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference82.wav",
-    "me":       "audio/sentences/inference82.wav"
+    "daughter": "audio/full-sentences/inference82.wav",
+    "me":       "audio/full-sentences/inference82.wav"
   },
 
   "choiceAudio": {
@@ -34610,8 +34610,8 @@ const level6 = [
   "correct": "てぼう の まんなか と ふらいうぃーる に あな を あける",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference83.wav",
-    "me":       "audio/sentences/inference83.wav"
+    "daughter": "audio/full-sentences/inference83.wav",
+    "me":       "audio/full-sentences/inference83.wav"
   },
 
   "choiceAudio": {
@@ -34717,8 +34717,8 @@ const level6 = [
   "correct": "5 fiito no bou wo furaiuru no ana ni ireru",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference84.wav",
-    "me":       "audio/sentences/inference84.wav"
+    "daughter": "audio/full-sentences/inference84.wav",
+    "me":       "audio/full-sentences/inference84.wav"
   },
 
   "choiceAudio": {
@@ -34810,8 +34810,8 @@ const level6 = [
   "correct": "hikiri-bou wo jumbi suru",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference85.wav",
-    "me": "audio/sentences/inference85.wav"
+    "daughter": "audio/full-sentences/inference85.wav",
+    "me": "audio/full-sentences/inference85.wav"
   },
 
   "choiceAudio": {
@@ -34902,8 +34902,8 @@ const level6 = [
   "correct": "mizu wo ko-su",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference86.wav",
-    "me":       "audio/sentences/inference86.wav"
+    "daughter": "audio/full-sentences/inference86.wav",
+    "me":       "audio/full-sentences/inference86.wav"
   },
 
   "choiceAudio": {
@@ -34992,8 +34992,8 @@ const level6 = [
   "correct": "ていねい に ほぐして ふわふわ に する",
 
   "fullAudio": {
-    "daughter": "audio/sentences/inference87.wav",
-    "me":       "audio/sentences/inference87.wav"
+    "daughter": "audio/full-sentences/inference87.wav",
+    "me":       "audio/full-sentences/inference87.wav"
   },
 
   "choiceAudio": {
