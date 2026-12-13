@@ -886,6 +886,9 @@ const aparejarSentences = [
   ]
 },
 
+
+
+
 {
   id: "aparejar18",
 
@@ -925,6 +928,51 @@ const aparejarSentences = [
   ]
 },
 
+
+{
+  id: "aparejar19",
+
+  audio: "audio/spanish/aparejar19.wav",
+
+  choices: [
+    "At the water's edge, the waves break against the coast.",
+    "The waves are moving away from the shore.",
+    "The coast is completely calm today.",
+    "The water is flowing into the forest."
+  ],
+
+  answer:
+    "At the water's edge, the waves break against the coast.",
+
+  fun: [
+    {
+      es: "a la orilla del agua",
+      en: "at the water's edge"
+    },
+
+    {
+      es: "las olas",
+      en: "the waves"
+    },
+
+    {
+      es: "se rompen",
+      en: "break"
+    },
+
+    {
+      es: "contra la costa",
+      en: "against the coast"
+    }
+  ],
+
+  chunks: [
+    "a la orilla del agua",
+    "las olas",
+    "se rompen",
+    "contra la costa"
+  ]
+},
 
 
 
