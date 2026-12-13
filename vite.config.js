@@ -8,7 +8,8 @@ export default defineConfig({
     rollupOptions: {
       input: {
         index: resolve(__dirname, "index.html"),
-        japanese_home: resolve(__dirname, "japanese_home.html")
+        japanese_home: resolve(__dirname, "japanese_home.html"),
+        blog_podcast: resolve(__dirname, "blog-podcast.html")
       }
     }
   }
