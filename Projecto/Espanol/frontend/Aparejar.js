@@ -886,7 +886,44 @@ const aparejarSentences = [
   ]
 },
 
+{
+  id: "aparejar18",
 
+  audio: "audio/spanish/aparejar18.wav",
+
+  choices: [
+    "The wind blows gently.",
+    "The wind is getting stronger.",
+    "The wind changes direction.",
+    "The wind stops completely."
+  ],
+
+  answer:
+    "The wind blows gently.",
+
+  fun: [
+    {
+      es: "el viento",
+      en: "the wind"
+    },
+
+    {
+      es: "sopla",
+      en: "blows"
+    },
+
+    {
+      es: "suavemente",
+      en: "gently"
+    }
+  ],
+
+  chunks: [
+    "el viento",
+    "sopla",
+    "suavemente"
+  ]
+},
 
 
 
