@@ -1021,6 +1021,43 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar21",
+
+  audio: "audio/spanish/aparejar21.wav",
+
+  choices: [
+    "He slammed the door shut with a bang.",
+    "He opened the door very carefully.",
+    "He left the door slightly open.",
+    "He knocked softly on the door."
+  ],
+
+  answer:
+    "He slammed the door shut with a bang.",
+
+  fun: [
+    {
+      es: "cerró la puerta",
+      en: "slammed the door shut"
+    },
+
+    {
+      es: "de un golpe",
+      en: "with a bang"
+    }
+  ],
+
+  chunks: [
+    "cerró la puerta",
+    "de un golpe"
+  ]
+},
+
+
+
+
+
 
 
 ];
