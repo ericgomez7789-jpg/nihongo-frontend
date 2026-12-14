@@ -974,6 +974,50 @@ const aparejarSentences = [
   ]
 },
 
+{
+  id: "aparejar20",
+
+  audio: "audio/spanish/aparejar20.wav",
+
+  choices: [
+    "The waterfall was crashing down with an imposing roar.",
+    "The waterfall was flowing quietly through the valley.",
+    "The river was disappearing beneath the rocks.",
+    "The waterfall stopped moving suddenly."
+  ],
+
+  answer:
+    "The waterfall was crashing down with an imposing roar.",
+
+  fun: [
+    {
+      es: "la cascada",
+      en: "the waterfall"
+    },
+
+    {
+      es: "se desplomaba",
+      en: "was crashing down"
+    },
+
+    {
+      es: "con un estruendo",
+      en: "with a roar"
+    },
+
+    {
+      es: "imponente",
+      en: "imposing"
+    }
+  ],
+
+  chunks: [
+    "la cascada",
+    "se desplomaba",
+    "con un estruendo",
+    "imponente"
+  ]
+},
 
 
 
