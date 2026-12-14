@@ -1838,40 +1838,56 @@
 
 
 
-
 <!-- ⭐ LEVEL 11 — SCENARIO-BASED TEXTBOX CONVERSATION ⭐ -->
+
+<style>
+.conversation-textbox {
+    width: 100%;
+    min-height: 120px;
+    padding: 10px;
+    font-size: 18px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+.conversation-input {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.sendBtn {
+    min-width: 60px;
+    min-height: 60px;
+}
+</style>
+
 <div id="level11Screen" class="screen level-block level11-screen hidden">
 
   <!-- Scenario Selection Buttons -->
   <div id="l11ScenarioSelect" class="scenario-select">
-  <button id="cafeBtn" class="scenarioBtn">☕ カフェ注文</button>
-  <button id="interjectionBtn" class="scenarioBtn">😮 リアクション（間投詞）</button>
+    <button id="cafeBtn" class="scenarioBtn">☕ カフェ注文</button>
+    <button id="interjectionBtn" class="scenarioBtn">😮 リアクション（間投詞）</button>
 
-  <!-- ⭐ Add this -->
-  <button id="storeHelpBtn" class="scenarioBtn">🛒 店で探し物をする</button>
+    <button id="storeHelpBtn" class="scenarioBtn">🛒 店で探し物をする</button>
 
- <!-- ⭐ NEW: Bakery scenario -->
     <button id="bakeryBtn" class="scenarioBtn">🍞 ベーカリー注文</button>
     <button id="hospitalBtn" class="scenarioBtn">🏥 へやのへんこう（びょういん）</button>
-<button id="schoolBtn" class="scenarioBtn">🏫 がっこうで せんせいに そうだん</button>
-<button id="classmateBtn" class="scenarioBtn">👥 クラスメイトに そうだん</button>
-<button id="libraryBtn" class="scenarioBtn">📚 としょかんで てつだいを たのむ</button>
-<button id="campusBtn" class="scenarioBtn">🧭 キャンパスで みちを きく</button>
-<button id="schoolClubBtn" class="scenarioBtn">🎾 がっこうの ぶかつに きく</button>
-<button id="trainStationBtn" class="scenarioBtn">🚉 えきで てつだいを きく</button>
-<button id="homeFamilyBtn" class="scenarioBtn">🏠 いえで はなす（かぞく）</button>
-<button id="cleaningArgumentBtn" class="scenarioBtn">🧽 そうじで けんか（おかあさん・むすめ）</button>
-<button id="bathTimeArgumentBtn" class="scenarioBtn">🛁 おふろに入りたくない（けんか）</button>
-<button id="flossArgumentBtn" class="scenarioBtn">🦷 フロスをしたくない（けんか）</button>
-<button id="bankAmountBtn" class="scenarioBtn">🏦 きんがくを つたえる（あずける・おろす）</button>
-<button id="workTaskBtn" class="scenarioBtn">💼 しごとの たすくを かえる</button>
-<button id="clothingDeptBtn" class="scenarioBtn">👕 ふくの うりば（てんいん・おきゃく）</button>
-
-
-</div>
-
-
-
+    <button id="schoolBtn" class="scenarioBtn">🏫 がっこうで せんせいに そうだん</button>
+    <button id="classmateBtn" class="scenarioBtn">👥 クラスメイトに そうだん</button>
+    <button id="libraryBtn" class="scenarioBtn">📚 としょかんで てつだいを たのむ</button>
+    <button id="campusBtn" class="scenarioBtn">🧭 キャンパスで みちを きく</button>
+    <button id="schoolClubBtn" class="scenarioBtn">🎾 がっこうの ぶかつに きく</button>
+    <button id="trainStationBtn" class="scenarioBtn">🚉 えきで てつだいを きく</button>
+    <button id="homeFamilyBtn" class="scenarioBtn">🏠 いえで はなす（かぞく）</button>
+    <button id="cleaningArgumentBtn" class="scenarioBtn">🧽 そうじで けんか（おかあさん・むすめ）</button>
+    <button id="bathTimeArgumentBtn" class="scenarioBtn">🛁 おふろに入りたくない（けんか）</button>
+    <button id="flossArgumentBtn" class="scenarioBtn">🦷 フロスをしたくない（けんか）</button>
+    <button id="bankAmountBtn" class="scenarioBtn">🏦 きんがくを つたえる（あずける・おろす）</button>
+    <button id="workTaskBtn" class="scenarioBtn">💼 しごとの たすくを かえる</button>
+    <button id="clothingDeptBtn" class="scenarioBtn">👕 ふくの うりば（てんいん・おきゃく）</button>
+  </div>
 
   <!-- Scenario Header -->
   <div id="l11ScenarioCard" class="scenario-card"></div>
@@ -1879,13 +1895,20 @@
   <!-- Conversation Window -->
   <div id="l11ConversationContainer" class="conversation-container"></div>
 
-  <!-- Level 11 Input Area (ISOLATED) -->
+  <!-- Level 11 Input Area -->
   <div id="l11InputArea" class="conversation-input">
-    <textarea id="l11UserInput" class="conversation-textbox" placeholder="Type your response..."></textarea>
+
+    <textarea
+      id="l11UserInput"
+      class="conversation-textbox"
+      rows="4"
+      placeholder="Type your response..."></textarea>
+
     <button id="l11SendBtn" class="iconBtn sendBtn">➡️</button>
+
   </div>
 
-  <!-- End-of-Scenario Controls (ISOLATED) -->
+  <!-- End-of-Scenario Controls -->
   <div id="l11EndControls" class="summary-controls hidden">
     <button id="l11NextScenarioBtn" class="iconBtn">➡️ Next</button>
     <button id="l11HomeBtn" class="iconBtn">🏠 Home</button>
@@ -1904,6 +1927,30 @@
 
 
 <!-- ⭐ LEVEL 12 — FREE-FLOW TEXTBOX CONVERSATION ⭐ -->
+
+<style>
+.conversation-textbox {
+    width: 100%;
+    min-height: 120px;
+    padding: 10px;
+    font-size: 18px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+.conversation-input {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.sendBtn {
+    min-width: 60px;
+    min-height: 60px;
+}
+</style>
+
 <div id="level12Screen" class="screen level-block level12-screen hidden">
 
   <!-- Header -->
@@ -1919,11 +1966,15 @@
 
   <!-- User Input Area -->
   <div id="l12InputContainer" class="conversation-input">
-    <textarea id="l12UserInput"
-              class="conversation-textbox"
-              placeholder="自由に日本語で話してみよう…"></textarea>
+
+    <textarea
+      id="l12UserInput"
+      class="conversation-textbox"
+      rows="4"
+      placeholder="自由に日本語で話してみよう…"></textarea>
 
     <button id="l12SendBtn" class="iconBtn sendBtn">➡️</button>
+
   </div>
 
 </div>

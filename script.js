@@ -46030,6 +46030,59 @@ function l12DetectLoanword(text) {
   return null;
 }
 
+const l12TopicRules = [
+ {
+  topic: "exam",
+  keywords: ["しけん", "てすと", "ごうかく"]
+},
+
+  {
+    topic: "school",
+    keywords: ["がっこう", "せんせい", "しゅくだい"]
+  },
+
+  {
+    topic: "family",
+    keywords: ["おとうさん", "おかあさん", "むすめ"]
+  },
+
+  {
+    topic: "lost",
+    keywords: ["みち", "もり", "ちず"]
+  },
+
+  {
+  topic: "food",
+  keywords: [
+    "たべ",
+    "ごはん",
+    "ぱん",
+    "こーひー",
+    "びーる"
+  ]
+},
+
+{
+  topic: "study",
+  keywords: [
+    "べんきょう",
+    "にほんご"
+  ]
+}
+];
+
+function l12DetectTopic(text) {
+  for (const rule of l12TopicRules) {
+    if (
+      rule.keywords.some(word => text.includes(word))
+    ) {
+      return rule.topic;
+    }
+  }
+
+  return null;
+}
+
 
 /* ----------------------------------------------------------
    ROMAJI PARSER (CORE)
@@ -46162,6 +46215,9 @@ function l12Normalize(text) {
   // collapse repeated vowels (not long vowel marks)
   t = t.replace(/(?<!ー)([あいうえおアイウエオ])\1+/g, "$1");
 
+  // collapse repeated small tsu
+  t = t.replace(/っ+/g, "っ");
+
   // katakana → hiragana
   t = wanakana.toHiragana(t);
 
@@ -46181,6 +46237,7 @@ function l12Normalize(text) {
 
   return t;
 }
+
 
 
 
@@ -46255,8 +46312,53 @@ const l12Context = {
   tense: "present",      // "past" | "present" | "future" | "progressive"
   voice: null,           // "causative" | "passive" | "causative_passive"
   volition: false,
+ 
 };
+ 
 
+ const l12TopicBank = {
+  exam: [
+    "しけんは いつですか。",
+    "じゅんびは どうですか。",
+    "どの きょうかが むずかしいですか。"
+  ],
+
+  school: [
+    "がっこうは どうですか。",
+    "ともだちは おおいですか。",
+    "すきな きょうかは？"
+  ],
+
+  family: [
+    "ごかぞくと よく はなしますか。",
+    "おとうさんは げんきですか。",
+    "いっしょに なにを しますか。"
+  ],
+  lost: [
+  "みちに まよったことは ありますか。",
+  "ちずを つかいますか。",
+  "どうやって みちを さがしますか。"
+],
+food: [
+  "なにをたべるのがすきですか。",
+  "よくりょうりしますか。",
+  "おすすめのたべものはありますか。"
+],
+
+study: [
+  "どのくらいべんきょうしていますか。",
+  "なにをべんきょうしていますか。",
+  "いちばんむずかしいのはなんですか。"
+]
+
+
+
+
+
+
+
+
+};
 
 
 /* ==========================================================
@@ -46326,7 +46428,12 @@ const intentRules = [
   { name: "angry", match: t => /(いらいら|むかつく|おこってる)/.test(t) },
   { name: "ask_preference", match: t => /(すき).*(なに|どんな)/.test(t) },
   { name: "yesno_question", match: t => t.endsWith("か") && !/(どう|なに|どんな|なんで|どうして)/.test(t) },
-  { name: "food_drink", match: t => /(たべ|ごはん|パン|コーヒー|ビール)/.test(t), topic: "food" },
+ {
+  name: "food_drink",
+  match: t =>
+    /(たべ|ごはん|ぱん|こーひー|びーる)/.test(t),
+  topic: "food"
+},
   { name: "study", match: t => /(べんきょう|にほんご)/.test(t), topic: "study" }
 ];
 
@@ -46511,10 +46618,23 @@ if (
    ⭐ REPLY GENERATOR (USES INTENT + CONTEXT)
 ========================================================== */
 function l12GenerateReply(rawText) {
+
+
+
+   const normalized = l12Normalize(rawText);
+
+  const detectedTopic = l12DetectTopic(normalized);
+
+  if (detectedTopic) {
+    l12Context.lastTopic = detectedTopic;
+  }
+
   const intents = l12AnalyzeIntent(rawText);
   const politeness = l12Context.politeness;
 
-  const pick = (list) => list[Math.floor(Math.random() * list.length)];
+  const pick = (list) =>
+    list[Math.floor(Math.random() * list.length)];
+
   const replies = [];
 
   for (const intent of intents) {
@@ -46972,43 +47092,58 @@ case "comment_interest":
   replies.push(
     politeness === "polite"
       ? pick([
-          "なんておもしろいのでしょう。むすめさんにサバイバルのぎじゅつをおしえることはたいせつですね。とくに、としをとるにつれて。",
-          "とてもおもしろいですね。むすめさんにサバイバルのスキルをおしえることは大切ですよ。とくに、としをとるにつれて。",
-          "興味深いですね。むすめさんにサバイバルのぎじゅつをおしえることは、とても意味がありますよ。とくに、としをとるにつれて。"
+          "それはおもしろいですね。もうすこしくわしくきかせてください。",
+          "なるほど。たいへんきょうみぶかいですね。",
+          "それはすてきですね。どうしてそうおもわれたのですか。"
         ])
       : pick([
-          "なんておもしろいんだろう。むすめにサバイバルのぎじゅつをおしえるのはたいせつだね。とくに、としをとるにつれて。",
-          "へえ、おもしろいね。むすめにサバイバルのスキルをおしえるのはだいじだよ。とくに、としをとるにつれて。",
-          "すごくおもしろいな。むすめにサバイバルのぎじゅつをおしえるのはいいことだね。とくに、としをとるにつれて。"
+          "へえ、おもしろいね！",
+          "なるほどね！もっときかせて！",
+          "それ、いいね！どうしてそうおもったの？"
         ])
   );
   break;
 
 
-
-
-
-
-
-
       // --------------------------------------------------
       // DEFAULT
       // --------------------------------------------------
-      default:
-        replies.push(
-          politeness === "polite"
-            ? pick([
-                "なるほど…。もうすこしおはなしをきかせていただけますか。",
-                "そうなのですね…。よろしければ、つづきをおしえてください。",
-                "かしこまりました…。もうすこしおはなしをうかがってもよろしいですか。"
-              ])
-            : pick([
-                "なるほどね…。もうちょっときかせて！",
-                "そっか…。つづきおしえて！",
-                "へえ…。もっとはなしてみて！"
-              ])
-        );
-        break;
+ default:
+
+  if (
+    l12Context.lastTopic &&
+    l12TopicBank[l12Context.lastTopic]
+  ) {
+
+    replies.push(
+      pick(
+        l12TopicBank[
+          l12Context.lastTopic
+        ]
+      )
+    );
+
+  } else {
+
+    replies.push(
+      politeness === "polite"
+        ? pick([
+            "なるほど…。もうすこしおはなしをきかせていただけますか。",
+            "そうなのですね…。よろしければ、つづきをおしえてください。",
+            "かしこまりました…。もうすこしおはなしをうかがってもよろしいですか。"
+          ])
+        : pick([
+            "なるほどね…。もうちょっときかせて！",
+            "そっか…。つづきおしえて！",
+            "へえ…。もっとはなしてみて！"
+          ])
+    );
+
+  }
+
+  break;
+
+
     }
   }
 
