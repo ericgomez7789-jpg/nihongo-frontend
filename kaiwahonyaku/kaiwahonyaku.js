@@ -2348,6 +2348,59 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa44",
+
+  summary:
+    "A father warns his daughter that making a big fuss over everything can create unnecessary ripples of trouble, and she explains that she is not trying to stir up problems but struggles to settle down and focus.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa44.wav",
+
+  speaker1: "ちち",
+
+  line1:
+    "ねえ、いちいち おおげさに さわぐと はもんを よぶよ。",
+
+  speaker2: "むすめ",
+
+  line2:
+    "そうですね。でも、やぶを つついて へびを だす つもりじゃなくて、なかなか こしを すえるのは ほねが おれるんですよ。",
+
+  translation:
+    "Father: Hey, if you make a big fuss over every little thing, you'll create ripples of trouble.\n\nDaughter: That's true. But I don't mean to stir up trouble. It's quite difficult for me to settle down and focus.",
+
+  question:
+    "なぜ むすめは おおげさに さわいでしまうと いいましたか？",
+
+  answer:
+    "やぶを つついて へびを だす つもりはなく、こしを すえて かんがえたり とりくんだりするのが むずかしいため",
+
+  choices: [
+    "やぶを つついて へびを だす つもりはなく、こしを すえて かんがえたり とりくんだりするのが むずかしいため",
+
+    "まわりに わざと めいわくを かけて みたかったため",
+
+    "はもんを よぶことが よいことだと おもっているため",
+
+    "ちちの いうことに わざと はんたいしたかったため",
+
+    "なんでも すぐに わすれてしまうため"
+  ],
+
+  translationChoices: [
+    "Father: Hey, if you make a big fuss over every little thing, you'll create ripples of trouble.\n\nDaughter: That's true. But I don't mean to stir up trouble. It's quite difficult for me to settle down and focus.",
+
+    "Father: Hey, you should make every problem seem bigger than it really is.\n\nDaughter: You're right. That's exactly what I want to do.",
+
+    "Father: Hey, you should always look for trouble whenever possible.\n\nDaughter: I agree. Causing problems is fun.",
+
+    "Father: Hey, why don't you ignore everything that happens around you?\n\nDaughter: That's true. I never pay attention to anything.",
+
+    "Father: Hey, let's go looking for snakes in the bushes.\n\nDaughter: That's true. I think that would be exciting."
+  ]
+},
+
+
 
 
 

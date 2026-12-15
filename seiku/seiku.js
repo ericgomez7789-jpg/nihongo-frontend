@@ -1407,6 +1407,37 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa44",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa44.wav",
+
+  idiom:
+    "やぶを つついて へびを だす",
+
+  meaning:
+    "to stir up trouble unnecessarily / to awaken a problem that was better left alone",
+
+  choices: [
+
+    "to stir up trouble unnecessarily / to awaken a problem that was better left alone",
+
+    "to create ripples of consequences / to cause a reaction or controversy",
+
+    "to settle down and focus on something seriously",
+
+    "to struggle because something requires a great deal of effort",
+
+    "to remain completely calm in a difficult situation"
+
+  ],
+
+  example:
+    "やぶを つついて へびを だす つもりじゃなくて、なかなか こしを すえるのは ほねが おれるんですよ。"
+},
+
+
+
 
 
 
