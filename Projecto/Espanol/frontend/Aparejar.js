@@ -1055,6 +1055,49 @@ const aparejarSentences = [
 },
 
 
+{
+  id: "aparejar22",
+
+  audio: "audio/spanish/aparejar22.wav",
+
+  choices: [
+    "The candle flame flickers.",
+    "The candle burns out completely.",
+    "The candle gives off a strong smell.",
+    "The candle melts very quickly."
+  ],
+
+  answer:
+    "The candle flame flickers.",
+
+  fun: [
+    {
+      es: "la llama",
+      en: "the flame"
+    },
+
+    {
+      es: "de la vela",
+      en: "of the candle"
+    },
+
+    {
+      es: "parpadea",
+      en: "flickers"
+    }
+  ],
+
+  chunks: [
+    "la llama",
+    "de la vela",
+    "parpadea"
+  ]
+},
+
+
+
+
+
 
 
 
