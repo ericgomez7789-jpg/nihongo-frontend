@@ -3811,7 +3811,7 @@ function updateHealthBars() {
 
 function startTimer() {
 
-    let timeLeft = 60;
+    let timeLeft = 90;
 
     const timer =
         document.getElementById(
