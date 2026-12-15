@@ -3452,6 +3452,68 @@ const kaiwaSentences = [
 },
 
 
+{
+  id: "kaiwa44",
+
+  summary:
+    "A father warns his daughter that making a big fuss over every little thing can create unnecessary trouble, and she explains that she is not trying to stir up problems but finds it difficult to settle down and focus.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa44.wav",
+
+  speaker1: "ちち",
+
+  line1:
+    "ねえ、いちいち おおげさに さわぐと はもんを よぶよ。",
+
+  speaker2: "むすめ",
+
+  line2:
+    "そうですね。でも、やぶを つついて へびを だす つもりじゃなくて、なかなか こしを すえるのは ほねが おれるんですよ。",
+
+  translation:
+    "Father: Hey, if you make a big fuss over every little thing, you'll create ripples of trouble.\n\nDaughter: That's true. But I don't mean to stir up trouble. It's difficult for me to settle down and focus.",
+
+  question:
+    "なぜ むすめは おおげさに さわいでしまうと いいましたか？",
+
+  answer:
+    "やぶを つついて へびを だす つもりはなく、こしを すえて かんがえたり とりくんだりするのが むずかしいため",
+
+  choices: [
+    "やぶを つついて へびを だす つもりはなく、こしを すえて かんがえたり とりくんだりするのが むずかしいため",
+
+    "わざと はもんを よんで まわりを こまらせたいと おもっているため",
+
+    "ちちの いうことに はんたいして あらそいを おこしたいため",
+
+    "やぶの なかに いる へびを みつけたかったため",
+
+    "なにも かんがえずに こうどうするのが たのしいため"
+  ],
+
+  translationChoices: [
+    "Father: Hey, if you make a big fuss over every little thing, you'll create ripples of trouble.\n\nDaughter: That's true. But I don't mean to stir up trouble. It's difficult for me to settle down and focus.",
+
+    "Father: Hey, if you make a big fuss over every little thing, you'll create trouble.\n\nDaughter: That's right. I want to cause as many problems as possible.",
+
+    "Father: Hey, if you make a big fuss over every little thing, you'll create trouble.\n\nDaughter: That's true. I enjoy arguing with you whenever I can.",
+
+    "Father: Hey, if you make a big fuss over every little thing, you'll create trouble.\n\nDaughter: That's true. I was trying to find a snake hiding in a bush.",
+
+    "Father: Hey, if you make a big fuss over every little thing, you'll create trouble.\n\nDaughter: That's true. I prefer acting without thinking about the consequences."
+  ]
+},
+
+
+
+
+
+
+
+
+
+
+
 
 
 ];
