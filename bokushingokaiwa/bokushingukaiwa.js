@@ -1715,64 +1715,102 @@ const kaiwaSentences = [
 {
   id: "kaiwa44",
 
+  summary:
+    "A father warns his daughter that making a big fuss over everything can create unnecessary ripples of trouble, and she explains that she is not trying to stir up problems but struggles to settle down and focus.",
+
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa44.wav",
 
-  idiom:
-    "やぶを つついて へびを だす",
+  speaker1: "ちち",
+  line1:
+    "ねえ、いちいち おおげさに さわぐと はもんを よぶよ。",
 
-  meaning:
-    "to stir up trouble unnecessarily / to awaken a problem that was better left alone",
+  speaker2: "むすめ",
+  line2:
+    "そうですね。でも、やぶを つついて へびを だす つもりじゃなくて、なかなか こしを すえるのは ほねが おれるんですよ。",
+
+  translation:
+    "Father: Hey, if you make a big fuss over every little thing, you'll create ripples of trouble.\n\nDaughter: That's true. But I don't mean to stir up trouble. It's quite difficult for me to settle down and focus.",
+
+  question:
+    "なぜ むすめは おおげさに さわいでしまうと いいましたか？",
+
+  answer:
+    "やぶを つついて へびを だす つもりはなく、こしを すえて かんがえたり とりくんだりするのが むずかしいため",
 
   choices: [
+    "やぶを つついて へびを だす つもりはなく、こしを すえて かんがえたり とりくんだりするのが むずかしいため",
 
-    "to stir up trouble unnecessarily / to awaken a problem that was better left alone",
+    "まわりに わざと めいわくを かけて みたかったため",
 
-    "to create ripples of consequences or controversy",
+    "はもんを よぶことが よいことだと おもっているため",
 
-    "to settle down and focus on something seriously",
+    "ちちの いうことに わざと はんたいしたかったため",
 
-    "to have difficulty because something requires a great deal of effort",
-
-    "to remain calm and composed in a difficult situation"
-
+    "なんでも すぐに わすれてしまうため"
   ],
 
-  example:
-    "やぶを つついて へびを だす つもりじゃなくて、なかなか こしを すえるのは ほねが おれるんですよ。"
+  translationChoices: [
+    "Father: Hey, if you make a big fuss over every little thing, you'll create ripples of trouble.\n\nDaughter: That's true. But I don't mean to stir up trouble. It's quite difficult for me to settle down and focus.",
+
+    "Father: Hey, you should make every problem seem bigger than it really is.\n\nDaughter: You're right. That's exactly what I want to do.",
+
+    "Father: Hey, you should always look for trouble whenever possible.\n\nDaughter: I agree. Causing problems is fun.",
+
+    "Father: Hey, why don't you ignore everything that happens around you?\n\nDaughter: That's true. I never pay attention to anything.",
+
+    "Father: Hey, let's go looking for snakes in the bushes.\n\nDaughter: That's true. I think that would be exciting."
+  ]
 },
-
-
-
 
 {
   id: "kaiwa45",
 
+  summary:
+    "A daughter asks her father how to avoid losing her temper with difficult people. He advises her that even when she feels angry enough to slap someone, she should avoid being carried away by her emotions, count to ten, and walk away.",
+
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa45.wav",
 
-  idiom:
-    "ひとすじなわでは いかない",
+  speaker1: "むすめ",
+  line1:
+    "ちち、ひとすじなわでは いかない ひとに あたまに こないように するには、どうすれば いいの？",
 
-  meaning:
-    "to be difficult to deal with / to be too complicated or stubborn to handle by ordinary methods",
+  speaker2: "ちち",
+  line2:
+    "そうだな。だれかに ひらてうちを みまいたくなる くらい はらが たっても、かんじょうに ながされないように じゅうまで かぞえて、そのばを はなれるんだよ。",
+
+  translation:
+    "Daughter: Dad, what should I do to avoid losing my temper with people who are difficult to deal with?\n\nFather: Well, even if you're so angry that you feel like slapping someone, count to ten and walk away so you don't get carried away by your emotions.",
+
+  question:
+    "ちちは かんじょうに ながされないために、どうすれば いいと いいましたか？",
+
+  answer:
+    "はらが たっても、じゅうまで かぞえて そのばを はなれること",
 
   choices: [
+    "はらが たっても、じゅうまで かぞえて そのばを はなれること",
 
-    "to be difficult to deal with / to be too complicated or stubborn to handle by ordinary methods",
+    "あいてに ひらてうちを みまって、いかりを しずめること",
 
-    "to become extremely angry or lose one's temper",
+    "かんじょうに まかせて、おもったことを すべて いうこと",
 
-    "to deliver a slap to someone",
+    "あいてが あやまるまで、そのばを はなれないこと",
 
-    "to be carried away by emotions or let feelings control one's actions",
-
-    "to remain calm by counting to ten and walking away"
-
+    "はらが たったら、あいてと いいあいを つづけること"
   ],
 
-  example:
-    "ちち、ひとすじなわでは いかない ひとに あたまに こないように するには、どうすれば いいの？"
-},
+  translationChoices: [
+    "Daughter: Dad, what should I do to avoid losing my temper with people who are difficult to deal with?\n\nFather: Well, even if you're so angry that you feel like slapping someone, count to ten and walk away so you don't get carried away by your emotions.",
 
+    "Daughter: Dad, what should I do when someone is difficult to deal with?\n\nFather: Well, if someone makes you angry enough, give them a slap so they understand how you feel.",
+
+    "Daughter: Dad, how can I avoid getting angry with difficult people?\n\nFather: Well, whenever someone upsets you, let your emotions take over and tell them everything you're thinking.",
+
+    "Daughter: Dad, how can I keep my temper around difficult people?\n\nFather: Well, even if you're extremely angry, stay right where you are until the other person apologizes.",
+
+    "Daughter: Dad, what should I do when someone difficult makes me angry?\n\nFather: Well, when you feel like losing your temper, keep arguing with the other person until they finally agree with you."
+  ]
+},
 
 
 
