@@ -1439,6 +1439,36 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa45",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa45.wav",
+
+  idiom:
+    "ひとすじなわでは いかない",
+
+  meaning:
+    "to be difficult to deal with / to be too complicated or stubborn to handle by ordinary methods",
+
+  choices: [
+
+    "to be difficult to deal with / to be too complicated or stubborn to handle by ordinary methods",
+
+    "to become extremely angry / to lose one's temper",
+
+    "to deliver a slap to someone / to strike someone with an open hand",
+
+    "to be carried away by emotions / to let feelings control one's actions",
+
+    "to remove oneself from a situation / to walk away from a difficult encounter"
+
+  ],
+
+  example:
+    "ちち、ひとすじなわでは いかない ひとに あたまに こないように するには、どうすれば いいの？"
+},
+
+
 
 
 

@@ -3507,6 +3507,57 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa45",
+
+  summary:
+    "A daughter asks her father how to avoid losing her temper with difficult people. He advises her that even when she feels angry enough to slap someone, she should avoid being carried away by her emotions, count to ten, and walk away.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa45.wav",
+
+  speaker1: "むすめ",
+  line1:
+    "ちち、ひとすじなわでは いかない ひとに あたまに こないように するには、どうすれば いいの？",
+
+  speaker2: "ちち",
+  line2:
+    "そうだな。だれかに ひらてうちを みまいたくなる くらい はらが たっても、かんじょうに ながされないように じゅうまで かぞえて、そのばを はなれるんだよ。",
+
+  translation:
+    "Daughter: Dad, what should I do to avoid losing my temper with people who are difficult to deal with?\n\nFather: Well, even if you're so angry that you feel like slapping someone, count to ten and walk away so you don't get carried away by your emotions.",
+
+  question:
+    "ちちは かんじょうに ながされないために、どうすれば いいと いいましたか？",
+
+  answer:
+    "はらが たっても、じゅうまで かぞえて そのばを はなれること",
+
+  choices: [
+    "はらが たっても、じゅうまで かぞえて そのばを はなれること",
+
+    "あいてに ひらてうちを みまって、いかりを しずめること",
+
+    "かんじょうに まかせて、おもったことを すべて いうこと",
+
+    "あいてが あやまるまで、そのばを はなれないこと",
+
+    "はらが たったら、あいてと いいあいを つづけること"
+  ],
+
+  translationChoices: [
+    "Daughter: Dad, what should I do to avoid losing my temper with people who are difficult to deal with?\n\nFather: Well, even if you're so angry that you feel like slapping someone, count to ten and walk away so you don't get carried away by your emotions.",
+
+    "Daughter: Dad, what should I do to avoid losing my temper with difficult people?\n\nFather: Well, if someone makes you angry enough, give them a slap to teach them a lesson.",
+
+    "Daughter: Dad, how can I avoid getting angry with difficult people?\n\nFather: Well, when someone makes you angry, express every emotion immediately and tell them exactly what you think.",
+
+    "Daughter: Dad, how can I keep my temper around difficult people?\n\nFather: Well, even if you're extremely angry, stay right where you are until the other person apologizes.",
+
+    "Daughter: Dad, what should I do when someone difficult makes me angry?\n\nFather: Well, if someone upsets you, keep arguing with them until they finally understand your point of view."
+  ]
+},
+
+
 
 
 
