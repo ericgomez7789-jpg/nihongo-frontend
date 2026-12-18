@@ -1097,6 +1097,54 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar23",
+
+  audio: "audio/spanish/aparejar23.wav",
+
+  choices: [
+    "At the water's edge, I was splashing seawater.",
+    "At the water's edge, I watched the waves.",
+    "Near the shore, the water was calm.",
+    "Along the beach, I walked into the sea."
+  ],
+
+  answer:
+    "At the water's edge, I was splashing seawater.",
+
+  fun: [
+    {
+      es: "a la orilla",
+      en: "at the edge"
+    },
+
+    {
+      es: "del agua",
+      en: "of the water"
+    },
+
+    {
+      es: "salpicaba",
+      en: "I was splashing"
+    },
+
+    {
+      es: "agua del mar",
+      en: "seawater"
+    }
+  ],
+
+  chunks: [
+    "a la orilla",
+    "del agua",
+    "salpicaba",
+    "agua del mar"
+  ]
+},
+
+
+
+
 
 
 
