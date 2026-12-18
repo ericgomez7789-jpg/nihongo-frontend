@@ -1144,6 +1144,61 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar24",
+
+  audio: "audio/spanish/aparejar24.wav",
+
+  choices: [
+    "Steam rises from the bathtub, forming thick clouds.",
+    "Steam fills the bathroom and covers the mirror.",
+    "Warm water flows into the bathtub, creating bubbles.",
+    "Thick clouds of steam disappear above the bathtub."
+  ],
+
+  answer:
+    "Steam rises from the bathtub, forming thick clouds.",
+
+  fun: [
+    {
+      es: "el vapor",
+      en: "steam"
+    },
+
+    {
+      es: "sube",
+      en: "rises"
+    },
+
+    {
+      es: "de la tina",
+      en: "from the bathtub"
+    },
+
+    {
+      es: "formando",
+      en: "forming"
+    },
+
+    {
+      es: "nubes espesas",
+      en: "thick clouds"
+    }
+  ],
+
+  chunks: [
+    "el vapor",
+    "sube",
+    "de la tina",
+    "formando",
+    "nubes espesas"
+  ]
+},
+
+
+
+
+
 
 
 
