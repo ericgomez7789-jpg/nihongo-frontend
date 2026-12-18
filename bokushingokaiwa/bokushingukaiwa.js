@@ -1814,6 +1814,11 @@ const kaiwaSentences = [
 
 
 
+
+
+
+
+
 {
   id: "kaiwa46",
 
@@ -1865,6 +1870,59 @@ const kaiwaSentences = [
 },
 
 
+
+
+
+
+{
+  id: "kaiwa47",
+
+  summary:
+    "A daughter asks her father how she can become popular. He explains that popularity is ultimately insignificant compared with establishing a firm position in society and earning honor, both of which take years to achieve.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa47.wav",
+
+  speaker1: "むすめ",
+  line1:
+    "ねえ、ちち、どうすれば にんきが でるの？",
+
+  speaker2: "ちち",
+  line2:
+    "そうだな。にんきなんて とるに たりないものだよ。それに たいして、しゃかいで ちほを かためて めいよを えるには、なんねんも かかるんだよ。",
+
+  translation:
+    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, popularity isn't really worth worrying about. On the other hand, establishing yourself in society and earning honor takes years.",
+
+  question:
+    "ちちは にんきよりも なにが たいせつだと かんがえていますか？",
+
+  answer:
+    "しゃかいで ちほを かためて めいよを えること",
+
+  choices: [
+    "しゃかいで ちほを かためて めいよを えること",
+
+    "できるだけ はやく にんきを てにいれること",
+
+    "まわりの ひとに きにいられるために、なんでも いうとおりに すること",
+
+    "めいよを えるために、ひとから ちゅうもくを あつめること",
+
+    "しゃかいで ちほを かためるよりも、にんきを たかめること"
+  ],
+
+  translationChoices: [
+    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, popularity isn't really worth worrying about. On the other hand, establishing yourself in society and earning honor takes years.",
+
+    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, the important thing is to become popular as quickly as possible. You should focus on gaining popularity before anything else.",
+
+    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, if you want people to like you, you should always do whatever they tell you to do.",
+
+    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, if you want to earn honor, you should concentrate on attracting as much attention from others as possible.",
+
+    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, becoming popular is more important than establishing yourself in society. You should focus on increasing your popularity."
+  ]
+},
 
 
 

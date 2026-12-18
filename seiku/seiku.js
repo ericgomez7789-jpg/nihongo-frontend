@@ -1469,6 +1469,11 @@ const seikuData = [
 },
 
 
+
+
+
+
+
 {
   id: "kaiwa46",
 
@@ -1496,6 +1501,40 @@ const seikuData = [
     "ねえ、ちち、はらが たつことが あとを たたなくて、しんこきゅうを したり、じゅうまで かぞえたり、そのばを はなれたりしても、やくに たたなかったら、どうすれば いいの？"
 },
 
+
+
+
+
+
+
+
+
+{
+  id: "kaiwa47",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa47.wav",
+
+  idiom:
+    "ちほを かためる",
+
+  meaning:
+    "to establish oneself / to secure a firm position or foothold in society",
+
+  choices: [
+    "to establish oneself / to secure a firm position or foothold in society",
+
+    "to be insignificant / to be too trivial to deserve serious consideration",
+
+    "to become popular / to gain popularity or public attention",
+
+    "to earn honor or recognition / to gain an honorable reputation",
+
+    "to contrast two things / to express a difference between them"
+  ],
+
+  example:
+    "そうだな。にんきなんて とるに たりないものだよ。それに たいして、しゃかいで ちほを かためて めいよを えるには、なんねんも かかるんだよ。"
+},
 
 
 
