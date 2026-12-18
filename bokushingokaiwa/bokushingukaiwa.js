@@ -1814,6 +1814,63 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa46",
+
+  summary:
+    "A daughter asks her father what to do when frustrating situations keep occurring and deep breathing, counting to ten, or walking away do not help. He suggests immersing herself wholeheartedly in something she enjoys to distract herself and possibly regain her composure.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa46.wav",
+
+  speaker1: "むすめ",
+  line1:
+    "ねえ、ちち、はらが たつことが あとを たたなくて、しんこきゅうを したり、じゅうまで かぞえたり、そのばを はなれたりしても、やくに たたなかったら、どうすれば いいの？",
+
+  speaker2: "ちち",
+  line2:
+    "そうだな。そのばを はなれるだけじゃ だめなら、きを まぎらわせるために、すきなことに いっしんふらんに うちこんでみると いいよ。そうすれば、われに かえれるかもしれないね。",
+
+  translation:
+    "Daughter: Hey, Dad, what should I do if things that make me angry keep happening, and even deep breathing, counting to ten, or walking away don't help?\n\nFather: Well, if simply walking away isn't enough, try immersing yourself wholeheartedly in something you enjoy to take your mind off things. That way, you might be able to regain your composure.",
+
+  question:
+    "ちちは きを まぎらわせて われに かえるために、なにを すると いいと いいましたか？",
+
+  answer:
+    "すきなことに いっしんふらんに うちこむこと",
+
+  choices: [
+    "すきなことに いっしんふらんに うちこむこと",
+
+    "はらが たつたびに、あいてと いいあいを すること",
+
+    "なにも せずに、いかりが おさまるまで じっと まつこと",
+
+    "いやなことを なんども おもいだして、かんじょうを たかぶらせること",
+
+    "すきなことを がまんして、いかりの げんいんだけを かんがえつづけること"
+  ],
+
+  translationChoices: [
+    "Daughter: Hey, Dad, what should I do if things that make me angry keep happening, and even deep breathing, counting to ten, or walking away don't help?\n\nFather: Well, if simply walking away isn't enough, try immersing yourself wholeheartedly in something you enjoy to take your mind off things. That way, you might be able to regain your composure.",
+
+    "Daughter: Hey, Dad, what should I do if things keep making me angry and nothing seems to calm me down?\n\nFather: Well, whenever you get angry, argue with the other person until you feel better.",
+
+    "Daughter: Dad, what should I do when deep breathing, counting to ten, and walking away don't help?\n\nFather: Well, don't do anything. Just sit still and wait for your anger to disappear on its own.",
+
+    "Daughter: Hey, Dad, what if I keep getting angry even after trying different ways to calm down?\n\nFather: Well, repeatedly think about everything that upset you so your emotions become even stronger.",
+
+    "Daughter: Dad, what should I do if my anger keeps coming back despite trying to calm myself?\n\nFather: Well, avoid doing anything you enjoy and keep focusing entirely on whatever caused your anger."
+  ]
+},
+
+
+
+
+
+
+
+
 
 
 

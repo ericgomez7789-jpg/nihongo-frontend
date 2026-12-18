@@ -1469,6 +1469,39 @@ const seikuData = [
 },
 
 
+{
+  id: "kaiwa46",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa46.wav",
+
+  idiom:
+    "あとを たたない",
+
+  meaning:
+    "to occur repeatedly without stopping / to continue happening with no end in sight",
+
+  choices: [
+    "to occur repeatedly without stopping / to continue happening with no end in sight",
+
+    "to take one's mind off something / to distract oneself from unpleasant thoughts",
+
+    "to devote oneself wholeheartedly to something / to become completely absorbed in an activity",
+
+    "to regain one's composure / to come back to one's senses",
+
+    "to be of no use / to fail to produce the desired result"
+  ],
+
+  example:
+    "ねえ、ちち、はらが たつことが あとを たたなくて、しんこきゅうを したり、じゅうまで かぞえたり、そのばを はなれたりしても、やくに たたなかったら、どうすれば いいの？"
+},
+
+
+
+
+
+
+
 
 
 
