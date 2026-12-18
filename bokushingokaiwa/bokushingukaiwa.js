@@ -1928,6 +1928,58 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa48",
+
+  summary:
+    "A father asks his daughter to check with her mother when the bus will arrive. The daughter tells him that her mother said the bus would arrive in ten minutes.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa48.wav",
+
+  speaker1: "ちち",
+  line1:
+    "ねえ、バスが いつ くるか、おかあさんに きいてくれる？",
+
+  speaker2: "むすめ",
+  line2:
+    "うん、あと じゅっぷんで くるって いってたよ。",
+
+  translation:
+    "Father: Hey, can you ask Mom when the bus is coming?\n\nDaughter: Yeah, she said it'll be here in ten minutes.",
+
+  question:
+    "なぜ むすめは 「あと じゅっぷんで くるって いってたよ。」と いいましたか？",
+
+  answer:
+    "おかあさんが バスは あと じゅっぷんで くると いっていたから",
+
+  choices: [
+    "おかあさんが バスは あと じゅっぷんで くると いっていたから",
+
+    "おかあさんが バスは あと ごふんで くると いっていたから",
+
+    "おかあさんが バスは あと にじゅっぷんで くると いっていたから",
+
+    "おかあさんが バスは もう とうちゃくしたと いっていたから",
+
+    "おかあさんが バスは きょう こないと いっていたから"
+  ],
+
+  translationChoices: [
+    "Father: Hey, can you ask Mom when the bus is coming?\n\nDaughter: Yeah, she said it'll be here in ten minutes.",
+
+    "Father: Hey, can you ask Mom when the bus is coming?\n\nDaughter: Yeah, she said it'll be here in five minutes.",
+
+    "Father: Hey, can you ask Mom when the bus is coming?\n\nDaughter: Yeah, she said it'll be here in twenty minutes.",
+
+    "Father: Hey, can you ask Mom when the bus is coming?\n\nDaughter: Yeah, she said the bus has already arrived.",
+
+    "Father: Hey, can you ask Mom when the bus is coming?\n\nDaughter: Yeah, she said the bus isn't coming today."
+  ]
+},
+
+
+
 
 
 

@@ -1540,6 +1540,35 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa48",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa48.wav",
+
+  idiom:
+    "って いってた",
+
+  meaning:
+    "said that / was saying that / used to report what someone said in casual conversation",
+
+  choices: [
+    "said that / was saying that / used to report what someone said in casual conversation",
+
+    "to ask someone a question / to request information from another person",
+
+    "to arrive at a particular time / to reach a destination as expected",
+
+    "to promise to do something / to assure someone that something will happen",
+
+    "to find out whether something is true / to confirm uncertain information"
+  ],
+
+  example:
+    "うん、あと じゅっぷんで くるって いってたよ。"
+},
+
+
+
 
 
 

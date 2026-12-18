@@ -3264,18 +3264,7 @@ const kaiwaSentences = [
     "むすめが いりたまごを かいに いきたいと いったから"
   ],
 
-  translationChoices: [
-
-    "Daughter: Dad, could you make some scrambled eggs for me?\n\nFather: Well, if you're about your age, you should be able to make something as simple as scrambled eggs yourself.",
-
-    "Daughter: Dad, could you buy some eggs for me?\n\nFather: Sure, I'll go buy some right now.",
-
-    "Daughter: Dad, can you teach me how to cook?\n\nFather: Of course, let's start tomorrow.",
-
-    "Daughter: Dad, are there any eggs left?\n\nFather: No, we used them all yesterday.",
-
-    "Daughter: Dad, I don't like scrambled eggs.\n\nFather: Then let's make pancakes instead."
-  ]
+  
 },
 
 
@@ -3321,18 +3310,7 @@ const kaiwaSentences = [
     "フライパンを つめたく するため"
   ],
 
-  translationChoices: [
-
-    "Daughter: Dad, why do you put oil in the frying pan?\n\nFather: Um, so the egg won't stick to the frying pan.",
-
-    "Daughter: Dad, why are you washing the frying pan?\n\nFather: Um, because the egg is already cooked.",
-
-    "Daughter: Dad, why are you buying eggs?\n\nFather: Um, because we don't have any at home.",
-
-    "Daughter: Dad, why is the frying pan hot?\n\nFather: Um, because I forgot to turn off the stove.",
-
-    "Daughter: Dad, why are you making soup?\n\nFather: Um, because everyone is hungry."
-  ]
+  
 },
 
 
@@ -3379,18 +3357,7 @@ const kaiwaSentences = [
     "おかあさんが もう しょくじの じゅんびを おえていたから"
   ],
 
-  translationChoices: [
-
-    "Daughter: Dad, could you help me spread butter on the bread and toss the salad with dressing?\n\nFather: Sorry, but my hands are full right now. It would be better to have Mom help you.",
-
-    "Daughter: Dad, could you make breakfast for everyone and prepare the table as well?\n\nFather: Of course. I'll take care of everything right away.",
-
-    "Daughter: Dad, where is Mom? I need help making lunch today.\n\nFather: She went shopping a little while ago and should be back soon.",
-
-    "Daughter: Dad, how do I make salad dressing and prepare the vegetables?\n\nFather: Let me explain the recipe and show you how to do it.",
-
-    "Daughter: Dad, can we start eating now, or do we need to wait a little longer?\n\nFather: Everything is already ready, so let's sit down and eat."
-  ]
+  
 },
 
 
@@ -3435,20 +3402,9 @@ const kaiwaSentences = [
     "カーテンの あけしめを れんしゅうして みたかったから",
 
     "まどや カーテンを そうじしたあとで しっかり かわかしたかったから"
-  ],
-
-  translationChoices: [
-
-    "Daughter: Dad, why do you completely cover the window with a curtain when you're changing clothes?\n\nFather: Well, so that nobody can see me.",
-
-    "Daughter: Dad, why do you use the curtain to let more sunlight into the room when you're changing clothes?\n\nFather: Well, I want the room to be much brighter.",
-
-    "Daughter: Dad, why do you keep looking out the window while you're getting dressed?\n\nFather: Well, I like watching the scenery outside.",
-
-    "Daughter: Dad, why are you cleaning the curtains and the window today?\n\nFather: Well, they were both dirty and needed to be washed.",
-
-    "Daughter: Dad, why do you stand by the window before changing clothes?\n\nFather: Well, I'm waiting for someone to arrive at the house."
   ]
+
+  
 },
 
 
@@ -3489,19 +3445,9 @@ const kaiwaSentences = [
     "やぶの なかに いる へびを みつけたかったため",
 
     "なにも かんがえずに こうどうするのが たのしいため"
-  ],
-
-  translationChoices: [
-    "Father: Hey, if you make a big fuss over every little thing, you'll create ripples of trouble.\n\nDaughter: That's true. But I don't mean to stir up trouble. It's difficult for me to settle down and focus.",
-
-    "Father: Hey, if you make a big fuss over every little thing, you'll create trouble.\n\nDaughter: That's right. I want to cause as many problems as possible.",
-
-    "Father: Hey, if you make a big fuss over every little thing, you'll create trouble.\n\nDaughter: That's true. I enjoy arguing with you whenever I can.",
-
-    "Father: Hey, if you make a big fuss over every little thing, you'll create trouble.\n\nDaughter: That's true. I was trying to find a snake hiding in a bush.",
-
-    "Father: Hey, if you make a big fuss over every little thing, you'll create trouble.\n\nDaughter: That's true. I prefer acting without thinking about the consequences."
   ]
+
+  
 },
 
 
@@ -3542,19 +3488,9 @@ const kaiwaSentences = [
     "あいてが あやまるまで、そのばを はなれないこと",
 
     "はらが たったら、あいてと いいあいを つづけること"
-  ],
-
-  translationChoices: [
-    "Daughter: Dad, what should I do to avoid losing my temper with people who are difficult to deal with?\n\nFather: Well, even if you're so angry that you feel like slapping someone, count to ten and walk away so you don't get carried away by your emotions.",
-
-    "Daughter: Dad, what should I do to avoid losing my temper with difficult people?\n\nFather: Well, if someone makes you angry enough, give them a slap to teach them a lesson.",
-
-    "Daughter: Dad, how can I avoid getting angry with difficult people?\n\nFather: Well, when someone makes you angry, express every emotion immediately and tell them exactly what you think.",
-
-    "Daughter: Dad, how can I keep my temper around difficult people?\n\nFather: Well, even if you're extremely angry, stay right where you are until the other person apologizes.",
-
-    "Daughter: Dad, what should I do when someone difficult makes me angry?\n\nFather: Well, if someone upsets you, keep arguing with them until they finally understand your point of view."
   ]
+
+  
 },
 
 
@@ -3597,19 +3533,9 @@ const kaiwaSentences = [
     "いやなことを なんども おもいだして、かんじょうを たかぶらせること",
 
     "すきなことを がまんして、いかりの げんいんだけを かんがえつづけること"
-  ],
-
-  translationChoices: [
-    "Daughter: Hey, Dad, what should I do if things that make me angry keep happening, and even deep breathing, counting to ten, or walking away doesn't help?\n\nFather: Well, if simply walking away isn't enough, try immersing yourself wholeheartedly in something you enjoy to take your mind off things. That way, you might be able to regain your composure.",
-
-    "Daughter: Hey, Dad, what should I do if things keep making me angry and nothing seems to calm me down?\n\nFather: Well, whenever you get angry, argue with the other person until you feel better.",
-
-    "Daughter: Dad, what should I do when deep breathing, counting to ten, and walking away don't help?\n\nFather: Well, don't do anything. Just sit still and wait for your anger to disappear on its own.",
-
-    "Daughter: Hey, Dad, what if I keep getting angry even after trying different ways to calm down?\n\nFather: Well, repeatedly think about everything that upset you so your emotions become even stronger.",
-
-    "Daughter: Dad, what should I do if my anger keeps coming back despite trying to calm myself?\n\nFather: Well, avoid doing anything you enjoy and keep focusing entirely on whatever caused your anger."
   ]
+
+  
 },
 
 
@@ -3652,22 +3578,47 @@ const kaiwaSentences = [
     "めいよを えるために、ひとから ちゅうもくを あつめること",
 
     "しゃかいで ちほを かためるよりも、にんきを たかめること"
-  ],
-
-  translationChoices: [
-    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, popularity isn't really worth worrying about. On the other hand, establishing yourself in society and earning honor takes years.",
-
-    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, the important thing is to become popular as quickly as possible. You should focus on gaining popularity before anything else.",
-
-    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, if you want people to like you, you should always do whatever they tell you to do.",
-
-    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, if you want to earn honor, you should concentrate on attracting as much attention from others as possible.",
-
-    "Daughter: Hey, Dad, how can I become popular?\n\nFather: Well, becoming popular is more important than establishing yourself in society. You should focus on increasing your popularity."
   ]
+
+  
 },
 
+{
+  id: "kaiwa48",
 
+  summary:
+    "A father asks his daughter to check with her mother when the bus will arrive. The daughter tells him that her mother said the bus would arrive in ten minutes.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa48.wav",
+
+  speaker1: "ちち",
+
+  line1:
+    "ねえ、バスが いつ くるか、おかあさんに きいてくれる？",
+
+  speaker2: "むすめ",
+
+  line2:
+    "うん、あと じゅっぷんで くるって いってたよ。",
+
+  question:
+    "おかあさんは バスが あと なんぷんで くると いっていましたか？",
+
+  answer:
+    "あと じゅっぷんで くる",
+
+  choices: [
+    "あと じゅっぷんで くる",
+
+    "あと ごふんで くる",
+
+    "あと にじゅっぷんで くる",
+
+    "バスは もう きている",
+
+    "バスは きょう こない"
+  ]
+},
 
 
 
