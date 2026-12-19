@@ -1983,6 +1983,118 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa49",
+
+  summary:
+    "A father asks his daughter to move aside so he can pass through. She agrees and lets him go first.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa49.wav",
+
+  speaker1: "ちち",
+  line1:
+    "ねえ、ちょっと とおるから、わきに よってくれる？",
+
+  speaker2: "むすめ",
+  line2:
+    "うん、さきに どうぞ。",
+
+  translation:
+    "Father: Hey, I'm coming through, so could you move aside a little?\n\nDaughter: Sure, go ahead first.",
+
+  question:
+    "なぜ むすめは 「うん、さきに どうぞ。」と いいましたか？",
+
+  answer:
+    "ちちが そこを とおりたがっていたので、わきに よって さきに とおしてあげようと おもったから",
+
+  choices: [
+    "ちちが そこを とおりたがっていたので、わきに よって さきに とおしてあげようと おもったから",
+
+    "ちちに そのばで まっていてほしかったので、さきに いかないように たのんだから",
+
+    "ちちと いっしょに とおりたかったので、わきに よらずに ついていこうと おもったから",
+
+    "ちちが どこへ いくのか しりたかったので、さきに いって たしかめようと おもったから",
+
+    "ちちに べつの みちを とおってほしかったので、じぶんは そのばを うごかないことに したから"
+  ],
+
+  translationChoices: [
+    "Father: Hey, I'm coming through, so could you move aside a little?\n\nDaughter: Sure, go ahead first.",
+
+    "Father: Hey, I'm coming through, so could you move aside a little?\n\nDaughter: No, please wait here. Don't go ahead of me.",
+
+    "Father: Hey, I'm coming through, so could you move aside a little?\n\nDaughter: I want to go with you, so I'll follow you instead of moving aside.",
+
+    "Father: Hey, I'm coming through, so could you move aside a little?\n\nDaughter: Where are you going? I'll go ahead and find out.",
+
+    "Father: Hey, I'm coming through, so could you move aside a little?\n\nDaughter: No, I'm staying right here. Please take another route."
+  ]
+},
+
+
+
+
+{
+  id: "kaiwa50",
+
+  summary:
+    "A daughter asks her father if he wants to play video games with her when he has free time. He enthusiastically agrees and says he would love to play together.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa50.wav",
+
+  speaker1: "むすめ",
+  line1:
+    "ねえ、ちち、ひまなときに わたしと いっしょに ゲームしたい？",
+
+  speaker2: "ちち",
+  line2:
+    "そりゃ もちろん！ぜひ あそびたいよ！",
+
+  translation:
+    "Daughter: Hey, Dad, do you want to play video games with me when you have some free time?\n\nFather: Of course! I'd absolutely love to play with you!",
+
+  question:
+    "なぜ ちちは 「そりゃ もちろん！ぜひ あそびたいよ！」と いいましたか？",
+
+  answer:
+    "むすめと いっしょに ゲームを することを たのしみに していて、ぜひ あそびたいと おもったから",
+
+  choices: [
+    "むすめと いっしょに ゲームを することを たのしみに していて、ぜひ あそびたいと おもったから",
+
+    "ゲームを するのが すきではなく、むすめの さそいを ことわりたいと おもったから",
+
+    "むすめに ひとりで ゲームを してほしくて、じぶんは べつのことを したいと おもったから",
+
+    "いま すぐ ゲームを しなければ ならないと おもい、ほかの よていを すべて とりやめたから",
+
+    "むすめが ゲームを するのを みているだけで よく、いっしょに あそぶ つもりは なかったから"
+  ],
+
+  translationChoices: [
+    "Daughter: Hey, Dad, do you want to play video games with me when you have some free time?\n\nFather: Of course! I'd absolutely love to play with you!",
+
+    "Daughter: Hey, Dad, do you want to play video games with me when you have some free time?\n\nFather: I don't really like playing video games, so I'd rather not play.",
+
+    "Daughter: Hey, Dad, do you want to play video games with me when you have some free time?\n\nFather: I'd rather you play by yourself because I want to do something else.",
+
+    "Daughter: Hey, Dad, do you want to play video games with me when you have some free time?\n\nFather: We have to play right now! I'll cancel all my other plans.",
+
+    "Daughter: Hey, Dad, do you want to play video games with me when you have some free time?\n\nFather: I'd rather just watch you play instead of joining you."
+  ]
+},
+
+
+
+
+
+
+
+
+
+
 
 
 

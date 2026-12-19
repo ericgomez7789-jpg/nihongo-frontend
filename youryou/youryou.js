@@ -3623,6 +3623,85 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa49",
+
+  summary:
+    "A father asks his daughter to move aside so he can pass through. She agrees and politely lets him go first.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa49.wav",
+
+  speaker1: "ちち",
+  line1:
+    "ねえ、ちょっと とおるから、わきに よってくれる？",
+
+  speaker2: "むすめ",
+  line2:
+    "うん、さきに どうぞ。",
+
+  question:
+    "なぜ ちちは むすめに わきに よってほしいと いいましたか？",
+
+  answer:
+    "じぶんが そこを とおりたかったから",
+
+  choices: [
+    "じぶんが そこを とおりたかったから",
+
+    "むすめに さきに とおってほしかったから",
+
+    "むすめと いっしょに そとへ でかけたかったから",
+
+    "むすめが どこへ いくのか しりたかったから",
+
+    "むすめに そのばで まっていてほしかったから"
+  ]
+},
+
+
+
+
+
+{
+  id: "kaiwa50",
+
+  summary:
+    "A daughter asks her father if he wants to play video games with her when he has free time. He enthusiastically agrees and says he would love to play together.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa50.wav",
+
+  speaker1: "むすめ",
+  line1:
+    "ねえ、ちち、ひまなときに わたしと いっしょに ゲームしたい？",
+
+  speaker2: "ちち",
+  line2:
+    "そりゃ もちろん！ぜひ あそびたいよ！",
+
+  question:
+    "ちちは むすめと いっしょに ゲームを したいと おもっていますか？",
+
+  answer:
+    "ぜひ いっしょに あそびたいと おもっている",
+
+  choices: [
+    "ぜひ いっしょに あそびたいと おもっている",
+
+    "ゲームを するのは すきではない",
+
+    "ひまなときでも ひとりで すごしたい",
+
+    "むすめに ひとりで ゲームを してほしい",
+
+    "ゲームより ほかのことを したい"
+  ]
+},
+
+
+
+
+
+
 
 
 

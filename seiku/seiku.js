@@ -1569,6 +1569,69 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa49",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa49.wav",
+
+  idiom:
+    "わきに よる",
+
+  meaning:
+    "to step aside / to move to one side / to make room for someone to pass",
+
+  choices: [
+    "to step aside / to move to one side / to make room for someone to pass",
+
+    "to pass through / to walk past someone or something",
+
+    "to go ahead first / to allow someone to proceed before you",
+
+    "to move closer to someone / to approach another person",
+
+    "to stand in someone's way / to block someone from passing through"
+  ],
+
+  example:
+    "ねえ、ちょっと とおるから、わきに よってくれる？"
+},
+
+
+
+
+
+{
+  id: "kaiwa50",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa50.wav",
+
+  idiom:
+    "そりゃ もちろん",
+
+  meaning:
+    "of course / absolutely / certainly / an enthusiastic expression of agreement",
+
+  choices: [
+    "of course / absolutely / certainly / an enthusiastic expression of agreement",
+
+    "not necessarily / it depends / an expression of uncertainty",
+
+    "probably not / unlikely / an expression of hesitation or doubt",
+
+    "if possible / only if convenient / a conditional willingness to agree",
+
+    "not at all / absolutely not / a strong expression of refusal"
+  ],
+
+  example:
+    "そりゃ もちろん！ぜひ あそびたいよ！"
+},
+
+
+
+
+
+
 
 
 
