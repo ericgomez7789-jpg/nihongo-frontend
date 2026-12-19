@@ -6,17 +6,16 @@ const aparejarSentences = [
   audio: "audio/spanish/aparejar1.wav",
 
   choices: [
-    "Incluso en una situación peligrosa, él no perdió la calma.",
-    "Escapó inmediatamente de la situación peligrosa.",
-    "Se asustó en la situación peligrosa.",
-    "Ignoró la situación peligrosa."
+    "Even in a dangerous situation, he did not lose his composure.",
+    "He immediately escaped from the dangerous situation.",
+    "He became frightened in the dangerous situation.",
+    "He ignored the dangerous situation."
   ],
 
   answer:
-    "Incluso en una situación peligrosa, él no perdió la calma.",
+    "Even in a dangerous situation, he did not lose his composure.",
 
   fun: [
-
     {
       es: "incluso en una situación peligrosa",
       en: "even in a dangerous situation"
@@ -36,7 +35,6 @@ const aparejarSentences = [
       es: "la calma",
       en: "his composure"
     }
-
   ],
 
   chunks: [
@@ -54,17 +52,16 @@ const aparejarSentences = [
   audio: "audio/spanish/aparejar2.wav",
 
   choices: [
-    "Ese día en particular, él no apareció.",
-    "Ese día en particular, él llegó temprano.",
-    "Ese día en particular, él apareció de repente.",
-    "Ese día en particular, él llamó por teléfono."
+    "On that particular day, he did not show up.",
+    "On that particular day, he arrived early.",
+    "On that particular day, he suddenly appeared.",
+    "On that particular day, he called on the phone."
   ],
 
   answer:
-    "Ese día en particular, él no apareció.",
+    "On that particular day, he did not show up.",
 
   fun: [
-
     {
       es: "ese día en particular",
       en: "that particular day"
@@ -79,7 +76,6 @@ const aparejarSentences = [
       es: "no apareció",
       en: "did not appear / did not show up"
     }
-
   ],
 
   chunks: [
@@ -90,24 +86,22 @@ const aparejarSentences = [
 },
 
 
-
 {
   id: "aparejar3",
 
   audio: "audio/spanish/aparejar3.wav",
 
   choices: [
-    "Visité esta ciudad por primera vez en diez años.",
-    "He vivido en esta ciudad durante diez años.",
-    "Visité esta ciudad diez veces este año.",
-    "Me mudé a esta ciudad hace diez años."
+    "I visited this city for the first time in ten years.",
+    "I have lived in this city for ten years.",
+    "I visited this city ten times this year.",
+    "I moved to this city ten years ago."
   ],
 
   answer:
-    "Visité esta ciudad por primera vez en diez años.",
+    "I visited this city for the first time in ten years.",
 
   fun: [
-
     {
       es: "visité",
       en: "I visited"
@@ -127,7 +121,6 @@ const aparejarSentences = [
       es: "en diez años",
       en: "in ten years"
     }
-
   ],
 
   chunks: [
@@ -137,6 +130,14 @@ const aparejarSentences = [
     "en diez años"
   ]
 },
+
+
+
+
+
+
+
+
 
 
 
