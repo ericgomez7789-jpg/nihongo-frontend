@@ -1197,6 +1197,57 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar25",
+
+  audio: "audio/spanish/aparejar25.wav",
+
+  choices: [
+    "Drops keep falling from the completely soaked clothes.",
+    "Water drips slowly from the clothes hanging outside.",
+    "The completely soaked clothes are drying in the sunlight.",
+    "Drops of water stop falling from the wet clothes."
+  ],
+
+  answer:
+    "Drops keep falling from the completely soaked clothes.",
+
+  fun: [
+    {
+      es: "siguen cayendo",
+      en: "keep falling"
+    },
+
+    {
+      es: "gotas",
+      en: "drops"
+    },
+
+    {
+      es: "de la ropa",
+      en: "from the clothes"
+    },
+
+    {
+      es: "completamente empapada",
+      en: "completely soaked"
+    }
+  ],
+
+  chunks: [
+    "siguen cayendo",
+    "gotas",
+    "de la ropa",
+    "completamente empapada"
+  ]
+},
+
+
+
+
+
+
+
 
 
 
