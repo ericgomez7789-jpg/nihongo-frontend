@@ -1155,14 +1155,18 @@ const blackHoleDataset = [
 {
   id: "blackhole59",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole59.wav",
+
   choices: [
     "These are words used when introducing yourself to someone for the first time at a wedding. The speaker says they attended university with the bride.",
     "These are words used when meeting a business client. The speaker says they currently work with the groom.",
     "These are words used when visiting a neighbor. The speaker apologizes for arriving without notice."
   ],
+
   answer: "These are words used when introducing yourself to someone for the first time at a wedding. The speaker says they attended university with the bride.",
-  japanese: "けっこんしきで はじめて おあいする かたへの あいさつです。はじめまして。しんぷと だいがくで ごいっしょ しておりました、ゴメスと もうします。"
+
+  japanese: "けっこんしきで しょうたいめん を ひとに あいさつすることばです。はじめましてしんぷと だいがくで ごいっしょして おりました。ごめすと もうします。"
 },
+
 
 {
   id: "blackhole60",
@@ -1223,6 +1227,24 @@ const blackHoleDataset = [
 },
 
 
+
+
+
+
+{
+  id: "blackhole64",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole64.wav",
+
+  choices: [
+    "These are words used when complimenting a bride at her wedding. The speaker tells her that her wedding dress suits her very well.",
+    "These are words used when helping a bride choose a wedding dress at a bridal shop. The speaker recommends trying on another dress.",
+    "These are words used when complimenting a wedding guest on her appearance. The speaker says her formal outfit looks very elegant."
+  ],
+
+  answer: "These are words used when complimenting a bride at her wedding. The speaker tells her that her wedding dress suits her very well.",
+
+  japanese: "はなよめさん、ウェディングドレスが とても よく にあっていますね。"
+},
 
 
 

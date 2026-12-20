@@ -8331,6 +8331,11 @@ const blackHoleDataset = [
   ]
 },
 
+
+
+
+
+
 {
   id: "blackhole59",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole59.wav",
@@ -8343,8 +8348,9 @@ const blackHoleDataset = [
 
   answer: "These are words used when introducing yourself to someone for the first time at a wedding. The speaker says they attended university with the bride.",
 
-  japanese: "けっこんしきで はじめて おあいする かたへの あいさつです。はじめまして。しんぷと だいがくで ごいっしょ しておりました、ゴメスと もうします。",
-  hiragana: "けっこんしきで はじめて おあいする かたへの あいさつです。はじめまして。しんぷと だいがくで ごいっしょして おりました、ごめすと もうします。",
+  japanese: "けっこんしきで しょうたいめん を ひとに あいさつすることばです。はじめまして。しんぷと だいがくで ごいっしょして おりました。ごめすと もうします。",
+
+  hiragana: "けっこんしきで しょうたいめん を ひとに あいさつすることばです。はじめまして。しんぷと だいがくで ごいっしょして おりました。ごめすと もうします。",
 
   acceptedAnswers: [
     "At a wedding, I introduced myself as Gomez and explained that I attended university with the bride.",
@@ -8396,6 +8402,11 @@ const blackHoleDataset = [
     "business associate"
   ]
 },
+
+
+
+
+
 
 {
   id: "blackhole60",
@@ -8667,6 +8678,79 @@ const blackHoleDataset = [
   ]
 },
 
+
+
+
+
+{
+  id: "blackhole64",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole64.wav",
+
+  choices: [
+    "These are words used when complimenting a bride at her wedding. The speaker tells her that her wedding dress suits her very well.",
+    "These are words used when helping a bride choose a wedding dress at a bridal shop. The speaker recommends trying on another dress.",
+    "These are words used when complimenting a wedding guest on her appearance. The speaker says her formal outfit looks very elegant."
+  ],
+
+  answer: "These are words used when complimenting a bride at her wedding. The speaker tells her that her wedding dress suits her very well.",
+
+  japanese: "花嫁さん、ウェディングドレスが とても よく 似合っていますね。",
+  hiragana: "はなよめさん、ウェディングドレスが とても よく にあっていますね。",
+
+  acceptedAnswers: [
+    "At a wedding, I complimented the bride and told her that her wedding dress suited her very well.",
+    "I politely told the bride that her wedding dress looked wonderful on her.",
+    "I complimented the bride on how beautifully her wedding dress suited her.",
+    "At the wedding ceremony, I told the bride that she looked lovely in her wedding dress.",
+    "I respectfully complimented the bride and said that her wedding gown suited her perfectly.",
+    "I told the bride that her wedding dress looked very flattering on her.",
+    "At the wedding, I expressed admiration for how well the bride's wedding dress suited her."
+  ],
+
+  gistConcepts: [
+    [
+      "bride",
+      "the bride",
+      "bride at her wedding",
+      "newlywed bride"
+    ],
+    [
+      "wedding dress",
+      "wedding gown",
+      "bridal gown",
+      "bridal dress"
+    ],
+    [
+      "complimented",
+      "compliment",
+      "suited her",
+      "suits her",
+      "looked wonderful",
+      "looked lovely",
+      "looked beautiful",
+      "looked flattering",
+      "suited her perfectly",
+      "suited her very well"
+    ]
+  ],
+
+  gistContradictions: [
+    "bridal shop",
+    "wedding dress shopping",
+    "trying on dresses",
+    "try another dress",
+    "different dress",
+    "recommended another dress",
+    "helping choose a dress",
+    "wedding guest",
+    "female guest",
+    "guest's outfit",
+    "formal outfit",
+    "formal dress",
+    "elegant guest",
+    "complimented a guest"
+  ]
+},
 
 
 

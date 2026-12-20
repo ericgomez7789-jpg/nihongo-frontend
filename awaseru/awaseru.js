@@ -7328,6 +7328,16 @@ audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole2.wav",
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
 {
   id: "blackhole59",
 
@@ -7349,19 +7359,19 @@ audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole2.wav",
       en: "at a wedding"
     },
     {
-      jp: "はじめて おあいする かたへの",
-      romaji: "hajimete oai suru kata e no",
-      en: "to someone I am meeting for the first time"
+      jp: "しょうたいめん を ひとに",
+      romaji: "shotaimen o hito ni",
+      en: "to a person I am meeting for the first time"
     },
     {
-      jp: "あいさつです",
-      romaji: "aisatsu desu",
-      en: "this is a greeting"
+      jp: "あいさつすることばです",
+      romaji: "aisatsu suru kotoba desu",
+      en: "these are words used to greet someone"
     },
     {
-      jp: "しんぷと だいがくで",
-      romaji: "shinpu to daigaku de",
-      en: "with the bride at university"
+      jp: "はじめましてしんぷと だいがくで",
+      romaji: "hajimemashite shinpu to daigaku de",
+      en: "Nice to meet you. At university with the bride"
     },
     {
       jp: "ごいっしょして おりました",
@@ -7377,13 +7387,23 @@ audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole2.wav",
 
   chunks: [
     "けっこんしきで",
-    "はじめて おあいする かたへの",
-    "あいさつです",
-    "しんぷと だいがくで",
+    "しょうたいめん を ひとに",
+    "あいさつすることばです",
+    "はじめましてしんぷと だいがくで",
     "ごいっしょして おりました",
     "ごめすと もうします"
   ]
 },
+
+
+
+
+
+
+
+
+
+
 
 {
   id: "blackhole60",
@@ -7613,6 +7633,66 @@ audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole2.wav",
   ]
 },
 
+
+
+
+
+{
+  id: "blackhole64",
+
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole64.wav",
+
+  choices: [
+    "These are words used when complimenting a bride at her wedding. The speaker tells her that her wedding dress suits her very well.",
+    "These are words used when helping a bride choose a wedding dress at a bridal shop. The speaker recommends trying on another dress.",
+    "These are words used when complimenting a wedding guest on her appearance. The speaker says her formal outfit looks very elegant."
+  ],
+
+  answer:
+    "These are words used when complimenting a bride at her wedding. The speaker tells her that her wedding dress suits her very well.",
+
+  fun: [
+    {
+      jp: "はなよめさん",
+      romaji: "hanayome-san",
+      en: "bride"
+    },
+    {
+      jp: "ウェディングドレスが",
+      romaji: "weddingu doresu ga",
+      en: "the wedding dress"
+    },
+    {
+      jp: "とても",
+      romaji: "totemo",
+      en: "very"
+    },
+    {
+      jp: "よく",
+      romaji: "yoku",
+      en: "well"
+    },
+    {
+      jp: "にあっています",
+      romaji: "niatte imasu",
+      en: "suits you"
+    },
+    {
+      jp: "ね",
+      romaji: "ne",
+      en: "isn't it / you know"
+    }
+  ],
+
+  chunks: [
+    "はなよめさん",
+    "ウェディングドレスが",
+    "とても",
+    "よく",
+    "にあっています",
+    "ね"
+  ]
+},
 
 
 
