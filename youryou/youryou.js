@@ -1,887 +1,4322 @@
 const awaseruHonyaku = [
 {
-    id: "honyaku1",
-   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru1.wav",
-    japanese: "彼は危険な状況にあっても、冷静さを失わなかった。",
-    hiragana: "かれは きけんな じょうきょうに あっても、れいせいさを うしなわなかった。",
-    answer: "Even in a dangerous situation, he did not lose his composure.",
-    choices: [
-        "Even in a dangerous situation, he did not lose his composure.",
-        "He escaped from the dangerous situation immediately.",
-        "He became frightened in the dangerous situation.",
-        "He ignored the dangerous situation."
+  id: "honyaku1",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru1.wav",
+
+  japanese: "彼は危険な状況にあっても、冷静さを失わなかった。",
+  hiragana: "かれは きけんな じょうきょうに あっても、れいせいさを うしなわなかった。",
+
+  answer: "Even in a dangerous situation, he did not lose his composure.",
+
+  choices: [
+    "Even in a dangerous situation, he did not lose his composure.",
+    "He escaped from the dangerous situation immediately.",
+    "He became frightened in the dangerous situation.",
+    "He ignored the dangerous situation."
+  ],
+
+  acceptedAnswers: [
+    "He remained calm even in a dangerous situation.",
+    "Despite being in danger, he kept his composure.",
+    "He did not panic even though the situation was dangerous.",
+    "He maintained his calm in the face of danger.",
+    "Even when faced with danger, he stayed composed.",
+    "He managed to keep a cool head despite the dangerous circumstances.",
+    "He remained collected and did not lose his calm despite the danger."
+  ],
+
+  gistConcepts: [
+    [
+      "he",
+      "him",
+      "his"
+    ],
+    [
+      "danger",
+      "dangerous",
+      "dangerous situation",
+      "dangerous circumstances",
+      "in danger",
+      "faced with danger",
+      "despite the danger"
+    ],
+    [
+      "remained calm",
+      "stayed calm",
+      "kept calm",
+      "kept his composure",
+      "did not lose composure",
+      "did not panic",
+      "kept a cool head",
+      "stayed composed",
+      "remained collected"
     ]
+  ],
+
+  gistContradictions: [
+    "escaped",
+    "ran away",
+    "fled",
+    "left immediately",
+    "became frightened",
+    "got scared",
+    "panicked",
+    "lost his composure",
+    "lost control",
+    "ignored the danger",
+    "pretended nothing happened",
+    "was unaware of the danger"
+  ]
 },
 
 {
-    id: "honyaku2",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru2.wav",
-    japanese: "その日に限って、彼は出てこなかった。",
-    hiragana: "その ひ に かぎって、かれは でてこなかった。",
-    answer: "Only on that day, he did not show up.",
-    choices: [
-        "Only on that day, he did not show up.",
-        "He came early only on that day.",
-        "He was late every day.",
-        "He decided not to leave that day."
+  id: "honyaku2",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru2.wav",
+
+  japanese: "その日に限って、彼は出てこなかった。",
+  hiragana: "その ひ に かぎって、かれは でてこなかった。",
+
+  answer: "Only on that day, he did not show up.",
+
+  choices: [
+    "Only on that day, he did not show up.",
+    "He came early only on that day.",
+    "He was late every day.",
+    "He decided not to leave that day."
+  ],
+
+  acceptedAnswers: [
+    "For some reason, he did not show up on that particular day.",
+    "He failed to appear on that day of all days.",
+    "It was on that very day that he did not come out.",
+    "He happened not to appear on that specific day.",
+    "On that particular day, he unexpectedly failed to show up.",
+    "He did not come out on that day of all days.",
+    "For once, he was nowhere to be seen on that particular day."
+  ],
+
+  gistConcepts: [
+    [
+      "he",
+      "him"
+    ],
+    [
+      "that day",
+      "particular day",
+      "specific day",
+      "that very day",
+      "day of all days",
+      "on that occasion"
+    ],
+    [
+      "did not show up",
+      "didn't show up",
+      "failed to appear",
+      "did not appear",
+      "didn't come out",
+      "did not come out",
+      "was nowhere to be seen",
+      "did not turn up"
     ]
+  ],
+
+  gistContradictions: [
+    "came early",
+    "arrived early",
+    "showed up early",
+    "was late every day",
+    "always late",
+    "every day",
+    "decided not to leave",
+    "stayed home intentionally",
+    "refused to leave",
+    "showed up",
+    "appeared as usual",
+    "came on time"
+  ]
 },
 
 {
-    id: "honyaku3",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru3.wav",
-    japanese: "その町を十年ぶりに訪れた。",
-    hiragana: "そのまちを じゅうねんぶりに おとずれた。",
-    answer: "I visited that town for the first time in ten years.",
-    choices: [
-        "I visited that town for the first time in ten years.",
-        "I moved to that town ten years ago.",
-        "I lived in that town for ten years.",
-        "I left that town after ten years."
+  id: "honyaku3",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru3.wav",
+
+  japanese: "その町を十年ぶりに訪れた。",
+  hiragana: "そのまちを じゅうねんぶりに おとずれた。",
+
+  answer: "I visited that town for the first time in ten years.",
+
+  choices: [
+    "I visited that town for the first time in ten years.",
+    "I moved to that town ten years ago.",
+    "I lived in that town for ten years.",
+    "I left that town after ten years."
+  ],
+
+  acceptedAnswers: [
+    "I returned to that town after ten years.",
+    "I visited the town again for the first time in a decade.",
+    "It had been ten years since my last visit to that town.",
+    "I went back to that town after a ten-year absence.",
+    "I revisited the town after not going there for ten years.",
+    "After a decade away, I finally visited that town again.",
+    "I made my first visit to that town in ten years."
+  ],
+
+  gistConcepts: [
+    [
+      "town",
+      "that town",
+      "the town",
+      "place"
+    ],
+    [
+      "ten years",
+      "10 years",
+      "decade",
+      "ten-year",
+      "after a decade"
+    ],
+    [
+      "visited again",
+      "revisited",
+      "returned",
+      "went back",
+      "visited after",
+      "first visit in",
+      "had not visited",
+      "hadn't visited"
     ]
+  ],
+
+  gistContradictions: [
+    "moved to",
+    "relocated",
+    "started living",
+    "lived there for ten years",
+    "resided for ten years",
+    "left the town",
+    "departed",
+    "moved away",
+    "visited for ten years",
+    "stayed for ten years",
+    "first time ever",
+    "never visited before"
+  ]
 },
 
 {
-    id: "honyaku4",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru4.wav",
-    japanese: "テレビを見ながらお菓子を食べていた。",
-    hiragana: "テレビを みながら おかしを たべていた。",
-    answer: "I was eating snacks while watching TV.",
-    choices: [
-        "I was eating snacks while watching TV.",
-        "I turned off the TV before eating snacks.",
-        "I was studying while watching TV.",
-        "I bought snacks and a television."
+  id: "honyaku4",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru4.wav",
+
+  japanese: "テレビを見ながらお菓子を食べていた。",
+  hiragana: "テレビを みながら おかしを たべていた。",
+
+  answer: "I was eating snacks while watching TV.",
+
+  choices: [
+    "I was eating snacks while watching TV.",
+    "I turned off the TV before eating snacks.",
+    "I was studying while watching TV.",
+    "I bought snacks and a television."
+  ],
+
+  acceptedAnswers: [
+    "I ate snacks while watching television.",
+    "I was watching TV and eating snacks at the same time.",
+    "I was having some snacks as I watched television.",
+    "While watching TV, I was eating something sweet.",
+    "I snacked while I watched television.",
+    "I was enjoying some treats while watching TV.",
+    "I was eating sweets and watching television simultaneously."
+  ],
+
+  gistConcepts: [
+    [
+      "television",
+      "TV",
+      "watching TV",
+      "watching television",
+      "watched TV"
+    ],
+    [
+      "snacks",
+      "sweets",
+      "treats",
+      "candy",
+      "snack food",
+      "something sweet"
+    ],
+    [
+      "while",
+      "at the same time",
+      "simultaneously",
+      "as I watched",
+      "while watching",
+      "eating",
+      "snacking"
     ]
+  ],
+
+  gistContradictions: [
+    "turned off the TV",
+    "switched off",
+    "before watching",
+    "before eating",
+    "studying",
+    "doing homework",
+    "reading textbooks",
+    "bought snacks",
+    "purchased",
+    "bought a television",
+    "after watching TV",
+    "stopped watching"
+  ]
 },
 
 {
-    id: "honyaku5",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru5.wav",
-    japanese: "運動してから、彼はぐっしょり汗まみれだった。",
-    hiragana: "うんどうしてから、かれは ぐっしょり あせまみれだった。",
-    answer: "After exercising, he was completely soaked in sweat.",
-    choices: [
-        "After exercising, he was completely soaked in sweat.",
-        "After exercising, he took a shower.",
-        "He was soaked by the rain after exercising.",
-        "He stopped exercising because he was tired."
+  id: "honyaku5",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru5.wav",
+
+  japanese: "運動してから、彼はぐっしょり汗まみれだった。",
+  hiragana: "うんどうしてから、かれは ぐっしょり あせまみれだった。",
+
+  answer: "After exercising, he was completely soaked in sweat.",
+
+  choices: [
+    "After exercising, he was completely soaked in sweat.",
+    "After exercising, he took a shower.",
+    "He was soaked by the rain after exercising.",
+    "He stopped exercising because he was tired."
+  ],
+
+  acceptedAnswers: [
+    "He was drenched in sweat after exercising.",
+    "After working out, he was completely covered in sweat.",
+    "He was soaking wet with perspiration after his workout.",
+    "Following exercise, he was absolutely dripping with sweat.",
+    "He became thoroughly sweaty after exercising.",
+    "After physical activity, he was drenched from sweating.",
+    "He was completely sweat-soaked after his workout."
+  ],
+
+  gistConcepts: [
+    [
+      "he",
+      "him",
+      "his"
+    ],
+    [
+      "exercise",
+      "exercising",
+      "workout",
+      "working out",
+      "physical activity",
+      "after exercising",
+      "after his workout"
+    ],
+    [
+      "sweat",
+      "sweaty",
+      "perspiration",
+      "drenched in sweat",
+      "covered in sweat",
+      "soaked in sweat",
+      "dripping with sweat",
+      "sweat-soaked"
     ]
+  ],
+
+  gistContradictions: [
+    "took a shower",
+    "showered",
+    "washed himself",
+    "rain",
+    "rainwater",
+    "soaked by rain",
+    "got rained on",
+    "stopped exercising",
+    "quit exercising",
+    "because he was tired",
+    "exhaustion made him stop",
+    "remained dry"
+  ]
 },
 
 {
-    id: "honyaku6",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru6.wav",
-    japanese: "結局、一つの包みだけ届くことになった。",
-    hiragana: "けっきょく、ひとつ の つつみ だけ とどくことに なった。",
-    answer: "In the end, only one package ended up arriving.",
-    choices: [
-        "In the end, only one package ended up arriving.",
-        "In the end, all of the packages arrived.",
-        "Only one package was sent yesterday.",
-        "The package arrived earlier than expected."
+  id: "honyaku6",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru6.wav",
+
+  japanese: "結局、一つの包みだけ届くことになった。",
+  hiragana: "けっきょく、ひとつ の つつみ だけ とどくことに なった。",
+
+  answer: "In the end, only one package ended up arriving.",
+
+  choices: [
+    "In the end, only one package ended up arriving.",
+    "In the end, all of the packages arrived.",
+    "Only one package was sent yesterday.",
+    "The package arrived earlier than expected."
+  ],
+
+  acceptedAnswers: [
+    "Ultimately, only one package was going to arrive.",
+    "In the end, it turned out that just one parcel would be delivered.",
+    "Eventually, the arrangement was for only one package to arrive.",
+    "It was ultimately decided that only one parcel would be delivered.",
+    "In the end, only a single package was expected to arrive.",
+    "Ultimately, things worked out so that just one package would be delivered.",
+    "The final outcome was that only one parcel would arrive."
+  ],
+
+  gistConcepts: [
+    [
+      "package",
+      "parcel",
+      "delivery",
+      "shipment",
+      "wrapped package"
+    ],
+    [
+      "one",
+      "only one",
+      "just one",
+      "single",
+      "one package",
+      "one parcel"
+    ],
+    [
+      "in the end",
+      "ultimately",
+      "eventually",
+      "final outcome",
+      "turned out",
+      "would arrive",
+      "would be delivered",
+      "ended up"
     ]
-},
+  ],
 
-
-{
-    id: "honyaku7",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru7.wav",
-    japanese: "試合に勝つどころじゃない。練習さえ足りないんだ。だから勝負をするたびに負ける。",
-    hiragana: "しあい に かつ どころじゃない。れんしゅう さえ たりない んだ。だから しょうぶ を する たびに まける。",
-    answer: "Winning a match is out of the question. I don't even practice enough, so I lose every time I compete.",
-    choices: [
-        "Winning a match is out of the question. I don't even practice enough, so I lose every time I compete.",
-        "I practice hard every day, so I usually win my matches.",
-        "I rarely compete, but I still win most of the time.",
-        "I don't like matches, so I never play them."
-    ]
-},
-
-{
-    id: "honyaku8",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru8.wav",
-    japanese: "突然誰かが決意を固めて襲いかかってきたら、自分を守れるかどうかわからない。",
-    hiragana: "とつぜん だれかが けついを かためて おそいかかってきたら、じぶんを まもれるかどうか わからない。",
-    answer: "If someone suddenly made up their mind and attacked me, I don't know whether I could protect myself.",
-    choices: [
-        "If someone suddenly made up their mind and attacked me, I don't know whether I could protect myself.",
-        "If someone asked me for help unexpectedly, I would help them immediately.",
-        "If someone suddenly arrived, I would invite them inside.",
-        "If someone challenged me to a game, I would probably win."
-    ]
-},
-
-{
-    id: "honyaku9",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru9.wav",
-    japanese: "猫をかわいがっているし、家族みたいなもんだしね。",
-    hiragana: "ねこを かわいがっているし、かぞくみたいな もんだしね。",
-    answer: "I dote on my cat, and it's basically family to me.",
-    choices: [
-        "I dote on my cat, and it's basically family to me.",
-        "My cat often runs away from home.",
-        "My family adopted a cat last week.",
-        "I do not really like cats."
-    ]
-},
-
-{
-    id: "honyaku10",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru10.wav",
-    japanese: "集まりへ行く前に、雨がやむまで待つつもりだ。",
-    hiragana: "あつまりへ いくまえに、あめが やむまで まつつもりだ。",
-    answer: "Before going to the gathering, I plan to wait until the rain stops.",
-    choices: [
-        "Before going to the gathering, I plan to wait until the rain stops.",
-        "I went to the gathering after the rain stopped.",
-        "I plan to leave the gathering before it rains.",
-        "The gathering was canceled because of the rain."
-    ]
-},
-
-
-
-{
-    id: "honyaku11",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru11.wav",
-    japanese: "君の年頃では、もっと分別があって然るべきだ。",
-    hiragana: "きみ の としごろ では、もっと ふんべつ が あって しかるべき だ。",
-    answer: "Someone your age should have more good judgment.",
-    choices: [
-        "Someone your age should have more good judgment.",
-        "Someone your age should spend more time studying.",
-        "Someone your age should be working full-time already.",
-        "Someone your age should travel more often."
-    ]
+  gistContradictions: [
+    "all packages",
+    "every package",
+    "multiple packages",
+    "several packages arrived",
+    "sent yesterday",
+    "shipped yesterday",
+    "mailed yesterday",
+    "earlier than expected",
+    "arrived early",
+    "ahead of schedule",
+    "no packages arrived",
+    "nothing was delivered"
+  ]
 },
 
 {
-    id: "honyaku12",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru12.wav",
-    japanese: "雨がしとしと降っている。",
-    hiragana: "あめが しとしと ふっている。",
-    answer: "The rain is falling softly.",
-    choices: [
-        "The rain is falling softly.",
-        "The rain is pouring down.",
-        "The wind is blowing gently.",
-        "The snow is fluttering down."
+  id: "honyaku7",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru7.wav",
+
+  japanese: "試合に勝つどころじゃない。練習さえ足りないんだ。だから勝負をするたびに負ける。",
+  hiragana: "しあい に かつ どころじゃない。れんしゅう さえ たりない んだ。だから しょうぶ を する たびに まける。",
+
+  answer: "Winning a match is out of the question. I don't even practice enough, so I lose every time I compete.",
+
+  choices: [
+    "Winning a match is out of the question. I don't even practice enough, so I lose every time I compete.",
+    "I practice hard every day, so I usually win my matches.",
+    "I rarely compete, but I still win most of the time.",
+    "I don't like matches, so I never play them."
+  ],
+
+  acceptedAnswers: [
+    "I cannot expect to win because I do not practice enough and lose every match.",
+    "Winning is impossible when I barely practice, so I always lose when competing.",
+    "I do not even train enough to think about winning, and I lose every time.",
+    "I lack sufficient practice, so winning is out of reach and I keep losing.",
+    "I never win my matches because I have not practiced nearly enough.",
+    "I am nowhere near ready to win because I do not train enough and always lose.",
+    "My practice is insufficient, so I lose whenever I compete instead of winning."
+  ],
+
+  gistConcepts: [
+    [
+      "practice",
+      "training",
+      "train",
+      "rehearsal",
+      "preparation",
+      "not enough practice",
+      "insufficient training"
+    ],
+    [
+      "winning",
+      "win",
+      "cannot win",
+      "winning is impossible",
+      "out of the question",
+      "out of reach",
+      "not ready to win"
+    ],
+    [
+      "lose every time",
+      "always lose",
+      "keep losing",
+      "lose every match",
+      "never win",
+      "lose whenever I compete",
+      "repeated defeats"
     ]
+  ],
+
+  gistContradictions: [
+    "practice hard every day",
+    "train enough",
+    "practice regularly",
+    "usually win",
+    "always win",
+    "win most matches",
+    "rarely compete",
+    "hardly ever compete",
+    "never play",
+    "do not like matches",
+    "avoid competitions",
+    "undefeated"
+  ]
 },
 
 {
-    id: "honyaku13",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru13.wav",
-    japanese: "星がきらきら輝いている。",
-    hiragana: "ほしが きらきら かがやいている。",
-    answer: "The stars are sparkling.",
-    choices: [
-        "The stars are sparkling.",
-        "The rain is falling softly.",
-        "The wind is blowing gently.",
-        "The snow is fluttering down."
+  id: "honyaku8",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru8.wav",
+
+  japanese: "突然誰かが決意を固めて襲いかかってきたら、自分を守れるかどうかわからない。",
+  hiragana: "とつぜん だれかが けついを かためて おそいかかってきたら、じぶんを まもれるかどうか わからない。",
+
+  answer: "If someone suddenly made up their mind and attacked me, I don't know whether I could protect myself.",
+
+  choices: [
+    "If someone suddenly made up their mind and attacked me, I don't know whether I could protect myself.",
+    "If someone asked me for help unexpectedly, I would help them immediately.",
+    "If someone suddenly arrived, I would invite them inside.",
+    "If someone challenged me to a game, I would probably win."
+  ],
+
+  acceptedAnswers: [
+    "If someone suddenly decided to attack me, I am unsure whether I could defend myself.",
+    "I do not know if I could protect myself against someone who unexpectedly attacked me.",
+    "If someone made up their mind to assault me without warning, I might not be able to defend myself.",
+    "I am uncertain whether I could defend myself if someone suddenly came at me.",
+    "If someone unexpectedly attacked me with determination, I would not know whether I could protect myself.",
+    "I am not sure I could defend myself if someone suddenly launched an attack.",
+    "If someone abruptly decided to attack me, I would be unsure of my ability to protect myself."
+  ],
+
+  gistConcepts: [
+    [
+      "someone",
+      "somebody",
+      "another person",
+      "a person"
+    ],
+    [
+      "suddenly attacked",
+      "unexpectedly attacked",
+      "attack",
+      "assault",
+      "came at me",
+      "launched an attack",
+      "decided to attack",
+      "without warning"
+    ],
+    [
+      "protect myself",
+      "defend myself",
+      "self-defense",
+      "unsure",
+      "uncertain",
+      "do not know if",
+      "not sure whether",
+      "might not be able"
     ]
+  ],
+
+  gistContradictions: [
+    "asked for help",
+    "requested assistance",
+    "helped immediately",
+    "suddenly arrived",
+    "invited inside",
+    "welcomed into my home",
+    "challenged me to a game",
+    "game competition",
+    "probably win",
+    "definitely win",
+    "certain I could defend",
+    "guaranteed safety"
+  ]
 },
 
 {
-    id: "honyaku14",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru14.wav",
-    japanese: "風に吹かれた木の葉がさらさら音を立てる。",
-    hiragana: "かぜに ふかれた このはが さらさら おとを たてる。",
-    answer: "The leaves rustle softly in the wind.",
-    choices: [
-        "The leaves rustle softly in the wind.",
-        "The stars are sparkling.",
-        "The rain is pouring down.",
-        "The grass is swaying gently."
+  id: "honyaku9",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru9.wav",
+
+  japanese: "猫をかわいがっているし、家族みたいなもんだしね。",
+  hiragana: "ねこを かわいがっているし、かぞくみたいな もんだしね。",
+
+  answer: "I dote on my cat, and it's basically family to me.",
+
+  choices: [
+    "I dote on my cat, and it's basically family to me.",
+    "My cat often runs away from home.",
+    "My family adopted a cat last week.",
+    "I do not really like cats."
+  ],
+
+  acceptedAnswers: [
+    "I love my cat dearly and consider it part of the family.",
+    "I am very affectionate toward my cat because it feels like family.",
+    "I cherish my cat and treat it like a family member.",
+    "My cat is practically family to me, and I adore it.",
+    "I care deeply for my cat and see it as part of my family.",
+    "I spoil my cat with affection because it is like family.",
+    "I am very fond of my cat and think of it as a member of the family."
+  ],
+
+  gistConcepts: [
+    [
+      "cat",
+      "my cat",
+      "kitty",
+      "pet cat",
+      "feline"
+    ],
+    [
+      "love",
+      "adore",
+      "cherish",
+      "dote on",
+      "care deeply",
+      "very fond",
+      "affectionate",
+      "spoil with affection"
+    ],
+    [
+      "family",
+      "part of the family",
+      "family member",
+      "like family",
+      "member of my family",
+      "practically family"
     ]
+  ],
+
+  gistContradictions: [
+    "runs away",
+    "ran away",
+    "escaped from home",
+    "adopted last week",
+    "recently adopted",
+    "got a cat last week",
+    "do not like cats",
+    "don't like cats",
+    "dislike cats",
+    "hate cats",
+    "not attached",
+    "not part of the family"
+  ]
 },
 
 {
-    id: "honyaku15",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru15.wav",
-    japanese: "雨がざあざあ降っている。",
-    hiragana: "あめが ざあざあ ふっている。",
-    answer: "The rain is pouring down.",
-    choices: [
-        "The rain is pouring down.",
-        "The rain is falling softly.",
-        "The stars are sparkling.",
-        "The wind is blowing gently."
-    ]
-},
+  id: "honyaku10",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru10.wav",
 
-{
-    id: "honyaku16",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru16.wav",
-    japanese: "雪がひらひら舞い落ちている。",
-    hiragana: "ゆきが ひらひら まいおちている。",
-    answer: "The snow is fluttering down.",
-    choices: [
-        "The snow is fluttering down.",
-        "The rain is pouring down.",
-        "The leaves rustle softly in the wind.",
-        "The stars are sparkling."
-    ]
-},
+  japanese: "集まりへ行く前に、雨がやむまで待つつもりだ。",
+  hiragana: "あつまりへ いくまえに、あめが やむまで まつつもりだ。",
 
-{
-    id: "honyaku17",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru17.wav",
-    japanese: "草がゆらゆら揺れている。",
-    hiragana: "くさが ゆらゆら ゆれている。",
-    answer: "The grass is swaying gently.",
-    choices: [
-        "The grass is swaying gently.",
-        "The snow is fluttering down.",
-        "The rain is pouring down.",
-        "The wind is blowing gently."
-    ]
-},
+  answer: "Before going to the gathering, I plan to wait until the rain stops.",
 
-{
-    id: "honyaku18",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru18.wav",
-    japanese: "風がそよそよ吹いている。",
-    hiragana: "かぜが そよそよ ふいている。",
-    answer: "The wind is blowing gently.",
-    choices: [
-        "The wind is blowing gently.",
-        "The grass is swaying gently.",
-        "The rain is pouring down.",
-        "The snow is fluttering down."
-    ]
-},
+  choices: [
+    "Before going to the gathering, I plan to wait until the rain stops.",
+    "I went to the gathering after the rain stopped.",
+    "I plan to leave the gathering before it rains.",
+    "The gathering was canceled because of the rain."
+  ],
 
-{
-    id: "honyaku19",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru19.wav",
-    japanese: "波打ち際では波がざぶざぶ打ち寄せる。",
-    hiragana: "なみうちぎわでは なみが ざぶざぶ うちよせる。",
-    answer: "At the water's edge, the waves crash against the shore.",
-    choices: [
-        "At the water's edge, the waves crash against the shore.",
-        "The wind is blowing gently.",
-        "The grass is swaying gently.",
-        "The stars are sparkling."
-    ]
-},
+  acceptedAnswers: [
+    "I intend to wait for the rain to stop before heading to the gathering.",
+    "I am planning to stay until the rain ends and then go to the gathering.",
+    "Before attending the gathering, I will wait for the rain to let up.",
+    "I plan to go to the gathering only after the rain has stopped.",
+    "I intend to hold off on leaving for the gathering until the rain clears.",
+    "I am going to wait until it stops raining before going to the gathering.",
+    "My plan is to wait for the rain to end before attending the gathering."
+  ],
 
-{
-    id: "honyaku20",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru20.wav",
-    japanese: "滝がごうごうと流れ落ちてきました。",
-    hiragana: "たきが ごうごうと ながれおちて きました。",
-    answer: "The waterfall came cascading down with a mighty roar.",
-    choices: [
-        "The waterfall came cascading down with a mighty roar.",
-        "The stars are sparkling.",
-        "The wind is blowing gently.",
-        "The snow is fluttering down."
+  gistConcepts: [
+    [
+      "gathering",
+      "meeting",
+      "get-together",
+      "event",
+      "social gathering",
+      "group gathering"
+    ],
+    [
+      "rain",
+      "raining",
+      "rain stops",
+      "rain ends",
+      "stops raining",
+      "rain clears",
+      "rain lets up"
+    ],
+    [
+      "plan to wait",
+      "intend to wait",
+      "will wait",
+      "going to wait",
+      "before going",
+      "before attending",
+      "hold off",
+      "wait until"
     ]
-},
+  ],
 
-{
-    id: "honyaku21",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru21.wav",
-    japanese: "ドアをばたんと叩きつける。",
-    hiragana: "どあを ばたんと たたきつける。",
-    answer: "He slammed the door shut with a bang.",
-    choices: [
-        "He slammed the door shut with a bang.",
-        "The waterfall came cascading down with a mighty roar.",
-        "The wind is blowing gently.",
-        "The stars are sparkling."
-    ]
-},
-  
-
-{
-    id: "honyaku22",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru22.wav",
-    japanese: "ろうそくの火がちらちらと揺れる。",
-    hiragana: "ろうそく の ひが ちらちらと ゆれる。",
-    answer: "The candle flame flickers.",
-    choices: [
-        "The candle flame flickers.",
-        "He slammed the door shut with a bang.",
-        "The stars are sparkling.",
-        "The waterfall came cascading down with a mighty roar."
-    ]
-},
-
-{
-    id: "honyaku23",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru23.wav",
-    japanese: "渚では僕が海の水をばしゃばしゃとはね上げていました。",
-    hiragana: "なぎさでは ぼくが うみの みずを ばしゃばしゃと はねあげていました。",
-    answer: "At the water's edge, I was splashing seawater around.",
-    choices: [
-        "At the water's edge, I was splashing seawater around.",
-        "The candle flame flickers.",
-        "He slammed the door shut with a bang.",
-        "The waterfall came cascading down with a mighty roar."
-    ]
-},
-
-{
-    id: "honyaku24",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru24.wav",
-    japanese: "お風呂の湯気がもくもくと立ちのぼっていく。",
-    hiragana: "おふろ の ゆげが もくもく と たちのぼって いく。",
-    answer: "Steam from the bath rises in thick billowing clouds.",
-    choices: [
-        "Steam from the bath rises in thick billowing clouds.",
-        "At the water's edge, I was splashing seawater around.",
-        "The candle flame flickers.",
-        "The waterfall came cascading down with a mighty roar."
-    ]
-},
-
-{
-    id: "honyaku25",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru25.wav",
-    japanese: "びしょびしょ水まみれの服から、しずくがぽろぽろ垂れてくる。",
-    hiragana: "びしょびしょ みずまみれ の ふくから、しずくが ぽろぽろ たれてくる。",
-    answer: "Droplets keep dripping from soaking-wet clothes.",
-    choices: [
-        "Droplets keep dripping from soaking-wet clothes.",
-        "Steam from the bath rises in thick billowing clouds.",
-        "At the water's edge, I was splashing seawater around.",
-        "The waterfall came cascading down with a mighty roar."
-    ]
-},
-
-{
-    id: "honyaku26",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru26.wav",
-    japanese: "日がうらうら輝いてくる。",
-    hiragana: "ひ が うらうら かがやいてくる。",
-    answer: "The sunlight begins to shine warmly and serenely.",
-    choices: [
-        "The sunlight begins to shine warmly and serenely.",
-        "Droplets keep dripping from soaking-wet clothes.",
-        "Steam from the bath rises in thick billowing clouds.",
-        "The candle flame flickers."
-    ]
-},
-
-{
-    id: "honyaku27",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru27.wav",
-    japanese: "稲妻があっという間にぴかっと光ってきた。",
-    hiragana: "いなずまが あっというまに ぴかっと ひかってきた。",
-    answer: "Lightning flashed in an instant.",
-    choices: [
-        "Lightning flashed in an instant.",
-        "The sunlight begins to shine warmly and serenely.",
-        "Droplets keep dripping from soaking-wet clothes.",
-        "Steam from the bath rises in thick billowing clouds."
-    ]
-},
-
-{
-    id: "honyaku28",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru28.wav",
-    japanese: "雷がごろごろと鳴りました。",
-    hiragana: "かみなりが ごろごろと なりました。",
-    answer: "Thunder rumbled across the sky.",
-    choices: [
-        "Thunder rumbled across the sky.",
-        "Lightning flashed in an instant.",
-        "The sunlight begins to shine warmly and serenely.",
-        "Droplets keep dripping from soaking-wet clothes."
-    ]
-},
-
-{
-    id: "honyaku29",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru29.wav",
-    japanese: "勉強の準備はできた？",
-    hiragana: "べんきょう の じゅんび は できた？",
-    answer: "Are you ready to study?",
-    choices: [
-        "Are you ready to study?",
-        "Thunder rumbled across the sky.",
-        "Lightning flashed in an instant.",
-        "The sunlight begins to shine warmly and serenely."
-    ]
-},
-
-{
-    id: "honyaku30",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru30.wav",
-    japanese: "君に勉強の準備をしてほしい。",
-    hiragana: "きみに べんきょうの じゅんびを して ほしい。",
-    answer: "I want you to prepare for studying.",
-    choices: [
-        "I want you to prepare for studying.",
-        "Are you ready to study?",
-        "Thunder rumbled across the sky.",
-        "Lightning flashed in an instant."
-    ]
+  gistContradictions: [
+    "went to the gathering",
+    "already went",
+    "had attended",
+    "left the gathering",
+    "leave the gathering",
+    "before it rains",
+    "before the rain starts",
+    "gathering was canceled",
+    "gathering was cancelled",
+    "event canceled",
+    "canceled because of rain",
+    "went despite the rain"
+  ]
 },
 
 
 
-{
-    id: "honyaku31",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru31.wav",
-    japanese: "光を灯したのは誰ですか。",
-    hiragana: "ひかりを ともした のは だれ ですか。",
-    answer: "Who lit the light?",
-    choices: [
-        "Who lit the light?",
-        "Who turned off the light?",
-        "Who opened the window?",
-        "Who lit the candle?"
-    ]
-},
 
-{
-    id: "honyaku32",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru32.wav",
-    japanese: "蛇口から水がどばどばと吹き出してきて、だんだんさらさらと流れるようになり、やがてちょろちょろになってきた。",
-    hiragana: "じゃぐち から みず が どばどばと ふきだしてきて、だんだん さらさらと ながれる ように なり、やがて ちょろちょろに なってきた。",
-    answer: "Water came gushing out of the faucet, gradually flowed smoothly, and eventually became a trickle.",
-    choices: [
-        "Water came gushing out of the faucet, gradually flowed smoothly, and eventually became a trickle.",
-        "Water stopped coming out of the faucet completely.",
-        "The faucet began leaking droplets onto the floor.",
-        "Water overflowed from the sink and flooded the room."
-    ]
-},
-{
-    id: "honyaku33",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru33.wav",
-    japanese: "どうしてもと言うのなら、一緒に旅行に行きます。",
-    hiragana: "どうしても と いう の なら、いっしょ に りょこう に いきます。",
-    answer: "If you insist, I'll go on a trip with you.",
-    choices: [
-        "If you insist, I'll go on a trip with you.",
-        "If you insist, I'll stay home and rest.",
-        "If you insist, I'll travel by myself.",
-        "If you insist, I'll cancel the trip."
-    ]
-},
 
-{
-    id: "honyaku34",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru34.wav",
-    japanese: "部屋では服が至る所にばらばらに散らかっています。",
-    hiragana: "へやでは ふくが いたる ところに ばらばらに ちらかっています。",
-    answer: "The clothes are scattered all over the room.",
-    choices: [
-        "The clothes are scattered all over the room.",
-        "The clothes are neatly folded and organized in the room.",
-        "The clothes are hanging outside to dry.",
-        "The clothes are packed away in a suitcase."
-    ]
-},
 
-{
-    id: "honyaku35",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru35.wav",
-    japanese: "せっかく一緒にいるんだから、鬼ごっこしましょうか。",
-    hiragana: "せっかく いっしょに いるんだから、おにごっこ しましょうか。",
-    answer: "Since we're already together, shall we play tag?",
-    choices: [
-        "Since we're already together, shall we play tag?",
-        "Since we're already together, shall we study quietly?",
-        "Since we're already together, shall we go shopping?",
-        "Since we're already together, shall we watch a movie?"
-    ]
-},
 
-{
-    id: "honyaku36",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru36.wav",
-    japanese: "鏡を見る時は、いつでも鏡を通して自分の姿がはっきり映ります。",
-    hiragana: "かがみを みる ときは、いつでも かがみを とおして じぶんの すがたが はっきり うつります。",
-    answer: "When you look in a mirror, your reflection always appears clearly through it.",
-    choices: [
-        "When you look in a mirror, your reflection always appears clearly through it.",
-        "When you look in a mirror, your voice always comes through it clearly.",
-        "When you look in a mirror, a different person always appears through it.",
-        "When you look in a mirror, you can always walk through it."
-    ]
-},
 
-{
-    id: "honyaku37",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru37.wav",
-    japanese: "見るからに割れやすそうな瓶だったので、落ちるとすぐに粉々に砕けた。",
-    hiragana: "みるからに われやすそうな びん だったので、おちると すぐに こなごなに くだけた。",
-    answer: "The bottle looked obviously fragile, so it shattered into pieces as soon as it fell.",
-    choices: [
-        "The bottle looked obviously fragile, so it shattered into pieces as soon as it fell.",
-        "The bottle looked very strong, so it bounced when it fell.",
-        "The bottle looked expensive, so everyone bought one.",
-        "The bottle looked large, so it could not be moved."
-    ]
-},
 
-{
-    id: "honyaku38",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru38.wav",
-    japanese: "どんなに身だしなみを整えても、身なりがめちゃくちゃ乱れてしまいます。",
-    hiragana: "どんなに みだしなみを ととのえても、みなりが めちゃくちゃ みだれて しまいます。",
-    answer: "No matter how much I groom myself, my appearance ends up extremely disheveled.",
-    choices: [
-        "No matter how much I groom myself, my appearance ends up extremely disheveled.",
-        "No matter how much I exercise, I always become stronger immediately.",
-        "No matter how much I study, I never need to take a test.",
-        "No matter how much I sleep, I never feel tired."
-    ]
-},
 
-{
-    id: "honyaku39",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru39.wav",
-    japanese: "風がひゅうひゅうと吹きすさび、荒れ狂っていた。",
-    hiragana: "かぜが ひゅうひゅうと ふきすさび、あれくるっていた。",
-    answer: "The wind was howling fiercely with a whistling sound and raging wildly.",
-    choices: [
-        "The wind was howling fiercely with a whistling sound and raging wildly.",
-        "The wind became calm, and the weather turned pleasant.",
-        "A gentle breeze carried flower petals across the field.",
-        "The wind suddenly stopped, and everything became quiet."
-    ]
-},
-
-{
-    id: "honyaku40",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru40.wav",
-    japanese: "集まりで、私はひそひそと話していました。",
-    hiragana: "あつまりで、わたしは ひそひそと はなしていました。",
-    answer: "I was whispering at a gathering.",
-    choices: [
-        "I was whispering at a gathering.",
-        "I was giving a speech at a gathering.",
-        "I was singing loudly at home.",
-        "I was talking on the phone at the station."
-    ]
-},
 
 
 
 {
-    id: "honyaku41",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru41.wav",
-    japanese: "夜を明かして、へとへとに疲れ、勉強にうんざりしていましたが、やっとの思いで終えました。",
-    hiragana: "よ を あかして、へとへと に つかれ、べんきょう に うんざりして いました が、やっと の おもい で おえました。",
-    answer: "After pulling an all-nighter, I was utterly exhausted and fed up with studying, but I finally managed to finish it through sheer effort.",
-    choices: [
-        "After pulling an all-nighter, I was utterly exhausted and fed up with studying, but I finally managed to finish it through sheer effort.",
-        "After sleeping all night, I happily finished my studies without difficulty.",
-        "I enjoyed studying so much that I wished it would never end.",
-        "I finished my studies immediately without feeling tired at all."
+  id: "honyaku11",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru11.wav",
+
+  japanese: "君の年頃では、もっと分別があって然るべきだ。",
+  hiragana: "きみ の としごろ では、もっと ふんべつ が あって しかるべき だ。",
+
+  answer: "Someone your age should have more good judgment.",
+
+  choices: [
+    "Someone your age should have more good judgment.",
+    "Someone your age should spend more time studying.",
+    "Someone your age should be working full-time already.",
+    "Someone your age should travel more often."
+  ],
+
+  acceptedAnswers: [
+    "At your age, you should have better judgment.",
+    "Someone of your age ought to show more common sense.",
+    "You should be more sensible at your age.",
+    "At your stage in life, you should demonstrate greater maturity and judgment.",
+    "You are old enough to know better.",
+    "A person your age should exercise better judgment.",
+    "You should have developed more discretion by your age."
+  ],
+
+  gistConcepts: [
+    [
+      "your age",
+      "someone your age",
+      "person your age",
+      "at your age",
+      "old enough",
+      "stage in life"
+    ],
+    [
+      "judgment",
+      "good judgment",
+      "common sense",
+      "discretion",
+      "maturity",
+      "sensibility",
+      "sound judgment"
+    ],
+    [
+      "should",
+      "ought to",
+      "expected to",
+      "should know better",
+      "more",
+      "better",
+      "greater"
     ]
+  ],
+
+  gistContradictions: [
+    "study more",
+    "studying",
+    "homework",
+    "schoolwork",
+    "working full-time",
+    "full-time job",
+    "employment",
+    "get a job",
+    "travel more",
+    "travel often",
+    "go on trips",
+    "vacation",
+    "too young to understand",
+    "already has good judgment"
+  ]
 },
 
 {
-    id: "honyaku42",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru42.wav",
-    japanese: "あなたはテレビを見てばかりいて、だらだらしながら体を惜しんでいる。",
-    hiragana: "あなたは テレビを みてばかりいて、だらだら しながら からだを おしんでいる。",
-    answer: "You do nothing but watch television, laze around, and avoid exerting yourself.",
-    choices: [
-        "You do nothing but watch television, laze around, and avoid exerting yourself.",
-        "You watch television while exercising hard every day.",
-        "You rarely watch television because you are busy working.",
-        "You spend all your free time helping others and staying active."
+  id: "honyaku12",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru12.wav",
+
+  japanese: "雨がしとしと降っている。",
+  hiragana: "あめが しとしと ふっている。",
+
+  answer: "The rain is falling softly.",
+
+  choices: [
+    "The rain is falling softly.",
+    "The rain is pouring down.",
+    "The wind is blowing gently.",
+    "The snow is fluttering down."
+  ],
+
+  acceptedAnswers: [
+    "It is raining gently.",
+    "A soft rain is falling.",
+    "The rain is coming down lightly.",
+    "It is drizzling softly.",
+    "A gentle drizzle is falling.",
+    "The rain is falling quietly and steadily.",
+    "It is raining lightly and softly."
+  ],
+
+  gistConcepts: [
+    [
+      "rain",
+      "raining",
+      "rainfall",
+      "drizzle",
+      "drizzling"
+    ],
+    [
+      "softly",
+      "gently",
+      "lightly",
+      "quietly",
+      "mildly",
+      "delicately"
+    ],
+    [
+      "falling",
+      "coming down",
+      "drizzling",
+      "raining",
+      "falling steadily",
+      "light rain"
     ]
+  ],
+
+  gistContradictions: [
+    "pouring",
+    "heavy rain",
+    "downpour",
+    "torrential",
+    "raining heavily",
+    "wind",
+    "breeze",
+    "blowing",
+    "snow",
+    "snowfall",
+    "snowflakes",
+    "blizzard",
+    "storm"
+  ]
 },
 
 {
-    id: "honyaku43",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru43.wav",
-    japanese: "問題を解くのは辛い目に遭ったが、ぎりぎりどうにか乗り越えた。",
-    hiragana: "もんだいを とくのは つらい めに あったが、ぎりぎり どうにか のりこえた。",
-    answer: "Solving the problem put me through a hard time, but I somehow barely managed to overcome it.",
-    choices: [
-        "Solving the problem put me through a hard time, but I somehow barely managed to overcome it.",
-        "Solving the problem was easy, and I finished it immediately without any effort.",
-        "I gave up on solving the problem because it was too difficult.",
-        "I avoided the problem and asked someone else to solve it."
+  id: "honyaku13",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru13.wav",
+
+  japanese: "星がきらきら輝いている。",
+  hiragana: "ほしが きらきら かがやいている。",
+
+  answer: "The stars are sparkling.",
+
+  choices: [
+    "The stars are sparkling.",
+    "The rain is falling softly.",
+    "The wind is blowing gently.",
+    "The snow is fluttering down."
+  ],
+
+  acceptedAnswers: [
+    "The stars are twinkling.",
+    "The stars are shining brightly.",
+    "The stars are glittering in the sky.",
+    "The stars are shimmering.",
+    "The stars are sparkling brightly.",
+    "The stars are gleaming and twinkling.",
+    "The stars are shining with a sparkling light."
+  ],
+
+  gistConcepts: [
+    [
+      "stars",
+      "star",
+      "starlight",
+      "starry sky"
+    ],
+    [
+      "sparkling",
+      "twinkling",
+      "glittering",
+      "shimmering",
+      "gleaming",
+      "shining"
+    ],
+    [
+      "brightly",
+      "sparkling light",
+      "twinkling light",
+      "glimmering",
+      "radiant",
+      "shining brightly"
     ]
+  ],
+
+  gistContradictions: [
+    "rain",
+    "raining",
+    "drizzle",
+    "wind",
+    "breeze",
+    "blowing",
+    "snow",
+    "snowfall",
+    "snowflakes",
+    "fluttering down",
+    "clouds",
+    "stars disappeared",
+    "dark sky"
+  ]
 },
 
 {
-    id: "honyaku44",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru44.wav",
-    japanese: "森で道に迷ったあと、やっとがらんとした丸太小屋に行き着くと、ごうごうと吹き付ける風で、窓ががたがたとがたついてきました。",
-    hiragana: "もりで みちに まよったあと、やっと がらんとした まるたごやに いきつくと、ごうごうと ふきつける かぜで、まどが がたがたと がたついてきました。",
-    answer: "After getting lost in the forest, I finally reached an empty log cabin, and the windows began rattling from the roaring wind blowing against it.",
-    choices: [
-        "After getting lost in the forest, I finally reached an empty log cabin, and the windows began rattling from the roaring wind blowing against it.",
-        "I found my way through the forest easily and arrived at a busy cabin on a calm day.",
-        "The forest was quiet, and the windows of the cabin stayed completely still.",
-        "I avoided the cabin and continued wandering through the forest until morning."
+  id: "honyaku14",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru14.wav",
+
+  japanese: "風に吹かれた木の葉がさらさら音を立てる。",
+  hiragana: "かぜに ふかれた このはが さらさら おとを たてる。",
+
+  answer: "The leaves rustle softly in the wind.",
+
+  choices: [
+    "The leaves rustle softly in the wind.",
+    "The stars are sparkling.",
+    "The rain is pouring down.",
+    "The grass is swaying gently."
+  ],
+
+  acceptedAnswers: [
+    "The leaves make a soft rustling sound in the breeze.",
+    "The wind causes the leaves to rustle gently.",
+    "The leaves softly rustle as the wind blows.",
+    "A gentle rustling sound comes from the leaves in the wind.",
+    "The leaves whisper softly as they are blown by the breeze.",
+    "The wind blows through the leaves, making them rustle quietly.",
+    "The leaves make a light swishing sound in the wind."
+  ],
+
+  gistConcepts: [
+    [
+      "leaves",
+      "tree leaves",
+      "foliage",
+      "leaf",
+      "leaves of trees"
+    ],
+    [
+      "wind",
+      "breeze",
+      "blowing wind",
+      "wind blowing",
+      "blown by the wind"
+    ],
+    [
+      "rustle",
+      "rustling",
+      "soft rustling",
+      "swishing",
+      "whispering",
+      "soft sound",
+      "rustle gently",
+      "rustle quietly"
     ]
+  ],
+
+  gistContradictions: [
+    "stars",
+    "sparkling",
+    "twinkling",
+    "rain",
+    "pouring",
+    "downpour",
+    "grass",
+    "grass swaying",
+    "swaying grass",
+    "snow",
+    "waterfall",
+    "leaves falling",
+    "leaves completely still"
+  ]
 },
 
 {
-    id: "honyaku45",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru45.wav",
-    japanese: "空を通り抜ける飛行機が、ごうごうと音を立てていた。",
-    hiragana: "そらを とおりぬける ひこうきが、ごうごうと おとを たてていた。",
-    answer: "An airplane passing through the sky was making a roaring sound.",
-    choices: [
-        "An airplane passing through the sky was making a roaring sound.",
-        "An airplane was flying silently through the sky without making any noise.",
-        "A bird was singing softly as it flew through the sky.",
-        "A helicopter landed quietly in a field."
+  id: "honyaku15",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru15.wav",
+
+  japanese: "雨がざあざあ降っている。",
+  hiragana: "あめが ざあざあ ふっている。",
+
+  answer: "The rain is pouring down.",
+
+  choices: [
+    "The rain is pouring down.",
+    "The rain is falling softly.",
+    "The stars are sparkling.",
+    "The wind is blowing gently."
+  ],
+
+  acceptedAnswers: [
+    "It is raining heavily.",
+    "The rain is coming down in torrents.",
+    "There is a heavy downpour.",
+    "Rain is pouring down hard.",
+    "It is raining very hard.",
+    "The rain is falling heavily.",
+    "A strong downpour of rain is falling."
+  ],
+
+  gistConcepts: [
+    [
+      "rain",
+      "raining",
+      "rainfall",
+      "downpour"
+    ],
+    [
+      "heavy",
+      "heavily",
+      "hard",
+      "strong",
+      "intense",
+      "torrential",
+      "very hard"
+    ],
+    [
+      "pouring",
+      "pouring down",
+      "coming down in torrents",
+      "raining heavily",
+      "heavy downpour",
+      "falling heavily"
     ]
+  ],
+
+  gistContradictions: [
+    "softly",
+    "gently",
+    "lightly",
+    "drizzling",
+    "light rain",
+    "gentle rain",
+    "stars",
+    "sparkling",
+    "twinkling",
+    "wind",
+    "breeze",
+    "blowing gently",
+    "snow"
+  ]
 },
 
 {
-    id: "honyaku46",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru46.wav",
-    japanese: "木のドアが閉まった時、がたんと音を立てました。",
-    hiragana: "きの ドアが しまった とき、がたんと おとを たてました。",
-    answer: "When the wooden door closed, it made a clunking sound.",
-    choices: [
-        "When the wooden door closed, it made a clunking sound.",
-        "When the wooden door opened, it made no sound at all.",
-        "A wooden table fell over with a loud crash.",
-        "The wooden door rattled continuously in the wind."
+  id: "honyaku16",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru16.wav",
+
+  japanese: "雪がひらひら舞い落ちている。",
+  hiragana: "ゆきが ひらひら まいおちている。",
+
+  answer: "The snow is fluttering down.",
+
+  choices: [
+    "The snow is fluttering down.",
+    "The rain is pouring down.",
+    "The leaves rustle softly in the wind.",
+    "The stars are sparkling."
+  ],
+
+  acceptedAnswers: [
+    "Snowflakes are gently fluttering down.",
+    "The snow is drifting softly toward the ground.",
+    "Snowflakes are floating gracefully downward.",
+    "The snow is falling in a fluttering motion.",
+    "Snowflakes are softly dancing through the air.",
+    "The snow is lightly drifting down from the sky.",
+    "Snowflakes are fluttering gently as they fall."
+  ],
+
+  gistConcepts: [
+    [
+      "snow",
+      "snowflakes",
+      "snowfall",
+      "flakes of snow"
+    ],
+    [
+      "fluttering",
+      "drifting",
+      "floating",
+      "dancing",
+      "gently floating",
+      "softly drifting"
+    ],
+    [
+      "falling",
+      "falling down",
+      "descending",
+      "toward the ground",
+      "downward",
+      "from the sky",
+      "falling gently"
     ]
+  ],
+
+  gistContradictions: [
+    "rain",
+    "pouring rain",
+    "downpour",
+    "leaves",
+    "rustling leaves",
+    "wind blowing through leaves",
+    "stars",
+    "sparkling stars",
+    "twinkling",
+    "heavy rain",
+    "snow melting",
+    "snow stopped",
+    "snow on the ground"
+  ]
 },
 
 {
-    id: "honyaku47",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru47.wav",
-    japanese: "はあはあという息遣いの音がする。",
-    hiragana: "はあはあと いう いきづかいの おとが する。",
-    answer: "I can hear the sound of someone breathing heavily, going 'huff, huff.'",
-    choices: [
-        "I can hear the sound of someone breathing heavily, going 'huff, huff.'",
-        "I can hear birds chirping cheerfully in the distance.",
-        "I can hear a clock ticking quietly on the wall.",
-        "I can hear leaves rustling softly in the wind."
+  id: "honyaku17",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru17.wav",
+
+  japanese: "草がゆらゆら揺れている。",
+  hiragana: "くさが ゆらゆら ゆれている。",
+
+  answer: "The grass is swaying gently.",
+
+  choices: [
+    "The grass is swaying gently.",
+    "The snow is fluttering down.",
+    "The rain is pouring down.",
+    "The wind is blowing gently."
+  ],
+
+  acceptedAnswers: [
+    "The grass is gently swaying back and forth.",
+    "The blades of grass are moving softly from side to side.",
+    "The grass is slowly rocking back and forth.",
+    "The grass is moving in a gentle swaying motion.",
+    "The grass is softly waving.",
+    "The blades of grass are gently shifting back and forth.",
+    "The grass is swaying slowly and rhythmically."
+  ],
+
+  gistConcepts: [
+    [
+      "grass",
+      "blades of grass",
+      "grassy plants",
+      "grass blades"
+    ],
+    [
+      "swaying",
+      "moving back and forth",
+      "rocking",
+      "waving",
+      "shifting",
+      "moving side to side"
+    ],
+    [
+      "gently",
+      "softly",
+      "slowly",
+      "rhythmically",
+      "gentle motion",
+      "swaying motion"
     ]
+  ],
+
+  gistContradictions: [
+    "snow",
+    "snowflakes",
+    "fluttering down",
+    "rain",
+    "pouring",
+    "downpour",
+    "wind is blowing",
+    "strong wind",
+    "gusting wind",
+    "grass is still",
+    "not moving",
+    "grass was cut",
+    "grass growing"
+  ]
 },
 
 {
-    id: "honyaku48",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru48.wav",
-    japanese: "崖の際に立っていると、どきどきした。",
-    hiragana: "がけの きわに たっていると、どきどきした。",
-    answer: "When I was standing at the edge of the cliff, my heart was pounding with nervousness.",
-    choices: [
-        "When I was standing at the edge of the cliff, my heart was pounding with nervousness.",
-        "When I was walking through a peaceful meadow, I felt completely relaxed.",
-        "When I was sitting beside the lake, I listened to the gentle waves.",
-        "When I was reading a book indoors, I forgot about the passing time."
-    ]
-},
+  id: "honyaku18",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru18.wav",
 
+  japanese: "風がそよそよ吹いている。",
+  hiragana: "かぜが そよそよ ふいている。",
 
-{
-    id: "honyaku49",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru49.wav",
-    japanese: "油を売るくらいなら、一肌脱いでくれるとうれしいな。",
-    hiragana: "あぶらを うる くらいなら、ひとはだ ぬいで くれると うれしいな。",
-    answer: "Instead of loafing around, I wish you would lend a hand and help out.",
-    choices: [
-        "Instead of loafing around, I wish you would lend a hand and help out.",
-        "Instead of helping everyone, I wish you would take a day off and relax.",
-        "Instead of studying hard, I wish you would spend more time playing games.",
-        "Instead of cleaning the house, I wish you would go for a walk outside."
-    ]
-},
+  answer: "The wind is blowing gently.",
 
-{
-    id: "honyaku50",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru50.wav",
-    japanese: "かくれんぼ中、耳を澄ませて隠れていたが、誰も探しに来なかった。",
-    hiragana: "かくれんぼちゅう、みみを すませて かくれていたが、だれも さがしに こなかった。",
-    answer: "While playing hide-and-seek, I listened carefully and stayed hidden, but nobody came to look for me.",
-    choices: [
-        "While playing hide-and-seek, I listened carefully and stayed hidden, but nobody came to look for me.",
-        "While playing hide-and-seek, I shouted loudly and immediately revealed my hiding place.",
-        "While playing hide-and-seek, I fell asleep, and everyone quickly found me.",
-        "While playing hide-and-seek, I stopped hiding and went searching for the others."
-    ]
-},
+  choices: [
+    "The wind is blowing gently.",
+    "The grass is swaying gently.",
+    "The rain is pouring down.",
+    "The snow is fluttering down."
+  ],
 
-{
-    id: "honyaku51",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru51.wav",
-    japanese: "鐘をりんりんと鳴らす代わりに、男の人がコツンとドアをたたきました。",
-    hiragana: "かねを りんりんと ならす かわりに、おとこのひとが コツンと ドアを たたきました。",
-    answer: "Instead of ringing the bell, the man lightly knocked on the door.",
-    choices: [
-        "Instead of ringing the bell, the man lightly knocked on the door.",
-        "Instead of knocking on the door, the man repeatedly rang the bell.",
-        "Instead of entering through the door, the man opened a window.",
-        "Instead of waiting outside, the man immediately walked into the house."
-    ]
-},
+  acceptedAnswers: [
+    "A gentle breeze is blowing.",
+    "The wind is softly blowing.",
+    "A light breeze is passing through.",
+    "The breeze is blowing softly.",
+    "The wind is moving gently.",
+    "A mild wind is blowing.",
+    "A soft breeze is flowing through the air."
+  ],
 
-{
-    id: "honyaku52",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru52.wav",
-    japanese: "猫がにゃあと鳴いた。",
-    hiragana: "ねこが にゃあと ないた。",
-    answer: "The cat meowed.",
-    choices: [
-        "The cat meowed.",
-        "The cat barked loudly.",
-        "The cat flew through the sky.",
-        "The cat quietly fell asleep."
+  gistConcepts: [
+    [
+      "wind",
+      "breeze",
+      "air",
+      "light wind",
+      "gentle breeze"
+    ],
+    [
+      "blowing",
+      "moving",
+      "flowing",
+      "passing through",
+      "breezing"
+    ],
+    [
+      "gently",
+      "softly",
+      "lightly",
+      "mildly",
+      "gentle",
+      "soft",
+      "light breeze"
     ]
-},
+  ],
 
-{
-    id: "honyaku53",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru53.wav",
-    japanese: "虎ががおーとほえた。",
-    hiragana: "とらが がおーと ほえた。",
-    answer: "The tiger roared.",
-    choices: [
-        "The tiger roared.",
-        "The tiger meowed softly.",
-        "The tiger swam across the ocean.",
-        "The tiger climbed a tall building."
-    ]
+  gistContradictions: [
+    "grass",
+    "grass swaying",
+    "blades of grass",
+    "rain",
+    "pouring",
+    "downpour",
+    "snow",
+    "snowflakes",
+    "fluttering snow",
+    "strong wind",
+    "violent gusts",
+    "storm",
+    "wind stopped"
+  ]
 },
 
 {
-    id: "honyaku54",
-    audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru54.wav",
-    japanese: "あや、夜更けまで暇にあかせて勉強するとはね。",
-    hiragana: "あや、よふけまで ひまに あかせて べんきょうする とはね。",
-    answer: "Wow, to think you'd spend your free time studying until late at night.",
-    choices: [
-        "Wow, to think you'd spend your free time studying until late at night.",
-        "Wow, to think you'd sleep all day because you were tired.",
-        "Wow, to think you'd spend your free time playing games all night.",
-        "Wow, to think you'd quit studying before sunset."
+  id: "honyaku19",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru19.wav",
+
+  japanese: "波打ち際では波がざぶざぶ打ち寄せる。",
+  hiragana: "なみうちぎわでは なみが ざぶざぶ うちよせる。",
+
+  answer: "At the water's edge, the waves crash against the shore.",
+
+  choices: [
+    "At the water's edge, the waves crash against the shore.",
+    "The wind is blowing gently.",
+    "The grass is swaying gently.",
+    "The stars are sparkling."
+  ],
+
+  acceptedAnswers: [
+    "The waves splash against the shoreline.",
+    "At the shore, waves come crashing in.",
+    "The waves repeatedly wash against the water's edge.",
+    "Waves surge and splash along the shoreline.",
+    "The waves crash and splash against the beach.",
+    "At the water's edge, waves roll in with splashing sounds.",
+    "The waves wash ashore with a loud splashing sound."
+  ],
+
+  gistConcepts: [
+    [
+      "waves",
+      "wave",
+      "ocean waves",
+      "sea waves",
+      "water waves"
+    ],
+    [
+      "shore",
+      "shoreline",
+      "beach",
+      "water's edge",
+      "coast",
+      "seashore"
+    ],
+    [
+      "crash",
+      "crashing",
+      "splash",
+      "splashing",
+      "wash ashore",
+      "wash against",
+      "surge",
+      "roll in"
     ]
+  ],
+
+  gistContradictions: [
+    "wind",
+    "gentle breeze",
+    "blowing gently",
+    "grass",
+    "swaying grass",
+    "stars",
+    "sparkling",
+    "twinkling",
+    "waterfall",
+    "river",
+    "still water",
+    "calm lake",
+    "waves stopped"
+  ]
+},
+
+{
+  id: "honyaku20",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru20.wav",
+
+  japanese: "滝がごうごうと流れ落ちてきました。",
+  hiragana: "たきが ごうごうと ながれおちて きました。",
+
+  answer: "The waterfall came cascading down with a mighty roar.",
+
+  choices: [
+    "The waterfall came cascading down with a mighty roar.",
+    "The stars are sparkling.",
+    "The wind is blowing gently.",
+    "The snow is fluttering down."
+  ],
+
+  acceptedAnswers: [
+    "The waterfall thundered down with a powerful roar.",
+    "Water came crashing down the waterfall with a loud roaring sound.",
+    "The waterfall cascaded downward with tremendous force and noise.",
+    "The waterfall rushed down with a thunderous sound.",
+    "The waterfall poured down with a deep, powerful roar.",
+    "The water thundered down the falls with a mighty rumble.",
+    "The waterfall came rushing down loudly and forcefully."
+  ],
+
+  gistConcepts: [
+    [
+      "waterfall",
+      "falls",
+      "water falls",
+      "cascading waterfall"
+    ],
+    [
+      "cascading",
+      "rushing down",
+      "pouring down",
+      "falling water",
+      "crashing down",
+      "flowing downward"
+    ],
+    [
+      "roar",
+      "roaring",
+      "thundering",
+      "thunderous",
+      "loud",
+      "powerful sound",
+      "mighty rumble",
+      "forcefully"
+    ]
+  ],
+
+  gistContradictions: [
+    "stars",
+    "sparkling",
+    "twinkling",
+    "wind",
+    "gentle breeze",
+    "blowing softly",
+    "snow",
+    "snowflakes",
+    "fluttering down",
+    "silent waterfall",
+    "quiet stream",
+    "gentle trickle",
+    "water stopped flowing"
+  ]
 },
 
 
+
+
+
+
+
+
+
+
+
+
+{
+  id: "honyaku21",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru21.wav",
+
+  japanese: "ドアをばたんと叩きつける。",
+  hiragana: "どあを ばたんと たたきつける。",
+
+  answer: "He slammed the door shut with a bang.",
+
+  choices: [
+    "He slammed the door shut with a bang.",
+    "The waterfall came cascading down with a mighty roar.",
+    "The wind is blowing gently.",
+    "The stars are sparkling."
+  ],
+
+  acceptedAnswers: [
+    "He slammed the door with a loud bang.",
+    "The door was slammed shut noisily.",
+    "He forcefully shut the door with a bang.",
+    "Someone slammed the door closed with a loud noise.",
+    "The door was banged shut forcefully.",
+    "He closed the door violently, making a loud bang.",
+    "The door slammed shut with a sharp banging sound."
+  ],
+
+  gistConcepts: [
+    [
+      "door",
+      "the door",
+      "doorway"
+    ],
+    [
+      "slammed",
+      "slammed shut",
+      "banged shut",
+      "forcefully closed",
+      "shut forcefully",
+      "closed violently"
+    ],
+    [
+      "bang",
+      "loud bang",
+      "banging sound",
+      "loud noise",
+      "sharp bang",
+      "noisily"
+    ]
+  ],
+
+  gistContradictions: [
+    "waterfall",
+    "cascading water",
+    "mighty roar",
+    "wind",
+    "breeze",
+    "blowing gently",
+    "stars",
+    "sparkling",
+    "twinkling",
+    "opened the door",
+    "closed quietly",
+    "softly shut"
+  ]
+},
+
+{
+  id: "honyaku22",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru22.wav",
+
+  japanese: "ろうそくの火がちらちらと揺れる。",
+  hiragana: "ろうそく の ひが ちらちらと ゆれる。",
+
+  answer: "The candle flame flickers.",
+
+  choices: [
+    "The candle flame flickers.",
+    "He slammed the door shut with a bang.",
+    "The stars are sparkling.",
+    "The waterfall came cascading down with a mighty roar."
+  ],
+
+  acceptedAnswers: [
+    "The flame of the candle is flickering.",
+    "The candlelight flickers softly.",
+    "The candle's flame wavers.",
+    "The flame on the candle is gently flickering.",
+    "The candle flame is wavering back and forth.",
+    "The candlelight is trembling and flickering.",
+    "The flame of the candle dances gently."
+  ],
+
+  gistConcepts: [
+    [
+      "candle",
+      "candle flame",
+      "candlelight",
+      "flame of the candle"
+    ],
+    [
+      "flame",
+      "fire",
+      "light",
+      "candle fire"
+    ],
+    [
+      "flickers",
+      "flickering",
+      "wavers",
+      "wavering",
+      "trembling",
+      "dancing",
+      "fluctuating"
+    ]
+  ],
+
+  gistContradictions: [
+    "door",
+    "slammed",
+    "bang",
+    "stars",
+    "sparkling stars",
+    "twinkling stars",
+    "waterfall",
+    "cascading",
+    "roaring water",
+    "flame went out",
+    "extinguished",
+    "blew out the candle"
+  ]
+},
+
+{
+  id: "honyaku23",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru23.wav",
+
+  japanese: "渚では僕が海の水をばしゃばしゃとはね上げていました。",
+  hiragana: "なぎさでは ぼくが うみの みずを ばしゃばしゃと はねあげていました。",
+
+  answer: "At the water's edge, I was splashing seawater around.",
+
+  choices: [
+    "At the water's edge, I was splashing seawater around.",
+    "The candle flame flickers.",
+    "He slammed the door shut with a bang.",
+    "The waterfall came cascading down with a mighty roar."
+  ],
+
+  acceptedAnswers: [
+    "I was splashing seawater at the shoreline.",
+    "At the beach, I was splashing water around.",
+    "I splashed seawater into the air near the shore.",
+    "I was playfully splashing ocean water at the water's edge.",
+    "I was making splashes with seawater along the beach.",
+    "At the seaside, I was splashing the water about.",
+    "I was splashing ocean water upward while standing near the shore."
+  ],
+
+  gistConcepts: [
+    [
+      "sea",
+      "seawater",
+      "ocean",
+      "ocean water",
+      "saltwater"
+    ],
+    [
+      "shore",
+      "shoreline",
+      "beach",
+      "water's edge",
+      "seaside",
+      "coast"
+    ],
+    [
+      "splashing",
+      "splashed",
+      "splash",
+      "splashing around",
+      "splashing upward",
+      "throwing water",
+      "making splashes"
+    ]
+  ],
+
+  gistContradictions: [
+    "candle",
+    "flame",
+    "flickering",
+    "door",
+    "slammed",
+    "bang",
+    "waterfall",
+    "cascading waterfall",
+    "roaring waterfall",
+    "drinking seawater",
+    "swimming underwater",
+    "watching the waves"
+  ]
+},
+
+{
+  id: "honyaku24",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru24.wav",
+
+  japanese: "お風呂の湯気がもくもくと立ちのぼっていく。",
+  hiragana: "おふろ の ゆげが もくもく と たちのぼって いく。",
+
+  answer: "Steam from the bath rises in thick billowing clouds.",
+
+  choices: [
+    "Steam from the bath rises in thick billowing clouds.",
+    "At the water's edge, I was splashing seawater around.",
+    "The candle flame flickers.",
+    "The waterfall came cascading down with a mighty roar."
+  ],
+
+  acceptedAnswers: [
+    "Thick clouds of steam are rising from the bath.",
+    "Steam is billowing upward from the bathtub.",
+    "Dense steam rises in clouds from the bathwater.",
+    "The bath is giving off thick, billowing steam.",
+    "Clouds of steam are steadily rising from the hot bath.",
+    "Steam rises from the bathtub in thick, rolling clouds.",
+    "The hot bath produces dense clouds of rising steam."
+  ],
+
+  gistConcepts: [
+    [
+      "bath",
+      "bathtub",
+      "bathwater",
+      "hot bath",
+      "bathing water"
+    ],
+    [
+      "steam",
+      "vapor",
+      "water vapor",
+      "clouds of steam",
+      "hot steam"
+    ],
+    [
+      "rising",
+      "rises",
+      "billowing",
+      "billows upward",
+      "rolling clouds",
+      "thick clouds",
+      "dense clouds",
+      "rising upward"
+    ]
+  ],
+
+  gistContradictions: [
+    "seawater",
+    "shore",
+    "beach",
+    "splashing",
+    "candle",
+    "flame",
+    "flickering",
+    "waterfall",
+    "cascading",
+    "roaring water",
+    "steam disappearing",
+    "cold bath",
+    "water draining"
+  ]
+},
+
+{
+  id: "honyaku25",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru25.wav",
+
+  japanese: "びしょびしょ水まみれの服から、しずくがぽろぽろ垂れてくる。",
+  hiragana: "びしょびしょ みずまみれ の ふくから、しずくが ぽろぽろ たれてくる。",
+
+  answer: "Droplets keep dripping from soaking-wet clothes.",
+
+  choices: [
+    "Droplets keep dripping from soaking-wet clothes.",
+    "Steam from the bath rises in thick billowing clouds.",
+    "At the water's edge, I was splashing seawater around.",
+    "The waterfall came cascading down with a mighty roar."
+  ],
+
+  acceptedAnswers: [
+    "Water droplets are dripping from completely soaked clothing.",
+    "Drops of water keep falling from the drenched clothes.",
+    "The soaking-wet clothes are dripping water.",
+    "Water is dripping steadily from the saturated clothing.",
+    "Droplets are falling from clothes that are completely wet.",
+    "The drenched garments are dripping with water.",
+    "Water keeps dripping off the thoroughly soaked clothes."
+  ],
+
+  gistConcepts: [
+    [
+      "clothes",
+      "clothing",
+      "garments",
+      "outfit",
+      "fabric",
+      "wet clothes"
+    ],
+    [
+      "soaking wet",
+      "soaked",
+      "drenched",
+      "saturated",
+      "completely wet",
+      "thoroughly soaked"
+    ],
+    [
+      "droplets",
+      "drops",
+      "dripping",
+      "drips",
+      "water dripping",
+      "drops falling",
+      "dripping steadily"
+    ]
+  ],
+
+  gistContradictions: [
+    "steam",
+    "vapor",
+    "billowing clouds",
+    "bath",
+    "seawater",
+    "shore",
+    "splashing",
+    "waterfall",
+    "cascading",
+    "roaring",
+    "dry clothes",
+    "clothes drying",
+    "no water dripping"
+  ]
+},
+
+{
+  id: "honyaku26",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru26.wav",
+
+  japanese: "日がうらうら輝いてくる。",
+  hiragana: "ひ が うらうら かがやいてくる。",
+
+  answer: "The sunlight begins to shine warmly and serenely.",
+
+  choices: [
+    "The sunlight begins to shine warmly and serenely.",
+    "Droplets keep dripping from soaking-wet clothes.",
+    "Steam from the bath rises in thick billowing clouds.",
+    "The candle flame flickers."
+  ],
+
+  acceptedAnswers: [
+    "The sun begins to shine gently and warmly.",
+    "Warm sunlight starts shining peacefully.",
+    "The sunlight gradually becomes warm and pleasant.",
+    "The sun starts shining with a calm, gentle warmth.",
+    "Soft, warm sunshine begins to appear.",
+    "The sunlight starts glowing serenely.",
+    "The sun begins to shine in a mild and peaceful way."
+  ],
+
+  gistConcepts: [
+    [
+      "sun",
+      "sunlight",
+      "sunshine",
+      "sun rays",
+      "sun's light"
+    ],
+    [
+      "shine",
+      "shining",
+      "glowing",
+      "radiating",
+      "begins to shine",
+      "starts shining",
+      "begins glowing"
+    ],
+    [
+      "warmly",
+      "warm",
+      "gently",
+      "serenely",
+      "peacefully",
+      "mildly",
+      "pleasantly",
+      "soft warmth"
+    ]
+  ],
+
+  gistContradictions: [
+    "droplets",
+    "dripping",
+    "wet clothes",
+    "steam",
+    "vapor",
+    "bath",
+    "billowing clouds",
+    "candle",
+    "flame",
+    "flickering",
+    "sun disappeared",
+    "sunset",
+    "darkness",
+    "clouds blocked the sun"
+  ]
+},
+
+{
+  id: "honyaku27",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru27.wav",
+
+  japanese: "稲妻があっという間にぴかっと光ってきた。",
+  hiragana: "いなずまが あっというまに ぴかっと ひかってきた。",
+
+  answer: "Lightning flashed in an instant.",
+
+  choices: [
+    "Lightning flashed in an instant.",
+    "The sunlight begins to shine warmly and serenely.",
+    "Droplets keep dripping from soaking-wet clothes.",
+    "Steam from the bath rises in thick billowing clouds."
+  ],
+
+  acceptedAnswers: [
+    "Lightning suddenly flashed.",
+    "A flash of lightning appeared in an instant.",
+    "Lightning lit up the sky for a brief moment.",
+    "A sudden flash of lightning occurred.",
+    "Lightning flashed brightly in a split second.",
+    "A bright flash of lightning appeared without warning.",
+    "Lightning suddenly illuminated the sky."
+  ],
+
+  gistConcepts: [
+    [
+      "lightning",
+      "lightning bolt",
+      "flash of lightning",
+      "electrical flash"
+    ],
+    [
+      "flashed",
+      "flash",
+      "lit up",
+      "illuminated",
+      "bright flash",
+      "flashed brightly"
+    ],
+    [
+      "suddenly",
+      "instantly",
+      "in an instant",
+      "in a split second",
+      "brief moment",
+      "without warning",
+      "quickly"
+    ]
+  ],
+
+  gistContradictions: [
+    "sunlight",
+    "sunshine",
+    "warm sun",
+    "sun shining",
+    "droplets",
+    "dripping",
+    "wet clothes",
+    "steam",
+    "bath",
+    "billowing clouds",
+    "thunder rumbled",
+    "continuous sunlight",
+    "slowly brightened"
+  ]
+},
+
+{
+  id: "honyaku28",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru28.wav",
+
+  japanese: "雷がごろごろと鳴りました。",
+  hiragana: "かみなりが ごろごろと なりました。",
+
+  answer: "Thunder rumbled across the sky.",
+
+  choices: [
+    "Thunder rumbled across the sky.",
+    "Lightning flashed in an instant.",
+    "The sunlight begins to shine warmly and serenely.",
+    "Droplets keep dripping from soaking-wet clothes."
+  ],
+
+  acceptedAnswers: [
+    "Thunder rumbled loudly.",
+    "A deep rumble of thunder was heard.",
+    "The thunder made a rolling rumbling sound.",
+    "Thunder rolled through the sky.",
+    "A low, rumbling sound of thunder echoed.",
+    "Thunder sounded with a deep rumble.",
+    "The sound of thunder rolled and rumbled."
+  ],
+
+  gistConcepts: [
+    [
+      "thunder",
+      "thunderclap",
+      "sound of thunder",
+      "rumble of thunder"
+    ],
+    [
+      "rumbled",
+      "rumbling",
+      "rolled",
+      "rolling",
+      "echoed",
+      "thundered"
+    ],
+    [
+      "sound",
+      "noise",
+      "deep rumble",
+      "rolling sound",
+      "low rumble",
+      "rumbling sound"
+    ]
+  ],
+
+  gistContradictions: [
+    "lightning flashed",
+    "flash of lightning",
+    "bright flash",
+    "sunlight",
+    "sunshine",
+    "sun shining",
+    "droplets",
+    "dripping",
+    "wet clothes",
+    "silent sky",
+    "no thunder",
+    "quiet weather",
+    "gentle breeze"
+  ]
+},
+
+{
+  id: "honyaku29",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru29.wav",
+
+  japanese: "勉強の準備はできた？",
+  hiragana: "べんきょう の じゅんび は できた？",
+
+  answer: "Are you ready to study?",
+
+  choices: [
+    "Are you ready to study?",
+    "Thunder rumbled across the sky.",
+    "Lightning flashed in an instant.",
+    "The sunlight begins to shine warmly and serenely."
+  ],
+
+  acceptedAnswers: [
+    "Have you prepared to study?",
+    "Are you prepared for studying?",
+    "Have you gotten ready to study?",
+    "Are your study preparations complete?",
+    "Have you finished getting ready to study?",
+    "Are you all set to begin studying?",
+    "Have you made the necessary preparations for studying?"
+  ],
+
+  gistConcepts: [
+    [
+      "study",
+      "studying",
+      "studies",
+      "learning",
+      "schoolwork"
+    ],
+    [
+      "ready",
+      "prepared",
+      "preparation",
+      "getting ready",
+      "all set",
+      "preparations complete"
+    ],
+    [
+      "are you",
+      "have you",
+      "did you",
+      "question",
+      "asking",
+      "checking readiness"
+    ]
+  ],
+
+  gistContradictions: [
+    "thunder",
+    "rumbling",
+    "lightning",
+    "flashed",
+    "sunlight",
+    "sunshine",
+    "shining",
+    "I want you to prepare",
+    "please prepare",
+    "already finished studying",
+    "stopped studying",
+    "refused to study"
+  ]
+},
+
+{
+  id: "honyaku30",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru30.wav",
+
+  japanese: "君に勉強の準備をしてほしい。",
+  hiragana: "きみに べんきょうの じゅんびを して ほしい。",
+
+  answer: "I want you to prepare for studying.",
+
+  choices: [
+    "I want you to prepare for studying.",
+    "Are you ready to study?",
+    "Thunder rumbled across the sky.",
+    "Lightning flashed in an instant."
+  ],
+
+  acceptedAnswers: [
+    "I would like you to get ready to study.",
+    "I want you to make preparations for studying.",
+    "I would like you to prepare for your studies.",
+    "I want you to get everything ready for studying.",
+    "I would appreciate it if you prepared to study.",
+    "I want you to make sure you are ready to begin studying.",
+    "I would like you to complete your study preparations."
+  ],
+
+  gistConcepts: [
+    [
+      "you",
+      "your",
+      "yourself"
+    ],
+    [
+      "study",
+      "studying",
+      "studies",
+      "schoolwork",
+      "learning"
+    ],
+    [
+      "I want",
+      "I would like",
+      "want you to",
+      "would appreciate",
+      "prepare",
+      "get ready",
+      "make preparations",
+      "complete preparations"
+    ]
+  ],
+
+  gistContradictions: [
+    "are you ready",
+    "have you prepared",
+    "did you prepare",
+    "asking if ready",
+    "thunder",
+    "rumbling",
+    "lightning",
+    "flashed",
+    "already finished studying",
+    "do not study",
+    "stop studying",
+    "refused to prepare"
+  ]
+},
+
+{
+  id: "honyaku31",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru31.wav",
+
+  japanese: "光を灯したのは誰ですか。",
+  hiragana: "ひかりを ともした のは だれ ですか。",
+
+  answer: "Who lit the light?",
+
+  choices: [
+    "Who lit the light?",
+    "Who turned off the light?",
+    "Who opened the window?",
+    "Who lit the candle?"
+  ],
+
+  acceptedAnswers: [
+    "Who turned on the light?",
+    "Who switched on the light?",
+    "Who illuminated the light?",
+    "Who made the light come on?",
+    "Who was the person who lit the light?",
+    "Who caused the light to shine?",
+    "Who was responsible for turning on the light?"
+  ],
+
+  gistConcepts: [
+    [
+      "who",
+      "which person",
+      "what person",
+      "person responsible"
+    ],
+    [
+      "light",
+      "lighting",
+      "illumination",
+      "source of light"
+    ],
+    [
+      "lit",
+      "turned on",
+      "switched on",
+      "illuminated",
+      "made the light come on",
+      "caused to shine",
+      "lighted"
+    ]
+  ],
+
+  gistContradictions: [
+    "turned off",
+    "switched off",
+    "extinguished",
+    "put out",
+    "opened the window",
+    "window",
+    "closed the window",
+    "lit the candle",
+    "candle",
+    "blew out the candle",
+    "light went out",
+    "darkened the room"
+  ]
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+  id: "honyaku32",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru32.wav",
+
+  japanese: "蛇口から水がどばどばと吹き出してきて、だんだんさらさらと流れるようになり、やがてちょろちょろになってきた。",
+  hiragana: "じゃぐち から みず が どばどばと ふきだしてきて、だんだん さらさらと ながれる ように なり、やがて ちょろちょろに なってきた。",
+
+  answer: "Water came gushing out of the faucet, gradually flowed smoothly, and eventually became a trickle.",
+
+  choices: [
+    "Water came gushing out of the faucet, gradually flowed smoothly, and eventually became a trickle.",
+    "Water stopped coming out of the faucet completely.",
+    "The faucet began leaking droplets onto the floor.",
+    "Water overflowed from the sink and flooded the room."
+  ],
+
+  acceptedAnswers: [
+    "Water initially gushed from the faucet, then flowed smoothly, and finally slowed to a trickle.",
+    "The faucet first released a strong rush of water that gradually became a gentle flow and then a trickle.",
+    "Water poured forcefully from the tap before flowing steadily and eventually slowing to a small stream.",
+    "The water started gushing out, became a smooth flow, and finally trickled from the faucet.",
+    "At first, water burst out of the tap, then ran gently, and eventually became a weak trickle.",
+    "The faucet produced a powerful stream of water that gradually weakened until only a trickle remained.",
+    "Water rushed out of the faucet, gradually settled into a smooth flow, and eventually slowed to a thin stream."
+  ],
+
+  gistConcepts: [
+    [
+      "faucet",
+      "tap",
+      "water tap",
+      "water faucet"
+    ],
+    [
+      "gushing",
+      "gushed",
+      "burst out",
+      "rushed out",
+      "poured forcefully",
+      "strong rush",
+      "powerful stream"
+    ],
+    [
+      "gradually slowed",
+      "became a trickle",
+      "slowed to a trickle",
+      "gentle flow",
+      "smooth flow",
+      "thin stream",
+      "weak trickle",
+      "flow weakened"
+    ]
+  ],
+
+  gistContradictions: [
+    "stopped completely",
+    "no water",
+    "water stopped",
+    "completely dry",
+    "leaking droplets",
+    "leaked onto the floor",
+    "dripping onto the floor",
+    "overflowed",
+    "flooded",
+    "sink overflow",
+    "flooded the room",
+    "water kept increasing"
+  ]
+},
+
+{
+  id: "honyaku33",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru33.wav",
+
+  japanese: "どうしてもと言うのなら、一緒に旅行に行きます。",
+  hiragana: "どうしても と いう の なら、いっしょ に りょこう に いきます。",
+
+  answer: "If you insist, I'll go on a trip with you.",
+
+  choices: [
+    "If you insist, I'll go on a trip with you.",
+    "If you insist, I'll stay home and rest.",
+    "If you insist, I'll travel by myself.",
+    "If you insist, I'll cancel the trip."
+  ],
+
+  acceptedAnswers: [
+    "If you really insist, I will travel with you.",
+    "I'll accompany you on the trip if you insist.",
+    "If you absolutely want me to, I'll go traveling with you.",
+    "I will join you on the trip if you are determined that I should.",
+    "If you insist strongly enough, I'll come along on the journey.",
+    "I'll go on the trip together with you if you really want me to.",
+    "If you are adamant about it, I will accompany you on your travels."
+  ],
+
+  gistConcepts: [
+    [
+      "if you insist",
+      "really insist",
+      "absolutely insist",
+      "if you really want",
+      "if you are adamant",
+      "if you insist strongly",
+      "if you are determined"
+    ],
+    [
+      "trip",
+      "travel",
+      "traveling",
+      "journey",
+      "travels",
+      "vacation"
+    ],
+    [
+      "with you",
+      "together",
+      "accompany you",
+      "join you",
+      "come along",
+      "travel together",
+      "go together"
+    ]
+  ],
+
+  gistContradictions: [
+    "stay home",
+    "remain home",
+    "rest at home",
+    "travel alone",
+    "by myself",
+    "go alone",
+    "without you",
+    "cancel the trip",
+    "canceled",
+    "cancelled",
+    "refuse to go",
+    "will not travel"
+  ]
+},
+
+{
+  id: "honyaku34",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru34.wav",
+
+  japanese: "部屋では服が至る所にばらばらに散らかっています。",
+  hiragana: "へやでは ふくが いたる ところに ばらばらに ちらかっています。",
+
+  answer: "The clothes are scattered all over the room.",
+
+  choices: [
+    "The clothes are scattered all over the room.",
+    "The clothes are neatly folded and organized in the room.",
+    "The clothes are hanging outside to dry.",
+    "The clothes are packed away in a suitcase."
+  ],
+
+  acceptedAnswers: [
+    "Clothes are strewn everywhere in the room.",
+    "The room has clothing scattered all around.",
+    "Clothes are lying all over the room in a messy way.",
+    "The clothing is spread haphazardly throughout the room.",
+    "There are clothes scattered in every part of the room.",
+    "The room is messy, with clothes strewn everywhere.",
+    "Clothing is scattered randomly all across the room."
+  ],
+
+  gistConcepts: [
+    [
+      "clothes",
+      "clothing",
+      "garments",
+      "outfits",
+      "articles of clothing"
+    ],
+    [
+      "room",
+      "inside the room",
+      "throughout the room",
+      "all over the room"
+    ],
+    [
+      "scattered",
+      "strewn",
+      "spread around",
+      "everywhere",
+      "messy",
+      "haphazardly",
+      "randomly scattered",
+      "lying all around"
+    ]
+  ],
+
+  gistContradictions: [
+    "neatly folded",
+    "organized",
+    "tidy",
+    "arranged neatly",
+    "hanging outside",
+    "drying outside",
+    "clothesline",
+    "packed away",
+    "suitcase",
+    "stored",
+    "put away",
+    "neatly arranged"
+  ]
+},
+
+{
+  id: "honyaku35",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru35.wav",
+
+  japanese: "せっかく一緒にいるんだから、鬼ごっこしましょうか。",
+  hiragana: "せっかく いっしょに いるんだから、おにごっこ しましょうか。",
+
+  answer: "Since we're already together, shall we play tag?",
+
+  choices: [
+    "Since we're already together, shall we play tag?",
+    "Since we're already together, shall we study quietly?",
+    "Since we're already together, shall we go shopping?",
+    "Since we're already together, shall we watch a movie?"
+  ],
+
+  acceptedAnswers: [
+    "Since we're together anyway, why don't we play tag?",
+    "Now that we're together, how about playing tag?",
+    "Since we have this chance to spend time together, shall we play tag?",
+    "We're already here together, so why not play a game of tag?",
+    "Since we're spending time together, would you like to play tag?",
+    "While we're together, how about a game of tag?",
+    "Since we have the opportunity to be together, let's play tag."
+  ],
+
+  gistConcepts: [
+    [
+      "together",
+      "we're together",
+      "spending time together",
+      "here together",
+      "with each other"
+    ],
+    [
+      "tag",
+      "play tag",
+      "game of tag",
+      "playing tag",
+      "chasing game"
+    ],
+    [
+      "shall we",
+      "why don't we",
+      "how about",
+      "would you like",
+      "let's",
+      "suggested",
+      "proposed"
+    ]
+  ],
+
+  gistContradictions: [
+    "study quietly",
+    "studying",
+    "homework",
+    "go shopping",
+    "shopping",
+    "buy things",
+    "watch a movie",
+    "watch a film",
+    "cinema",
+    "television",
+    "play hide and seek",
+    "play video games",
+    "refused to play"
+  ]
+},
+
+{
+  id: "honyaku36",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru36.wav",
+
+  japanese: "鏡を見る時は、いつでも鏡を通して自分の姿がはっきり映ります。",
+  hiragana: "かがみを みる ときは、いつでも かがみを とおして じぶんの すがたが はっきり うつります。",
+
+  answer: "When you look in a mirror, your reflection always appears clearly through it.",
+
+  choices: [
+    "When you look in a mirror, your reflection always appears clearly through it.",
+    "When you look in a mirror, your voice always comes through it clearly.",
+    "When you look in a mirror, a different person always appears through it.",
+    "When you look in a mirror, you can always walk through it."
+  ],
+
+  acceptedAnswers: [
+    "Whenever you look into a mirror, you can clearly see your reflection.",
+    "Your image appears clearly whenever you look in the mirror.",
+    "A mirror clearly reflects your appearance when you look into it.",
+    "Whenever you face a mirror, your reflection is clearly visible.",
+    "You can always see yourself clearly when looking in a mirror.",
+    "Looking into a mirror allows you to see your own image clearly.",
+    "Your reflection is always clearly shown when you look into a mirror."
+  ],
+
+  gistConcepts: [
+    [
+      "mirror",
+      "looking in a mirror",
+      "looking into a mirror",
+      "reflection in a mirror"
+    ],
+    [
+      "reflection",
+      "your reflection",
+      "your image",
+      "your appearance",
+      "yourself",
+      "own image"
+    ],
+    [
+      "clearly",
+      "clear",
+      "clearly visible",
+      "clearly reflected",
+      "see clearly",
+      "appears clearly",
+      "always visible"
+    ]
+  ],
+
+  gistContradictions: [
+    "voice",
+    "sound",
+    "hearing",
+    "different person",
+    "someone else",
+    "another person",
+    "walk through",
+    "pass through",
+    "enter the mirror",
+    "reflection is blurry",
+    "cannot see",
+    "no reflection"
+  ]
+},
+
+{
+  id: "honyaku37",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru37.wav",
+
+  japanese: "見るからに割れやすそうな瓶だったので、落ちるとすぐに粉々に砕けた。",
+  hiragana: "みるからに われやすそうな びん だったので、おちると すぐに こなごなに くだけた。",
+
+  answer: "The bottle looked obviously fragile, so it shattered into pieces as soon as it fell.",
+
+  choices: [
+    "The bottle looked obviously fragile, so it shattered into pieces as soon as it fell.",
+    "The bottle looked very strong, so it bounced when it fell.",
+    "The bottle looked expensive, so everyone bought one.",
+    "The bottle looked large, so it could not be moved."
+  ],
+
+  acceptedAnswers: [
+    "The bottle appeared fragile and broke into tiny pieces when it fell.",
+    "Because the bottle looked delicate, it shattered immediately after falling.",
+    "The bottle looked easy to break and smashed into fragments as soon as it dropped.",
+    "It was clearly a fragile bottle, and it broke into countless pieces when it hit the ground.",
+    "The bottle seemed very breakable, so it shattered the moment it fell.",
+    "The delicate-looking bottle immediately broke into pieces after being dropped.",
+    "The bottle looked as though it would break easily, and it shattered upon falling."
+  ],
+
+  gistConcepts: [
+    [
+      "bottle",
+      "glass bottle",
+      "fragile bottle"
+    ],
+    [
+      "fragile",
+      "delicate",
+      "breakable",
+      "easy to break",
+      "looked fragile",
+      "appeared delicate"
+    ],
+    [
+      "shattered",
+      "smashed",
+      "broke into pieces",
+      "broke into fragments",
+      "fell",
+      "dropped",
+      "hit the ground",
+      "shattered immediately"
+    ]
+  ],
+
+  gistContradictions: [
+    "very strong",
+    "durable",
+    "unbreakable",
+    "bounced",
+    "did not break",
+    "remained intact",
+    "expensive",
+    "everyone bought",
+    "purchased",
+    "large",
+    "too big to move",
+    "could not be moved",
+    "survived the fall"
+  ]
+},
+
+{
+  id: "honyaku38",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru38.wav",
+
+  japanese: "どんなに身だしなみを整えても、身なりがめちゃくちゃ乱れてしまいます。",
+  hiragana: "どんなに みだしなみを ととのえても、みなりが めちゃくちゃ みだれて しまいます。",
+
+  answer: "No matter how much I groom myself, my appearance ends up extremely disheveled.",
+
+  choices: [
+    "No matter how much I groom myself, my appearance ends up extremely disheveled.",
+    "No matter how much I exercise, I always become stronger immediately.",
+    "No matter how much I study, I never need to take a test.",
+    "No matter how much I sleep, I never feel tired."
+  ],
+
+  acceptedAnswers: [
+    "No matter how carefully I fix my appearance, I end up looking messy.",
+    "Even when I groom myself thoroughly, my appearance becomes disheveled.",
+    "However much I tidy myself up, I eventually look untidy again.",
+    "No matter how much effort I put into grooming, my appearance ends up a mess.",
+    "Even after carefully arranging my clothes and appearance, I become completely disheveled.",
+    "I try to keep myself well-groomed, but my appearance always ends up messy.",
+    "Regardless of how carefully I prepare my appearance, I end up looking extremely unkempt."
+  ],
+
+  gistConcepts: [
+    [
+      "grooming",
+      "groom myself",
+      "appearance",
+      "personal appearance",
+      "tidy myself",
+      "fix my appearance",
+      "well-groomed"
+    ],
+    [
+      "no matter how much",
+      "however much",
+      "regardless of",
+      "even when",
+      "even after",
+      "despite trying"
+    ],
+    [
+      "disheveled",
+      "messy",
+      "untidy",
+      "unkempt",
+      "unruly appearance",
+      "appearance becomes messy",
+      "ends up a mess"
+    ]
+  ],
+
+  gistContradictions: [
+    "exercise",
+    "working out",
+    "stronger",
+    "physical strength",
+    "studying",
+    "taking a test",
+    "exam",
+    "sleep",
+    "never tired",
+    "well rested",
+    "appearance stays neat",
+    "always looks tidy",
+    "perfectly groomed"
+  ]
+},
+
+{
+  id: "honyaku39",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru39.wav",
+
+  japanese: "風がひゅうひゅうと吹きすさび、荒れ狂っていた。",
+  hiragana: "かぜが ひゅうひゅうと ふきすさび、あれくるっていた。",
+
+  answer: "The wind was howling fiercely with a whistling sound and raging wildly.",
+
+  choices: [
+    "The wind was howling fiercely with a whistling sound and raging wildly.",
+    "The wind became calm, and the weather turned pleasant.",
+    "A gentle breeze carried flower petals across the field.",
+    "The wind suddenly stopped, and everything became quiet."
+  ],
+
+  acceptedAnswers: [
+    "The wind howled violently and whistled as it raged.",
+    "A fierce wind was blowing wildly with a loud whistling sound.",
+    "The wind was raging and howling with great force.",
+    "Strong winds whistled loudly and blew violently.",
+    "The wind howled fiercely as it swept through the area.",
+    "A powerful wind was whistling and raging uncontrollably.",
+    "The wind blew furiously with a sharp howling sound."
+  ],
+
+  gistConcepts: [
+    [
+      "wind",
+      "winds",
+      "strong wind",
+      "powerful wind",
+      "fierce wind"
+    ],
+    [
+      "howling",
+      "whistling",
+      "whistled",
+      "howled",
+      "howling sound",
+      "whistling sound"
+    ],
+    [
+      "fiercely",
+      "violently",
+      "wildly",
+      "furiously",
+      "raging",
+      "powerfully",
+      "uncontrollably",
+      "with great force"
+    ]
+  ],
+
+  gistContradictions: [
+    "calm",
+    "peaceful",
+    "pleasant weather",
+    "gentle breeze",
+    "soft breeze",
+    "flower petals",
+    "flowers",
+    "stopped blowing",
+    "wind stopped",
+    "became quiet",
+    "silence",
+    "light wind",
+    "mild breeze"
+  ]
+},
+
+{
+  id: "honyaku40",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru40.wav",
+
+  japanese: "集まりで、私はひそひそと話していました。",
+  hiragana: "あつまりで、わたしは ひそひそと はなしていました。",
+
+  answer: "I was whispering at a gathering.",
+
+  choices: [
+    "I was whispering at a gathering.",
+    "I was giving a speech at a gathering.",
+    "I was singing loudly at home.",
+    "I was talking on the phone at the station."
+  ],
+
+  acceptedAnswers: [
+    "I was speaking quietly at a gathering.",
+    "I whispered during the gathering.",
+    "I was talking in hushed tones at the gathering.",
+    "At the gathering, I was speaking in a low voice.",
+    "I was quietly whispering while attending a gathering.",
+    "I spoke softly and discreetly during the gathering.",
+    "I was having a hushed conversation at the gathering."
+  ],
+
+  gistConcepts: [
+    [
+      "gathering",
+      "meeting",
+      "get-together",
+      "social gathering",
+      "group gathering",
+      "event"
+    ],
+    [
+      "whispering",
+      "whispered",
+      "speaking quietly",
+      "talking softly",
+      "hushed conversation",
+      "speaking in hushed tones"
+    ],
+    [
+      "quietly",
+      "softly",
+      "low voice",
+      "hushed tones",
+      "discreetly",
+      "under my breath"
+    ]
+  ],
+
+  gistContradictions: [
+    "giving a speech",
+    "public speech",
+    "addressing the crowd",
+    "singing loudly",
+    "singing at home",
+    "at home",
+    "talking on the phone",
+    "phone call",
+    "at the station",
+    "train station",
+    "shouting",
+    "yelling",
+    "speaking loudly"
+  ]
+},
+
+{
+  id: "honyaku41",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru41.wav",
+
+  japanese: "夜を明かして、へとへとに疲れ、勉強にうんざりしていましたが、やっとの思いで終えました。",
+  hiragana: "よ を あかして、へとへと に つかれ、べんきょう に うんざりして いました が、やっと の おもい で おえました。",
+
+  answer: "After pulling an all-nighter, I was utterly exhausted and fed up with studying, but I finally managed to finish it through sheer effort.",
+
+  choices: [
+    "After pulling an all-nighter, I was utterly exhausted and fed up with studying, but I finally managed to finish it through sheer effort.",
+    "After sleeping all night, I happily finished my studies without difficulty.",
+    "I enjoyed studying so much that I wished it would never end.",
+    "I finished my studies immediately without feeling tired at all."
+  ],
+
+  acceptedAnswers: [
+    "I stayed up all night studying and was completely exhausted, but I finally finished.",
+    "After studying through the night, I was worn out and sick of studying, yet I managed to complete it.",
+    "I pulled an all-nighter and became utterly tired of studying, but eventually finished through determination.",
+    "Despite being exhausted and fed up after staying awake all night, I finally completed my studies.",
+    "I studied all night until I was completely drained, but I managed to finish with great effort.",
+    "After a sleepless night of studying, I was exhausted and frustrated, but finally got it done.",
+    "I was completely worn out from studying all night, yet I managed to finish after struggling."
+  ],
+
+  gistConcepts: [
+    [
+      "all-nighter",
+      "stayed up all night",
+      "studied all night",
+      "through the night",
+      "sleepless night",
+      "overnight studying"
+    ],
+    [
+      "exhausted",
+      "worn out",
+      "completely drained",
+      "extremely tired",
+      "fed up",
+      "sick of studying",
+      "frustrated"
+    ],
+    [
+      "finally finished",
+      "eventually finished",
+      "managed to finish",
+      "completed",
+      "got it done",
+      "through effort",
+      "after struggling",
+      "with determination"
+    ]
+  ],
+
+  gistContradictions: [
+    "slept all night",
+    "sleeping all night",
+    "well rested",
+    "happily finished",
+    "without difficulty",
+    "easy",
+    "enjoyed studying",
+    "loved studying",
+    "wished it would never end",
+    "finished immediately",
+    "not tired",
+    "without effort",
+    "gave up",
+    "did not finish"
+  ]
+},
+
+{
+  id: "honyaku42",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru42.wav",
+
+  japanese: "あなたはテレビを見てばかりいて、だらだらしながら体を惜しんでいる。",
+  hiragana: "あなたは テレビを みてばかりいて、だらだら しながら からだを おしんでいる。",
+
+  answer: "You do nothing but watch television, laze around, and avoid exerting yourself.",
+
+  choices: [
+    "You do nothing but watch television, laze around, and avoid exerting yourself.",
+    "You watch television while exercising hard every day.",
+    "You rarely watch television because you are busy working.",
+    "You spend all your free time helping others and staying active."
+  ],
+
+  acceptedAnswers: [
+    "You spend all your time watching TV and being lazy instead of making an effort.",
+    "You constantly watch television, lounge around, and avoid physical effort.",
+    "You do little besides watching TV and taking it easy without exerting yourself.",
+    "You are always watching television and lazing about rather than being active.",
+    "You keep watching TV and idling around while avoiding hard work.",
+    "You spend your time watching television, doing nothing, and conserving your energy.",
+    "You are always glued to the television and avoiding any physical exertion."
+  ],
+
+  gistConcepts: [
+    [
+      "television",
+      "TV",
+      "watching TV",
+      "watching television",
+      "glued to the television"
+    ],
+    [
+      "lazy",
+      "lazing around",
+      "lounging",
+      "idling",
+      "doing nothing",
+      "taking it easy",
+      "slacking off"
+    ],
+    [
+      "avoid exertion",
+      "avoiding effort",
+      "avoiding physical effort",
+      "not exerting yourself",
+      "conserving energy",
+      "avoiding hard work",
+      "inactive"
+    ]
+  ],
+
+  gistContradictions: [
+    "exercising hard",
+    "working out",
+    "daily exercise",
+    "rarely watch television",
+    "hardly watch TV",
+    "busy working",
+    "working constantly",
+    "helping others",
+    "staying active",
+    "physically active",
+    "hardworking",
+    "energetic",
+    "productive"
+  ]
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+  id: "honyaku43",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru43.wav",
+
+  japanese: "問題を解くのは辛い目に遭ったが、ぎりぎりどうにか乗り越えた。",
+  hiragana: "もんだいを とくのは つらい めに あったが、ぎりぎり どうにか のりこえた。",
+
+  answer: "Solving the problem put me through a hard time, but I somehow barely managed to overcome it.",
+
+  choices: [
+    "Solving the problem put me through a hard time, but I somehow barely managed to overcome it.",
+    "Solving the problem was easy, and I finished it immediately without any effort.",
+    "I gave up on solving the problem because it was too difficult.",
+    "I avoided the problem and asked someone else to solve it."
+  ],
+
+  acceptedAnswers: [
+    "I struggled greatly with the problem but barely managed to solve it.",
+    "The problem was extremely difficult, yet I somehow overcame it.",
+    "I had a very hard time solving the problem but managed to get through it by a narrow margin.",
+    "Despite struggling with the problem, I eventually succeeded just barely.",
+    "Solving the problem was painful and difficult, but I somehow pulled through.",
+    "I barely managed to overcome the difficult problem after considerable struggle.",
+    "The problem caused me a lot of trouble, but I managed to solve it in the end."
+  ],
+
+  gistConcepts: [
+    [
+      "problem",
+      "difficult problem",
+      "challenge",
+      "problem solving",
+      "solving the problem"
+    ],
+    [
+      "struggled",
+      "hard time",
+      "difficulty",
+      "difficult",
+      "painful",
+      "trouble",
+      "considerable struggle"
+    ],
+    [
+      "barely managed",
+      "somehow overcame",
+      "just barely",
+      "narrowly succeeded",
+      "managed to solve",
+      "pulled through",
+      "overcame",
+      "eventually succeeded"
+    ]
+  ],
+
+  gistContradictions: [
+    "easy",
+    "effortless",
+    "without effort",
+    "immediately",
+    "no difficulty",
+    "gave up",
+    "quit",
+    "abandoned",
+    "could not solve",
+    "avoided the problem",
+    "asked someone else",
+    "someone else solved",
+    "refused to try"
+  ]
+},
+
+{
+  id: "honyaku44",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru44.wav",
+
+  japanese: "森で道に迷ったあと、やっとがらんとした丸太小屋に行き着くと、ごうごうと吹き付ける風で、窓ががたがたとがたついてきました。",
+  hiragana: "もりで みちに まよったあと、やっと がらんとした まるたごやに いきつくと、ごうごうと ふきつける かぜで、まどが がたがたと がたついてきました。",
+
+  answer: "After getting lost in the forest, I finally reached an empty log cabin, and the windows began rattling from the roaring wind blowing against it.",
+
+  choices: [
+    "After getting lost in the forest, I finally reached an empty log cabin, and the windows began rattling from the roaring wind blowing against it.",
+    "I found my way through the forest easily and arrived at a busy cabin on a calm day.",
+    "The forest was quiet, and the windows of the cabin stayed completely still.",
+    "I avoided the cabin and continued wandering through the forest until morning."
+  ],
+
+  acceptedAnswers: [
+    "After losing my way in the woods, I finally found an empty log cabin whose windows rattled in the strong wind.",
+    "I got lost in the forest and eventually reached a deserted cabin where the windows shook from the howling wind.",
+    "After wandering lost through the woods, I arrived at an empty log cabin as fierce winds rattled its windows.",
+    "I finally came upon a vacant log cabin after getting lost in the forest, and the wind made its windows rattle.",
+    "Lost in the woods, I eventually reached an empty cabin where powerful winds caused the windows to shake.",
+    "After becoming lost in the forest, I found a deserted wooden cabin with windows rattling in the roaring wind.",
+    "I wandered through the forest until I reached an empty log cabin, where the howling wind shook the windows."
+  ],
+
+  gistConcepts: [
+    [
+      "lost in the forest",
+      "lost in the woods",
+      "lost my way",
+      "wandering lost",
+      "became lost",
+      "forest",
+      "woods"
+    ],
+    [
+      "log cabin",
+      "wooden cabin",
+      "empty cabin",
+      "deserted cabin",
+      "vacant cabin",
+      "finally reached",
+      "eventually found"
+    ],
+    [
+      "rattling windows",
+      "windows rattled",
+      "windows shook",
+      "strong wind",
+      "howling wind",
+      "roaring wind",
+      "fierce wind",
+      "wind rattled the windows"
+    ]
+  ],
+
+  gistContradictions: [
+    "found my way easily",
+    "never got lost",
+    "busy cabin",
+    "crowded cabin",
+    "calm day",
+    "calm weather",
+    "quiet forest",
+    "windows stayed still",
+    "no wind",
+    "avoided the cabin",
+    "continued wandering",
+    "until morning",
+    "did not reach the cabin"
+  ]
+},
+
+{
+  id: "honyaku45",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru45.wav",
+
+  japanese: "空を通り抜ける飛行機が、ごうごうと音を立てていた。",
+  hiragana: "そらを とおりぬける ひこうきが、ごうごうと おとを たてていた。",
+
+  answer: "An airplane passing through the sky was making a roaring sound.",
+
+  choices: [
+    "An airplane passing through the sky was making a roaring sound.",
+    "An airplane was flying silently through the sky without making any noise.",
+    "A bird was singing softly as it flew through the sky.",
+    "A helicopter landed quietly in a field."
+  ],
+
+  acceptedAnswers: [
+    "An airplane roared as it flew across the sky.",
+    "A plane flying overhead made a loud roaring noise.",
+    "An aircraft passed through the sky with a powerful roar.",
+    "A plane was flying across the sky while making a loud rumbling sound.",
+    "An airplane thundered through the sky.",
+    "A passing aircraft produced a loud roaring sound overhead.",
+    "The airplane made a deep roaring noise as it flew through the sky."
+  ],
+
+  gistConcepts: [
+    [
+      "airplane",
+      "plane",
+      "aircraft",
+      "aeroplane"
+    ],
+    [
+      "sky",
+      "overhead",
+      "flying",
+      "flew across",
+      "passing through",
+      "flying overhead"
+    ],
+    [
+      "roaring",
+      "roar",
+      "loud noise",
+      "rumbling",
+      "thundering",
+      "powerful roar",
+      "deep roaring sound"
+    ]
+  ],
+
+  gistContradictions: [
+    "silently",
+    "without noise",
+    "quiet flight",
+    "bird",
+    "birds singing",
+    "chirping",
+    "helicopter",
+    "landed",
+    "landing",
+    "field",
+    "quietly landed",
+    "no sound",
+    "silent aircraft"
+  ]
+},
+
+{
+  id: "honyaku46",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru46.wav",
+
+  japanese: "木のドアが閉まった時、がたんと音を立てました。",
+  hiragana: "きの ドアが しまった とき、がたんと おとを たてました。",
+
+  answer: "When the wooden door closed, it made a clunking sound.",
+
+  choices: [
+    "When the wooden door closed, it made a clunking sound.",
+    "When the wooden door opened, it made no sound at all.",
+    "A wooden table fell over with a loud crash.",
+    "The wooden door rattled continuously in the wind."
+  ],
+
+  acceptedAnswers: [
+    "The wooden door made a clunk when it shut.",
+    "A clunking noise came from the wooden door as it closed.",
+    "When the wooden door shut, it made a loud clunk.",
+    "The wooden door closed with a heavy clunking sound.",
+    "The wooden door made a sudden clunk as it closed.",
+    "As the wooden door shut, it produced a clunking noise.",
+    "The wooden door closed with a distinct clunk."
+  ],
+
+  gistConcepts: [
+    [
+      "wooden door",
+      "wood door",
+      "door made of wood",
+      "the door"
+    ],
+    [
+      "closed",
+      "shut",
+      "closing",
+      "shutting",
+      "as it closed",
+      "when it shut"
+    ],
+    [
+      "clunk",
+      "clunking",
+      "clunking sound",
+      "clunking noise",
+      "heavy clunk",
+      "distinct clunk",
+      "sudden clunk"
+    ]
+  ],
+
+  gistContradictions: [
+    "opened",
+    "opening",
+    "no sound",
+    "silent",
+    "quietly opened",
+    "wooden table",
+    "table fell",
+    "table crashed",
+    "rattled continuously",
+    "continuous rattling",
+    "wind",
+    "wind rattled",
+    "door stayed open"
+  ]
+},
+
+{
+  id: "honyaku47",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru47.wav",
+
+  japanese: "はあはあという息遣いの音がする。",
+  hiragana: "はあはあと いう いきづかいの おとが する。",
+
+  answer: "I can hear the sound of someone breathing heavily, going 'huff, huff.'",
+
+  choices: [
+    "I can hear the sound of someone breathing heavily, going 'huff, huff.'",
+    "I can hear birds chirping cheerfully in the distance.",
+    "I can hear a clock ticking quietly on the wall.",
+    "I can hear leaves rustling softly in the wind."
+  ],
+
+  acceptedAnswers: [
+    "I can hear someone panting heavily.",
+    "There is a sound of heavy breathing.",
+    "I hear someone breathing hard and panting.",
+    "The sound of someone huffing and puffing can be heard.",
+    "I can hear loud, labored breathing.",
+    "Someone is breathing heavily with a panting sound.",
+    "I hear the repeated sound of someone gasping for breath."
+  ],
+
+  gistConcepts: [
+    [
+      "breathing",
+      "breath",
+      "respiration",
+      "someone breathing"
+    ],
+    [
+      "heavily",
+      "hard",
+      "labored",
+      "panting",
+      "huffing",
+      "puffing",
+      "gasping"
+    ],
+    [
+      "hear",
+      "heard",
+      "sound",
+      "noise",
+      "audible",
+      "can be heard",
+      "breathing sound"
+    ]
+  ],
+
+  gistContradictions: [
+    "birds",
+    "chirping",
+    "birdsong",
+    "clock",
+    "ticking",
+    "wall clock",
+    "leaves",
+    "rustling",
+    "wind",
+    "gentle breeze",
+    "silent breathing",
+    "no breathing",
+    "quiet room"
+  ]
+},
+
+{
+  id: "honyaku48",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru48.wav",
+
+  japanese: "崖の際に立っていると、どきどきした。",
+  hiragana: "がけの きわに たっていると、どきどきした。",
+
+  answer: "When I was standing at the edge of the cliff, my heart was pounding with nervousness.",
+
+  choices: [
+    "When I was standing at the edge of the cliff, my heart was pounding with nervousness.",
+    "When I was walking through a peaceful meadow, I felt completely relaxed.",
+    "When I was sitting beside the lake, I listened to the gentle waves.",
+    "When I was reading a book indoors, I forgot about the passing time."
+  ],
+
+  acceptedAnswers: [
+    "My heart raced nervously as I stood near the edge of the cliff.",
+    "Standing at the cliff's edge made my heart pound.",
+    "I felt my heart beating rapidly while standing beside the cliff.",
+    "When I stood at the edge of the cliff, I became nervous and my heart raced.",
+    "My heart was pounding as I stood dangerously close to the cliff's edge.",
+    "I experienced a racing heartbeat while standing near the edge of a cliff.",
+    "As I stood at the cliff's edge, my heart thumped with nervous excitement."
+  ],
+
+  gistConcepts: [
+    [
+      "cliff",
+      "cliff edge",
+      "edge of the cliff",
+      "cliff's edge",
+      "near the cliff",
+      "precipice"
+    ],
+    [
+      "standing",
+      "stood",
+      "standing near",
+      "standing at",
+      "stood beside"
+    ],
+    [
+      "heart pounding",
+      "heart racing",
+      "racing heartbeat",
+      "heart beating rapidly",
+      "nervous",
+      "nervousness",
+      "heart thumping",
+      "rapid heartbeat"
+    ]
+  ],
+
+  gistContradictions: [
+    "peaceful meadow",
+    "walking through a meadow",
+    "completely relaxed",
+    "calm",
+    "lake",
+    "sitting beside the lake",
+    "gentle waves",
+    "reading a book",
+    "indoors",
+    "forgot about time",
+    "felt no fear",
+    "heart was calm",
+    "relaxed completely"
+  ]
+},
+
+{
+  id: "honyaku49",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru49.wav",
+
+  japanese: "油を売るくらいなら、一肌脱いでくれるとうれしいな。",
+  hiragana: "あぶらを うる くらいなら、ひとはだ ぬいで くれると うれしいな。",
+
+  answer: "Instead of loafing around, I wish you would lend a hand and help out.",
+
+  choices: [
+    "Instead of loafing around, I wish you would lend a hand and help out.",
+    "Instead of helping everyone, I wish you would take a day off and relax.",
+    "Instead of studying hard, I wish you would spend more time playing games.",
+    "Instead of cleaning the house, I wish you would go for a walk outside."
+  ],
+
+  acceptedAnswers: [
+    "Rather than wasting time, I would appreciate it if you helped out.",
+    "Instead of idling around, I wish you would pitch in and help.",
+    "I would be glad if you stopped loafing and lent a hand.",
+    "Rather than fooling around, I wish you would make an effort to help.",
+    "Instead of wasting time doing nothing, I would like you to assist.",
+    "I wish you would stop idling and give us a helping hand.",
+    "Rather than standing around doing nothing, I would appreciate your help."
+  ],
+
+  gistConcepts: [
+    [
+      "loafing",
+      "idling",
+      "wasting time",
+      "fooling around",
+      "doing nothing",
+      "standing around",
+      "slacking off"
+    ],
+    [
+      "help",
+      "help out",
+      "assist",
+      "lend a hand",
+      "pitch in",
+      "give a helping hand",
+      "make an effort"
+    ],
+    [
+      "instead of",
+      "rather than",
+      "wish you would",
+      "would appreciate",
+      "would be glad",
+      "would like you to"
+    ]
+  ],
+
+  gistContradictions: [
+    "take a day off",
+    "relax",
+    "rest",
+    "stop helping",
+    "instead of helping",
+    "studying hard",
+    "playing games",
+    "video games",
+    "cleaning the house",
+    "go for a walk",
+    "walking outside",
+    "avoid helping",
+    "refused assistance"
+  ]
+},
+
+{
+  id: "honyaku50",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru50.wav",
+
+  japanese: "かくれんぼ中、耳を澄ませて隠れていたが、誰も探しに来なかった。",
+  hiragana: "かくれんぼちゅう、みみを すませて かくれていたが、だれも さがしに こなかった。",
+
+  answer: "While playing hide-and-seek, I listened carefully and stayed hidden, but nobody came to look for me.",
+
+  choices: [
+    "While playing hide-and-seek, I listened carefully and stayed hidden, but nobody came to look for me.",
+    "While playing hide-and-seek, I shouted loudly and immediately revealed my hiding place.",
+    "While playing hide-and-seek, I fell asleep, and everyone quickly found me.",
+    "While playing hide-and-seek, I stopped hiding and went searching for the others."
+  ],
+
+  acceptedAnswers: [
+    "During hide-and-seek, I hid quietly and listened closely, but no one came searching for me.",
+    "I stayed hidden and listened carefully while playing hide-and-seek, yet nobody looked for me.",
+    "While hiding during a game of hide-and-seek, I listened intently, but nobody came to find me.",
+    "I remained concealed and paid close attention to sounds, but no one searched for me.",
+    "During hide-and-seek, I listened carefully from my hiding place, but nobody came looking.",
+    "I kept hiding and listened attentively, yet no one came to seek me out.",
+    "While playing hide-and-seek, I stayed quiet and alert, but nobody came to find me."
+  ],
+
+  gistConcepts: [
+    [
+      "hide-and-seek",
+      "hide and seek",
+      "hiding game",
+      "game of hide-and-seek"
+    ],
+    [
+      "hid",
+      "hiding",
+      "stayed hidden",
+      "remained concealed",
+      "hiding place",
+      "listened carefully",
+      "listened closely",
+      "paid attention to sounds"
+    ],
+    [
+      "nobody came",
+      "no one came",
+      "nobody searched",
+      "no one looked",
+      "did not find me",
+      "nobody came looking",
+      "no one searched for me"
+    ]
+  ],
+
+  gistContradictions: [
+    "shouted loudly",
+    "yelled",
+    "revealed my hiding place",
+    "gave away my location",
+    "fell asleep",
+    "slept",
+    "everyone found me",
+    "quickly found",
+    "stopped hiding",
+    "went searching",
+    "searched for others",
+    "became the seeker",
+    "was immediately discovered"
+  ]
+},
+
+{
+  id: "honyaku51",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru51.wav",
+
+  japanese: "鐘をりんりんと鳴らす代わりに、男の人がコツンとドアをたたきました。",
+  hiragana: "かねを りんりんと ならす かわりに、おとこのひとが コツンと ドアを たたきました。",
+
+  answer: "Instead of ringing the bell, the man lightly knocked on the door.",
+
+  choices: [
+    "Instead of ringing the bell, the man lightly knocked on the door.",
+    "Instead of knocking on the door, the man repeatedly rang the bell.",
+    "Instead of entering through the door, the man opened a window.",
+    "Instead of waiting outside, the man immediately walked into the house."
+  ],
+
+  acceptedAnswers: [
+    "The man gently knocked on the door rather than ringing the bell.",
+    "Instead of using the bell, the man gave the door a light knock.",
+    "The man tapped softly on the door instead of ringing the bell.",
+    "Rather than ringing the bell, the man knocked lightly on the door.",
+    "The man chose to give the door a gentle tap instead of ringing the bell.",
+    "Instead of making the bell ring, the man lightly tapped the door.",
+    "The man knocked softly on the door in place of ringing the bell."
+  ],
+
+  gistConcepts: [
+    [
+      "man",
+      "the man",
+      "male person",
+      "gentleman"
+    ],
+    [
+      "bell",
+      "ringing the bell",
+      "ring the bell",
+      "using the bell",
+      "doorbell"
+    ],
+    [
+      "knocked",
+      "knock",
+      "tapped",
+      "light knock",
+      "gentle tap",
+      "soft knock",
+      "knocked lightly",
+      "tapped softly"
+    ]
+  ],
+
+  gistContradictions: [
+    "repeatedly rang",
+    "rang the bell instead",
+    "did not knock",
+    "opened a window",
+    "window",
+    "entered through window",
+    "walked into the house",
+    "entered immediately",
+    "went inside",
+    "did not wait outside",
+    "kicked the door",
+    "banged violently"
+  ]
+},
+
+{
+  id: "honyaku52",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru52.wav",
+
+  japanese: "猫がにゃあと鳴いた。",
+  hiragana: "ねこが にゃあと ないた。",
+
+  answer: "The cat meowed.",
+
+  choices: [
+    "The cat meowed.",
+    "The cat barked loudly.",
+    "The cat flew through the sky.",
+    "The cat quietly fell asleep."
+  ],
+
+  acceptedAnswers: [
+    "The cat made a meowing sound.",
+    "A cat let out a meow.",
+    "The cat cried out with a meow.",
+    "The cat went meow.",
+    "A meowing sound came from the cat.",
+    "The cat gave a little meow.",
+    "The cat made its characteristic meow."
+  ],
+
+  gistConcepts: [
+    [
+      "cat",
+      "kitty",
+      "feline",
+      "pet cat"
+    ],
+    [
+      "meowed",
+      "meow",
+      "meowing",
+      "went meow",
+      "made a meow"
+    ],
+    [
+      "sound",
+      "cry",
+      "called",
+      "vocalized",
+      "let out a meow",
+      "made a sound"
+    ]
+  ],
+
+  gistContradictions: [
+    "barked",
+    "barking",
+    "woof",
+    "flew",
+    "flying",
+    "through the sky",
+    "fell asleep",
+    "sleeping",
+    "slept",
+    "silent",
+    "did not meow",
+    "growled",
+    "roared"
+  ]
+},
+
+{
+  id: "honyaku53",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru53.wav",
+
+  japanese: "虎ががおーとほえた。",
+  hiragana: "とらが がおーと ほえた。",
+
+  answer: "The tiger roared.",
+
+  choices: [
+    "The tiger roared.",
+    "The tiger meowed softly.",
+    "The tiger swam across the ocean.",
+    "The tiger climbed a tall building."
+  ],
+
+  acceptedAnswers: [
+    "The tiger let out a roar.",
+    "A tiger roared loudly.",
+    "The tiger made a roaring sound.",
+    "The tiger gave a powerful roar.",
+    "A loud roar came from the tiger.",
+    "The tiger let out a loud growling roar.",
+    "The tiger roared with a deep sound."
+  ],
+
+  gistConcepts: [
+    [
+      "tiger",
+      "the tiger",
+      "big cat",
+      "wild tiger"
+    ],
+    [
+      "roared",
+      "roar",
+      "roaring",
+      "let out a roar",
+      "made a roar"
+    ],
+    [
+      "loud",
+      "powerful",
+      "deep sound",
+      "roaring sound",
+      "loud roar",
+      "growling roar",
+      "vocalized loudly"
+    ]
+  ],
+
+  gistContradictions: [
+    "meowed",
+    "meowing",
+    "softly meowed",
+    "swam",
+    "swimming",
+    "ocean",
+    "crossed the ocean",
+    "climbed",
+    "climbing",
+    "building",
+    "tall building",
+    "silent",
+    "did not roar"
+  ]
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+  id: "honyaku54",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru54.wav",
+
+  japanese: "あや、夜更けまで暇にあかせて勉強するとはね。",
+  hiragana: "あや、よふけまで ひまに あかせて べんきょうする とはね。",
+
+  answer: "Wow, to think you'd spend your free time studying until late at night.",
+
+  choices: [
+    "Wow, to think you'd spend your free time studying until late at night.",
+    "Wow, to think you'd sleep all day because you were tired.",
+    "Wow, to think you'd spend your free time playing games all night.",
+    "Wow, to think you'd quit studying before sunset."
+  ],
+
+  acceptedAnswers: [
+    "Wow, I can't believe you used your spare time to study late into the night.",
+    "I'm surprised you spent your free time studying until so late.",
+    "To think that you would study late at night simply because you had time to spare.",
+    "Wow, you actually devoted your free time to studying until late at night.",
+    "It's surprising that you kept studying deep into the night with your spare time.",
+    "I never expected you to spend your leisure time studying so late.",
+    "Wow, you made use of your free time to study well into the night."
+  ],
+
+  gistConcepts: [
+    [
+      "free time",
+      "spare time",
+      "leisure time",
+      "time to spare",
+      "available time",
+      "free hours"
+    ],
+    [
+      "studying",
+      "study",
+      "studied",
+      "kept studying",
+      "devoted time to studying"
+    ],
+    [
+      "late at night",
+      "late into the night",
+      "deep into the night",
+      "until late",
+      "well into the night",
+      "nighttime studying"
+    ]
+  ],
+
+  gistContradictions: [
+    "slept all day",
+    "sleeping all day",
+    "because you were tired",
+    "playing games",
+    "video games",
+    "gaming all night",
+    "quit studying",
+    "stopped studying",
+    "before sunset",
+    "early evening",
+    "did not study",
+    "spent the day sleeping"
+  ]
+},
 
 {
   id: "honyaku55",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru55.wav",
+
   japanese: "荒れ狂う嵐の中で足をくじき、もう散々だった。",
   hiragana: "あれくるう あらしのなかで あしを くじき、もう さんざんだった。",
+
   answer: "I sprained my ankle in the raging storm and had a terrible time.",
+
   choices: [
     "I sprained my ankle in the raging storm and had a terrible time.",
     "I enjoyed walking through the calm weather all day.",
     "I rested safely indoors while the storm passed.",
     "I found shelter immediately and felt relieved."
+  ],
+
+  acceptedAnswers: [
+    "I twisted my ankle during a violent storm, and it was an awful experience.",
+    "I sprained my ankle in the middle of a fierce storm and had a miserable time.",
+    "The storm was raging when I twisted my ankle, making everything terrible.",
+    "I hurt my ankle during a wild storm and had an absolutely dreadful experience.",
+    "I suffered a sprained ankle amid the raging storm, and it was a complete disaster.",
+    "While caught in a violent storm, I twisted my ankle and had a really rough time.",
+    "I injured my ankle in the fierce storm, and the whole experience was miserable."
+  ],
+
+  gistConcepts: [
+    [
+      "storm",
+      "raging storm",
+      "violent storm",
+      "fierce storm",
+      "wild storm",
+      "stormy weather"
+    ],
+    [
+      "sprained ankle",
+      "twisted ankle",
+      "hurt my ankle",
+      "injured my ankle",
+      "sprained my foot",
+      "twisted my foot"
+    ],
+    [
+      "terrible time",
+      "awful experience",
+      "miserable",
+      "dreadful",
+      "really rough time",
+      "complete disaster",
+      "horrible experience"
+    ]
+  ],
+
+  gistContradictions: [
+    "calm weather",
+    "pleasant weather",
+    "enjoyed walking",
+    "peaceful walk",
+    "rested indoors",
+    "stayed safely inside",
+    "found shelter immediately",
+    "felt relieved",
+    "escaped unharmed",
+    "no injury",
+    "enjoyed the storm",
+    "wonderful experience"
   ]
 },
-
-
 
 {
   id: "honyaku56",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru56.wav",
+
   japanese: "矢をかちりと番え、弓をぎりぎりと引き絞り、矢をぴゅっと放つと、的にどすっと刺さった。",
   hiragana: "やを かちりと つがえ、ゆみを ぎりぎりと ひきしぼり、やを ぴゅっと はなつと、まとに どすっと ささった。",
+
   answer: "After nocking the arrow, drawing the bowstring tight, and releasing it, the arrow struck the target with a thud.",
+
   choices: [
     "After nocking the arrow, drawing the bowstring tight, and releasing it, the arrow struck the target with a thud.",
     "After dropping the bow, he picked up the arrow and walked toward the target.",
     "He missed the target completely because the arrow fell to the ground.",
     "He put away the bow before firing the arrow."
+  ],
+
+  acceptedAnswers: [
+    "The arrow was nocked, the bowstring pulled tight, and the shot hit the target with a thud.",
+    "After placing the arrow on the bow and drawing it fully, the arrow flew into the target.",
+    "The archer nocked an arrow, pulled the bowstring taut, and released it into the target.",
+    "After drawing the bow tightly and shooting, the arrow struck the target with a heavy thump.",
+    "The arrow was fitted to the bow, drawn back firmly, and fired straight into the target.",
+    "After nocking and drawing the arrow, it was released and landed in the target with a solid thud.",
+    "The bowstring was drawn tight before the arrow was released and embedded itself in the target."
+  ],
+
+  gistConcepts: [
+    [
+      "arrow",
+      "nocked arrow",
+      "nocking",
+      "placed the arrow",
+      "fitted the arrow"
+    ],
+    [
+      "bow",
+      "bowstring",
+      "drew the bow",
+      "pulled the bowstring",
+      "drawn tight",
+      "pulled taut",
+      "released",
+      "fired"
+    ],
+    [
+      "target",
+      "hit the target",
+      "struck the target",
+      "embedded in the target",
+      "landed in the target",
+      "with a thud",
+      "solid thump"
+    ]
+  ],
+
+  gistContradictions: [
+    "dropped the bow",
+    "walked toward the target",
+    "missed the target",
+    "missed completely",
+    "fell to the ground",
+    "arrow fell",
+    "put away the bow",
+    "before firing",
+    "did not shoot",
+    "failed to release",
+    "never fired",
+    "arrow missed"
   ]
 },
-
-
-
-
 
 {
   id: "honyaku57",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru57.wav",
+
   japanese: "すっかり暗くなったので、相手は暗闇にすっぽり包まれ、まったく見えなかった。",
   hiragana: "すっかり くらくなったので、あいては くらやみに すっぽり つつまれ、まったく みえなかった。",
+
   answer: "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
+
   choices: [
     "Because it became completely dark, the other person was entirely enveloped in darkness and could not be seen at all.",
     "Because the sun came out, the other person became easier to see.",
     "The other person turned on a flashlight and waved from a distance.",
     "Although it became dark, the other person remained clearly visible."
+  ],
+
+  acceptedAnswers: [
+    "It became so dark that the other person was completely hidden from sight.",
+    "The darkness entirely surrounded the other person, making them impossible to see.",
+    "Because everything had gone dark, I could no longer see the other person.",
+    "The other person was swallowed by the darkness and became completely invisible.",
+    "As it grew completely dark, the person disappeared from view.",
+    "The person was entirely concealed in the darkness and could not be seen.",
+    "It was pitch-dark, and the other person was completely obscured from sight."
+  ],
+
+  gistConcepts: [
+    [
+      "dark",
+      "darkness",
+      "pitch-dark",
+      "completely dark",
+      "total darkness",
+      "darkened"
+    ],
+    [
+      "other person",
+      "the person",
+      "someone",
+      "individual",
+      "the other individual"
+    ],
+    [
+      "could not see",
+      "couldn't see",
+      "invisible",
+      "hidden from sight",
+      "obscured",
+      "concealed",
+      "disappeared from view",
+      "impossible to see"
+    ]
+  ],
+
+  gistContradictions: [
+    "sun came out",
+    "sunlight",
+    "became brighter",
+    "easier to see",
+    "flashlight",
+    "turned on a light",
+    "waved from a distance",
+    "clearly visible",
+    "remained visible",
+    "could see clearly",
+    "brightly illuminated",
+    "easy to recognize"
   ]
 },
-
-
-
 
 {
   id: "honyaku58",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru58.wav",
+
   japanese: "君に一肌を脱ぐように頼んだが、泰山鳴動して鼠一匹だった。",
   hiragana: "きみに ひとはだを ぬぐように たのんだが、たいざんめいどうして ねずみいっぴきだった。",
+
   answer: "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
+
   choices: [
     "I asked you to go out of your way and help, but after all the buildup, the result was disappointingly small.",
     "I asked you to help, and together we achieved a tremendous success.",
     "You immediately solved the problem and exceeded all expectations.",
     "I decided not to ask for help because the situation was already under control."
+  ],
+
+  acceptedAnswers: [
+    "I asked you to lend a hand, but despite all the commotion, very little came of it.",
+    "I requested your help, but the outcome was disappointingly insignificant.",
+    "I asked you to step in and help, yet all the fuss produced almost no results.",
+    "Despite asking you to make an effort to help, the final result was surprisingly small.",
+    "I requested your assistance, but after all the excitement, hardly anything was accomplished.",
+    "I asked you to pitch in, but the great buildup led to a very minor outcome.",
+    "I wanted you to help out, but all the noise and anticipation amounted to very little."
+  ],
+
+  gistConcepts: [
+    [
+      "asked for help",
+      "requested help",
+      "requested assistance",
+      "lend a hand",
+      "pitch in",
+      "step in",
+      "help out"
+    ],
+    [
+      "commotion",
+      "fuss",
+      "buildup",
+      "excitement",
+      "anticipation",
+      "great expectations",
+      "all the noise"
+    ],
+    [
+      "small result",
+      "minor outcome",
+      "very little",
+      "hardly anything",
+      "insignificant",
+      "disappointing result",
+      "little accomplished",
+      "amounted to very little"
+    ]
+  ],
+
+  gistContradictions: [
+    "tremendous success",
+    "great success",
+    "major achievement",
+    "exceeded expectations",
+    "solved immediately",
+    "completely solved",
+    "outstanding result",
+    "did not ask for help",
+    "refused to ask",
+    "situation under control",
+    "already resolved",
+    "huge accomplishment"
   ]
 },
-
-
-
-
-
 
 {
   id: "honyaku59",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru59.wav",
+
   japanese: "いちいち大げさに騒いでばかりいる。",
   hiragana: "いちいち おおげさに さわいで ばかりいる。",
+
   answer: "He keeps making a big fuss over every little thing.",
+
   choices: [
     "He keeps making a big fuss over every little thing.",
     "He stays calm and never overreacts.",
     "He carefully avoids drawing attention to problems.",
     "He quietly handles everything without complaining."
+  ],
+
+  acceptedAnswers: [
+    "He constantly overreacts to every little thing.",
+    "He makes an exaggerated fuss about everything.",
+    "He is always making a big deal out of minor issues.",
+    "He keeps causing a commotion over trivial matters.",
+    "He exaggerates and makes a scene over every small problem.",
+    "He never stops making unnecessary fusses about little things.",
+    "He repeatedly blows minor issues out of proportion."
+  ],
+
+  gistConcepts: [
+    [
+      "every little thing",
+      "minor issues",
+      "small problems",
+      "trivial matters",
+      "little things",
+      "minor matters"
+    ],
+    [
+      "fuss",
+      "commotion",
+      "overreact",
+      "exaggerate",
+      "make a scene",
+      "big deal",
+      "blow out of proportion"
+    ],
+    [
+      "always",
+      "constantly",
+      "keeps",
+      "repeatedly",
+      "all the time",
+      "never stops",
+      "habitually"
+    ]
+  ],
+
+  gistContradictions: [
+    "stays calm",
+    "remains calm",
+    "never overreacts",
+    "avoids attention",
+    "does not complain",
+    "quietly handles",
+    "without complaining",
+    "calmly resolves",
+    "does not make a fuss",
+    "rarely reacts",
+    "underreacts",
+    "handles everything quietly"
   ]
 },
-
 
 {
   id: "honyaku60",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru60.wav",
+
   japanese: "うれしい便りを聞くと、ため息をついてほっと胸をなでおろした。",
   hiragana: "うれしい たよりを きくと、ためいきを ついて ほっと むねを なでおろした。",
+
   answer: "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
+
   choices: [
     "Upon hearing the good news, he let out a sigh of relief and breathed easy.",
     "Upon hearing the good news, he became even more worried and anxious.",
     "After receiving the news, he immediately forgot about it and left.",
     "The news was disappointing, so he became angry and complained."
+  ],
+
+  acceptedAnswers: [
+    "He sighed with relief after hearing the happy news.",
+    "Upon receiving the good news, he finally felt relieved.",
+    "The good news made him breathe a sigh of relief.",
+    "He felt a wave of relief and sighed after hearing the positive news.",
+    "When he heard the welcome news, he relaxed and let out a relieved sigh.",
+    "He was greatly relieved when he heard the good news.",
+    "After hearing the encouraging news, he finally breathed easier."
+  ],
+
+  gistConcepts: [
+    [
+      "good news",
+      "happy news",
+      "welcome news",
+      "positive news",
+      "encouraging news",
+      "glad tidings"
+    ],
+    [
+      "heard",
+      "hearing",
+      "received",
+      "receiving",
+      "learned",
+      "upon hearing"
+    ],
+    [
+      "relief",
+      "relieved",
+      "sigh of relief",
+      "breathed easier",
+      "breathed easy",
+      "relaxed",
+      "felt reassured",
+      "relieved sigh"
+    ]
+  ],
+
+  gistContradictions: [
+    "more worried",
+    "anxious",
+    "increased anxiety",
+    "became nervous",
+    "forgot about it",
+    "immediately left",
+    "disappointing news",
+    "bad news",
+    "angry",
+    "complained",
+    "frustrated",
+    "became upset",
+    "felt worse"
   ]
 },
-
-
-
 
 {
   id: "honyaku61",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru61.wav",
+
   japanese: "君がいちいち大げさに騒げば騒ぐほど、腹が立つ。",
   hiragana: "きみが いちいち おおげさに さわげば さわぐほど、はらが たつ。",
+
   answer: "The more you make a huge fuss over every little thing, the more annoyed I become.",
+
   choices: [
     "The more you make a huge fuss over every little thing, the more annoyed I become.",
     "The more calmly you explain the situation, the more I understand it.",
     "Even though you were making a fuss, I found it amusing and relaxing.",
     "You stayed quiet the whole time, so nobody became upset."
+  ],
+
+  acceptedAnswers: [
+    "The more you overreact to every little thing, the angrier I get.",
+    "Every time you make a bigger fuss, I become increasingly irritated.",
+    "The more dramatically you react to minor issues, the more frustrated I feel.",
+    "Your constant exaggeration makes me more and more annoyed.",
+    "The more you make a scene over trivial matters, the more it irritates me.",
+    "As you keep overreacting to small things, my anger continues to grow.",
+    "The more you blow little problems out of proportion, the more upset I become."
+  ],
+
+  gistConcepts: [
+    [
+      "you",
+      "your",
+      "your behavior",
+      "your reactions"
+    ],
+    [
+      "make a fuss",
+      "overreact",
+      "exaggerate",
+      "make a scene",
+      "blow out of proportion",
+      "dramatic reactions",
+      "minor issues",
+      "little things"
+    ],
+    [
+      "more annoyed",
+      "angrier",
+      "increasingly irritated",
+      "more frustrated",
+      "anger grows",
+      "more upset",
+      "the more",
+      "increasing irritation"
+    ]
+  ],
+
+  gistContradictions: [
+    "calmly explain",
+    "calm explanation",
+    "understand better",
+    "more understanding",
+    "amusing",
+    "relaxing",
+    "found it funny",
+    "enjoyed the fuss",
+    "stayed quiet",
+    "remained silent",
+    "nobody upset",
+    "became calmer",
+    "less annoyed",
+    "not angry"
   ]
 },
-
-
 
 
 
@@ -891,628 +4326,3264 @@ const awaseruHonyaku = [
 ];
 
 
+
+
+
+
+
+
 const blackHoleDataset = [
  {
   id: "blackhole1",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole1.wav",
+
   choices: [
     "I greeted my boss politely in the morning.",
     "I casually said good morning to a friend.",
     "I greeted my boss at night with good evening."
   ],
+
   answer: "I greeted my boss politely in the morning.",
+
   japanese: "朝上司に会った時「おはようございます」と申しました。",
-  hiragana: "あさ じょうしに あった とき「おはようございます」と もうしました。"
+  hiragana: "あさ じょうしに あった とき「おはようございます」と もうしました。",
+
+  acceptedAnswers: [
+    "I politely greeted my boss in the morning.",
+    "I said good morning to my boss politely.",
+    "I greeted my superior respectfully in the morning.",
+    "I respectfully said good morning to my boss.",
+    "I used a polite greeting when I met my boss in the morning."
+  ],
+
+  gistConcepts: [
+    [
+      "boss",
+      "superior",
+      "manager",
+      "supervisor"
+    ],
+    [
+      "morning",
+      "good morning"
+    ],
+    [
+      "greeted",
+      "greeting",
+      "said good morning",
+      "wished"
+    ]
+  ],
+
+  gistContradictions: [
+    "friend",
+    "casually",
+    "informally",
+    "at night",
+    "evening",
+    "good evening",
+    "good night",
+    "afternoon"
+  ]
 },
+
+
+
+
+
+
+
+
+
+
 
 {
   id: "blackhole2",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole2.wav",
+
   choices: [
     "I introduced myself politely to the department chief for the first time.",
     "I casually greeted a coworker I already knew.",
     "I apologized to my boss for being late."
   ],
+
   answer: "I introduced myself politely to the department chief for the first time.",
+
   japanese: "はじめて部長に会ったとき、「はじめまして、ゴメズ・エリックと申します。よろしくお願いいたします」と言いました。",
-  hiragana: "はじめて ぶちょうに あった とき、「はじめまして、ごめず・えりっくと もうします。よろしく おねがいいたします」と いいました。"
+  hiragana: "はじめて ぶちょうに あった とき、「はじめまして、ごめず・えりっくと もうします。よろしく おねがいいたします」と いいました。",
+
+  acceptedAnswers: [
+    "I politely introduced myself to the department head.",
+    "I introduced myself respectfully when I first met the department chief.",
+    "I formally introduced myself to my department manager.",
+    "I introduced myself to the department head for the first time.",
+    "I respectfully introduced myself to the department director.",
+    "I met the department chief for the first time and introduced myself politely.",
+    "I gave a polite self introduction to the department head."
+  ],
+
+  gistConcepts: [
+    [
+      "department chief",
+      "department head",
+      "department manager",
+      "department director",
+      "division chief",
+      "division head"
+    ],
+    [
+      "introduced myself",
+      "introduce myself",
+      "self introduction",
+      "told my name",
+      "said my name"
+    ],
+    [
+      "first time",
+      "first met",
+      "first meeting",
+      "politely",
+      "respectfully",
+      "formally"
+    ]
+  ],
+
+  gistContradictions: [
+    "coworker",
+    "colleague",
+    "friend",
+    "casually",
+    "informally",
+    "already knew",
+    "apologized",
+    "sorry for being late",
+    "arrived late",
+    "being late"
+  ]
 },
+
+
+
+
+
+
+
+
+
+
 
 {
   id: "blackhole3",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole3.wav",
+
   choices: [
     "At the end of the formal event, I politely took my leave.",
     "I interrupted the speaker in the middle of the presentation.",
     "I asked everyone to stay longer for an additional discussion."
   ],
+
   answer: "At the end of the formal event, I politely took my leave.",
+
   japanese: "大会の別れ際では、私が「失礼いたしました」と申し上げました。",
-  hiragana: "たいかいの わかれぎわでは、わたしが「しつれい いたしました」と もうしあげました。"
+  hiragana: "たいかいの わかれぎわでは、わたしが「しつれい いたしました」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely excused myself at the end of the event.",
+    "I respectfully took my leave after the formal gathering.",
+    "At the conclusion of the event, I politely said goodbye.",
+    "I excused myself politely as the event ended.",
+    "I formally said farewell at the end of the gathering.",
+    "I respectfully said goodbye when the event was over.",
+    "I took my leave politely at the conclusion of the ceremony."
+  ],
+
+  gistConcepts: [
+    [
+      "event",
+      "formal event",
+      "gathering",
+      "ceremony",
+      "conference",
+      "meeting"
+    ],
+    [
+      "end",
+      "conclusion",
+      "finished",
+      "over",
+      "after",
+      "departure",
+      "leaving"
+    ],
+    [
+      "took my leave",
+      "excused myself",
+      "said goodbye",
+      "said farewell",
+      "bid farewell",
+      "left politely",
+      "respectfully departed"
+    ]
+  ],
+
+  gistContradictions: [
+    "interrupted",
+    "interruption",
+    "middle of the presentation",
+    "during the speech",
+    "asked everyone to stay",
+    "stay longer",
+    "additional discussion",
+    "continued the meeting",
+    "before the event began",
+    "arrived late"
+  ]
 },
+
+
+
+
+
+
+
+
+
+
 
 {
   id: "blackhole4",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole4.wav",
+
   choices: [
     "I expressed appreciation to a coworker for their hard work.",
     "I casually joked with a friend after the event.",
     "I asked my team to work overtime without warning."
   ],
+
   answer: "I expressed appreciation to a coworker for their hard work.",
+
   japanese: "同僚をねぎらうために、「お疲れさまでございました」と申し上げました。",
-  hiragana: "どうりょうを ねぎらう ために、「おつかれさまで ございました」と もうしあげました。"
+  hiragana: "どうりょうを ねぎらう ために、「おつかれさまで ございました」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely thanked a coworker for their hard work.",
+    "I expressed appreciation for my colleague's efforts.",
+    "I respectfully acknowledged my coworker's hard work.",
+    "I offered polite words of appreciation to a colleague.",
+    "I thanked my colleague for their efforts.",
+    "I showed appreciation to a coworker for their work.",
+    "I politely recognized the hard work of my colleague."
+  ],
+
+  gistConcepts: [
+    [
+      "coworker",
+      "colleague",
+      "fellow employee",
+      "workmate"
+    ],
+    [
+      "hard work",
+      "efforts",
+      "work",
+      "dedication",
+      "working hard"
+    ],
+    [
+      "appreciation",
+      "appreciated",
+      "thanked",
+      "acknowledged",
+      "recognized",
+      "expressed gratitude",
+      "praised"
+    ]
+  ],
+
+  gistContradictions: [
+    "friend",
+    "casually joked",
+    "made a joke",
+    "after the event",
+    "asked my team",
+    "ordered",
+    "work overtime",
+    "without warning",
+    "demanded",
+    "complained"
+  ]
 },
 
 {
   id: "blackhole5",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole5.wav",
+
   choices: [
     "I greeted my department chief politely after not seeing him for a long time.",
     "I casually chatted with a coworker I see every day.",
     "I complained to my boss about recent workload issues."
   ],
+
   answer: "I greeted my department chief politely after not seeing him for a long time.",
+
   japanese: "久しぶりに部長にお会いした時、「ご無沙汰しております」と申し上げました。",
-  hiragana: "ひさしぶりに ぶちょうに おあいした とき、「ごぶさたして おります」と もうしあげました。"
+  hiragana: "ひさしぶりに ぶちょうに おあいした とき、「ごぶさたして おります」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely greeted my department head after a long time apart.",
+    "I respectfully greeted my department chief after not seeing them for a while.",
+    "I greeted my department manager formally after a long absence.",
+    "I politely acknowledged that it had been a long time since I last saw my department head.",
+    "I respectfully greeted my department director after a long time.",
+    "I greeted my department chief after a long period without meeting.",
+    "I politely said it had been a while since I last saw my department head."
+  ],
+
+  gistConcepts: [
+    [
+      "department chief",
+      "department head",
+      "department manager",
+      "department director",
+      "division chief",
+      "division head"
+    ],
+    [
+      "long time",
+      "long while",
+      "long absence",
+      "long period",
+      "hadn't seen",
+      "not seen",
+      "been a while"
+    ],
+    [
+      "greeted",
+      "said hello",
+      "politely greeted",
+      "respectfully greeted",
+      "formally greeted",
+      "acknowledged"
+    ]
+  ],
+
+  gistContradictions: [
+    "coworker I see every day",
+    "see every day",
+    "daily",
+    "casually chatted",
+    "informally",
+    "complained",
+    "complaint",
+    "workload",
+    "too much work",
+    "recent workload issues"
+  ]
 },
 
 {
   id: "blackhole6",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole6.wav",
+
   choices: [
     "I introduced myself politely to someone connected to my husband.",
     "I casually greeted a neighbor I see every day.",
     "I asked a stranger for directions in an informal way."
   ],
+
   answer: "I introduced myself politely to someone connected to my husband.",
+
   japanese: "夫の関係者に名乗る場合は、ワタクシは夫の妻でございますと申しました。",
-  hiragana: "おっとの かんけいしゃに なのる ばあいは、わたくしは おっとの つまで ございますと もうしました。"
+  hiragana: "おっとの かんけいしゃに なのる ばあいは、わたくしは おっとの つまで ございますと もうしました。",
+
+  acceptedAnswers: [
+    "I politely introduced myself to an associate of my husband.",
+    "I formally identified myself as my husband's wife.",
+    "I respectfully introduced myself to someone associated with my husband.",
+    "I politely told one of my husband's acquaintances that I was his wife.",
+    "I introduced myself formally to a person connected with my husband.",
+    "I respectfully identified myself as the wife of my husband.",
+    "I politely explained my relationship to my husband when introducing myself."
+  ],
+
+  gistConcepts: [
+    [
+      "husband",
+      "spouse",
+      "my husband's"
+    ],
+    [
+      "associate",
+      "acquaintance",
+      "connection",
+      "connected",
+      "associated",
+      "someone who knows"
+    ],
+    [
+      "introduced myself",
+      "identified myself",
+      "said I was his wife",
+      "stated I was his wife",
+      "formally introduced",
+      "politely introduced"
+    ]
+  ],
+
+  gistContradictions: [
+    "neighbor",
+    "every day",
+    "casually greeted",
+    "informally greeted",
+    "asked for directions",
+    "directions",
+    "where is",
+    "how to get",
+    "stranger for directions",
+    "casual conversation"
+  ]
 },
 
 {
   id: "blackhole7",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole7.wav",
+
   choices: [
     "I politely thanked a stranger at my company for opening the door for me.",
     "I casually greeted a coworker I already knew well.",
     "I asked a visitor to wait outside in an informal tone."
   ],
+
   answer: "I politely thanked a stranger at my company for opening the door for me.",
+
   japanese: "会社で面識のない方に戸を開けていただいたので、私が「恐れ入ります」と申し上げました。",
-  hiragana: "かいしゃで めんしきの ない かたに とを あけて いただいたので、わたしが「おそれいります」と もうしあげました。"
+  hiragana: "かいしゃで めんしきの ない かたに とを あけて いただいたので、わたしが「おそれいります」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely thanked someone I did not know for opening the door at work.",
+    "I expressed gratitude to an unfamiliar person who opened the door for me at my company.",
+    "I respectfully thanked a stranger for holding the door open at work.",
+    "I politely acknowledged someone who opened the door for me at the office.",
+    "I thanked an unfamiliar person at my workplace for opening the door.",
+    "I expressed polite appreciation when a stranger opened the door for me.",
+    "I respectfully thanked someone I had never met for opening the door at my company."
+  ],
+
+  gistConcepts: [
+    [
+      "stranger",
+      "unfamiliar person",
+      "someone I did not know",
+      "someone I had never met",
+      "person I didn't know"
+    ],
+    [
+      "door",
+      "opened the door",
+      "opening the door",
+      "held the door",
+      "holding the door"
+    ],
+    [
+      "thanked",
+      "expressed gratitude",
+      "appreciation",
+      "politely acknowledged",
+      "respectfully thanked",
+      "said thank you"
+    ]
+  ],
+
+  gistContradictions: [
+    "coworker I already knew",
+    "knew well",
+    "close friend",
+    "casually greeted",
+    "asked a visitor",
+    "wait outside",
+    "waiting outside",
+    "informal tone",
+    "ordered someone",
+    "closed the door"
+  ]
 },
 
 {
   id: "blackhole8",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole8.wav",
+
   choices: [
     "I apologized formally after accidentally stepping on someone's foot at the company.",
     "I casually bumped into a friend and laughed it off.",
     "I ignored someone after accidentally stepping on their foot."
   ],
+
   answer: "I apologized formally after accidentally stepping on someone's foot at the company.",
+
   japanese: "会社で誰かの足を踏んでしまった時、ワタクシが「申し訳ございません」と申し上げました。",
-  hiragana: "かいしゃで だれかの あしを ふんでしまった とき、わたくしが「もうしわけ ございません」と もうしあげました。"
+  hiragana: "かいしゃで だれかの あしを ふんでしまった とき、わたくしが「もうしわけ ございません」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I formally apologized for stepping on someone's foot at work.",
+    "I politely apologized after accidentally stepping on a person's foot at my company.",
+    "I sincerely apologized when I stepped on someone's foot at the office.",
+    "I respectfully expressed regret for accidentally stepping on someone's foot.",
+    "I offered a formal apology after stepping on another person's foot at work.",
+    "I apologized very politely for accidentally stepping on someone's foot.",
+    "I expressed a sincere apology after stepping on someone's foot at my workplace."
+  ],
+
+  gistConcepts: [
+    [
+      "foot",
+      "someone's foot",
+      "person's foot",
+      "another person's foot",
+      "feet"
+    ],
+    [
+      "stepped on",
+      "stepping on",
+      "accidentally stepped",
+      "trod on",
+      "accidentally trod"
+    ],
+    [
+      "apologized",
+      "apology",
+      "said sorry",
+      "expressed regret",
+      "expressed remorse",
+      "formally apologized",
+      "sincerely apologized"
+    ]
+  ],
+
+  gistContradictions: [
+    "bumped into",
+    "collided with",
+    "laughed it off",
+    "laughed",
+    "joked",
+    "ignored",
+    "did not apologize",
+    "refused to apologize",
+    "friend",
+    "deliberately",
+    "on purpose"
+  ]
 },
 
 {
   id: "blackhole9",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole9.wav",
+
   choices: [
     "I politely directed someone to the end of the line after they cut in.",
     "I ignored someone who stepped ahead of me in line.",
     "I scolded a coworker harshly for cutting in line."
   ],
+
   answer: "I politely directed someone to the end of the line after they cut in.",
+
   japanese: "会社で誰かが列を割り込んだ時、ワタシが「あちらが列の最後尾でございます」と申し上げました。",
-  hiragana: "かいしゃで だれかが れつを わりこんだ とき、わたしが「あちらが れつの さいこうびで ございます」と もうしあげました。"
+  hiragana: "かいしゃで だれかが れつを わりこんだ とき、わたしが「あちらが れつの さいこうびで ございます」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely told someone who cut in line where the end of the queue was.",
+    "I respectfully directed a person who cut in line to the back of the queue.",
+    "I politely pointed out the end of the line to someone who had cut ahead.",
+    "I courteously informed someone who cut in line where the line ended.",
+    "I respectfully indicated the back of the queue after someone cut in.",
+    "I politely explained where the end of the line was to someone who cut ahead.",
+    "I courteously directed someone who jumped the queue toward the end of the line."
+  ],
+
+  gistConcepts: [
+    [
+      "line",
+      "queue",
+      "waiting line",
+      "waiting queue"
+    ],
+    [
+      "cut in",
+      "cut ahead",
+      "cut in line",
+      "jumped the queue",
+      "skipped the line",
+      "pushed ahead"
+    ],
+    [
+      "end of the line",
+      "back of the line",
+      "end of the queue",
+      "back of the queue",
+      "last in line",
+      "where the line ended",
+      "last position"
+    ]
+  ],
+
+  gistContradictions: [
+    "ignored",
+    "said nothing",
+    "did not respond",
+    "scolded",
+    "shouted",
+    "yelled",
+    "harshly",
+    "angrily",
+    "insulted",
+    "physically pushed",
+    "front of the line"
+  ]
 },
 
 {
   id: "blackhole10",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole10.wav",
+
   choices: [
     "I expressed formal gratitude after someone kindly lent me money when I was in need.",
     "I casually borrowed money from a friend without thanking them.",
     "I demanded financial help from a colleague in a rude manner."
   ],
+
   answer: "I expressed formal gratitude after someone kindly lent me money when I was in need.",
+
   japanese: "小遣いがなく困っていたところ、ある方が私にご親切でお金を貸してくださり、そのご厚意に対して御礼を申し上げました。",
-  hiragana: "こづかいが なく こまっていた ところ、ある かたが わたしに ごしんせつで おかねを かしてくださり、その ごこういに たいして おれいを もうしあげました。"
+  hiragana: "こづかいが なく こまっていた ところ、ある かたが わたしに ごしんせつで おかねを かしてくださり、その ごこういに たいして おれいを もうしあげました。",
+
+  acceptedAnswers: [
+    "I formally thanked someone who kindly lent me money when I needed it.",
+    "I expressed sincere gratitude to a person who lent me money when I had none.",
+    "I politely thanked someone for generously lending me money when I was short of cash.",
+    "I respectfully expressed appreciation for someone's kindness in lending me money.",
+    "I offered formal thanks to someone who helped me financially by lending me money.",
+    "I expressed gratitude after a kind person lent me money when I was struggling.",
+    "I respectfully thanked someone for lending me money when I had run out of spending money."
+  ],
+
+  gistConcepts: [
+    [
+      "money",
+      "cash",
+      "spending money",
+      "allowance",
+      "funds"
+    ],
+    [
+      "lent",
+      "loaned",
+      "lending",
+      "loan",
+      "borrowed",
+      "financially helped"
+    ],
+    [
+      "thanked",
+      "gratitude",
+      "appreciation",
+      "expressed thanks",
+      "expressed gratitude",
+      "kindness",
+      "generosity"
+    ]
+  ],
+
+  gistContradictions: [
+    "without thanking",
+    "did not thank",
+    "refused to thank",
+    "demanded",
+    "demand",
+    "rudely",
+    "rude manner",
+    "forced",
+    "ordered",
+    "stole",
+    "refused to repay",
+    "gave money away"
+  ]
 },
-
-
 
 {
   id: "blackhole11",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole11.wav",
+
   choices: [
     "I expressed gratitude to a nurse for kindly taking care of my mother.",
     "I ignored the nurse who was caring for my mother.",
     "I complained to the nurse about my mother's treatment."
   ],
+
   answer: "I expressed gratitude to a nurse for kindly taking care of my mother.",
+
   japanese: "病院で看護師の方が母にいろいろとお世話くださり、「いろいろとお世話になりました」と申し上げました。",
-  hiragana: "びょういんで かんごしの かたが ははに いろいろと おせわくださり、「いろいろと おせわに なりました」と もうしあげました。"
+  hiragana: "びょういんで かんごしの かたが ははに いろいろと おせわくださり、「いろいろと おせわに なりました」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely thanked a nurse for caring for my mother.",
+    "I expressed appreciation to the nurse who looked after my mother.",
+    "I respectfully thanked a nurse for taking good care of my mother.",
+    "I expressed sincere gratitude for the nurse's kindness toward my mother.",
+    "I thanked the nurse for helping and caring for my mother at the hospital.",
+    "I politely expressed gratitude to the nurse who had cared for my mother.",
+    "I respectfully acknowledged the care and assistance a nurse provided to my mother."
+  ],
+
+  gistConcepts: [
+    [
+      "nurse",
+      "nursing staff",
+      "hospital nurse",
+      "caregiver"
+    ],
+    [
+      "mother",
+      "my mother",
+      "mom",
+      "mum"
+    ],
+    [
+      "thanked",
+      "gratitude",
+      "appreciation",
+      "expressed thanks",
+      "care",
+      "caring for",
+      "looked after",
+      "taking care"
+    ]
+  ],
+
+  gistContradictions: [
+    "ignored",
+    "did not thank",
+    "refused to thank",
+    "complained",
+    "complaint",
+    "criticized",
+    "poor treatment",
+    "bad treatment",
+    "argued",
+    "scolded",
+    "blamed",
+    "neglected"
+  ]
 },
 
 {
   id: "blackhole12",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole12.wav",
+
   choices: [
     "I offered my seat to my grandmother when I saw her passing by.",
     "I refused to give up my seat even when my grandmother walked past.",
     "I asked someone else to give up their seat for my grandmother."
   ],
+
   answer: "I offered my seat to my grandmother when I saw her passing by.",
+
   japanese: "わたしは祖母が通りかかるのをみると、すぐ席をゆずるために「どうぞおかけください」と申しました。",
-  hiragana: "わたしは そぼが とおりかかるのを みると、すぐ せきを ゆずるために「どうぞ おかけください」と もうしました。"
+  hiragana: "わたしは そぼが とおりかかるのを みると、すぐ せきを ゆずるために「どうぞ おかけください」と もうしました。",
+
+  acceptedAnswers: [
+    "I politely offered my grandmother my seat when she passed by.",
+    "I immediately offered my seat to my grandmother when I saw her walking past.",
+    "I invited my grandmother to sit down when I noticed her passing by.",
+    "I respectfully offered my seat to my grandmother as she walked by.",
+    "I politely asked my grandmother to take my seat when I saw her approaching.",
+    "I offered to give up my seat for my grandmother when she passed nearby.",
+    "I courteously invited my grandmother to sit in my place when she walked past."
+  ],
+
+  gistConcepts: [
+    [
+      "grandmother",
+      "grandma",
+      "granny",
+      "my grandmother"
+    ],
+    [
+      "seat",
+      "chair",
+      "place to sit",
+      "sitting place"
+    ],
+    [
+      "offered",
+      "gave up my seat",
+      "yielded my seat",
+      "invited her to sit",
+      "asked her to sit",
+      "let her sit",
+      "offered to sit"
+    ]
+  ],
+
+  gistContradictions: [
+    "refused",
+    "would not give up",
+    "kept my seat",
+    "ignored",
+    "someone else",
+    "another person",
+    "asked someone else",
+    "ordered someone else",
+    "told another person",
+    "did not offer",
+    "walked away"
+  ]
 },
 
 {
   id: "blackhole13",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole13.wav",
+
   choices: [
     "I humbly told a stranger that I did not know the area when asked for directions.",
     "I gave incorrect directions even though I wasn’t sure.",
     "I ignored someone who asked me for directions."
   ],
+
   answer: "I humbly told a stranger that I did not know the area when asked for directions.",
+
   japanese: "だれかに道を聞かれたら、わたしがわからない場合は「すみません、わたしもこのあたりはよく存じておりません」と申します。",
-  hiragana: "だれかに みちを きかれたら、わたしが わからない ばあいは「すみません、わたしも この あたりは よく ぞんじて おりません」と もうします。"
+  hiragana: "だれかに みちを きかれたら、わたしが わからない ばあいは「すみません、わたしも この あたりは よく ぞんじて おりません」と もうします。",
+
+  acceptedAnswers: [
+    "I politely explained that I was unfamiliar with the area when someone asked for directions.",
+    "I humbly apologized and said I did not know the neighborhood well.",
+    "I respectfully told someone asking for directions that I did not know the area.",
+    "I politely admitted that I was not familiar with the surroundings.",
+    "I apologized and explained that I did not know the local area very well.",
+    "I courteously told a stranger that I could not provide directions because I was unfamiliar with the area.",
+    "I politely said I did not know the area well enough to give directions."
+  ],
+
+  gistConcepts: [
+    [
+      "directions",
+      "asked for directions",
+      "asked the way",
+      "looking for directions",
+      "asked where",
+      "finding a place"
+    ],
+    [
+      "area",
+      "neighborhood",
+      "surroundings",
+      "local area",
+      "vicinity",
+      "location"
+    ],
+    [
+      "did not know",
+      "didn't know",
+      "unfamiliar",
+      "not familiar",
+      "wasn't sure",
+      "could not help",
+      "politely explained",
+      "apologized"
+    ]
+  ],
+
+  gistContradictions: [
+    "gave incorrect directions",
+    "gave wrong directions",
+    "misled",
+    "lied",
+    "pretended to know",
+    "ignored",
+    "walked away",
+    "refused to answer",
+    "knew the area well",
+    "gave detailed directions",
+    "showed the way"
+  ]
 },
 
 {
   id: "blackhole14",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole14.wav",
+
   choices: [
     "I politely explained that the new clothes did not fit me when someone asked me to try them on.",
     "I agreed to try on the new clothes even though I knew they didn’t fit.",
     "I ignored the person who asked me to try on the new clothes."
   ],
+
   answer: "I politely explained that the new clothes did not fit me when someone asked me to try them on.",
+
   japanese: "だれかに新しい服の試着をお願いされたら、「大きさが合わなかったのでございます」と申します。",
-  hiragana: "だれかに あたらしい ふくの しちゃくを おねがいされたら、「おおきさが あわなかったので ございます」と もうします。"
+  hiragana: "だれかに あたらしい ふくの しちゃくを おねがいされたら、「おおきさが あわなかったので ございます」と もうします。",
+
+  acceptedAnswers: [
+    "I politely explained that the new clothes were not the right size.",
+    "I respectfully said that the new clothing did not fit me properly.",
+    "I politely told someone that the clothes were the wrong size after trying them on.",
+    "I courteously explained that the new outfit did not fit.",
+    "I politely stated that the size of the new clothes was unsuitable.",
+    "I explained respectfully that the new clothes did not fit when asked to try them on.",
+    "I politely informed someone that the clothing was not my size."
+  ],
+
+  gistConcepts: [
+    [
+      "clothes",
+      "clothing",
+      "outfit",
+      "garments",
+      "new clothes",
+      "new clothing"
+    ],
+    [
+      "size",
+      "fit",
+      "fitting",
+      "right size",
+      "wrong size",
+      "proper size"
+    ],
+    [
+      "did not fit",
+      "didn't fit",
+      "not the right size",
+      "wrong size",
+      "unsuitable",
+      "too big",
+      "too small",
+      "politely explained",
+      "politely stated"
+    ]
+  ],
+
+  gistContradictions: [
+    "fit perfectly",
+    "perfect fit",
+    "right size",
+    "agreed to try",
+    "agreed to wear",
+    "ignored",
+    "did not respond",
+    "refused to answer",
+    "bought the clothes",
+    "purchased the outfit",
+    "liked the fit",
+    "fit well"
+  ]
 },
+
+
+
+
+
+
+
+
+
+
 
 {
   id: "blackhole15",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole15.wav",
+
   choices: [
     "I politely asked a person who looked unwell if something was wrong.",
     "I walked past a person who looked unwell without saying anything.",
     "I scolded a person who looked unwell for sitting on the ground."
   ],
+
   answer: "I politely asked a person who looked unwell if something was wrong.",
+
   japanese: "具合の悪そうな人に声をかけると「どうかなさいましたか」とお声がけします。",
-  hiragana: "ぐあいの わるそうな ひとに こえを かけると「どうかなさいましたか」と おこえがけします。"
+  hiragana: "ぐあいの わるそうな ひとに こえを かけると「どうかなさいましたか」と おこえがけします。",
+
+  acceptedAnswers: [
+    "I politely asked someone who looked sick if they were okay.",
+    "I respectfully asked an unwell person whether something was wrong.",
+    "I politely checked on someone who appeared to be feeling ill.",
+    "I kindly asked a person who looked unwell if everything was alright.",
+    "I courteously approached someone who seemed sick and asked what was wrong.",
+    "I politely expressed concern for someone who appeared to be unwell.",
+    "I respectfully asked someone who looked ill whether they needed assistance."
+  ],
+
+  gistConcepts: [
+    [
+      "person",
+      "someone",
+      "individual",
+      "stranger"
+    ],
+    [
+      "unwell",
+      "sick",
+      "ill",
+      "not feeling well",
+      "looked sick",
+      "appeared ill",
+      "seemed unwell"
+    ],
+    [
+      "asked",
+      "checked on",
+      "inquired",
+      "asked if okay",
+      "asked what was wrong",
+      "expressed concern",
+      "asked if alright"
+    ]
+  ],
+
+  gistContradictions: [
+    "walked past without",
+    "ignored",
+    "said nothing",
+    "did not ask",
+    "refused to help",
+    "scolded",
+    "yelled",
+    "criticized",
+    "sitting on the ground",
+    "angrily confronted",
+    "laughed at"
+  ]
 },
 
 {
   id: "blackhole16",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole16.wav",
+
   choices: [
     "I politely explained the directions while mentioning that it takes about fifteen minutes from here.",
     "I refused to give directions and walked away without helping.",
     "I told the person that I had no idea how long it would take."
   ],
+
   answer: "I politely explained the directions while mentioning that it takes about fifteen minutes from here.",
+
   japanese: "あるところに行く道をお教えしながら、「こちらから約十五分ほどでございます」と申しました。",
-  hiragana: "ある ところに いく みちを おおしえしながら、「こちらから やく じゅうごふんほどで ございます」と もうしました。"
+  hiragana: "ある ところに いく みちを おおしえしながら、「こちらから やく じゅうごふんほどで ございます」と もうしました。",
+
+  acceptedAnswers: [
+    "I politely gave directions and said it would take approximately fifteen minutes.",
+    "I respectfully explained the route and mentioned that it was about fifteen minutes away.",
+    "I courteously told someone how to get there and estimated fifteen minutes from here.",
+    "I politely described the way to a place and said it would take around fifteen minutes.",
+    "I explained the directions respectfully while giving an estimated travel time of fifteen minutes.",
+    "I politely guided someone toward their destination and said it was roughly fifteen minutes away.",
+    "I respectfully provided directions and explained that the journey would take about fifteen minutes."
+  ],
+
+  gistConcepts: [
+    [
+      "directions",
+      "route",
+      "way",
+      "path",
+      "how to get there",
+      "destination"
+    ],
+    [
+      "fifteen minutes",
+      "15 minutes",
+      "about fifteen minutes",
+      "approximately fifteen minutes",
+      "around fifteen minutes",
+      "roughly fifteen minutes"
+    ],
+    [
+      "explained",
+      "gave directions",
+      "provided directions",
+      "described the route",
+      "guided",
+      "informed",
+      "politely told"
+    ]
+  ],
+
+  gistContradictions: [
+    "refused",
+    "walked away",
+    "ignored",
+    "without helping",
+    "did not help",
+    "no idea",
+    "did not know",
+    "didn't know",
+    "unknown travel time",
+    "could not estimate",
+    "would not explain",
+    "refused to answer"
+  ]
 },
 
 {
   id: "blackhole17",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole17.wav",
+
   choices: [
     "I politely asked whether takeout was allowed, and the employee confirmed that it was.",
     "I demanded takeout rudely without asking first.",
     "I insisted that takeout was forbidden even though I wasn’t sure."
   ],
+
   answer: "I politely asked whether takeout was allowed, and the employee confirmed that it was.",
+
   japanese: "レストランで食べ物をお持ち帰りしてもよろしいかと私がうかがうと、従業員が「はい、お持ち帰りでも大丈夫でございます」と申しました。",
-  hiragana: "れすとらんで たべものを おもちかえりしても よろしいかと わたしが うかがうと、じゅうぎょういんが「はい、おもちかえりでも だいじょうぶで ございます」と もうしました。"
+  hiragana: "れすとらんで たべものを おもちかえりしても よろしいかと わたしが うかがうと、じゅうぎょういんが「はい、おもちかえりでも だいじょうぶで ございます」と もうしました。",
+
+  acceptedAnswers: [
+    "I politely asked if I could take food home, and the employee said yes.",
+    "I respectfully inquired whether takeout was permitted, and the staff confirmed it was.",
+    "I asked politely about taking food to go, and the restaurant employee approved.",
+    "I courteously asked whether I could order takeout, and the employee said it was fine.",
+    "I politely checked if taking food home was allowed, and the staff member confirmed.",
+    "I respectfully asked if takeaway was possible, and the restaurant worker said it was.",
+    "I politely requested permission to take food home, and the employee agreed."
+  ],
+
+  gistConcepts: [
+    [
+      "takeout",
+      "takeaway",
+      "to go",
+      "take food home",
+      "taking food home",
+      "carryout"
+    ],
+    [
+      "asked",
+      "inquired",
+      "requested permission",
+      "checked",
+      "asked whether",
+      "asked if allowed"
+    ],
+    [
+      "employee",
+      "staff",
+      "staff member",
+      "restaurant worker",
+      "confirmed",
+      "approved",
+      "allowed",
+      "said yes",
+      "said it was fine"
+    ]
+  ],
+
+  gistContradictions: [
+    "demanded",
+    "rudely",
+    "without asking",
+    "insisted",
+    "forbidden",
+    "not allowed",
+    "prohibited",
+    "refused",
+    "employee said no",
+    "staff denied",
+    "takeout was impossible",
+    "against the rules"
+  ]
 },
 
 {
   id: "blackhole18",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole18.wav",
+
   choices: [
     "I offered my heartfelt congratulations on their children's successful employment and wished them continued success.",
     "I ignored their children's achievement and said nothing about their future.",
     "I criticized their children's career choices and discouraged them."
   ],
+
   answer: "I offered my heartfelt congratulations on their children's successful employment and wished them continued success.",
+
   japanese: "お嬢様とご子息様のご就職、誠におめでとうございます。今後ますますのご活躍を心よりお祈り申し上げます。",
-  hiragana: "おじょうさまと ごしそくさまの ごしゅうしょく、まことに おめでとうございます。こんご ますますの ごかつやくを こころより おいのり もうしあげます。"
+  hiragana: "おじょうさまと ごしそくさまの ごしゅうしょく、まことに おめでとうございます。こんご ますますの ごかつやくを こころより おいのり もうしあげます。",
+
+  acceptedAnswers: [
+    "I sincerely congratulated their daughter and son on finding employment and wished them success.",
+    "I offered heartfelt congratulations on their children's new jobs and future achievements.",
+    "I respectfully congratulated their children on securing jobs and wished them continued success.",
+    "I warmly congratulated their son and daughter on their employment and future accomplishments.",
+    "I sincerely celebrated their children's successful employment and wished them prosperity.",
+    "I politely congratulated their children on beginning their careers and wished them great success.",
+    "I expressed sincere congratulations on their children's employment and hoped for their continued achievements."
+  ],
+
+  gistConcepts: [
+    [
+      "children",
+      "son and daughter",
+      "daughter and son",
+      "their children",
+      "their son",
+      "their daughter"
+    ],
+    [
+      "employment",
+      "jobs",
+      "new jobs",
+      "finding work",
+      "securing jobs",
+      "starting careers",
+      "getting hired"
+    ],
+    [
+      "congratulated",
+      "congratulations",
+      "celebrated",
+      "wished success",
+      "future success",
+      "continued success",
+      "future achievements",
+      "best wishes"
+    ]
+  ],
+
+  gistContradictions: [
+    "ignored",
+    "said nothing",
+    "did not congratulate",
+    "criticized",
+    "discouraged",
+    "disapproved",
+    "bad career choices",
+    "poor career decisions",
+    "failure",
+    "unemployed",
+    "lost their jobs",
+    "wished them failure"
+  ]
 },
 
 {
   id: "blackhole19",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole19.wav",
+
   choices: [
     "I offered birthday congratulations and politely remarked that they looked young.",
     "I ignored their birthday entirely and changed the subject.",
     "I bluntly told them they looked older than expected."
   ],
+
   answer: "I offered birthday congratulations and politely remarked that they looked young.",
+
   japanese: "お誕生日おめでとうございます。お若く見えますと申し上げました。",
-  hiragana: "おたんじょうび おめでとうございます。おわかく みえますと もうしあげました。"
+  hiragana: "おたんじょうび おめでとうございます。おわかく みえますと もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely wished someone a happy birthday and complimented their youthful appearance.",
+    "I respectfully congratulated someone on their birthday and said they looked young.",
+    "I offered birthday wishes and politely remarked on how youthful they appeared.",
+    "I warmly wished them a happy birthday and said they looked younger than expected.",
+    "I politely celebrated their birthday and complimented them on looking youthful.",
+    "I respectfully offered birthday congratulations and praised their youthful appearance.",
+    "I wished someone a happy birthday and politely told them they looked young."
+  ],
+
+  gistConcepts: [
+    [
+      "birthday",
+      "happy birthday",
+      "birthday wishes",
+      "birthday congratulations"
+    ],
+    [
+      "young",
+      "youthful",
+      "looked young",
+      "appeared young",
+      "youthful appearance",
+      "looked younger"
+    ],
+    [
+      "congratulated",
+      "wished",
+      "complimented",
+      "praised",
+      "politely remarked",
+      "respectfully said",
+      "offered congratulations"
+    ]
+  ],
+
+  gistContradictions: [
+    "ignored",
+    "forgot",
+    "changed the subject",
+    "did not congratulate",
+    "older than expected",
+    "looked old",
+    "appeared elderly",
+    "aged badly",
+    "criticized appearance",
+    "insulted",
+    "bluntly criticized"
+  ]
 },
 
 {
   id: "blackhole20",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole20.wav",
+
   choices: [
     "I congratulated them on their birthday and politely remarked that their formal attire suited them beautifully and their smile was truly lovely.",
     "I made no comment about their appearance and simply ended the conversation.",
     "I criticized their outfit and said their smile looked awkward."
   ],
+
   answer: "I congratulated them on their birthday and politely remarked that their formal attire suited them beautifully and their smile was truly lovely.",
+
   japanese: "お誕生日おめでとうございます。晴れ着がよくお似合いで、笑顔がとても素敵でいらっしゃいました。",
-  hiragana: "おたんじょうび おめでとうございます。はれぎが よく おにあいで、えがおが とても すてきで いらっしゃいました。"
+  hiragana: "おたんじょうび おめでとうございます。はれぎが よく おにあいで、えがおが とても すてきで いらっしゃいました。",
+
+  acceptedAnswers: [
+    "I wished them a happy birthday and complimented their beautiful formal outfit and lovely smile.",
+    "I politely congratulated them on their birthday and praised their elegant attire and wonderful smile.",
+    "I offered birthday congratulations and said their special outfit suited them and their smile was beautiful.",
+    "I respectfully wished them a happy birthday and complimented their formal clothing and charming smile.",
+    "I warmly congratulated them on their birthday and praised how well their outfit suited them.",
+    "I politely celebrated their birthday and admired their beautiful attire and lovely smile.",
+    "I offered birthday wishes while complimenting their festive clothing and wonderful smile."
+  ],
+
+  gistConcepts: [
+    [
+      "birthday",
+      "happy birthday",
+      "birthday congratulations",
+      "birthday wishes"
+    ],
+    [
+      "formal attire",
+      "formal clothing",
+      "special outfit",
+      "festive clothing",
+      "elegant attire",
+      "beautiful outfit",
+      "clothes suited"
+    ],
+    [
+      "smile",
+      "lovely smile",
+      "beautiful smile",
+      "wonderful smile",
+      "charming smile",
+      "complimented",
+      "praised",
+      "admired"
+    ]
+  ],
+
+  gistContradictions: [
+    "no comment",
+    "said nothing",
+    "ended the conversation",
+    "ignored appearance",
+    "criticized",
+    "ugly outfit",
+    "bad outfit",
+    "did not suit",
+    "awkward smile",
+    "unattractive",
+    "insulted",
+    "complained about appearance"
+  ]
 },
-
-
-
 
 {
   id: "blackhole21",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole21.wav",
+
   choices: [
     "I congratulated them on their child's school entrance and expressed that their child's future growth is something to look forward to.",
     "I ignored their child's school entrance and changed the topic abruptly.",
     "I said their child's future did not seem promising."
   ],
+
   answer: "I congratulated them on their child's school entrance and expressed that their child's future growth is something to look forward to.",
+
   japanese: "お子様のご入学おめでとうございます。これからのご成長がますます楽しみでございます。",
-  hiragana: "おこさまの ごにゅうがく おめでとうございます。これからの ごせいちょうが ますます たのしみで ございます。"
+  hiragana: "おこさまの ごにゅうがく おめでとうございます。これからの ごせいちょうが ますます たのしみで ございます。",
+
+  acceptedAnswers: [
+    "I congratulated them on their child entering school and said I looked forward to the child's growth.",
+    "I politely celebrated their child's school admission and expressed excitement about their development.",
+    "I respectfully congratulated them on their child's enrollment and looked forward to their future growth.",
+    "I offered congratulations on their child starting school and expressed hope for their continued development.",
+    "I warmly congratulated them on their child's entrance into school and anticipated their future progress.",
+    "I politely congratulated the family on their child's school entrance and said their growth would be wonderful to see.",
+    "I respectfully celebrated their child's school admission and expressed anticipation for their development."
+  ],
+
+  gistConcepts: [
+    [
+      "child",
+      "their child",
+      "son",
+      "daughter",
+      "kid"
+    ],
+    [
+      "school entrance",
+      "entering school",
+      "starting school",
+      "school admission",
+      "enrollment",
+      "school enrollment",
+      "admitted to school"
+    ],
+    [
+      "congratulated",
+      "congratulations",
+      "future growth",
+      "development",
+      "progress",
+      "look forward",
+      "anticipated",
+      "future achievements"
+    ]
+  ],
+
+  gistContradictions: [
+    "ignored",
+    "changed the topic",
+    "changed the subject",
+    "did not congratulate",
+    "not promising",
+    "no future",
+    "poor future",
+    "discouraged",
+    "criticized",
+    "failure",
+    "doubted their success",
+    "negative future"
+  ]
 },
 
 {
   id: "blackhole22",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole22.wav",
+
   choices: [
     "I congratulated them on the birth of their baby and mentioned that she is a healthy and lively girl.",
     "I ignored the news of their baby's birth and talked about something unrelated.",
     "I said their newborn did not seem healthy."
   ],
+
   answer: "I congratulated them on the birth of their baby and mentioned that she is a healthy and lively girl.",
+
   japanese: "赤ちゃんのご出産おめでとうございます。元気で健やかな女の子でございます。",
-  hiragana: "あかちゃんの ごしゅっさん おめでとうございます。げんきで すこやかな おんなのこで ございます。"
+  hiragana: "あかちゃんの ごしゅっさん おめでとうございます。げんきで すこやかな おんなのこで ございます。",
+
+  acceptedAnswers: [
+    "I congratulated them on their newborn daughter and said she was healthy and energetic.",
+    "I politely celebrated the birth of their baby girl and remarked that she was healthy.",
+    "I warmly congratulated them on the arrival of their healthy and lively daughter.",
+    "I respectfully offered congratulations on their baby's birth and praised the girl's health.",
+    "I congratulated the family on their new baby girl and said she was strong and healthy.",
+    "I politely celebrated the birth of their daughter and mentioned that she was lively and well.",
+    "I offered heartfelt congratulations on their newborn baby girl and remarked on her good health."
+  ],
+
+  gistConcepts: [
+    [
+      "baby",
+      "newborn",
+      "infant",
+      "baby girl",
+      "daughter",
+      "newborn daughter"
+    ],
+    [
+      "birth",
+      "born",
+      "newborn",
+      "arrival",
+      "childbirth",
+      "new baby"
+    ],
+    [
+      "healthy",
+      "lively",
+      "energetic",
+      "strong",
+      "well",
+      "good health",
+      "congratulated",
+      "congratulations"
+    ]
+  ],
+
+  gistContradictions: [
+    "ignored",
+    "unrelated topic",
+    "changed the subject",
+    "did not congratulate",
+    "unhealthy",
+    "not healthy",
+    "sick",
+    "ill",
+    "weak",
+    "poor health",
+    "criticized",
+    "baby boy",
+    "son"
+  ]
 },
 
 {
   id: "blackhole23",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole23.wav",
+
   choices: [
     "I expressed my gratitude to my supervisor for kindly lending me money.",
     "I refused to acknowledge my supervisor’s help and acted as if nothing happened.",
     "I complained that my supervisor did not lend me enough money."
   ],
+
   answer: "I expressed my gratitude to my supervisor for kindly lending me money.",
+
   japanese: "上司が私にお金を貸してくださり、そのご厚意に対して御礼を申し上げました。",
-  hiragana: "じょうしが わたしに おかねを かしてくださり、その ごこういに たいして おれいを もうしあげました。"
+  hiragana: "じょうしが わたしに おかねを かしてくださり、その ごこういに たいして おれいを もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely thanked my supervisor for lending me money.",
+    "I respectfully expressed appreciation to my boss for kindly loaning me money.",
+    "I sincerely thanked my manager for helping me by lending me money.",
+    "I expressed gratitude to my superior for their kindness in lending me money.",
+    "I formally thanked my supervisor for the financial assistance they provided through a loan.",
+    "I respectfully acknowledged my boss's generosity in lending me money.",
+    "I politely expressed thanks to my manager for kindly allowing me to borrow money."
+  ],
+
+  gistConcepts: [
+    [
+      "supervisor",
+      "boss",
+      "manager",
+      "superior",
+      "department head"
+    ],
+    [
+      "money",
+      "cash",
+      "loan",
+      "lent",
+      "loaned",
+      "borrowed",
+      "lending money"
+    ],
+    [
+      "thanked",
+      "gratitude",
+      "appreciation",
+      "expressed thanks",
+      "kindness",
+      "generosity",
+      "acknowledged"
+    ]
+  ],
+
+  gistContradictions: [
+    "refused to acknowledge",
+    "ignored",
+    "acted as if nothing happened",
+    "did not thank",
+    "complained",
+    "not enough money",
+    "insufficient money",
+    "criticized",
+    "demanded more",
+    "refused the loan",
+    "stole money",
+    "gave my boss money"
+  ]
 },
 
 {
   id: "blackhole24",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole24.wav",
+
   choices: [
     "I thanked them sincerely for taking the trouble to deliver the goods so carefully.",
     "I ignored the delivery and acted as if it was not important.",
     "I complained that the goods were not delivered quickly enough."
   ],
+
   answer: "I thanked them sincerely for taking the trouble to deliver the goods so carefully.",
+
   japanese: "納品物をご丁寧にお届けいただき、誠にありがとうございます。",
-  hiragana: "のうひんぶつを ごていねいに おとどけいただき、まことに ありがとうございます。"
+  hiragana: "のうひんぶつを ごていねいに おとどけいただき、まことに ありがとうございます。",
+
+  acceptedAnswers: [
+    "I sincerely thanked someone for carefully delivering the goods.",
+    "I politely expressed gratitude for the thoughtful delivery of the items.",
+    "I respectfully thanked them for taking care when delivering the products.",
+    "I expressed heartfelt appreciation for their careful delivery of the goods.",
+    "I formally thanked someone for delivering the items with such care.",
+    "I politely acknowledged the effort they made to deliver the goods carefully.",
+    "I sincerely expressed thanks for the courteous and careful delivery of the products."
+  ],
+
+  gistConcepts: [
+    [
+      "goods",
+      "items",
+      "products",
+      "merchandise",
+      "delivery items",
+      "delivered goods"
+    ],
+    [
+      "delivered",
+      "delivery",
+      "brought",
+      "transported",
+      "handed over",
+      "delivering"
+    ],
+    [
+      "thanked",
+      "gratitude",
+      "appreciation",
+      "carefully",
+      "thoughtfully",
+      "courteously",
+      "with care",
+      "sincerely thanked"
+    ]
+  ],
+
+  gistContradictions: [
+    "ignored",
+    "not important",
+    "did not thank",
+    "complained",
+    "too slow",
+    "late delivery",
+    "not quickly enough",
+    "delayed",
+    "careless delivery",
+    "damaged goods",
+    "criticized",
+    "refused the delivery"
+  ]
 },
 
 {
   id: "blackhole25",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole25.wav",
+
   choices: [
     "I thanked them politely for taking the trouble to look after my dog and for all their help.",
     "I acted as if they had not helped with my dog at all.",
     "I complained that they did not take good enough care of my dog."
   ],
+
   answer: "I thanked them politely for taking the trouble to look after my dog and for all their help.",
+
   japanese: "わざわざ犬の世話をしていただき、いろいろとお世話になりましたと申し上げました。",
-  hiragana: "わざわざ いぬの せわを していただき、いろいろと おせわに なりましたと もうしあげました。"
+  hiragana: "わざわざ いぬの せわを していただき、いろいろと おせわに なりましたと もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely thanked someone for taking care of my dog and helping me.",
+    "I sincerely expressed gratitude to someone who kindly looked after my dog.",
+    "I respectfully thanked them for going out of their way to care for my dog.",
+    "I politely acknowledged all the help they provided while caring for my dog.",
+    "I expressed heartfelt appreciation for their kindness in looking after my dog.",
+    "I formally thanked someone for taking the trouble to care for my dog.",
+    "I respectfully expressed thanks for their assistance and the care they gave my dog."
+  ],
+
+  gistConcepts: [
+    [
+      "dog",
+      "my dog",
+      "pet",
+      "my pet",
+      "puppy"
+    ],
+    [
+      "looked after",
+      "took care of",
+      "cared for",
+      "watched",
+      "dog sitting",
+      "pet sitting",
+      "taking care"
+    ],
+    [
+      "thanked",
+      "gratitude",
+      "appreciation",
+      "expressed thanks",
+      "acknowledged",
+      "kindness",
+      "help",
+      "assistance"
+    ]
+  ],
+
+  gistContradictions: [
+    "ignored",
+    "did not help",
+    "had not helped",
+    "acted as if",
+    "did not thank",
+    "complained",
+    "poor care",
+    "bad care",
+    "neglected",
+    "mistreated",
+    "criticized",
+    "not good enough"
+  ]
 },
+
+
+
+
+
+
+
+
+
+
+
 
 {
   id: "blackhole26",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole26.wav",
+
   choices: [
     "I congratulated them on their new home and commented that it is a lovely place rich in nature.",
     "I criticized their new home for being in an area with too much nature.",
     "I ignored their new home entirely and talked about something unrelated."
   ],
+
   answer: "I congratulated them on their new home and commented that it is a lovely place rich in nature.",
+
   japanese: "ご新築をおめでとうございます。自然が豊かで良いところですね。",
-  hiragana: "ごしんちくを おめでとうございます。しぜんが ゆたかで よい ところですね。"
+  hiragana: "ごしんちくを おめでとうございます。しぜんが ゆたかで よい ところですね。",
+
+  acceptedAnswers: [
+    "I congratulated them on their newly built home and praised its beautiful natural surroundings.",
+    "I politely congratulated someone on their new house and said the area was rich in nature.",
+    "I offered congratulations on their new home and complimented the lovely natural environment.",
+    "I warmly congratulated them on their newly constructed house and admired its surroundings.",
+    "I respectfully congratulated them on their new home and remarked that it was in a beautiful natural setting.",
+    "I congratulated someone on their new house and said it was a wonderful place surrounded by nature.",
+    "I politely celebrated their new home and praised the area's abundant natural beauty."
+  ],
+
+  gistConcepts: [
+    [
+      "new home",
+      "new house",
+      "newly built home",
+      "newly constructed house",
+      "new residence",
+      "new construction"
+    ],
+    [
+      "nature",
+      "natural surroundings",
+      "natural environment",
+      "natural beauty",
+      "greenery",
+      "beautiful surroundings",
+      "rich in nature"
+    ],
+    [
+      "congratulated",
+      "congratulations",
+      "praised",
+      "complimented",
+      "admired",
+      "lovely place",
+      "wonderful location"
+    ]
+  ],
+
+  gistContradictions: [
+    "criticized",
+    "too much nature",
+    "bad location",
+    "unpleasant surroundings",
+    "ignored",
+    "unrelated topic",
+    "changed the subject",
+    "did not congratulate",
+    "complained",
+    "ugly house",
+    "poor environment"
+  ]
 },
 
 {
   id: "blackhole27",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole27.wav",
+
   choices: [
     "I understand you have been through a difficult experience because of this disaster, and I offer my heartfelt sympathies.",
     "I congratulated them on successfully overcoming the disaster without any problems.",
     "I advised them to prepare for future disasters and avoid worrying too much."
   ],
+
   answer: "I understand you have been through a difficult experience because of this disaster, and I offer my heartfelt sympathies.",
+
   japanese: "このたびの災害により、大変な思いをされたことと存じます。心よりお見舞い申し上げます。",
-  hiragana: "このたびの さいがいにより、たいへんな おもいを されたことと ぞんじます。こころより おみまい もうしあげます。"
+  hiragana: "このたびの さいがいにより、たいへんな おもいを されたことと ぞんじます。こころより おみまい もうしあげます。",
+
+  acceptedAnswers: [
+    "I sincerely expressed sympathy for the hardship they experienced because of the disaster.",
+    "I respectfully acknowledged their suffering from the disaster and offered heartfelt sympathy.",
+    "I expressed my deepest concern and sympathy for the difficulties caused by the disaster.",
+    "I politely conveyed my heartfelt sympathies for the hardship they endured during the disaster.",
+    "I sincerely offered words of comfort to someone affected by a disaster.",
+    "I respectfully expressed concern for someone who had suffered because of the disaster.",
+    "I acknowledged the difficult experience caused by the disaster and offered sincere sympathy."
+  ],
+
+  gistConcepts: [
+    [
+      "disaster",
+      "natural disaster",
+      "calamity",
+      "catastrophe",
+      "disastrous event"
+    ],
+    [
+      "hardship",
+      "difficulty",
+      "suffering",
+      "difficult experience",
+      "distress",
+      "hard time",
+      "struggled"
+    ],
+    [
+      "sympathy",
+      "sympathies",
+      "heartfelt sympathy",
+      "expressed concern",
+      "offered comfort",
+      "condolences",
+      "compassion"
+    ]
+  ],
+
+  gistContradictions: [
+    "congratulated",
+    "celebrated",
+    "without any problems",
+    "no difficulties",
+    "successfully overcame",
+    "prepare for future disasters",
+    "avoid worrying",
+    "do not worry",
+    "gave advice",
+    "criticized",
+    "blamed",
+    "ignored their suffering"
+  ]
 },
 
 {
   id: "blackhole28",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole28.wav",
+
   choices: [
     "As I was leaving after visiting the sick person, I respectfully said, 'Please take good care of yourself.'",
     "Before visiting the sick person, I asked whether they needed anything from me.",
     "I told them that they should return to work as soon as possible after recovering."
   ],
+
   answer: "As I was leaving after visiting the sick person, I respectfully said, 'Please take good care of yourself.'",
+
   japanese: "お見舞いの帰り際に、「どうぞお大事になさってください」と申し上げました。",
-  hiragana: "おみまいの かえりぎわに、「どうぞ おだいじに なさってください」と もうしあげました。"
+  hiragana: "おみまいの かえりぎわに、「どうぞ おだいじに なさってください」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely told the sick person to take care as I was leaving the visit.",
+    "I respectfully wished the patient well when departing after a visit.",
+    "As I left the hospital visit, I politely encouraged the patient to look after their health.",
+    "I courteously said goodbye to the sick person and wished them good health.",
+    "I respectfully told the patient to take good care of themselves before leaving.",
+    "I politely expressed concern for the sick person's health as I departed.",
+    "At the end of my visit, I respectfully wished the sick person a good recovery."
+  ],
+
+  gistConcepts: [
+    [
+      "sick person",
+      "patient",
+      "ill person",
+      "someone sick",
+      "someone unwell"
+    ],
+    [
+      "leaving",
+      "departing",
+      "departure",
+      "end of visit",
+      "after visiting",
+      "before leaving",
+      "saying goodbye"
+    ],
+    [
+      "take care",
+      "take good care",
+      "look after yourself",
+      "get well",
+      "recover",
+      "good recovery",
+      "wished well",
+      "good health"
+    ]
+  ],
+
+  gistContradictions: [
+    "before visiting",
+    "before the visit",
+    "arriving",
+    "entering",
+    "needed anything",
+    "asked what they needed",
+    "return to work",
+    "go back to work",
+    "work as soon as possible",
+    "hurry back",
+    "demanded",
+    "criticized"
+  ]
 },
 
 {
   id: "blackhole29",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole29.wav",
+
   choices: [
     "I expressed gratitude for their daily caregiving and told them to take care of their own health as well.",
     "I apologized for not being able to visit the patient more often.",
     "I recommended that they hire a professional caregiver immediately."
   ],
+
   answer: "I expressed gratitude for their daily caregiving and told them to take care of their own health as well.",
+
   japanese: "日々のご看病に感謝申し上げます。お疲れが出ませんよう、どうぞご自愛ください。",
-  hiragana: "ひびの ごかんびょうに かんしゃ もうしあげます。おつかれが でませんよう、どうぞ ごじあいください。"
+  hiragana: "ひびの ごかんびょうに かんしゃ もうしあげます。おつかれが でませんよう、どうぞ ごじあいください。",
+
+  acceptedAnswers: [
+    "I sincerely thanked them for caring for the patient every day and encouraged them to look after themselves.",
+    "I respectfully expressed appreciation for their daily nursing care and wished them good health.",
+    "I politely thanked the caregiver for their constant efforts and reminded them to take care of their health.",
+    "I expressed gratitude for their daily care of the sick person and hoped they would not become exhausted.",
+    "I sincerely appreciated their everyday caregiving and encouraged them to avoid overworking themselves.",
+    "I respectfully thanked them for looking after the patient and wished them continued well-being.",
+    "I politely acknowledged their daily caregiving efforts and encouraged them to take care of themselves."
+  ],
+
+  gistConcepts: [
+    [
+      "caregiving",
+      "daily care",
+      "nursing care",
+      "looking after",
+      "caring for",
+      "taking care of",
+      "daily caregiving"
+    ],
+    [
+      "gratitude",
+      "appreciation",
+      "thanked",
+      "expressed thanks",
+      "sincerely thanked",
+      "acknowledged"
+    ],
+    [
+      "take care of yourself",
+      "look after yourself",
+      "own health",
+      "good health",
+      "avoid exhaustion",
+      "avoid overworking",
+      "well-being",
+      "stay healthy"
+    ]
+  ],
+
+  gistContradictions: [
+    "apologized for not visiting",
+    "could not visit",
+    "did not visit enough",
+    "hire a caregiver",
+    "professional caregiver",
+    "hire a nurse",
+    "immediately hire",
+    "replace the caregiver",
+    "criticized their care",
+    "complained",
+    "neglected",
+    "stop caring"
+  ]
 },
 
 {
   id: "blackhole30",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole30.wav",
+
   choices: [
     "When entering the hospital room during a visit, I respectfully said, 'Excuse my intrusion.'",
     "When leaving the hospital room after a visit, I apologized for staying too long.",
     "I informed the nurse that I would return the next day."
   ],
+
   answer: "When entering the hospital room during a visit, I respectfully said, 'Excuse my intrusion.'",
+
   japanese: "お見舞いで病室に入る時、「おじゃまいたします」と申し上げました。",
-  hiragana: "おみまいで びょうしつに はいる とき、「おじゃま いたします」と もうしあげました。"
+  hiragana: "おみまいで びょうしつに はいる とき、「おじゃま いたします」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely said excuse me as I entered the hospital room to visit someone.",
+    "I respectfully announced my entrance into the patient's room.",
+    "I courteously said pardon the intrusion when entering the hospital room.",
+    "I politely excused myself as I entered the patient's room for a visit.",
+    "I respectfully said excuse my intrusion upon entering the hospital room.",
+    "I politely acknowledged my entrance into the sick person's hospital room.",
+    "I courteously greeted the patient with an excuse me as I entered the room."
+  ],
+
+  gistConcepts: [
+    [
+      "hospital room",
+      "patient's room",
+      "sickroom",
+      "hospital",
+      "patient room"
+    ],
+    [
+      "entering",
+      "entered",
+      "went into",
+      "coming in",
+      "arrival",
+      "upon entering"
+    ],
+    [
+      "excuse me",
+      "excuse my intrusion",
+      "pardon the intrusion",
+      "politely announced",
+      "respectfully said",
+      "courteously greeted"
+    ]
+  ],
+
+  gistContradictions: [
+    "leaving",
+    "departing",
+    "exiting",
+    "staying too long",
+    "apologized for staying",
+    "return tomorrow",
+    "next day",
+    "informed the nurse",
+    "told the nurse",
+    "goodbye",
+    "ended the visit",
+    "left the room"
+  ]
 },
 
 {
   id: "blackhole31",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole31.wav",
+
   choices: [
     "During a hospital visit, I encouraged the patient by saying, 'You seem to be doing well, which puts me at ease.'",
     "I asked the patient whether they were ready to leave the hospital soon.",
     "I advised the patient to follow the doctor's instructions more carefully."
   ],
+
   answer: "During a hospital visit, I encouraged the patient by saying, 'You seem to be doing well, which puts me at ease.'",
+
   japanese: "お見舞いの際、患者さんを元気づけるために、「お元気そうで安心いたしました」と申し上げました。",
-  hiragana: "おみまいの さい、かんじゃさんを げんきづける ために、「おげんきそうで あんしん いたしました」と もうしあげました。"
+  hiragana: "おみまいの さい、かんじゃさんを げんきづける ために、「おげんきそうで あんしん いたしました」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely reassured the patient by saying I was relieved they looked well.",
+    "I respectfully encouraged the patient and expressed relief at seeing them in good spirits.",
+    "I told the patient during my visit that they seemed well and that I felt reassured.",
+    "I politely expressed relief that the patient appeared to be doing well.",
+    "I encouraged the sick person by saying I was glad they looked healthy.",
+    "I respectfully told the patient that seeing them looking well put my mind at ease.",
+    "I politely reassured the patient by expressing happiness that they seemed to be recovering."
+  ],
+
+  gistConcepts: [
+    [
+      "patient",
+      "sick person",
+      "hospital patient",
+      "person in hospital"
+    ],
+    [
+      "looked well",
+      "seemed well",
+      "doing well",
+      "good spirits",
+      "looked healthy",
+      "appeared healthy",
+      "seemed better"
+    ],
+    [
+      "relieved",
+      "reassured",
+      "at ease",
+      "encouraged",
+      "comforted",
+      "glad",
+      "put my mind at ease",
+      "expressed relief"
+    ]
+  ],
+
+  gistContradictions: [
+    "leave the hospital",
+    "discharged",
+    "ready to leave",
+    "go home soon",
+    "doctor's instructions",
+    "follow the doctor",
+    "medical advice",
+    "more carefully",
+    "criticized",
+    "scolded",
+    "complained",
+    "looked worse"
+  ]
 },
 
 {
   id: "blackhole32",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole32.wav",
+
   choices: [
     "During a hospital visit, I politely asked about the patient's condition by saying, 'How have you been feeling?'",
     "During a hospital visit, I asked whether the patient would like a larger hospital room.",
     "During a hospital visit, I suggested that the patient take a walk outside the hospital."
   ],
+
   answer: "During a hospital visit, I politely asked about the patient's condition by saying, 'How have you been feeling?'",
+
   japanese: "お見舞いに伺い、お具合をお尋ねする時、「お加減はいかがでいらっしゃいますか」と申し上げました。",
-  hiragana: "おみまいに うかがい、おぐあいを おたずねする とき、「おかげんは いかがで いらっしゃいますか」と もうしあげました。"
+  hiragana: "おみまいに うかがい、おぐあいを おたずねする とき、「おかげんは いかがで いらっしゃいますか」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely asked the patient how they were feeling during my hospital visit.",
+    "I respectfully inquired about the patient's health while visiting them.",
+    "I courteously asked the sick person about their condition at the hospital.",
+    "I politely checked on the patient's well-being during my visit.",
+    "I respectfully asked how the patient was doing while visiting them.",
+    "I politely inquired whether the patient was feeling better.",
+    "I respectfully asked about the patient's physical condition during the hospital visit."
+  ],
+
+  gistConcepts: [
+    [
+      "patient",
+      "sick person",
+      "hospital patient",
+      "person in hospital"
+    ],
+    [
+      "condition",
+      "health",
+      "well-being",
+      "physical condition",
+      "feeling",
+      "how they felt",
+      "how they were doing"
+    ],
+    [
+      "asked",
+      "inquired",
+      "checked on",
+      "politely asked",
+      "respectfully inquired",
+      "asked how",
+      "asked about health"
+    ]
+  ],
+
+  gistContradictions: [
+    "larger hospital room",
+    "bigger room",
+    "change rooms",
+    "different room",
+    "take a walk",
+    "walk outside",
+    "leave the hospital",
+    "go outside",
+    "suggested exercise",
+    "room upgrade",
+    "hospital facilities",
+    "recommended walking"
+  ]
 },
 
 {
   id: "blackhole33",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole33.wav",
+
   choices: [
     "At a restaurant, since my ordered food had not arrived for quite some time, I politely asked how much longer it would take.",
     "At a restaurant, I complained that the food tasted bad and asked for a refund.",
     "At a restaurant, I immediately canceled my order without speaking to the staff."
   ],
+
   answer: "At a restaurant, since my ordered food had not arrived for quite some time, I politely asked how much longer it would take.",
+
   japanese: "注文した料理がなかなか来ないので、あとどのぐらいでできますかとお尋ねしました。",
-  hiragana: "ちゅうもんした りょうりが なかなか こないので、あと どのぐらいで できますかと おたずねしました。"
+  hiragana: "ちゅうもんした りょうりが なかなか こないので、あと どのぐらいで できますかと おたずねしました。",
+
+  acceptedAnswers: [
+    "I politely asked how much longer my food would take because it had not arrived.",
+    "I respectfully inquired about the remaining wait time for my restaurant order.",
+    "I politely asked the restaurant staff when my delayed food would be ready.",
+    "I courteously checked how long it would take for my ordered meal to arrive.",
+    "I politely asked about my food because I had been waiting for quite a while.",
+    "I respectfully asked how much longer I needed to wait for my meal.",
+    "I politely inquired when my order would be ready after waiting a long time."
+  ],
+
+  gistConcepts: [
+    [
+      "restaurant",
+      "restaurant staff",
+      "dining establishment",
+      "eatery"
+    ],
+    [
+      "food",
+      "meal",
+      "order",
+      "ordered food",
+      "ordered meal",
+      "dish"
+    ],
+    [
+      "waiting",
+      "delay",
+      "had not arrived",
+      "not arrived",
+      "how much longer",
+      "when ready",
+      "remaining wait",
+      "asked about time"
+    ]
+  ],
+
+  gistContradictions: [
+    "food tasted bad",
+    "bad taste",
+    "complained about taste",
+    "refund",
+    "asked for a refund",
+    "canceled",
+    "cancelled",
+    "canceled my order",
+    "without speaking",
+    "left immediately",
+    "food arrived quickly",
+    "already finished eating"
+  ]
 },
 
 {
   id: "blackhole34",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole34.wav",
+
   choices: [
     "My supervisor took me out for a meal and treated me. At the end of the meal, I respectfully thanked them and told them the food was very delicious.",
     "My supervisor asked me to pay for everyone's meal, so I apologized and left early.",
     "My supervisor invited me to a restaurant, but I declined because I was not hungry."
   ],
+
   answer: "My supervisor took me out for a meal and treated me. At the end of the meal, I respectfully thanked them and told them the food was very delicious.",
+
   japanese: "上司がワタクシを食事に連れて行ってくださり、おごってくださいました。それから食事の終わりに「ごちそうさまでした。とても美味しかったです。ありがとうございました。」と申し上げました。",
-  hiragana: "じょうしが わたくしを しょくじに つれていって くださり、おごって くださいました。それから しょくじの おわりに「ごちそうさまでした。とても おいしかったです。ありがとうございました。」と もうしあげました。"
+  hiragana: "じょうしが わたくしを しょくじに つれていって くださり、おごって くださいました。それから しょくじの おわりに「ごちそうさまでした。とても おいしかったです。ありがとうございました。」と もうしあげました。",
+
+  acceptedAnswers: [
+    "My boss treated me to a meal, and I politely thanked them and praised the delicious food.",
+    "My supervisor paid for my meal, and I respectfully expressed gratitude afterward.",
+    "I thanked my manager for taking me out to eat and treating me to a delicious meal.",
+    "My superior invited me to dinner and paid, so I politely thanked them at the end.",
+    "I respectfully thanked my boss for buying me a meal and said the food was excellent.",
+    "My supervisor treated me to lunch, and I expressed sincere appreciation for the delicious meal.",
+    "I politely thanked my superior after they paid for our meal and complimented the food."
+  ],
+
+  gistConcepts: [
+    [
+      "supervisor",
+      "boss",
+      "manager",
+      "superior",
+      "department head"
+    ],
+    [
+      "treated me",
+      "paid for my meal",
+      "bought me a meal",
+      "paid for dinner",
+      "paid for lunch",
+      "took me out",
+      "invited me to eat"
+    ],
+    [
+      "thanked",
+      "gratitude",
+      "appreciation",
+      "delicious",
+      "tasty",
+      "excellent food",
+      "complimented the food",
+      "praised the meal"
+    ]
+  ],
+
+  gistContradictions: [
+    "asked me to pay",
+    "paid for everyone",
+    "I paid",
+    "left early",
+    "apologized and left",
+    "declined",
+    "refused the invitation",
+    "not hungry",
+    "did not eat",
+    "rejected the meal",
+    "complained about the food",
+    "food was terrible"
+  ]
 },
 
 {
   id: "blackhole35",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole35.wav",
+
   choices: [
     "At a restaurant, when I was ready to place an order, I politely called the server and said, 'Excuse me, may I place an order?'",
     "At a restaurant, I accidentally ordered the wrong meal and asked the server to cancel it.",
     "At a restaurant, I thanked the server and immediately paid the bill before ordering."
   ],
+
   answer: "At a restaurant, when I was ready to place an order, I politely called the server and said, 'Excuse me, may I place an order?'",
+
   japanese: "飲食店で、注文しようと思い、店員さんに「すみません、注文をお願いできますか」と申し上げました。",
-  hiragana: "いんしょくてんで、ちゅうもんしようと おもい、てんいんさんに「すみません、ちゅうもんを おねがいできますか」と もうしあげました。"
+  hiragana: "いんしょくてんで、ちゅうもんしようと おもい、てんいんさんに「すみません、ちゅうもんを おねがいできますか」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely called the waiter over and asked if I could order.",
+    "I respectfully asked the restaurant server to take my order.",
+    "I courteously got the waiter's attention and requested to place an order.",
+    "I politely asked the restaurant staff whether I could order my meal.",
+    "I respectfully called the server and said I was ready to order.",
+    "I politely requested the waiter to take my food order.",
+    "I courteously asked the restaurant employee if I could place my order."
+  ],
+
+  gistConcepts: [
+    [
+      "restaurant",
+      "dining establishment",
+      "eatery",
+      "restaurant staff"
+    ],
+    [
+      "server",
+      "waiter",
+      "waitress",
+      "restaurant employee",
+      "staff member"
+    ],
+    [
+      "order",
+      "place an order",
+      "take my order",
+      "ready to order",
+      "asked to order",
+      "requested to order",
+      "called the server"
+    ]
+  ],
+
+  gistContradictions: [
+    "wrong meal",
+    "wrong order",
+    "accidentally ordered",
+    "cancel",
+    "canceled",
+    "cancelled",
+    "paid the bill",
+    "paid before ordering",
+    "thanked and left",
+    "finished eating",
+    "asked for a refund",
+    "changed my order"
+  ]
 },
-
-
-
-
-
 
 {
   id: "blackhole36",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole36.wav",
+
   choices: [
     "At a restaurant, when the other person's meal arrived before mine, I politely said, 'Please go ahead and eat before it gets cold.'",
     "At a restaurant, when my meal arrived first, I immediately started eating without saying anything.",
     "At a restaurant, I asked the other person to wait until both meals had arrived before eating."
   ],
+
   answer: "At a restaurant, when the other person's meal arrived before mine, I politely said, 'Please go ahead and eat before it gets cold.'",
+
   japanese: "飲食店で、相手の料理が先に来たので、「どうぞ、冷めないうちに召し上がってください」と申し上げました。",
-  hiragana: "いんしょくてんで、あいての りょうりが さきに きたので、「どうぞ、さめない うちに めしあがってください」と もうしあげました。"
+  hiragana: "いんしょくてんで、あいての りょうりが さきに きたので、「どうぞ、さめない うちに めしあがってください」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely told the other person to start eating because their food arrived first.",
+    "I respectfully encouraged my dining companion to eat before their meal became cold.",
+    "I politely invited the other person to begin eating while their food was still hot.",
+    "I courteously told my companion not to wait for my meal and to enjoy theirs.",
+    "I respectfully suggested that the other person eat first since their food had arrived.",
+    "I politely encouraged my dining companion to start eating before the food cooled down.",
+    "I told the other person to go ahead and eat their meal while it was still warm."
+  ],
+
+  gistConcepts: [
+    [
+      "other person",
+      "dining companion",
+      "companion",
+      "person I was eating with",
+      "their meal",
+      "their food"
+    ],
+    [
+      "arrived first",
+      "came first",
+      "served first",
+      "food arrived before mine",
+      "meal arrived earlier",
+      "their food came first"
+    ],
+    [
+      "go ahead and eat",
+      "start eating",
+      "eat first",
+      "before it gets cold",
+      "while still hot",
+      "while still warm",
+      "before cooling down",
+      "do not wait for me"
+    ]
+  ],
+
+  gistContradictions: [
+    "my meal arrived first",
+    "my food came first",
+    "I started eating",
+    "without saying anything",
+    "wait for both meals",
+    "wait until my food arrives",
+    "do not eat yet",
+    "asked them to wait",
+    "told them not to eat",
+    "both meals arrived",
+    "refused to let them eat",
+    "eat after me"
+  ]
 },
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 {
   id: "blackhole37",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole37.wav",
+
   choices: [
     "At a restaurant, when my meal arrived before the other person's and they politely encouraged me to begin first, I respectfully said, 'Please excuse me, I'll start first.'",
     "At a restaurant, when my meal arrived first, I waited silently without responding until the other person's meal arrived.",
     "At a restaurant, when my meal arrived first, I insisted that neither of us should eat until both meals were served."
   ],
+
   answer: "At a restaurant, when my meal arrived before the other person's and they politely encouraged me to begin first, I respectfully said, 'Please excuse me, I'll start first.'",
+
   japanese: "飲食店で、自分の料理が先に運ばれて来て、相手から「先にどうぞ」と勧められた時は、「お先にいただきます」と申し上げます。",
-  hiragana: "いんしょくてんで、じぶんの りょうりが さきに はこばれて きて、あいてから「さきに どうぞ」と すすめられた ときは、「おさきに いただきます」と もうしあげます。"
+  hiragana: "いんしょくてんで、じぶんの りょうりが さきに はこばれて きて、あいてから「さきに どうぞ」と すすめられた ときは、「おさきに いただきます」と もうしあげます。",
+
+  acceptedAnswers: [
+    "When my food arrived first and my companion encouraged me to eat, I politely said I would begin.",
+    "I respectfully accepted my dining companion's invitation to start eating before them.",
+    "I politely said I would eat first after the other person encouraged me to begin.",
+    "At a restaurant, I courteously acknowledged my companion's permission to start my meal first.",
+    "When my meal was served before theirs, I respectfully said I would go ahead and eat.",
+    "I politely thanked my companion for letting me begin eating before their food arrived.",
+    "I respectfully announced that I would start eating first after being encouraged to do so."
+  ],
+
+  gistConcepts: [
+    [
+      "my meal",
+      "my food",
+      "my dish",
+      "my order",
+      "food arrived first",
+      "meal served first"
+    ],
+    [
+      "encouraged me",
+      "invited me",
+      "told me to start",
+      "said go ahead",
+      "gave permission",
+      "suggested I eat first"
+    ],
+    [
+      "eat first",
+      "start eating",
+      "begin eating",
+      "go ahead and eat",
+      "politely accepted",
+      "respectfully began",
+      "said I would start"
+    ]
+  ],
+
+  gistContradictions: [
+    "waited silently",
+    "said nothing",
+    "without responding",
+    "refused to eat",
+    "insisted on waiting",
+    "neither of us should eat",
+    "both meals were served",
+    "asked them to wait",
+    "other person's meal arrived first",
+    "my food arrived last",
+    "declined the invitation"
+  ]
 },
 
 {
   id: "blackhole38",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole38.wav",
+
   choices: [
     "At a drinking gathering, when I began to feel intoxicated, I politely said, 'I've already had enough, so I'll stop here.'",
     "At a drinking gathering, even after becoming intoxicated, I encouraged everyone to continue pouring me more drinks.",
     "At a drinking gathering, I left without saying anything after finishing my drink."
   ],
+
   answer: "At a drinking gathering, when I began to feel intoxicated, I politely said, 'I've already had enough, so I'll stop here.'",
+
   japanese: "飲み会で、酔ってきた時は、「もう十分いただきました。このくらいにしておきます」と申し上げます。",
-  hiragana: "のみかいで、よってきた ときは、「もう じゅうぶん いただきました。このくらいに しておきます」と もうしあげます。"
+  hiragana: "のみかいで、よってきた ときは、「もう じゅうぶん いただきました。このくらいに しておきます」と もうしあげます。",
+
+  acceptedAnswers: [
+    "I politely declined further drinks because I was beginning to feel drunk.",
+    "At a drinking party, I respectfully said I had consumed enough alcohol.",
+    "I courteously explained that I was getting intoxicated and would stop drinking.",
+    "I politely said I had enough to drink and would not have any more.",
+    "When I started feeling tipsy, I respectfully said I would stop drinking.",
+    "I politely informed everyone that I had reached my limit and would stop.",
+    "At a drinking gathering, I courteously declined another drink because I had already had enough."
+  ],
+
+  gistConcepts: [
+    [
+      "drinking gathering",
+      "drinking party",
+      "drinking event",
+      "social drinking",
+      "nomikai",
+      "drinks gathering"
+    ],
+    [
+      "intoxicated",
+      "drunk",
+      "tipsy",
+      "feeling drunk",
+      "getting drunk",
+      "had enough alcohol"
+    ],
+    [
+      "stop drinking",
+      "had enough",
+      "declined more drinks",
+      "refused another drink",
+      "reached my limit",
+      "would not drink more",
+      "stopped here"
+    ]
+  ],
+
+  gistContradictions: [
+    "more drinks",
+    "keep drinking",
+    "continue drinking",
+    "pour me more",
+    "another round",
+    "encouraged everyone",
+    "left without saying",
+    "silently left",
+    "walked away",
+    "did not respond",
+    "demanded alcohol",
+    "ordered another drink"
+  ]
 },
 
 {
   id: "blackhole39",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole39.wav",
+
   choices: [
     "When offering someone a drink, I politely said, 'Would you like one?'",
     "When offering someone a drink, I politely said, 'You must drink this immediately.'",
     "When offering someone a drink, I politely said, 'I will drink yours as well.'"
   ],
+
   answer: "When offering someone a drink, I politely said, 'Would you like one?'",
+
   japanese: "お酒を勧めるときは、「おひとついかがですか」と申し上げます。",
-  hiragana: "おさけを すすめる ときは、「おひとつ いかがですか」と もうしあげます。"
+  hiragana: "おさけを すすめる ときは、「おひとつ いかがですか」と もうしあげます。",
+
+  acceptedAnswers: [
+    "I politely offered someone an alcoholic drink.",
+    "I respectfully asked whether someone would like a drink.",
+    "I courteously invited someone to have some alcohol.",
+    "I politely asked if the other person wanted a drink.",
+    "I respectfully offered someone a glass of alcohol.",
+    "I courteously suggested that someone have a drink.",
+    "I politely asked whether they would care for an alcoholic beverage."
+  ],
+
+  gistConcepts: [
+    [
+      "alcohol",
+      "alcoholic drink",
+      "drink",
+      "beverage",
+      "sake",
+      "liquor"
+    ],
+    [
+      "offered",
+      "offering",
+      "invited",
+      "suggested",
+      "asked",
+      "proposed"
+    ],
+    [
+      "would you like",
+      "would you care for",
+      "want a drink",
+      "have a drink",
+      "like one",
+      "care for a drink"
+    ]
+  ],
+
+  gistContradictions: [
+    "must drink",
+    "drink immediately",
+    "forced",
+    "ordered",
+    "demanded",
+    "drink yours",
+    "take your drink",
+    "I will drink yours",
+    "refused to offer",
+    "prohibited drinking",
+    "forbidden to drink"
+  ]
 },
 
 {
   id: "blackhole40",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole40.wav",
+
   choices: [
     "When I noticed the other person's glass was empty, I politely said, 'My apologies for not noticing. Would you like a refill?'",
     "When I noticed the other person's glass was empty, I immediately took their drink for myself.",
     "When I noticed the other person's glass was empty, I said nothing and left the table."
   ],
+
   answer: "When I noticed the other person's glass was empty, I politely said, 'My apologies for not noticing. Would you like a refill?'",
+
   japanese: "相手のグラスが空になっていたら、「気がつかず、失礼いたしました。おかわりはいかがですか」と申し上げます。",
-  hiragana: "あいての ぐらすが からに なっていたら、「きがつかず、しつれい いたしました。おかわりは いかがですか」と もうしあげます。"
+  hiragana: "あいての ぐらすが からに なっていたら、「きがつかず、しつれい いたしました。おかわりは いかがですか」と もうしあげます。",
+
+  acceptedAnswers: [
+    "I apologized for not noticing their empty glass and politely offered another drink.",
+    "I respectfully asked if they wanted a refill after realizing their glass was empty.",
+    "I politely expressed regret for overlooking the empty glass and offered a refill.",
+    "I courteously apologized and asked whether the other person would like more to drink.",
+    "I respectfully acknowledged that I had not noticed their empty glass and offered another serving.",
+    "I politely asked if they wanted another drink after apologizing for my oversight.",
+    "I apologized for failing to notice their empty glass and courteously offered to refill it."
+  ],
+
+  gistConcepts: [
+    [
+      "glass",
+      "empty glass",
+      "their glass",
+      "drinking glass",
+      "glass was empty"
+    ],
+    [
+      "apologized",
+      "apology",
+      "sorry",
+      "did not notice",
+      "hadn't noticed",
+      "overlooked",
+      "my oversight"
+    ],
+    [
+      "refill",
+      "another drink",
+      "more to drink",
+      "another serving",
+      "offered more",
+      "asked if they wanted more"
+    ]
+  ],
+
+  gistContradictions: [
+    "took their drink",
+    "stole their drink",
+    "drank it myself",
+    "for myself",
+    "said nothing",
+    "left the table",
+    "walked away",
+    "ignored",
+    "refused to refill",
+    "did not offer",
+    "kept the drink",
+    "poured it out"
+  ]
 },
 
 {
   id: "blackhole41",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole41.wav",
+
   choices: [
     "When offered alcohol, I politely said, 'I am not much of a drinker.'",
     "When offered alcohol, I demanded the strongest drink available.",
     "When offered alcohol, I ignored the speaker and walked away."
   ],
+
   answer: "When offered alcohol, I politely said, 'I am not much of a drinker.'",
+
   japanese: "お酒を勧められた時は、「私は不調法な者ですから」と申し上げます。",
-  hiragana: "おさけを すすめられた ときは、「わたしは ぶちょうほうな ものですから」と もうしあげます。"
+  hiragana: "おさけを すすめられた ときは、「わたしは ぶちょうほうな ものですから」と もうしあげます。",
+
+  acceptedAnswers: [
+    "I politely explained that I was not very good at drinking alcohol.",
+    "I respectfully said I was not much of a drinker when offered alcohol.",
+    "I courteously indicated that I did not drink much.",
+    "I politely declined alcohol by explaining that I was not accustomed to drinking.",
+    "I respectfully said that alcohol was not really my strong point.",
+    "I politely responded to the offer by saying I was not good with alcohol.",
+    "I courteously explained that I was not someone who drank very much."
+  ],
+
+  gistConcepts: [
+    [
+      "alcohol",
+      "alcoholic drink",
+      "liquor",
+      "sake",
+      "drink"
+    ],
+    [
+      "offered",
+      "offered alcohol",
+      "invited to drink",
+      "asked to drink",
+      "encouraged to drink"
+    ],
+    [
+      "not much of a drinker",
+      "do not drink much",
+      "don't drink much",
+      "not good with alcohol",
+      "not accustomed to drinking",
+      "cannot drink much",
+      "poor drinker"
+    ]
+  ],
+
+  gistContradictions: [
+    "strongest drink",
+    "demanded alcohol",
+    "ordered the strongest",
+    "heavy drinker",
+    "drink a lot",
+    "love drinking",
+    "ignored",
+    "walked away",
+    "said nothing",
+    "refused to respond",
+    "asked for more alcohol"
+  ]
 },
 
 {
   id: "blackhole42",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole42.wav",
+
   choices: [
     "When inviting two people, I warmly said, 'If you'd like, please come.'",
     "When inviting two people, I ordered them to come immediately.",
     "When inviting two people, I told them not to attend."
   ],
+
   answer: "When inviting two people, I warmly said, 'If you'd like, please come.'",
+
   japanese: "心のこもった誘い方で、「お二人とも、よろしかったらいらっしゃってください」と申し上げました。",
-  hiragana: "こころの こもった さそいかたで、「おふたりとも、よろしかったら いらっしゃってください」と もうしあげました。"
+  hiragana: "こころの こもった さそいかたで、「おふたりとも、よろしかったら いらっしゃってください」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I warmly invited two people to come if they wished.",
+    "I politely invited both people to attend if they were interested.",
+    "I respectfully told two people they were welcome to come.",
+    "I kindly invited the two of them to visit if they wanted.",
+    "I courteously encouraged both people to come if it suited them.",
+    "I warmly extended an optional invitation to two people.",
+    "I politely said that both people were welcome to attend if they liked."
+  ],
+
+  gistConcepts: [
+    [
+      "two people",
+      "both people",
+      "both of them",
+      "the two of them",
+      "two guests",
+      "both guests"
+    ],
+    [
+      "invited",
+      "invitation",
+      "welcomed",
+      "encouraged to come",
+      "asked to come",
+      "extended an invitation"
+    ],
+    [
+      "if you like",
+      "if you wish",
+      "if you want",
+      "if interested",
+      "if convenient",
+      "welcome to come",
+      "please come",
+      "optional invitation"
+    ]
+  ],
+
+  gistContradictions: [
+    "ordered",
+    "commanded",
+    "demanded",
+    "immediately",
+    "must come",
+    "forced",
+    "not to attend",
+    "do not come",
+    "stay away",
+    "uninvited",
+    "forbidden to attend",
+    "cancelled the invitation"
+  ]
 },
 
 {
   id: "blackhole43",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole43.wav",
+
   choices: [
     "When inviting three people, I warmly said, 'I cannot offer much hospitality, but please do come.'",
     "When inviting three people, I told them that the event had been cancelled.",
     "When inviting three people, I warned them not to visit my home."
   ],
+
   answer: "When inviting three people, I warmly said, 'I cannot offer much hospitality, but please do come.'",
+
   japanese: "心のこもった誘い方で、「お三人とも、大したおもてなしもできませんが、ぜひいらしてください」と申し上げました。",
-  hiragana: "こころの こもった さそいかたで、「おさんにんとも、たいした おもてなしも できませんが、ぜひ いらしてください」と もうしあげました。"
+  hiragana: "こころの こもった さそいかたで、「おさんにんとも、たいした おもてなしも できませんが、ぜひ いらしてください」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I warmly invited three people while modestly saying I could not offer much hospitality.",
+    "I politely invited all three guests despite saying I could not entertain them lavishly.",
+    "I respectfully welcomed three people and humbly apologized for my limited hospitality.",
+    "I warmly encouraged three people to visit even though I could not provide elaborate hospitality.",
+    "I courteously invited the three of them while modestly downplaying what I could offer.",
+    "I politely asked three people to come despite saying my hospitality would be simple.",
+    "I warmly extended an invitation to three guests while humbly saying I could not do much for them."
+  ],
+
+  gistConcepts: [
+    [
+      "three people",
+      "three guests",
+      "all three",
+      "three of them",
+      "the three of them"
+    ],
+    [
+      "invited",
+      "invitation",
+      "welcomed",
+      "asked to come",
+      "encouraged to visit",
+      "please come"
+    ],
+    [
+      "hospitality",
+      "limited hospitality",
+      "modest hospitality",
+      "cannot offer much",
+      "could not entertain lavishly",
+      "simple hospitality",
+      "humbly",
+      "modestly"
+    ]
+  ],
+
+  gistContradictions: [
+    "cancelled",
+    "canceled",
+    "event canceled",
+    "event cancelled",
+    "not to visit",
+    "do not come",
+    "stay away",
+    "warned",
+    "uninvited",
+    "refused entry",
+    "forbidden to visit",
+    "withdrew the invitation"
+  ]
 },
 
 {
   id: "blackhole44",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole44.wav",
+
   choices: [
     "When inviting others warmly, I said, 'Please do come. We are looking forward to seeing everyone.'",
     "When inviting others, I explained that I would not be attending.",
     "When inviting others, I asked them to postpone the gathering."
   ],
+
   answer: "When inviting others warmly, I said, 'Please do come. We are looking forward to seeing everyone.'",
+
   japanese: "こころのこもったさそいかたで、「ぜひいらしてください。みなさまにお会いできるのを楽しみにしております」と申し上げました。",
-  hiragana: "こころの こもった さそいかたで、「ぜひ いらしてください。みなさまに おあいできるのを たのしみにして おります」と もうしあげました。"
+  hiragana: "こころの こもった さそいかたで、「ぜひ いらしてください。みなさまに おあいできるのを たのしみにして おります」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I warmly invited everyone and said I looked forward to seeing them.",
+    "I politely encouraged everyone to come and expressed excitement about meeting them.",
+    "I respectfully invited the guests and said I was eagerly awaiting their visit.",
+    "I warmly welcomed everyone to attend and said I looked forward to their arrival.",
+    "I courteously invited the group and expressed anticipation about seeing everyone.",
+    "I politely asked everyone to come and said I was looking forward to meeting them.",
+    "I warmly extended an invitation and expressed how much I anticipated seeing the guests."
+  ],
+
+  gistConcepts: [
+    [
+      "everyone",
+      "all guests",
+      "the guests",
+      "the group",
+      "all of them",
+      "everybody"
+    ],
+    [
+      "invited",
+      "invitation",
+      "please come",
+      "encouraged to come",
+      "welcomed",
+      "asked to attend"
+    ],
+    [
+      "looking forward",
+      "eager to see",
+      "excited to meet",
+      "anticipating",
+      "awaiting their visit",
+      "happy to see",
+      "eagerly awaiting"
+    ]
+  ],
+
+  gistContradictions: [
+    "would not attend",
+    "not attending",
+    "cannot attend",
+    "declined",
+    "postpone",
+    "postponed",
+    "delay the gathering",
+    "reschedule",
+    "cancelled",
+    "canceled",
+    "do not come",
+    "not looking forward"
+  ]
 },
 
 {
   id: "blackhole45",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole45.wav",
+
   choices: [
     "At the reception of a formal event, I said, 'Thank you very much for inviting me today.'",
     "At the reception of a formal event, I apologized for arriving late.",
     "At the reception of a formal event, I asked where my seat was located."
   ],
+
   answer: "At the reception of a formal event, I said, 'Thank you very much for inviting me today.'",
+
   japanese: "改まった席の受付で、「本日はお招きにあずかり、ありがとうございます」とごあいさつ申し上げました。",
-  hiragana: "あらたまった せきの うけつけで、「ほんじつは おまねきに あずかり、ありがとうございます」と ごあいさつ もうしあげました。"
+  hiragana: "あらたまった せきの うけつけで、「ほんじつは おまねきに あずかり、ありがとうございます」と ごあいさつ もうしあげました。",
+
+  acceptedAnswers: [
+    "I politely thanked the hosts for inviting me to the formal event.",
+    "At the reception, I respectfully expressed gratitude for the invitation.",
+    "I formally thanked the organizers for inviting me that day.",
+    "I politely greeted the reception staff and expressed appreciation for being invited.",
+    "I respectfully acknowledged the invitation and thanked the hosts at the reception.",
+    "I courteously expressed thanks for being invited to the formal gathering.",
+    "At the formal event's reception, I politely thanked them for inviting me."
+  ],
+
+  gistConcepts: [
+    [
+      "formal event",
+      "formal gathering",
+      "ceremony",
+      "formal occasion",
+      "official event",
+      "reception"
+    ],
+    [
+      "invitation",
+      "invited",
+      "being invited",
+      "inviting me",
+      "invited to attend"
+    ],
+    [
+      "thanked",
+      "gratitude",
+      "appreciation",
+      "expressed thanks",
+      "thank you",
+      "respectfully thanked",
+      "politely greeted"
+    ]
+  ],
+
+  gistContradictions: [
+    "arrived late",
+    "late arrival",
+    "apologized for being late",
+    "asked where my seat",
+    "seat location",
+    "where to sit",
+    "could not find my seat",
+    "complained",
+    "declined the invitation",
+    "refused to attend",
+    "asked for directions"
+  ]
 },
 
 {
   id: "blackhole46",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole46.wav",
+
   choices: [
     "When complimenting the flavor of a dish, I said, 'It has a rich depth of flavor and is very mellow.'",
     "When complimenting the appearance of a dish, I said, 'The presentation is very beautiful.'",
     "When complimenting a chef's skills, I said, 'Your knife technique is impressive.'"
   ],
+
   answer: "When complimenting the flavor of a dish, I said, 'It has a rich depth of flavor and is very mellow.'",
+
   japanese: "料理の味をほめるとき、「コクがあって、まろやかですね」と申し上げました。",
-  hiragana: "りょうりの あじを ほめる とき、「こくが あって、まろやかですね」と もうしあげました。"
+  hiragana: "りょうりの あじを ほめる とき、「こくが あって、まろやかですね」と もうしあげました。",
+
+  acceptedAnswers: [
+    "I complimented the dish for its rich and mellow flavor.",
+    "I politely praised the food for having a deep, smooth taste.",
+    "I said the dish had a rich depth of flavor and tasted wonderfully mellow.",
+    "I respectfully complimented the food's richness and smooth flavor.",
+    "I praised the dish for its full-bodied yet gentle taste.",
+    "I politely remarked that the food had a rich and rounded flavor.",
+    "I complimented the cooking by saying its taste was rich, smooth, and mellow."
+  ],
+
+  gistConcepts: [
+    [
+      "dish",
+      "food",
+      "meal",
+      "cooking",
+      "cuisine"
+    ],
+    [
+      "flavor",
+      "taste",
+      "rich flavor",
+      "depth of flavor",
+      "full-bodied",
+      "richness"
+    ],
+    [
+      "mellow",
+      "smooth",
+      "rounded",
+      "gentle taste",
+      "rich and smooth",
+      "pleasantly mild",
+      "complimented",
+      "praised"
+    ]
+  ],
+
+  gistContradictions: [
+    "appearance",
+    "presentation",
+    "beautiful presentation",
+    "plating",
+    "visual appearance",
+    "knife skills",
+    "knife technique",
+    "cutting skills",
+    "chef's technique",
+    "chopping",
+    "knife work",
+    "food looked beautiful"
+  ]
 },
 
 {
   id: "blackhole47",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole47.wav",
+
   choices: [
     "When complimenting someone's cooking, I said, 'This is so delicious. Would you mind telling me how to make it?'",
     "When complimenting someone's cooking, I said, 'Your knife skills are impressive.'",
     "When complimenting someone's cooking, I said, 'The presentation is very beautiful.'"
   ],
-  answer: "When complimenting someone's cooking, I said, 'This is so delicious. Would you mind telling me how to make it?'",
-  japanese: "てりょうりをほめるとき、「とてもおいしいので、作り方を教えていただけますか」と言いました。",
-  hiragana: "てりょうりを ほめる とき、「とても おいしいので、つくりかたを おしえて いただけますか」と いいました。"
-},
 
+  answer: "When complimenting someone's cooking, I said, 'This is so delicious. Would you mind telling me how to make it?'",
+
+  japanese: "てりょうりをほめるとき、「とてもおいしいので、作り方を教えていただけますか」と言いました。",
+  hiragana: "てりょうりを ほめる とき、「とても おいしいので、つくりかたを おしえて いただけますか」と いいました。",
+
+  acceptedAnswers: [
+    "I praised someone's delicious cooking and politely asked for the recipe.",
+    "I complimented the food's taste and respectfully asked how to prepare it.",
+    "I said the homemade dish was delicious and asked how it was made.",
+    "I politely praised the cooking and requested instructions for making the dish.",
+    "I complimented someone's meal and asked if they could teach me the recipe.",
+    "I respectfully said the food tasted wonderful and asked how to cook it.",
+    "I praised the delicious dish and politely asked the person to explain how to make it."
+  ],
+
+  gistConcepts: [
+    [
+      "cooking",
+      "homemade food",
+      "homemade dish",
+      "meal",
+      "dish",
+      "food"
+    ],
+    [
+      "delicious",
+      "tasty",
+      "wonderful taste",
+      "great flavor",
+      "tasted wonderful",
+      "complimented",
+      "praised"
+    ],
+    [
+      "recipe",
+      "how to make it",
+      "how to cook it",
+      "how it was made",
+      "preparation method",
+      "cooking instructions",
+      "teach me",
+      "asked for the recipe"
+    ]
+  ],
+
+  gistContradictions: [
+    "knife skills",
+    "knife technique",
+    "cutting skills",
+    "chopping technique",
+    "presentation",
+    "beautiful presentation",
+    "plating",
+    "appearance",
+    "visual appeal",
+    "food looked beautiful",
+    "did not ask for recipe",
+    "criticized the cooking"
+  ]
+},
 
 
 
@@ -1520,223 +7591,1081 @@ const blackHoleDataset = [
 {
   id: "blackhole48",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole48.wav",
+
   choices: [
     "After we had already been talking for a while, I said, 'I should introduce myself. My name is Gomez. If you don't mind, may I ask your name?'",
     "After we had already been talking for a while, I said, 'What kind of work do you do?'",
     "After we had already been talking for a while, I said, 'How long have you lived here?'"
   ],
+
   answer: "After we had already been talking for a while, I said, 'I should introduce myself. My name is Gomez. If you don't mind, may I ask your name?'",
+
   japanese: "かいわをかわしてからじこしょうかいするばあいは、「もうしおくれました。わたしはごめずともうします。しつれいですが、おなまえをうかがってもよろしいでしょうか」といいました。",
-  hiragana: "かいわを かわしてから じこしょうかいする ばあいは、「もうしおくれました。わたしは ごめずと もうします。しつれいですが、おなまえを うかがっても よろしいでしょうか」と いいました。"
+  hiragana: "かいわを かわしてから じこしょうかいする ばあいは、「もうしおくれました。わたしは ごめずと もうします。しつれいですが、おなまえを うかがっても よろしいでしょうか」と いいました。",
+
+  acceptedAnswers: [
+    "After talking for a while, I politely introduced myself as Gomez and asked the other person's name.",
+    "I apologized for my delayed introduction, said my name was Gomez, and respectfully asked their name.",
+    "After we had been conversing, I introduced myself and politely requested the other person's name.",
+    "I respectfully introduced myself as Gomez after some conversation and asked what their name was.",
+    "I politely said I should have introduced myself earlier, gave my name, and asked for theirs.",
+    "After chatting for some time, I formally introduced myself as Gomez and asked their name.",
+    "I courteously introduced myself after our conversation had begun and asked the other person to tell me their name."
+  ],
+
+  gistConcepts: [
+    [
+      "after talking",
+      "after conversing",
+      "after chatting",
+      "conversation",
+      "talking for a while",
+      "delayed introduction"
+    ],
+    [
+      "introduced myself",
+      "self introduction",
+      "my name is Gomez",
+      "name was Gomez",
+      "I am Gomez",
+      "gave my name"
+    ],
+    [
+      "asked their name",
+      "asked your name",
+      "may I ask your name",
+      "requested their name",
+      "what is your name",
+      "asked for their name"
+    ]
+  ],
+
+  gistContradictions: [
+    "what kind of work",
+    "what do you do",
+    "occupation",
+    "profession",
+    "job",
+    "employment",
+    "how long have you lived",
+    "lived here",
+    "years living",
+    "where do you live",
+    "asked about their work",
+    "asked about their residence"
+  ]
 },
 
 {
   id: "blackhole49",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole49.wav",
+
   choices: [
     "When greeting someone I haven't seen in a long time, it is good to say, 'It's been a while. Have you been well?'",
     "When greeting someone I haven't seen in a long time, it is good to say, 'What kind of work do you do?'",
     "When greeting someone I haven't seen in a long time, it is good to say, 'How long have you lived here?'"
   ],
+
   answer: "When greeting someone I haven't seen in a long time, it is good to say, 'It's been a while. Have you been well?'",
+
   japanese: "ひさしぶりにあったひとにあいさつするときは、「おひさしぶりです。おげんきでしたか」というといいです。",
-  hiragana: "ひさしぶりに あった ひとに あいさつする ときは、「おひさしぶりです。おげんきでしたか」と いうと いいです。"
+  hiragana: "ひさしぶりに あった ひとに あいさつする ときは、「おひさしぶりです。おげんきでしたか」と いうと いいです。",
+
+  acceptedAnswers: [
+    "I politely greeted someone after a long time apart and asked how they had been.",
+    "When meeting someone after a long absence, I said it had been a while and asked if they were well.",
+    "I greeted someone I had not seen for some time and politely asked about their well-being.",
+    "I respectfully said long time no see and asked how the person had been.",
+    "I politely acknowledged that it had been a long time since we met and asked if they were doing well.",
+    "I greeted an acquaintance after a long absence and asked whether they had been keeping well.",
+    "I warmly greeted someone I had not seen recently and asked how they were."
+  ],
+
+  gistConcepts: [
+    [
+      "long time",
+      "long absence",
+      "long while",
+      "been a while",
+      "long time no see",
+      "not seen recently",
+      "hadn't seen"
+    ],
+    [
+      "greeted",
+      "greeting",
+      "said hello",
+      "welcomed",
+      "acknowledged",
+      "met again"
+    ],
+    [
+      "how have you been",
+      "have you been well",
+      "doing well",
+      "keeping well",
+      "well-being",
+      "asked how they were",
+      "asked about their health"
+    ]
+  ],
+
+  gistContradictions: [
+    "what kind of work",
+    "occupation",
+    "profession",
+    "job",
+    "employment",
+    "how long have you lived",
+    "lived here",
+    "residence",
+    "years living",
+    "asked about their work",
+    "asked where they lived"
+  ]
 },
 
 {
   id: "blackhole50",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole50.wav",
+
   choices: [
     "When introducing yourself, it is good to say, 'Nice to meet you. My name is Gomez.'",
     "When introducing yourself, it is good to say, 'How long have you lived here?'",
     "When introducing yourself, it is good to say, 'What kind of work do you do?'"
   ],
+
   answer: "When introducing yourself, it is good to say, 'Nice to meet you. My name is Gomez.'",
+
   japanese: "じこしょうかいするときは、「はじめまして。ゴメズともうします。」といいます。",
-  hiragana: "じこしょうかいする ときは、「はじめまして。ごめずと もうします。」と いいます。"
+  hiragana: "じこしょうかいする ときは、「はじめまして。ごめずと もうします。」と いいます。",
+
+  acceptedAnswers: [
+    "I politely introduced myself by saying nice to meet you and giving my name as Gomez.",
+    "When meeting someone for the first time, I respectfully introduced myself as Gomez.",
+    "I formally introduced myself by saying my name was Gomez.",
+    "I politely greeted someone for the first time and told them my name.",
+    "I introduced myself respectfully by saying pleased to meet you and my name is Gomez.",
+    "I courteously gave my name as Gomez when meeting someone new.",
+    "I politely said hello for the first time and introduced myself as Gomez."
+  ],
+
+  gistConcepts: [
+    [
+      "introduced myself",
+      "self introduction",
+      "introducing myself",
+      "gave my name",
+      "said my name"
+    ],
+    [
+      "Gomez",
+      "my name is Gomez",
+      "name was Gomez",
+      "I am Gomez",
+      "called Gomez"
+    ],
+    [
+      "nice to meet you",
+      "pleased to meet you",
+      "first meeting",
+      "first time",
+      "meeting someone new",
+      "politely greeted"
+    ]
+  ],
+
+  gistContradictions: [
+    "how long have you lived",
+    "lived here",
+    "years living",
+    "residence",
+    "where do you live",
+    "what kind of work",
+    "what do you do",
+    "occupation",
+    "profession",
+    "job",
+    "asked about their employment"
+  ]
 },
 
 {
   id: "blackhole51",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole51.wav",
+
   choices: [
     "When guiding a guest at a company, it is appropriate to say, 'I will show you to the reception room. This way, please.'",
     "When guiding a guest at a company, it is appropriate to say, 'Please wait outside until the meeting begins.'",
     "When guiding a guest at a company, it is appropriate to say, 'Please find the room by yourself.'"
   ],
+
   answer: "When guiding a guest at a company, it is appropriate to say, 'I will show you to the reception room. This way, please.'",
+
   japanese: "かいしゃで おきゃくさま を ごあんない する ばあい は、おうせつしつ に ごあんない いたします。どうぞ こちらへ。",
-  hiragana: "かいしゃで おきゃくさまを ごあんないする ばあいは、おうせつしつに ごあんない いたします。どうぞ こちらへ。"
+  hiragana: "かいしゃで おきゃくさまを ごあんないする ばあいは、おうせつしつに ごあんない いたします。どうぞ こちらへ。",
+
+  acceptedAnswers: [
+    "I politely guided a company visitor to the reception room.",
+    "I respectfully told the guest that I would escort them to the reception room.",
+    "I courteously showed the visitor the way to the company's reception room.",
+    "I politely invited the guest to follow me to the reception room.",
+    "I respectfully offered to lead the visitor to the reception area.",
+    "I guided the company guest by saying I would show them to the reception room.",
+    "I politely directed the visitor toward the reception room and asked them to follow me."
+  ],
+
+  gistConcepts: [
+    [
+      "guest",
+      "visitor",
+      "company visitor",
+      "customer",
+      "client",
+      "company guest"
+    ],
+    [
+      "reception room",
+      "reception area",
+      "guest room",
+      "meeting reception room",
+      "visitor room"
+    ],
+    [
+      "guided",
+      "escorted",
+      "showed the way",
+      "led",
+      "follow me",
+      "this way please",
+      "directed",
+      "show you to"
+    ]
+  ],
+
+  gistContradictions: [
+    "wait outside",
+    "waiting outside",
+    "until the meeting begins",
+    "find the room yourself",
+    "by yourself",
+    "without assistance",
+    "refused to guide",
+    "left the visitor alone",
+    "sent them away",
+    "asked them to leave",
+    "did not help"
+  ]
 },
 
 {
   id: "blackhole52",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole52.wav",
+
   choices: [
     "When informing the person in charge that a visitor has arrived, it is appropriate to say, 'Mr. Gomez has arrived.'",
     "When informing the person in charge that a visitor has arrived, it is appropriate to say, 'Mr. Gomez came.'",
     "When informing the person in charge that a visitor has arrived, it is appropriate to say, 'I could see Mr. Gomez.'"
   ],
+
   answer: "When informing the person in charge that a visitor has arrived, it is appropriate to say, 'Mr. Gomez has arrived.'",
+
   japanese: "たんとうしゃ に らいきゃく を つたえる とき は、ゴメスさま が いらっしゃいました と もうしあげます。",
-  hiragana: "たんとうしゃに らいきゃくを つたえる ときは、ごめすさまが いらっしゃいましたと もうしあげます。"
+  hiragana: "たんとうしゃに らいきゃくを つたえる ときは、ごめすさまが いらっしゃいましたと もうしあげます。",
+
+  acceptedAnswers: [
+    "I respectfully informed the person in charge that Mr. Gomez had arrived.",
+    "I politely announced the arrival of Mr. Gomez to the responsible staff member.",
+    "I formally notified the person in charge that Mr. Gomez was here.",
+    "I respectfully reported that the visitor, Mr. Gomez, had arrived.",
+    "I politely informed the 담당 staff that Mr. Gomez had come to visit.",
+    "I courteously notified the responsible person of Mr. Gomez's arrival.",
+    "I respectfully announced that Mr. Gomez was present."
+  ],
+
+  gistConcepts: [
+    [
+      "Mr. Gomez",
+      "Gomez",
+      "visitor",
+      "guest",
+      "Mr Gomez"
+    ],
+    [
+      "arrived",
+      "arrival",
+      "has arrived",
+      "had arrived",
+      "is here",
+      "was present",
+      "came to visit"
+    ],
+    [
+      "informed",
+      "announced",
+      "notified",
+      "reported",
+      "person in charge",
+      "responsible staff",
+      "responsible person"
+    ]
+  ],
+
+  gistContradictions: [
+    "I could see",
+    "I saw",
+    "caught sight of",
+    "glimpsed",
+    "left",
+    "departed",
+    "had not arrived",
+    "did not arrive",
+    "was absent",
+    "could not find",
+    "asked where Gomez was"
+  ]
 },
 
 {
   id: "blackhole53",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole53.wav",
+
   choices: [
     "I understand you must be very busy with your wedding preparations, but please take good care of yourself.",
     "I understand you must be very busy with your wedding preparations, but please work harder.",
     "I understand you must be very busy with your wedding preparations, but please finish everything quickly."
   ],
+
   answer: "I understand you must be very busy with your wedding preparations, but please take good care of yourself.",
+
   japanese: "ごけっこん の ごじゅんび で なにかと ごたよう の ことと ぞんじます が、どうぞ おからだ を たいせつ に なさって ください。",
-  hiragana: "ごけっこんの ごじゅんびで なにかと ごたようの ことと ぞんじますが、どうぞ おからだを たいせつに なさってください。"
+  hiragana: "ごけっこんの ごじゅんびで なにかと ごたようの ことと ぞんじますが、どうぞ おからだを たいせつに なさってください。",
+
+  acceptedAnswers: [
+    "I acknowledged how busy they were preparing for their wedding and encouraged them to take care of their health.",
+    "I politely expressed concern for their well-being during their busy wedding preparations.",
+    "I respectfully told them to look after themselves while preparing for the wedding.",
+    "I acknowledged their demanding wedding preparations and wished them good health.",
+    "I politely reminded them to take care of themselves despite being busy with wedding arrangements.",
+    "I expressed understanding of their busy wedding schedule and encouraged them to stay healthy.",
+    "I respectfully wished them good health while they were occupied with wedding preparations."
+  ],
+
+  gistConcepts: [
+    [
+      "wedding",
+      "marriage",
+      "wedding preparations",
+      "wedding arrangements",
+      "preparing for the wedding"
+    ],
+    [
+      "busy",
+      "very busy",
+      "occupied",
+      "demanding schedule",
+      "hectic",
+      "many preparations"
+    ],
+    [
+      "take care",
+      "take care of yourself",
+      "look after yourself",
+      "stay healthy",
+      "good health",
+      "well-being",
+      "protect your health"
+    ]
+  ],
+
+  gistContradictions: [
+    "work harder",
+    "work more",
+    "put in more effort",
+    "finish quickly",
+    "hurry up",
+    "rush",
+    "complete everything immediately",
+    "stop preparing",
+    "cancel the wedding",
+    "criticized their preparations",
+    "demanded faster work"
+  ]
 },
 
 {
   id: "blackhole54",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole54.wav",
+
   choices: [
     "These are words to include in a reply message for a wedding invitation. I sincerely pray for the lifelong happiness of the couple who are getting married.",
     "These are words to include in a reply message for a wedding invitation. I hope the couple finishes their wedding preparations soon.",
     "These are words to include in a reply message for a wedding invitation. I look forward to attending the wedding ceremony."
   ],
+
   answer: "These are words to include in a reply message for a wedding invitation. I sincerely pray for the lifelong happiness of the couple who are getting married.",
+
   japanese: "けっこんしき の しょうたいじょう の へんしん メッセージ に そえる ことば です。ごけっこん なさる おふたり の すえながい おしあわせ を こころより おいのり もうしあげます。",
-  hiragana: "けっこんしきの しょうたいじょうの へんしん めっせーじに そえる ことばです。ごけっこん なさる おふたりの すえながい おしあわせを こころより おいのり もうしあげます。"
+  hiragana: "けっこんしきの しょうたいじょうの へんしん めっせーじに そえる ことばです。ごけっこん なさる おふたりの すえながい おしあわせを こころより おいのり もうしあげます。",
+
+  acceptedAnswers: [
+    "In a wedding invitation reply, I sincerely wished the couple lifelong happiness.",
+    "I respectfully expressed heartfelt wishes for the newlyweds' lasting happiness.",
+    "I politely included a message wishing the bride and groom a lifetime of happiness.",
+    "I sincerely prayed for the couple's enduring happiness in my wedding invitation response.",
+    "I respectfully wished the couple a long and happy married life.",
+    "I expressed heartfelt hopes for the couple's lasting happiness in a wedding reply.",
+    "I politely offered sincere wishes for the future happiness of the two people getting married."
+  ],
+
+  gistConcepts: [
+    [
+      "wedding invitation",
+      "wedding reply",
+      "invitation response",
+      "reply message",
+      "wedding invitation response"
+    ],
+    [
+      "couple",
+      "newlyweds",
+      "bride and groom",
+      "two people getting married",
+      "married couple"
+    ],
+    [
+      "lifelong happiness",
+      "lasting happiness",
+      "enduring happiness",
+      "happy married life",
+      "future happiness",
+      "heartfelt wishes",
+      "sincerely wished",
+      "prayed for happiness"
+    ]
+  ],
+
+  gistContradictions: [
+    "finish preparations",
+    "finish soon",
+    "complete wedding arrangements",
+    "hurry preparations",
+    "look forward to attending",
+    "attending the ceremony",
+    "excited to attend",
+    "cannot attend",
+    "declined invitation",
+    "asked about the schedule",
+    "requested directions"
+  ]
 },
 
 {
   id: "blackhole55",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole55.wav",
+
   choices: [
     "These are words to include in a reply message for a wedding invitation. Allow me to express my gratitude once again.",
     "These are words to include in a reply message for a wedding invitation. I look forward to meeting everyone at the reception.",
     "These are words to include in a reply message for a wedding invitation. I apologize for my late reply."
   ],
+
   answer: "These are words to include in a reply message for a wedding invitation. Allow me to express my gratitude once again.",
+
   japanese: "けっこんしき の しょうたいじょう の へんしん メッセージ に そえる ことば です。あらためて おれい もうしあげます。",
-  hiragana: "けっこんしきの しょうたいじょうの へんしん めっせーじに そえる ことばです。あらためて おれい もうしあげます。"
+  hiragana: "けっこんしきの しょうたいじょうの へんしん めっせーじに そえる ことばです。あらためて おれい もうしあげます。",
+
+  acceptedAnswers: [
+    "In my wedding invitation reply, I politely expressed my thanks once again.",
+    "I respectfully reiterated my gratitude in a response to a wedding invitation.",
+    "I sincerely thanked them again in my wedding invitation message.",
+    "I politely offered renewed thanks in my reply to the wedding invitation.",
+    "I respectfully expressed appreciation once more in my wedding response.",
+    "I included a message of gratitude again when replying to the wedding invitation.",
+    "I formally repeated my thanks in the wedding invitation response."
+  ],
+
+  gistConcepts: [
+    [
+      "wedding invitation",
+      "wedding reply",
+      "invitation response",
+      "reply message",
+      "wedding response"
+    ],
+    [
+      "gratitude",
+      "thanks",
+      "appreciation",
+      "thankfulness",
+      "expressed thanks"
+    ],
+    [
+      "once again",
+      "again",
+      "once more",
+      "reiterated",
+      "repeated",
+      "renewed thanks",
+      "thanked again"
+    ]
+  ],
+
+  gistContradictions: [
+    "look forward to meeting",
+    "meeting everyone",
+    "at the reception",
+    "excited to attend",
+    "apologized for late reply",
+    "late response",
+    "sorry for delay",
+    "delayed reply",
+    "cannot attend",
+    "declined invitation",
+    "asked for directions"
+  ]
 },
 
 {
   id: "blackhole56",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole56.wav",
+
   choices: [
     "These are words to explain why you chose a thank-you gift. I wasn't sure what would be best, but after giving it a lot of thought, I decided on this.",
     "These are words to explain why you chose a thank-you gift. I didn't know what to buy, so I picked this without much thought.",
     "These are words to explain why you chose a thank-you gift. This was the cheapest option available."
   ],
+
   answer: "These are words to explain why you chose a thank-you gift. I wasn't sure what would be best, but after giving it a lot of thought, I decided on this.",
+
   japanese: "おれい の ひん を えらんだ りゆう を つたえる とき。なに が よいか まよった のですが、いろいろ かんがえて これ に きめました。",
-  hiragana: "おれいの ひんを えらんだ りゆうを つたえる とき。なにが よいか まよったのですが、いろいろ かんがえて これに きめました。"
+  hiragana: "おれいの ひんを えらんだ りゆうを つたえる とき。なにが よいか まよったのですが、いろいろ かんがえて これに きめました。",
+
+  acceptedAnswers: [
+    "I explained that I carefully considered several options before choosing this thank-you gift.",
+    "I politely said I was unsure what gift would be best but eventually decided on this one.",
+    "I explained that I gave the thank-you present a lot of thought before selecting it.",
+    "I respectfully said I had difficulty deciding on a gift but chose this after careful consideration.",
+    "I explained that I thought carefully about what to give and finally selected this present.",
+    "I politely mentioned that I considered different gifts before making my decision.",
+    "I said I was uncertain what would be suitable but chose this thank-you gift after much thought."
+  ],
+
+  gistConcepts: [
+    [
+      "thank-you gift",
+      "thank you present",
+      "gift of appreciation",
+      "gratitude gift",
+      "present"
+    ],
+    [
+      "unsure",
+      "uncertain",
+      "could not decide",
+      "difficulty deciding",
+      "wondered what to choose",
+      "considered options"
+    ],
+    [
+      "thought carefully",
+      "careful consideration",
+      "gave it thought",
+      "decided",
+      "selected",
+      "chose",
+      "after much thought"
+    ]
+  ],
+
+  gistContradictions: [
+    "without much thought",
+    "randomly",
+    "carelessly",
+    "did not think",
+    "picked immediately",
+    "cheapest",
+    "least expensive",
+    "lowest price",
+    "because it was cheap",
+    "no consideration",
+    "did not care",
+    "first thing I saw"
+  ]
 },
 
 {
   id: "blackhole57",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole57.wav",
+
   choices: [
     "These are words used when giving a practical gift as a thank-you present. I thought this was something you could use no matter how many you have.",
     "These are words used when giving a practical gift as a thank-you present. I chose this because it was inexpensive.",
     "These are words used when giving a practical gift as a thank-you present. I chose this because I happened to have extra ones at home."
   ],
+
   answer: "These are words used when giving a practical gift as a thank-you present. I thought this was something you could use no matter how many you have.",
+
   japanese: "おれい の ひん として じつようひん を おくる とき の ことば です。これなら、いくつ あっても つかって いただける と おもいまして。",
-  hiragana: "おれいの ひんとして じつようひんを おくる ときの ことばです。これなら、いくつ あっても つかって いただけると おもいまして。"
+  hiragana: "おれいの ひんとして じつようひんを おくる ときの ことばです。これなら、いくつ あっても つかって いただけると おもいまして。",
+
+  acceptedAnswers: [
+    "I gave a practical thank-you gift because I thought it would be useful even if they already had several.",
+    "I politely explained that I chose a useful gift that could be used regardless of how many they owned.",
+    "I selected a practical present because I believed the recipient could always use another one.",
+    "I respectfully explained that the thank-you gift would be useful even if they had similar items.",
+    "I chose a useful item as a gift because having several would not make it unnecessary.",
+    "I politely said I thought this practical gift would be appreciated because it could always be used.",
+    "I explained that I selected a practical thank-you present since it would remain useful even in multiples."
+  ],
+
+  gistConcepts: [
+    [
+      "thank-you gift",
+      "thank you present",
+      "gift of appreciation",
+      "gratitude gift",
+      "present"
+    ],
+    [
+      "practical",
+      "useful",
+      "functional",
+      "everyday item",
+      "practical item",
+      "useful item"
+    ],
+    [
+      "no matter how many",
+      "even if they have several",
+      "always useful",
+      "use another one",
+      "useful in multiples",
+      "regardless of quantity",
+      "could always use"
+    ]
+  ],
+
+  gistContradictions: [
+    "inexpensive",
+    "cheap",
+    "low price",
+    "cheapest",
+    "because it was cheap",
+    "extra ones at home",
+    "leftovers",
+    "spare items",
+    "unwanted items",
+    "already had extras",
+    "getting rid of",
+    "did not need it"
+  ]
 },
 
 {
   id: "blackhole58",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole58.wav",
+
   choices: [
     "These are words used when handing someone a congratulatory gift. The speaker is giving a small celebratory present.",
     "These are words used when handing someone a thank-you gift. The speaker is apologizing because the gift is not very expensive.",
     "These are words used when returning a borrowed item. The speaker is explaining that the item belongs to someone else."
   ],
+
   answer: "These are words used when handing someone a congratulatory gift. The speaker is giving a small celebratory present.",
+
   japanese: "おいわい の しな を てわたしする とき の ことば です。おめでとうございます。ささやかですが、おいわい の しな です。",
-  hiragana: "おいわいの しなを てわたしする ときの ことばです。おめでとうございます。ささやかですが、おいわいの しなです。"
+  hiragana: "おいわいの しなを てわたしする ときの ことばです。おめでとうございます。ささやかですが、おいわいの しなです。",
+
+  acceptedAnswers: [
+    "I congratulated someone and presented them with a modest celebratory gift.",
+    "I politely offered a small present to celebrate someone's achievement.",
+    "I respectfully handed someone a congratulatory gift while offering my best wishes.",
+    "I gave a modest gift to someone as a way of celebrating their happy occasion.",
+    "I politely congratulated the recipient and said the present was only a small token.",
+    "I warmly offered a small celebratory present along with congratulations.",
+    "I respectfully presented a modest congratulatory gift to mark the occasion."
+  ],
+
+  gistConcepts: [
+    [
+      "congratulations",
+      "congratulated",
+      "celebration",
+      "celebratory",
+      "happy occasion",
+      "congratulatory"
+    ],
+    [
+      "gift",
+      "present",
+      "congratulatory gift",
+      "celebratory present",
+      "small token"
+    ],
+    [
+      "small",
+      "modest",
+      "humble",
+      "simple",
+      "little present",
+      "handed",
+      "presented",
+      "offered"
+    ]
+  ],
+
+  gistContradictions: [
+    "thank-you gift",
+    "gift of gratitude",
+    "apologized for price",
+    "not expensive",
+    "cheap gift",
+    "borrowed item",
+    "returning",
+    "returned",
+    "belongs to someone else",
+    "borrowed object",
+    "repayment",
+    "giving back"
+  ]
 },
 
 {
   id: "blackhole59",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole59.wav",
+
   choices: [
     "These are words used when introducing yourself to someone for the first time at a wedding. The speaker says they attended university with the bride.",
     "These are words used when meeting a business client. The speaker says they currently work with the groom.",
     "These are words used when visiting a neighbor. The speaker apologizes for arriving without notice."
   ],
-  answer: "These are words used when introducing yourself to someone for the first time at a wedding. The speaker says they attended university with the bride.",
-  japanese: "けっこんしきで はじめて おあいする かたへの あいさつです。はじめまして。しんぷと だいがくで ごいっしょ しておりました、ゴメスと もうします。",
-  hiragana: "けっこんしきで はじめて おあいする かたへの あいさつです。はじめまして。しんぷと だいがくで ごいっしょして おりました、ごめすと もうします。"
-},
 
+  answer: "These are words used when introducing yourself to someone for the first time at a wedding. The speaker says they attended university with the bride.",
+
+  japanese: "けっこんしきで はじめて おあいする かたへの あいさつです。はじめまして。しんぷと だいがくで ごいっしょ しておりました、ゴメスと もうします。",
+  hiragana: "けっこんしきで はじめて おあいする かたへの あいさつです。はじめまして。しんぷと だいがくで ごいっしょして おりました、ごめすと もうします。",
+
+  acceptedAnswers: [
+    "At a wedding, I introduced myself as Gomez and explained that I attended university with the bride.",
+    "I politely introduced myself to someone at a wedding and said I had studied with the bride.",
+    "I respectfully greeted someone for the first time at a wedding and mentioned that the bride and I went to college together.",
+    "I introduced myself as Gomez and explained that I was a university acquaintance of the bride.",
+    "At the wedding, I politely said my name was Gomez and that I had attended the same university as the bride.",
+    "I respectfully introduced myself to a wedding guest and said I had studied alongside the bride.",
+    "I politely greeted someone new at the wedding and explained my university connection to the bride."
+  ],
+
+  gistConcepts: [
+    [
+      "wedding",
+      "wedding ceremony",
+      "wedding reception",
+      "wedding guest"
+    ],
+    [
+      "bride",
+      "the bride",
+      "university with the bride",
+      "college with the bride",
+      "studied with the bride"
+    ],
+    [
+      "introduced myself",
+      "self introduction",
+      "first meeting",
+      "nice to meet you",
+      "my name is Gomez",
+      "attended university together",
+      "went to college together"
+    ]
+  ],
+
+  gistContradictions: [
+    "business client",
+    "business meeting",
+    "currently work",
+    "work with the groom",
+    "groom's coworker",
+    "neighbor",
+    "visiting a neighbor",
+    "without notice",
+    "unannounced visit",
+    "apologized for arriving",
+    "workplace introduction",
+    "business associate"
+  ]
+},
 
 {
   id: "blackhole60",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole60.wav",
+
   choices: [
     "These are words written in a thank-you letter. The sender explains that they chose to send cash because they felt it was the best way to express their gratitude.",
     "These are words used when returning borrowed money. The sender apologizes for being unable to repay the full amount.",
     "These are words used when declining a gift. The sender says accepting money would be inappropriate."
   ],
+
   answer: "These are words written in a thank-you letter. The sender explains that they chose to send cash because they felt it was the best way to express their gratitude.",
+
   japanese: "お礼にお金をお送りするのは失礼かとも思ったのですが、感謝の気持ちを表すにはそれが一番よいかと思い、現金をお送りいたしました。",
-  hiragana: "おれいに おかねを おおくりするのは しつれいかとも おもったのですが、かんしゃの きもちを あらわすには それが いちばん よいかと おもい、げんきんを おおくりいたしました。"
+  hiragana: "おれいに おかねを おおくりするのは しつれいかとも おもったのですが、かんしゃの きもちを あらわすには それが いちばん よいかと おもい、げんきんを おおくりいたしました。",
+
+  acceptedAnswers: [
+    "I explained that I sent cash as a thank-you gift because I thought it best expressed my appreciation.",
+    "I politely said I had chosen to send money to convey my gratitude.",
+    "I explained that although sending cash might seem impolite, I felt it was the best way to say thank you.",
+    "I respectfully explained that I sent cash because I believed it was the most suitable expression of thanks.",
+    "I wrote that I had considered whether sending money was appropriate but chose it to express gratitude.",
+    "I politely explained that I sent money as a token of appreciation despite worrying it might be discourteous.",
+    "I expressed gratitude by sending cash and explained that I believed it was the best choice."
+  ],
+
+  gistConcepts: [
+    [
+      "cash",
+      "money",
+      "cash gift",
+      "monetary gift",
+      "sent money",
+      "sent cash"
+    ],
+    [
+      "gratitude",
+      "appreciation",
+      "thanks",
+      "thank-you",
+      "express thanks",
+      "thank you letter"
+    ],
+    [
+      "best way",
+      "best choice",
+      "most suitable",
+      "appropriate expression",
+      "decided to send",
+      "chose to send",
+      "felt it was best"
+    ]
+  ],
+
+  gistContradictions: [
+    "returning borrowed money",
+    "repaying a loan",
+    "loan repayment",
+    "unable to repay",
+    "partial repayment",
+    "not enough to repay",
+    "declining a gift",
+    "refused the gift",
+    "refused money",
+    "accepting money",
+    "would not accept",
+    "rejected the cash"
+  ]
 },
-
-
-
 
 {
   id: "blackhole61",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole61.wav",
+
   choices: [
     "These are words written when sending a thank-you gift. The sender says they hope the recipient will like the item they selected.",
     "These are words written to apologize for sending an unsuitable gift. The sender worries the recipient may be disappointed.",
     "These are words written when requesting a gift recommendation. The sender asks what kind of item the recipient prefers."
   ],
+
   answer: "These are words written when sending a thank-you gift. The sender says they hope the recipient will like the item they selected.",
+
   japanese: "お礼の品には、このようなものを気に入っていただけるとうれしいのですが。",
-  hiragana: "おれいの しなには、このような ものを きにいって いただけると うれしいのですが。"
+  hiragana: "おれいの しなには、このような ものを きにいって いただけると うれしいのですが。",
+
+  acceptedAnswers: [
+    "I politely expressed hope that the recipient would like the thank-you gift I chose.",
+    "I respectfully said I hoped the person would be pleased with the gift.",
+    "I wrote that I would be happy if the recipient liked the item I selected.",
+    "I politely expressed my wish that the thank-you present would be appreciated.",
+    "I respectfully hoped that the recipient would find the chosen gift pleasing.",
+    "I wrote that I hoped the person would enjoy the present I had selected as thanks.",
+    "I politely said I would be glad if the recipient liked the gift."
+  ],
+
+  gistConcepts: [
+    [
+      "thank-you gift",
+      "thank you present",
+      "gift of appreciation",
+      "gratitude gift",
+      "present"
+    ],
+    [
+      "recipient",
+      "person receiving",
+      "person receiving the gift",
+      "receiver",
+      "person"
+    ],
+    [
+      "like",
+      "liked",
+      "enjoy",
+      "appreciate",
+      "pleased",
+      "happy with",
+      "hope they like",
+      "would be glad"
+    ]
+  ],
+
+  gistContradictions: [
+    "unsuitable gift",
+    "inappropriate gift",
+    "bad gift",
+    "disappointed",
+    "disappointment",
+    "apologized for the gift",
+    "gift recommendation",
+    "asked what to buy",
+    "what kind of gift",
+    "recipient prefers",
+    "requested suggestions",
+    "asked for advice"
+  ]
 },
-
-
-
-
 
 {
   id: "blackhole62",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole62.wav",
+
   choices: [
     "These are words spoken to an acquaintance serving as a receptionist at a wedding. The guest thanks them for handling reception, acknowledges their effort, and says they will see them later.",
     "These are words spoken to the bride and groom. The guest congratulates them and thanks them for inviting everyone to the wedding.",
     "These are words spoken at a company reception desk. A visitor thanks the receptionist and asks to be shown to the meeting room."
   ],
+
   answer: "These are words spoken to an acquaintance serving as a receptionist at a wedding. The guest thanks them for handling reception, acknowledges their effort, and says they will see them later.",
+
   japanese: "けっこんしきのうけつけがかりがちじんのばあい、受付ありがとうございます。お疲れさまです。では、のちほど。といいます。",
-  hiragana: "けっこんしきの うけつけがかりが ちじんの ばあい、うけつけ ありがとうございます。おつかれさまです。では、のちほど。と いいます。"
+  hiragana: "けっこんしきの うけつけがかりが ちじんの ばあい、うけつけ ありがとうございます。おつかれさまです。では、のちほど。と いいます。",
+
+  acceptedAnswers: [
+    "At a wedding, I thanked an acquaintance working at reception and said I would see them later.",
+    "I politely thanked someone I knew for handling the wedding reception and acknowledged their hard work.",
+    "I respectfully expressed appreciation to an acquaintance serving as the wedding receptionist and said see you later.",
+    "I thanked a familiar person managing the wedding reception and recognized their efforts.",
+    "At the wedding reception desk, I politely thanked an acquaintance for their work and said we would meet later.",
+    "I courteously acknowledged the efforts of someone I knew working at wedding reception and thanked them.",
+    "I politely expressed gratitude to an acquaintance helping with wedding reception and said goodbye for now."
+  ],
+
+  gistConcepts: [
+    [
+      "wedding",
+      "wedding reception",
+      "wedding reception desk",
+      "wedding ceremony"
+    ],
+    [
+      "acquaintance",
+      "someone I knew",
+      "familiar person",
+      "person I know",
+      "wedding receptionist",
+      "reception staff"
+    ],
+    [
+      "thanked",
+      "appreciation",
+      "hard work",
+      "acknowledged effort",
+      "see you later",
+      "meet later",
+      "goodbye for now"
+    ]
+  ],
+
+  gistContradictions: [
+    "bride and groom",
+    "congratulated the couple",
+    "thanked for inviting",
+    "company reception",
+    "office reception",
+    "business visitor",
+    "meeting room",
+    "show me to the meeting room",
+    "asked for directions",
+    "company receptionist",
+    "business meeting",
+    "inviting everyone"
+  ]
 },
-
-
-
-
 
 {
   id: "blackhole63",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole63.wav",
+
   choices: [
     "These are words used when greeting the reception staff at a wedding ceremony. As a friend of the bride and groom, the speaker expresses their congratulations.",
     "These are words used by the reception staff to welcome guests and explain the wedding schedule.",
     "These are words spoken at a family birthday party when greeting relatives and thanking them for their gifts."
   ],
-  answer: "These are words used when greeting the reception staff at a wedding ceremony. As a friend of the bride and groom, the speaker expresses their congratulations.",
-  japanese: "けっこんしきの うけつけで、うけつけがかりに あいさつするときの ことばです。しんろうしんぷの ゆうじんとして、おいわいの きもちを つたえる ことばです。",
-  hiragana: "けっこんしきの うけつけで、うけつけがかりに あいさつするときの ことばです。しんろうしんぷの ゆうじんとして、おいわいの きもちを つたえる ことばです。"
-},
 
+  answer: "These are words used when greeting the reception staff at a wedding ceremony. As a friend of the bride and groom, the speaker expresses their congratulations.",
+
+  japanese: "けっこんしきの うけつけで、うけつけがかりに あいさつするときの ことばです。しんろうしんぷの ゆうじんとして、おいわいの きもちを つたえる ことばです。",
+  hiragana: "けっこんしきの うけつけで、うけつけがかりに あいさつするときの ことばです。しんろうしんぷの ゆうじんとして、おいわいの きもちを つたえる ことばです。",
+
+  acceptedAnswers: [
+    "At a wedding reception desk, I greeted the staff and expressed congratulations as a friend of the couple.",
+    "I politely conveyed my congratulations to the reception staff as a friend of the bride and groom.",
+    "I respectfully greeted the wedding receptionist and expressed celebratory wishes for the couple.",
+    "As a friend of the newlyweds, I offered congratulations when greeting the wedding reception staff.",
+    "I politely greeted the people handling wedding reception and conveyed my congratulations.",
+    "I expressed my congratulations as a friend of the bride and groom while greeting the reception staff.",
+    "At the wedding ceremony, I respectfully greeted the receptionist and expressed my happiness for the couple."
+  ],
+
+  gistConcepts: [
+    [
+      "wedding",
+      "wedding ceremony",
+      "wedding reception",
+      "wedding reception desk"
+    ],
+    [
+      "reception staff",
+      "receptionist",
+      "wedding receptionist",
+      "reception workers",
+      "people handling reception"
+    ],
+    [
+      "congratulations",
+      "congratulated",
+      "celebratory wishes",
+      "friend of the couple",
+      "friend of the bride and groom",
+      "expressed happiness",
+      "offered congratulations"
+    ]
+  ],
+
+  gistContradictions: [
+    "welcomed guests",
+    "explained the schedule",
+    "wedding schedule",
+    "reception staff speaking",
+    "staff welcomed",
+    "birthday party",
+    "family birthday",
+    "relatives",
+    "birthday gifts",
+    "thanked for gifts",
+    "birthday celebration",
+    "explained ceremony details"
+  ]
+},
 
 
 
@@ -1745,1279 +8674,2767 @@ const blackHoleDataset = [
 
 ];
 
+
+
+
+
+
+
 const kaiwaSentences = [
 
 {
-    id: "kaiwa1",
+  id: "kaiwa1",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa1.wav",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa1.wav",
+  summary: "A daughter couldn't sleep because she was worried about an exam.",
 
-    summary:
-    "A daughter couldn't sleep because she was worried about an exam.",
-   
+  speaker1: "おかあさん",
+  line1: "おはよう。よく ねむれましたか？",
 
-    speaker1:
-        "おかあさん",
+  speaker2: "むすめ",
+  line2: "おはよう。えっと、しけんの せいで よどおし そわそわして、あまり ねむれなかった。",
 
-    line1:
-        "おはよう。よく ねむれましたか？",
+  question: "むすめは なぜ あまり ねむれませんでしたか？",
 
-    speaker2:
-        "むすめ",
+  answer: "しけんが しんぱいだったから",
 
-    line2:
-        "おはよう。えっと、しけんの せいで よどおし そわそわして、あまり ねむれなかった。",
+  choices: [
+    "しけんが しんぱいだったから",
+    "あさ はやく おきたから",
+    "おなかが すいていたから",
+    "びょうきだったから",
+    "ともだちと はなしていたから"
+  ],
 
-    question:
-        "むすめは なぜ あまり ねむれませんでしたか？",
+  acceptedAnswers: [
+    "She couldn't sleep because she was worried about an exam.",
+    "She was anxious about her exam and couldn't sleep well.",
+    "The exam made her nervous, so she had trouble sleeping.",
+    "She stayed restless throughout the night because of the exam.",
+    "She barely slept because she was concerned about her test.",
+    "Her anxiety about the upcoming exam kept her awake.",
+    "She couldn't get much sleep because she was nervous about the test."
+  ],
 
-    answer:
-        "しけんが しんぱいだったから",
-
-    choices: [
-
-        "しけんが しんぱいだったから",
-
-        "あさ はやく おきたから",
-
-        "おなかが すいていたから",
-
-        "びょうきだったから",
-
-        "ともだちと はなしていたから"
-
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "exam",
+      "test",
+      "examination",
+      "upcoming exam",
+      "school test"
+    ],
+    [
+      "worried",
+      "anxious",
+      "nervous",
+      "restless",
+      "couldn't sleep",
+      "trouble sleeping",
+      "barely slept",
+      "kept awake"
     ]
-
-},
-
-
-{
-    id: "kaiwa2",
-
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa2.wav",
-
-    summary:
-    "A daughter doesn't feel like studying, but her mother tells her she must study every day.",
-
-    
-
-    speaker1:
-        "むすめ",
-
-    line1:
-        "おかあさん、あのね。きょうは べんきょうしなくても いいですか？ べんきょうする きに なれないから。",
-
-    speaker2:
-        "おかあさん",
-
-    line2:
-        "ううん。にちようび いがいは、まいにち べんきょうしなければ なりませんよ。",
-
-    question:
-        "むすめは なぜ べんきょうしたくないですか？",
-
-    answer:
-        "べんきょうする きに なれないから",
-
-    choices: [
-
-        "べんきょうする きに なれないから",
-
-        "ともだちと あそびたいから",
-
-        "おなかが すいているから",
-
-        "もう しゅくだいを おえたから",
-
-        "がっこうが やすみだから"
-
-    ]
-
-},
-
-
-
-
-{
-    id: "kaiwa3",
-
-    summary:
-    "A girl is upset because her phone battery died.",
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa3.wav",
-
-    speaker1:
-        "おんなのこ",
-
-    line1:
-        "しまった。スマホの でんちが きれちゃった。",
-
-    speaker2:
-        "おとこのこ",
-
-    line2:
-        "そうか。じゅうでんするのを わすれたんだろうね。",
-
-    question:
-        "どうして おんなのこは こまっていましたか？",
-
-    answer:
-        "スマホの でんちが きれたから",
-
-    choices: [
-
-        "スマホの でんちが きれたから",
-
-        "スマホを なくしたから",
-
-        "ともだちから でんわが あったから",
-
-        "じゅうでんきを かったから",
-
-        "スマホが あたらしかったから"
-
-    ]
-
-},
-
-
-
-{
-    id: "kaiwa4",
-
-    summary:
-    "A father asks his daughter to help clean the kitchen.",
-
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa4.wav",
-
-    speaker1:
-        "おとうさん",
-
-    line1:
-        "ひとつ おねがいが あるんだけど。だいどころの かたづけを てつだってくれない？",
-
-    speaker2:
-        "むすめ",
-
-    line2:
-        "うん、ぜひ！",
-
-    question:
-        "おとうさんは なぜ おねがいを しましたか？",
-
-    answer:
-        "だいどころの かたづけを てつだってほしかったから",
-
-    choices: [
-
-        "だいどころの かたづけを てつだってほしかったから",
-
-        "むすめと べんきょうしたかったから",
-
-        "ばんごはんを たべたかったから",
-
-        "かいものに いきたかったから",
-
-        "テレビを みたかったから"
-
-    ]
-
-},
-
-
-
-
-{
-    id: "kaiwa5",
-
-    summary:
-    "A daughter had a bad day at school because she was scolded by her teacher.",
-
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa5.wav",
-
-    speaker1:
-        "おとうさん",
-
-    line1:
-        "きょう がっこうは どうだった？",
-
-    speaker2:
-        "むすめ",
-
-    line2:
-        "えっと、ひどかったよ。おとこのこと けんかしていて、せんせいに しかられたから。",
-
-    question:
-        "どうして むすめは がっこうが ひどかったと おもいましたか？",
-
-    answer:
-        "せんせいに しかられたから",
-
-    choices: [
-
-        "せんせいに しかられたから",
-
-        "しゅくだいを わすれたから",
-
-        "ともだちが やすんだから",
-
-        "テストが むずかしかったから",
-
-        "がっこうに おくれたから"
-
-    ]
-
-},
-
-
-{
-    id: "kaiwa6",
-
-    summary:
-    "A wife is walking slowly because she exercised hard the day before.",
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa6.wav",
-
-    speaker1:
-        "おっと",
-
-    line1:
-        "あの、どうして そんなに ゆっくり あるいているの？",
-
-    speaker2:
-        "つま",
-
-    line2:
-        "まあ、きのう たいへん な うんどうを したから。",
-
-    question:
-        "なぜ つまは ゆっくり あるいていましたか？",
-
-    answer:
-        "きのう たいへん な うんどうを したから",
-
-    choices: [
-
-        "きのう たいへん な うんどうを したから",
-
-        "あしを けがしたから",
-
-        "みちに まよったから",
-
-        "ともだちを まっていたから",
-
-        "つかれなかったから"
-
-    ]
-
-},
-
-
-
-{
-    id: "kaiwa7",
-
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa7.wav",
-
-    summary:
-    "A younger brother says he exercises every day for his health.",
-
-    speaker1:
-        "むすめ",
-
-    line1:
-        "なんで まいにち うんどうするの？",
-
-    speaker2:
-        "おとうと",
-
-    line2:
-        "えっと、けんこうのためだよ。",
-
-    question:
-        "なぜ おとうとは まいにち うんどうしますか？",
-
-    answer:
-        "けんこうのため",
-
-    choices: [
-
-        "けんこうのため",
-
-        "テストのため",
-
-        "おかねを かせぐため",
-
-        "ともだちに あうため",
-
-        "ひまだから"
-
-    ]
-
+  ],
+
+  gistContradictions: [
+    "woke up early",
+    "got up early",
+    "early morning",
+    "hungry",
+    "hunger",
+    "empty stomach",
+    "sick",
+    "ill",
+    "fever",
+    "talking with friends",
+    "chatting with friends",
+    "stayed up talking",
+    "slept well",
+    "wasn't worried"
+  ]
 },
 
 {
-    id: "kaiwa8",
+  id: "kaiwa2",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa2.wav",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa8.wav",
+  summary: "A daughter doesn't feel like studying, but her mother tells her she must study every day.",
 
-    summary:
-    "A mother says the music next door is too loud to miss.",
+  speaker1: "むすめ",
+  line1: "おかあさん、あのね。きょうは べんきょうしなくても いいですか？ べんきょうする きに なれないから。",
 
-    speaker1:
-        "むすめ",
+  speaker2: "おかあさん",
+  line2: "ううん。にちようび いがいは、まいにち べんきょうしなければ なりませんよ。",
 
-    line1:
-        "ねえ、となりから おんがくが きこえるの。",
+  question: "むすめは なぜ べんきょうしたくないですか？",
 
-    speaker2:
-        "おかあさん",
+  answer: "べんきょうする きに なれないから",
 
-    line2:
-        "えっ？ あんなに おおきな おとが きこえない わけが ないでしょう。",
+  choices: [
+    "べんきょうする きに なれないから",
+    "ともだちと あそびたいから",
+    "おなかが すいているから",
+    "もう しゅくだいを おえたから",
+    "がっこうが やすみだから"
+  ],
 
-    question:
-        "なぜ おかあさんは 「きこえない わけが ない」と いいましたか？",
+  acceptedAnswers: [
+    "She doesn't feel like studying.",
+    "She isn't in the mood to study today.",
+    "She doesn't have the motivation to study.",
+    "She wants to skip studying because she doesn't feel motivated.",
+    "She simply isn't feeling up to studying.",
+    "She doesn't feel mentally ready to study today.",
+    "She lacks the desire to study at the moment."
+  ],
 
-    answer:
-        "おんがくの おとが とても おおきいから",
-
-    choices: [
-
-        "おんがくの おとが とても おおきいから",
-
-        "おんがくが とても しずかだから",
-
-        "となりの ひとが ねているから",
-
-        "おかあさんが おんがくを きらいだから",
-
-        "むすめが みみを ふさいでいたから"
-
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "study",
+      "studying",
+      "schoolwork",
+      "studies",
+      "learning"
+    ],
+    [
+      "doesn't feel like",
+      "not in the mood",
+      "unmotivated",
+      "no motivation",
+      "doesn't want to",
+      "not feeling up to",
+      "lacks motivation",
+      "doesn't have the desire"
     ]
+  ],
+
+  gistContradictions: [
+    "play with friends",
+    "hang out with friends",
+    "hungry",
+    "hunger",
+    "finished homework",
+    "completed homework",
+    "already done homework",
+    "school holiday",
+    "school is closed",
+    "day off school",
+    "already studied",
+    "wants to study",
+    "excited to study"
+  ]
+},
+
+{
+  id: "kaiwa3",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa3.wav",
+
+  summary: "A girl is upset because her phone battery died.",
+
+  speaker1: "おんなのこ",
+  line1: "しまった。スマホの でんちが きれちゃった。",
+
+  speaker2: "おとこのこ",
+  line2: "そうか。じゅうでんするのを わすれたんだろうね。",
+
+  question: "どうして おんなのこは こまっていましたか？",
+
+  answer: "スマホの でんちが きれたから",
+
+  choices: [
+    "スマホの でんちが きれたから",
+    "スマホを なくしたから",
+    "ともだちから でんわが あったから",
+    "じゅうでんきを かったから",
+    "スマホが あたらしかったから"
+  ],
+
+  acceptedAnswers: [
+    "She was upset because her phone battery died.",
+    "Her smartphone ran out of battery.",
+    "She was troubled because her phone had no charge left.",
+    "Her phone ran out of power, which caused her trouble.",
+    "She was frustrated because her smartphone battery was dead.",
+    "Her phone lost power because the battery was empty.",
+    "She was having trouble because her phone needed charging."
+  ],
+
+  gistConcepts: [
+    [
+      "phone",
+      "smartphone",
+      "mobile phone",
+      "cell phone",
+      "cellphone"
+    ],
+    [
+      "battery",
+      "charge",
+      "power",
+      "battery power",
+      "phone battery"
+    ],
+    [
+      "died",
+      "ran out",
+      "dead battery",
+      "no charge",
+      "lost power",
+      "battery empty",
+      "needed charging",
+      "out of power"
+    ]
+  ],
+
+  gistContradictions: [
+    "lost her phone",
+    "missing phone",
+    "misplaced smartphone",
+    "friend called",
+    "received a call",
+    "phone call from a friend",
+    "bought a charger",
+    "purchased a charger",
+    "new smartphone",
+    "new phone",
+    "fully charged",
+    "battery was full",
+    "phone was stolen"
+  ]
+},
+
+{
+  id: "kaiwa4",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa4.wav",
+
+  summary: "A father asks his daughter to help clean the kitchen.",
+
+  speaker1: "おとうさん",
+  line1: "ひとつ おねがいが あるんだけど。だいどころの かたづけを てつだってくれない？",
+
+  speaker2: "むすめ",
+  line2: "うん、ぜひ！",
+
+  question: "おとうさんは なぜ おねがいを しましたか？",
+
+  answer: "だいどころの かたづけを てつだってほしかったから",
+
+  choices: [
+    "だいどころの かたづけを てつだってほしかったから",
+    "むすめと べんきょうしたかったから",
+    "ばんごはんを たべたかったから",
+    "かいものに いきたかったから",
+    "テレビを みたかったから"
+  ],
+
+  acceptedAnswers: [
+    "He wanted his daughter to help clean the kitchen.",
+    "The father asked for help tidying up the kitchen.",
+    "He needed his daughter's assistance with cleaning the kitchen.",
+    "He wanted her to help put things away in the kitchen.",
+    "He asked his daughter to help organize the kitchen.",
+    "He wanted some help cleaning up the kitchen.",
+    "He requested his daughter's help with the kitchen cleanup."
+  ],
+
+  gistConcepts: [
+    [
+      "father",
+      "dad",
+      "daddy",
+      "he"
+    ],
+    [
+      "kitchen",
+      "kitchen area",
+      "cooking area"
+    ],
+    [
+      "help",
+      "assistance",
+      "clean",
+      "cleaning",
+      "tidy up",
+      "clean up",
+      "organize",
+      "put things away",
+      "kitchen cleanup"
+    ]
+  ],
+
+  gistContradictions: [
+    "study with daughter",
+    "studying together",
+    "help with homework",
+    "eat dinner",
+    "have dinner",
+    "wanted dinner",
+    "go shopping",
+    "buy groceries",
+    "shopping trip",
+    "watch television",
+    "watch TV",
+    "watch a movie",
+    "cleaned alone",
+    "didn't need help"
+  ]
+},
+
+{
+  id: "kaiwa5",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa5.wav",
+
+  summary: "A daughter had a bad day at school because she was scolded by her teacher.",
+
+  speaker1: "おとうさん",
+  line1: "きょう がっこうは どうだった？",
+
+  speaker2: "むすめ",
+  line2: "えっと、ひどかったよ。おとこのこと けんかしていて、せんせいに しかられたから。",
+
+  question: "どうして むすめは がっこうが ひどかったと おもいましたか？",
+
+  answer: "せんせいに しかられたから",
+
+  choices: [
+    "せんせいに しかられたから",
+    "しゅくだいを わすれたから",
+    "ともだちが やすんだから",
+    "テストが むずかしかったから",
+    "がっこうに おくれたから"
+  ],
+
+  acceptedAnswers: [
+    "She had a bad day because her teacher scolded her.",
+    "Her teacher reprimanded her after she argued with a boy.",
+    "She felt school was terrible because she got told off by her teacher.",
+    "She was upset because her teacher scolded her for fighting.",
+    "The teacher reprimanded her after an argument with a boy.",
+    "She thought the day was awful because she was scolded at school.",
+    "She got into an argument with a boy and was scolded by her teacher."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "teacher",
+      "schoolteacher",
+      "instructor",
+      "her teacher"
+    ],
+    [
+      "scolded",
+      "reprimanded",
+      "told off",
+      "got in trouble",
+      "disciplined",
+      "rebuked",
+      "scolded for fighting"
+    ]
+  ],
+
+  gistContradictions: [
+    "forgot homework",
+    "missing homework",
+    "didn't do homework",
+    "friend absent",
+    "friend was sick",
+    "friend missed school",
+    "difficult test",
+    "hard exam",
+    "failed a test",
+    "late for school",
+    "arrived late",
+    "missed the bus",
+    "teacher praised her",
+    "good day at school"
+  ]
+},
+
+{
+  id: "kaiwa6",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa6.wav",
+
+  summary: "A wife is walking slowly because she exercised hard the day before.",
+
+  speaker1: "おっと",
+  line1: "あの、どうして そんなに ゆっくり あるいているの？",
+
+  speaker2: "つま",
+  line2: "まあ、きのう たいへん な うんどうを したから。",
+
+  question: "なぜ つまは ゆっくり あるいていましたか？",
+
+  answer: "きのう たいへん な うんどうを したから",
+
+  choices: [
+    "きのう たいへん な うんどうを したから",
+    "あしを けがしたから",
+    "みちに まよったから",
+    "ともだちを まっていたから",
+    "つかれなかったから"
+  ],
+
+  acceptedAnswers: [
+    "She was walking slowly because she exercised hard yesterday.",
+    "She had done strenuous exercise the day before.",
+    "She was moving slowly after an intense workout yesterday.",
+    "She had worked out very hard the previous day.",
+    "Her slow walking was because of the demanding exercise she did yesterday.",
+    "She was walking at a slow pace after exercising intensely the day before.",
+    "She had done a difficult workout yesterday, which explained her slow pace."
+  ],
+
+  gistConcepts: [
+    [
+      "wife",
+      "woman",
+      "she",
+      "her"
+    ],
+    [
+      "yesterday",
+      "the day before",
+      "previous day",
+      "day before yesterday's walk"
+    ],
+    [
+      "hard exercise",
+      "strenuous exercise",
+      "intense workout",
+      "worked out hard",
+      "demanding exercise",
+      "exercised intensely",
+      "vigorous exercise"
+    ]
+  ],
+
+  gistContradictions: [
+    "injured leg",
+    "hurt her foot",
+    "sprained ankle",
+    "leg injury",
+    "got lost",
+    "lost her way",
+    "wrong direction",
+    "waiting for a friend",
+    "friend was late",
+    "meeting a friend",
+    "wasn't tired",
+    "not tired",
+    "hadn't exercised",
+    "walking quickly"
+  ]
+},
+
+{
+  id: "kaiwa7",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa7.wav",
+
+  summary: "A younger brother says he exercises every day for his health.",
+
+  speaker1: "むすめ",
+  line1: "なんで まいにち うんどうするの？",
+
+  speaker2: "おとうと",
+  line2: "えっと、けんこうのためだよ。",
+
+  question: "なぜ おとうとは まいにち うんどうしますか？",
+
+  answer: "けんこうのため",
+
+  choices: [
+    "けんこうのため",
+    "テストのため",
+    "おかねを かせぐため",
+    "ともだちに あうため",
+    "ひまだから"
+  ],
+
+  acceptedAnswers: [
+    "He exercises every day to stay healthy.",
+    "He works out daily for his health.",
+    "He exercises regularly to maintain good health.",
+    "He works out every day to keep himself healthy.",
+    "He exercises daily because he wants to stay fit and healthy.",
+    "He does physical exercise every day for his well-being.",
+    "He exercises each day to look after his health."
+  ],
+
+  gistConcepts: [
+    [
+      "younger brother",
+      "brother",
+      "little brother",
+      "he",
+      "him"
+    ],
+    [
+      "exercise",
+      "exercises",
+      "working out",
+      "works out",
+      "physical activity",
+      "daily exercise"
+    ],
+    [
+      "health",
+      "healthy",
+      "stay healthy",
+      "good health",
+      "well-being",
+      "keep fit",
+      "maintain health"
+    ]
+  ],
+
+  gistContradictions: [
+    "for a test",
+    "prepare for an exam",
+    "exam preparation",
+    "earn money",
+    "make money",
+    "get paid",
+    "meet friends",
+    "see friends",
+    "visit a friend",
+    "bored",
+    "nothing to do",
+    "because he has free time",
+    "doesn't exercise",
+    "avoids exercise"
+  ]
+},
+
+{
+  id: "kaiwa8",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa8.wav",
+
+  summary: "A mother says the music next door is too loud to miss.",
+
+  speaker1: "むすめ",
+  line1: "ねえ、となりから おんがくが きこえるの。",
+
+  speaker2: "おかあさん",
+  line2: "えっ？ あんなに おおきな おとが きこえない わけが ないでしょう。",
+
+  question: "なぜ おかあさんは 「きこえない わけが ない」と いいましたか？",
+
+  answer: "おんがくの おとが とても おおきいから",
+
+  choices: [
+    "おんがくの おとが とても おおきいから",
+    "おんがくが とても しずかだから",
+    "となりの ひとが ねているから",
+    "おかあさんが おんがくを きらいだから",
+    "むすめが みみを ふさいでいたから"
+  ],
+
+  acceptedAnswers: [
+    "Because the music next door was extremely loud.",
+    "The music was so loud that it was impossible not to hear it.",
+    "Because the neighbors were playing music at a very high volume.",
+    "The sound coming from next door was too loud to ignore.",
+    "Because the music was loud enough for everyone to hear.",
+    "The music from next door was so noisy that it couldn't go unheard.",
+    "Because the volume of the music next door was very high."
+  ],
+
+  gistConcepts: [
+    [
+      "music",
+      "music playing",
+      "sound of music",
+      "musical sound"
+    ],
+    [
+      "next door",
+      "neighbor",
+      "neighbors",
+      "neighboring house",
+      "adjacent room",
+      "from next door"
+    ],
+    [
+      "loud",
+      "very loud",
+      "extremely loud",
+      "high volume",
+      "too loud",
+      "noisy",
+      "impossible not to hear",
+      "couldn't go unheard"
+    ]
+  ],
+
+  gistContradictions: [
+    "quiet music",
+    "very quiet",
+    "soft music",
+    "low volume",
+    "neighbor sleeping",
+    "neighbors asleep",
+    "sleeping next door",
+    "mother hates music",
+    "dislikes music",
+    "doesn't like music",
+    "covered her ears",
+    "blocked her ears",
+    "couldn't hear anything",
+    "no music playing"
+  ]
+},
+
+{
+  id: "kaiwa9",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa9.wav",
+
+  summary: "A daughter got distracted talking with a friend and didn't finish her homework.",
+
+  speaker1: "おかあさん",
+  line1: "ねえ、しゅくだいを おえたの？",
+
+  speaker2: "むすめ",
+  line2: "えっと、ううん。ともだちと はなしていて、つい きが まぎれていたの。",
+
+  question: "なぜ むすめは しゅくだいを おえませんでしたか？",
+
+  answer: "ともだちと はなしていて きが まぎれていたから",
+
+  choices: [
+    "ともだちと はなしていて きが まぎれていたから",
+    "しゅくだいを もう おえていたから",
+    "せんせいが やすみだったから",
+    "しゅくだいが なかったから",
+    "ともだちが しゅくだいを やってくれたから"
+  ],
+
+  acceptedAnswers: [
+    "She didn't finish her homework because she got distracted talking to a friend.",
+    "She was chatting with a friend and lost focus on her homework.",
+    "Talking with her friend distracted her from finishing her homework.",
+    "She became distracted by a conversation with a friend.",
+    "She lost track of her homework while talking to a friend.",
+    "She couldn't complete her homework because she was busy chatting with a friend.",
+    "She got sidetracked by talking with her friend instead of finishing her homework."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "friend",
+      "talking with a friend",
+      "chatting with a friend",
+      "conversation with a friend",
+      "talking to her friend"
+    ],
+    [
+      "distracted",
+      "lost focus",
+      "sidetracked",
+      "lost track",
+      "didn't finish homework",
+      "couldn't complete homework",
+      "unfinished homework"
+    ]
+  ],
+
+  gistContradictions: [
+    "already finished homework",
+    "completed homework",
+    "homework was done",
+    "teacher absent",
+    "teacher was sick",
+    "teacher didn't come",
+    "no homework",
+    "homework wasn't assigned",
+    "friend did homework",
+    "friend completed it",
+    "someone else did homework",
+    "finished everything",
+    "wasn't distracted"
+  ]
+},
+
+{
+  id: "kaiwa10",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa10.wav",
+
+  summary: "A daughter is happy because she passed an exam.",
+
+  speaker1: "むすめ",
+  line1: "ちち、しけんに ごうかくしたよ。",
+
+  speaker2: "おとうさん",
+  line2: "へえ、おめでとう。どうりで よろこんでいる わけだ。",
+
+  question: "なぜ むすめは よろこんでいますか？",
+
+  answer: "しけんに ごうかくしたから",
+
+  choices: [
+    "しけんに ごうかくしたから",
+    "ともだちに あったから",
+    "おこづかいを もらったから",
+    "がっこうが やすみだから",
+    "あたらしい ほんを かったから"
+  ],
+
+  acceptedAnswers: [
+    "She is happy because she passed her exam.",
+    "She is celebrating because she passed the test.",
+    "She feels delighted after successfully passing her examination.",
+    "Passing the exam made her happy.",
+    "She is excited because she succeeded on her test.",
+    "She is pleased because she received a passing result on her exam.",
+    "She is joyful because she managed to pass the examination."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "exam",
+      "test",
+      "examination",
+      "school exam"
+    ],
+    [
+      "passed",
+      "passing",
+      "pass the exam",
+      "passed the test",
+      "successful result",
+      "succeeded",
+      "happy",
+      "delighted",
+      "celebrating"
+    ]
+  ],
+
+  gistContradictions: [
+    "met a friend",
+    "saw her friend",
+    "visited a friend",
+    "received allowance",
+    "got pocket money",
+    "given money",
+    "school holiday",
+    "school was closed",
+    "day off school",
+    "bought a book",
+    "new book",
+    "purchased a book",
+    "failed the exam",
+    "didn't pass"
+  ]
 },
 
 
 
 
-{
-    id: "kaiwa9",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa9.wav",
 
-    summary:
-    "A daughter got distracted talking with a friend and didn't finish her homework.",
 
-    speaker1:
-        "おかあさん",
 
-    line1:
-        "ねえ、しゅくだいを おえたの？",
 
-    speaker2:
-        "むすめ",
 
-    line2:
-        "えっと、ううん。ともだちと はなしていて、つい きが まぎれていたの。",
-
-    question:
-        "なぜ むすめは しゅくだいを おえませんでしたか？",
-
-    answer:
-        "ともだちと はなしていて きが まぎれていたから",
-
-    choices: [
-        "ともだちと はなしていて きが まぎれていたから",
-        "しゅくだいを もう おえていたから",
-        "せんせいが やすみだったから",
-        "しゅくだいが なかったから",
-        "ともだちが しゅくだいを やってくれたから"
-    ]
-},
 
 
 
 
 {
-    id: "kaiwa10",
+  id: "kaiwa11",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa10.wav",
-
-    summary:
-    "A daughter is happy because she passed an exam.",
-
-    speaker1:
-        "むすめ",
-
-    line1:
-        "ちち、しけんに ごうかくしたよ。",
-
-    speaker2:
-        "おとうさん",
-
-    line2:
-        "へえ、おめでとう。どうりで よろこんでいる わけだ。",
-
-    question:
-        "なぜ むすめは よろこんでいますか？",
-
-    answer:
-        "しけんに ごうかくしたから",
-
-    choices: [
-        "しけんに ごうかくしたから",
-        "ともだちに あったから",
-        "おこづかいを もらったから",
-        "がっこうが やすみだから",
-        "あたらしい ほんを かったから"
-    ]
-},
-
-
-
-
-{
-    id: "kaiwa11",
-
-    summary:
+  summary:
     "A daughter is hurrying because she wants to catch a bus.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa11.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa11.wav",
 
-    speaker1:
-        "おとうさん",
+  speaker1: "おとうさん",
+  line1: "ねえ、なんで そんなに いそいでるの？",
 
-    line1:
-        "ねえ、なんで そんなに いそいでるの？",
+  speaker2: "むすめ",
+  line2: "えっと、バスに まにあうためだよ。",
 
-    speaker2:
-        "むすめ",
+  question: "なぜ むすめは いそいでいますか？",
 
-    line2:
-        "えっと、バスに まにあうためだよ。",
+  answer: "バスに まにあうため",
 
-    question:
-        "なぜ むすめは いそいでいますか？",
+  choices: [
+    "バスに まにあうため",
+    "ともだちと あそぶため",
+    "がっこうを やすむため",
+    "ほんを かうため",
+    "うんどうするため"
+  ],
 
-    answer:
-        "バスに まにあうため",
+  acceptedAnswers: [
+    "She is hurrying because she wants to catch the bus.",
+    "She is rushing so she won't miss her bus.",
+    "She wants to make it to the bus on time.",
+    "She is in a hurry to catch her bus.",
+    "She is rushing because she needs to reach the bus before it leaves.",
+    "She is trying to get to the bus stop in time.",
+    "She is hurrying to avoid missing the bus."
+  ],
 
-    choices: [
-        "バスに まにあうため",
-        "ともだちと あそぶため",
-        "がっこうを やすむため",
-        "ほんを かうため",
-        "うんどうするため"
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "bus",
+      "the bus",
+      "her bus",
+      "bus stop"
+    ],
+    [
+      "catch",
+      "catch the bus",
+      "make it on time",
+      "not miss",
+      "avoid missing",
+      "hurrying",
+      "rushing",
+      "in a hurry",
+      "reach in time"
     ]
+  ],
+
+  gistContradictions: [
+    "play with friends",
+    "meet friends",
+    "hang out with friends",
+    "skip school",
+    "miss school",
+    "stay home from school",
+    "buy a book",
+    "purchase a book",
+    "bookstore",
+    "exercise",
+    "work out",
+    "go jogging",
+    "already missed the bus",
+    "not in a hurry"
+  ]
 },
 
-
-
-
 {
-    id: "kaiwa12",
+  id: "kaiwa12",
 
-    summary:
+  summary:
     "A husband got lost in the forest because it became dark and he took the wrong path.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa12.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa12.wav",
 
-    speaker1:
-        "つま",
+  speaker1: "つま",
+  line1: "ねえ、どうやって もりで みちに まよったの？",
 
-    line1:
-        "ねえ、どうやって もりで みちに まよったの？",
+  speaker2: "おっと",
+  line2: "まあ、くらくなってきて みちを まちがえたんだ。",
 
-    speaker2:
-        "おっと",
+  question: "なぜ おっとは もりで みちに まよいましたか？",
 
-    line2:
-        "まあ、くらくなってきて みちを まちがえたんだ。",
+  answer: "くらくなってきて みちを まちがえたため",
 
-    question:
-        "なぜ おっとは もりで みちに まよいましたか？",
+  choices: [
+    "くらくなってきて みちを まちがえたため",
+    "ちずを みながら あるいていたため",
+    "ともだちに あんないしてもらったため",
+    "もりに いかなかったため",
+    "みちを よく しっていたため"
+  ],
 
-    answer:
-        "くらくなってきて みちを まちがえたため",
+  acceptedAnswers: [
+    "He got lost because it became dark and he took the wrong path.",
+    "He lost his way in the forest after darkness made him choose the wrong route.",
+    "He took a wrong turn when it started getting dark in the woods.",
+    "He became lost because the forest grew dark and he went the wrong way.",
+    "As it got darker, he mistakenly followed the wrong path.",
+    "He lost his way after choosing an incorrect route in the dark forest.",
+    "He got confused about the path as darkness fell and ended up lost."
+  ],
 
-    choices: [
-        "くらくなってきて みちを まちがえたため",
-        "ちずを みながら あるいていたため",
-        "ともだちに あんないしてもらったため",
-        "もりに いかなかったため",
-        "みちを よく しっていたため"
+  gistConcepts: [
+    [
+      "husband",
+      "man",
+      "he",
+      "him"
+    ],
+    [
+      "dark",
+      "darkness",
+      "getting dark",
+      "grew dark",
+      "dark forest",
+      "darkness fell",
+      "became darker"
+    ],
+    [
+      "wrong path",
+      "wrong route",
+      "wrong way",
+      "wrong turn",
+      "lost his way",
+      "got lost",
+      "mistaken path",
+      "incorrect route"
     ]
+  ],
+
+  gistContradictions: [
+    "following a map",
+    "reading a map",
+    "walking with a map",
+    "guided by a friend",
+    "friend showed the way",
+    "friend led him",
+    "never entered the forest",
+    "did not go to the forest",
+    "knew the path well",
+    "familiar with the route",
+    "knew exactly where to go",
+    "did not get lost",
+    "found his way easily"
+  ]
 },
 
-
-
-
-
 {
-    id: "kaiwa13",
+  id: "kaiwa13",
 
-    summary:
+  summary:
     "A husband suggests checking the map again after getting lost in the forest.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa13.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa13.wav",
 
-    speaker1:
-        "つま",
+  speaker1: "つま",
+  line1: "ねえ、もりで みちに まよったんだし、あちらへ いったら どう？",
 
-    line1:
-        "ねえ、もりで みちに まよったんだし、あちらへ いったら どう？",
+  speaker2: "おっと",
+  line2: "まあ、ちずを みなおしましょうか。",
 
-    speaker2:
-        "おっと",
+  question: "おっとは なにを ていあんしていますか？",
 
-    line2:
-        "まあ、ちずを みなおしましょうか。",
+  answer: "ちずを みなおすこと",
 
-    question:
-        "おっとは なにを ていあんしていますか？",
+  choices: [
+    "ちずを みなおすこと",
+    "あちらへ いくこと",
+    "もりを はしること",
+    "ともだちを さがすこと",
+    "きゅうけいすること"
+  ],
 
-    answer:
-        "ちずを みなおすこと",
+  acceptedAnswers: [
+    "He suggests checking the map again.",
+    "He proposes looking at the map once more.",
+    "He wants to review the map before deciding where to go.",
+    "He suggests taking another look at the map.",
+    "He thinks they should recheck the map.",
+    "He proposes examining the map again to find their way.",
+    "He suggests consulting the map again after getting lost."
+  ],
 
-    choices: [
-        "ちずを みなおすこと",
-        "あちらへ いくこと",
-        "もりを はしること",
-        "ともだちを さがすこと",
-        "きゅうけいすること"
+  gistConcepts: [
+    [
+      "husband",
+      "man",
+      "he",
+      "him"
+    ],
+    [
+      "map",
+      "the map",
+      "route map",
+      "navigation map"
+    ],
+    [
+      "check again",
+      "recheck",
+      "review",
+      "look again",
+      "take another look",
+      "examine again",
+      "consult again",
+      "look over again"
     ]
+  ],
+
+  gistContradictions: [
+    "go over there",
+    "head that way",
+    "follow that direction",
+    "run through the forest",
+    "run in the woods",
+    "start running",
+    "look for friends",
+    "search for a friend",
+    "find their friends",
+    "take a break",
+    "rest",
+    "stop to relax",
+    "throw away the map",
+    "ignore the map"
+  ]
 },
 
-
-
-
 {
-    id: "kaiwa14",
+  id: "kaiwa14",
 
-    summary:
+  summary:
     "A daughter was crying because her mother scolded her.",
 
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa14.wav",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa14.wav",
+  speaker1: "おとうさん",
+  line1: "ねえ、なんで ないているの？",
 
-    speaker1:
-        "おとうさん",
+  speaker2: "むすめ",
+  line2: "えっと、おかあさんの いうことを きかなかったから しかられたの。",
 
-    line1:
-        "ねえ、なんで ないているの？",
+  question: "なぜ むすめは ないていましたか？",
 
-    speaker2:
-        "むすめ",
+  answer: "おかあさんの いうことを きかなかったから しかられた",
 
-    line2:
-        "えっと、おかあさんの いうことを きかなかったから しかられたの。",
+  choices: [
+    "おかあさんの いうことを きかなかったから しかられた",
+    "ともだちと けんかしたから",
+    "しけんに おちたから",
+    "おもちゃを なくしたから",
+    "ころんで けがを したから"
+  ],
 
-    question:
-        "なぜ むすめは ないていましたか？",
+  acceptedAnswers: [
+    "She was crying because her mother scolded her for not listening.",
+    "Her mother reprimanded her because she didn't obey.",
+    "She was upset because her mother told her off for disobeying.",
+    "She cried after being scolded by her mother for not following instructions.",
+    "Her mother got angry with her for not listening, which made her cry.",
+    "She was crying because she got in trouble for ignoring what her mother said.",
+    "She was reprimanded for disobeying her mother and became upset."
+  ],
 
-    answer:
-        "おかあさんの いうことを きかなかったから しかられた",
-
-    choices: [
-        "おかあさんの いうことを きかなかったから しかられた",
-        "ともだちと けんかしたから",
-        "しけんに おちたから",
-        "おもちゃを なくしたから",
-        "ころんで けがを したから"
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "mother",
+      "mom",
+      "mum",
+      "her mother"
+    ],
+    [
+      "scolded",
+      "reprimanded",
+      "told off",
+      "disobeyed",
+      "didn't listen",
+      "not following instructions",
+      "got in trouble",
+      "ignored what she said"
     ]
+  ],
+
+  gistContradictions: [
+    "fought with a friend",
+    "argued with a friend",
+    "friendship problem",
+    "failed an exam",
+    "failed a test",
+    "bad exam result",
+    "lost a toy",
+    "missing toy",
+    "misplaced toy",
+    "fell down",
+    "got injured",
+    "hurt herself",
+    "mother praised her",
+    "obeyed her mother"
+  ]
 },
 
-
 {
-    id: "kaiwa15",
+  id: "kaiwa15",
 
-    summary:
+  summary:
     "A daughter is excited because she is looking forward to a wonderful event.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa15.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa15.wav",
 
-    speaker1:
-        "おとうさん",
+  speaker1: "おとうさん",
+  line1: "ねえ、なんで そんなに わくわくしているの？",
 
-    line1:
-        "ねえ、なんで そんなに わくわくしているの？",
+  speaker2: "むすめ",
+  line2: "まあ、もうすぐ すばらしい もよおしに いくのが たのしみなの。",
 
-    speaker2:
-        "むすめ",
+  question: "なぜ むすめは こうふんしていましたか？",
 
-    line2:
-        "まあ、もうすぐ すばらしい もよおしに いくのが たのしみなの。",
+  answer: "もうすぐ すばらしい もよおしに いくのが たのしみだから",
 
-    question:
-        "なぜ むすめは こうふんしていましたか？",
+  choices: [
+    "もうすぐ すばらしい もよおしに いくのが たのしみだから",
+    "ともだちと けんかしたから",
+    "しけんに ごうかくしたから",
+    "おもちゃを なくしたから",
+    "かぜを ひいたから"
+  ],
 
-    answer:
-        "もうすぐ すばらしい もよおしに いくのが たのしみだから",
+  acceptedAnswers: [
+    "She is excited because she is looking forward to attending a wonderful event.",
+    "She can't wait to go to an exciting event that's coming up soon.",
+    "She is eagerly anticipating a special event.",
+    "She feels excited about an upcoming wonderful occasion.",
+    "She is looking forward to going to a great event soon.",
+    "She is thrilled because she will soon attend an enjoyable gathering.",
+    "She is excited about a special event she is going to attend."
+  ],
 
-    choices: [
-        "もうすぐ すばらしい もよおしに いくのが たのしみだから",
-        "ともだちと けんかしたから",
-        "しけんに ごうかくしたから",
-        "おもちゃを なくしたから",
-        "かぜを ひいたから"
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "event",
+      "special event",
+      "wonderful event",
+      "occasion",
+      "gathering",
+      "upcoming event",
+      "celebration"
+    ],
+    [
+      "excited",
+      "looking forward",
+      "can't wait",
+      "eager",
+      "anticipating",
+      "thrilled",
+      "happy about attending",
+      "eagerly awaiting"
     ]
+  ],
+
+  gistContradictions: [
+    "fought with a friend",
+    "argument with a friend",
+    "friendship conflict",
+    "passed an exam",
+    "passed a test",
+    "successful exam",
+    "lost a toy",
+    "missing toy",
+    "caught a cold",
+    "sick",
+    "ill",
+    "fever",
+    "event was canceled",
+    "not looking forward"
+  ]
 },
 
-
-
-
 {
-    id: "kaiwa16",
+  id: "kaiwa16",
 
-    summary:
+  summary:
     "A boy teases a girl about her messy hair, and she teases him back.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa16.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa16.wav",
 
-    speaker1:
-        "おとこのこ",
+  speaker1: "おとこのこ",
+  line1: "はは！きみの かみのけ、ぼさぼさだし、すっかり みだれているね。ひとめを きにしていないんだろう？",
 
-    line1:
-        "はは！きみの かみのけ、ぼさぼさだし、すっかり みだれているね。ひとめを きにしていないんだろう？",
+  speaker2: "おんなのこ",
+  line2: "まあ、きみだって わらうと まえばが めだつし、かみのけの ながさも ふぞろいで、いっぽんだけ ぴょんと たっているよ。",
 
-    speaker2:
-        "おんなのこ",
+  question: "なぜ おとこのこは おんなのこを からかいましたか？",
 
-    line2:
-        "まあ、きみだって わらうと まえばが めだつし、かみのけの ながさも ふぞろいで、いっぽんだけ ぴょんと たっているよ。",
+  answer: "かみのけが ぼさぼさで、みだれていたから",
 
-    question:
-        "なぜ おとこのこは おんなのこを からかいましたか？",
+  choices: [
+    "かみのけが ぼさぼさで、みだれていたから",
+    "まえばが めだったから",
+    "しけんに おちたから",
+    "かぜを ひいていたから",
+    "おもちゃを なくしたから"
+  ],
 
-    answer:
-        "かみのけが ぼさぼさで、みだれていたから",
+  acceptedAnswers: [
+    "He teased her because her hair was messy and disheveled.",
+    "The boy made fun of the girl because her hair looked untidy.",
+    "He teased her about her messy, unkempt hair.",
+    "He made fun of her because her hair was all over the place.",
+    "He mocked her because her hair looked completely disarranged.",
+    "He teased the girl because her hair was tousled and messy.",
+    "He made fun of her untidy hairstyle and suggested she didn't care about her appearance."
+  ],
 
-    choices: [
-        "かみのけが ぼさぼさで、みだれていたから",
-        "まえばが めだったから",
-        "しけんに おちたから",
-        "かぜを ひいていたから",
-        "おもちゃを なくしたから"
+  gistConcepts: [
+    [
+      "girl",
+      "her",
+      "the girl",
+      "her appearance"
+    ],
+    [
+      "hair",
+      "hairstyle",
+      "hairdo",
+      "her hair"
+    ],
+    [
+      "messy",
+      "disheveled",
+      "untidy",
+      "unkempt",
+      "tousled",
+      "disarranged",
+      "all over the place",
+      "uncombed"
     ]
+  ],
+
+  gistContradictions: [
+    "front teeth",
+    "prominent teeth",
+    "buck teeth",
+    "his teeth",
+    "failed an exam",
+    "failed a test",
+    "caught a cold",
+    "sick",
+    "ill",
+    "lost a toy",
+    "missing toy",
+    "perfect hairstyle",
+    "neatly combed hair",
+    "praised her appearance"
+  ]
 },
 
-
-
 {
-    id: "kaiwa17",
+  id: "kaiwa17",
 
-    summary:
+  summary:
     "A boy teases a girl about snoring and drooling, and she insults him in return.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa17.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa17.wav",
 
-    speaker1:
-        "おとこのこ",
+  speaker1: "おとこのこ",
+  line1: "はは！きみ、ねむりながら いびきを かくし、あかんぼうみたいに よだれを だらだら たらすんだね。ひとめなんて きにしていないのかもね？",
 
-    line1:
-        "はは！きみ、ねむりながら いびきを かくし、あかんぼうみたいに よだれを だらだら たらすんだね。ひとめなんて きにしていないのかもね？",
+  speaker2: "おんなのこ",
+  line2: "まあ、きみだって えがおが そんなに ぶきみで ほかの こどもを こわがらせるし、あまつさえ つかいを たのまれても いつも きたいを うらぎるよ。",
 
-    speaker2:
-        "おんなのこ",
+  question: "なぜ おとこのこは おんなのこを からかいましたか？",
 
-    line2:
-        "まあ、きみだって えがおが そんなに ぶきみで ほかの こどもを こわがらせるし、あまつさえ つかいを たのまれても いつも きたいを うらぎるよ。",
+  answer: "ねむりながら いびきを かき、よだれを だらだら たらしていたから",
 
-    question:
-        "なぜ おとこのこは おんなのこを からかいましたか？",
+  choices: [
+    "ねむりながら いびきを かき、よだれを だらだら たらしていたから",
+    "えがおが ぶきみだったから",
+    "つかいを たのまれていたから",
+    "しけんに おちたから",
+    "おもちゃを なくしたから"
+  ],
 
-    answer:
-        "ねむりながら いびきを かき、よだれを だらだら たらしていたから",
+  acceptedAnswers: [
+    "He teased her because she snored and drooled while sleeping.",
+    "The boy made fun of the girl for snoring and drooling in her sleep.",
+    "He teased her because she made snoring sounds and drooled like a baby.",
+    "He mocked her sleeping habits because she snored and let saliva drip from her mouth.",
+    "He made fun of her because she snored loudly and drooled while asleep.",
+    "He teased the girl about her snoring and excessive drooling during sleep.",
+    "He laughed at her because she snored and drooled when she slept."
+  ],
 
-    choices: [
-        "ねむりながら いびきを かき、よだれを だらだら たらしていたから",
-        "えがおが ぶきみだったから",
-        "つかいを たのまれていたから",
-        "しけんに おちたから",
-        "おもちゃを なくしたから"
+  gistConcepts: [
+    [
+      "girl",
+      "she",
+      "her",
+      "the girl"
+    ],
+    [
+      "snoring",
+      "snored",
+      "snore",
+      "snoring sounds",
+      "snored while sleeping"
+    ],
+    [
+      "drooling",
+      "drooled",
+      "saliva",
+      "dribbling saliva",
+      "drooled in her sleep",
+      "drooled like a baby",
+      "saliva dripping"
     ]
+  ],
+
+  gistContradictions: [
+    "creepy smile",
+    "strange smile",
+    "frightening smile",
+    "scared other children",
+    "running errands",
+    "asked to run errands",
+    "failed expectations",
+    "disappointed others",
+    "failed an exam",
+    "failed a test",
+    "lost a toy",
+    "missing toy",
+    "slept quietly",
+    "did not snore",
+    "did not drool"
+  ]
 },
 
-
-
-
-
-
 {
-    id: "kaiwa18",
+  id: "kaiwa18",
 
-    summary:
+  summary:
     "A daughter promises to work hard and not disappoint people's expectations.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa18.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa18.wav",
 
-    speaker1:
-        "おとうさん",
+  speaker1: "おとうさん",
+  line1: "ねえ、あぶらをうるくらいなら、ひとはだぬいでくれるとうれしいな。",
 
-    line1:
-        "ねえ、あぶらをうるくらいなら、ひとはだぬいでくれるとうれしいな。",
+  speaker2: "むすめ",
+  line2: "うん、じかんを むだにしないで、きたいを うらぎらないように するよ。",
 
-    speaker2:
-        "むすめ",
+  question: "なぜ むすめは ひとはだを ぬぐことに しましたか？",
 
-    line2:
-        "うん、じかんを むだにしないで、きたいを うらぎらないように するよ。",
+  answer: "じかんを むだにせず、きたいを うらぎらないように したかったから",
 
-    question:
-        "なぜ むすめは ひとはだを ぬぐことに しましたか？",
+  choices: [
+    "じかんを むだにせず、きたいを うらぎらないように したかったから",
+    "もっと あぶらを うりたかったから",
+    "ともだちと あそびたかったから",
+    "ねむかったから",
+    "しゅくだいが おわったから"
+  ],
 
-    answer:
-        "じかんを むだにせず、きたいを うらぎらないように したかったから",
+  acceptedAnswers: [
+    "She decided to help because she didn't want to waste time or disappoint expectations.",
+    "She wanted to make herself useful instead of wasting time and letting people down.",
+    "She agreed to lend a hand because she wanted to meet expectations.",
+    "She wanted to stop wasting time and avoid disappointing others.",
+    "She decided to pitch in because she wanted to live up to people's expectations.",
+    "She wanted to help out rather than waste time and fail to meet expectations.",
+    "She promised to make an effort and avoid letting others down."
+  ],
 
-    choices: [
-        "じかんを むだにせず、きたいを うらぎらないように したかったから",
-        "もっと あぶらを うりたかったから",
-        "ともだちと あそびたかったから",
-        "ねむかったから",
-        "しゅくだいが おわったから"
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "not waste time",
+      "stop wasting time",
+      "avoid wasting time",
+      "make good use of time",
+      "be productive",
+      "stop idling"
+    ],
+    [
+      "meet expectations",
+      "live up to expectations",
+      "not disappoint",
+      "avoid disappointing",
+      "not let people down",
+      "help out",
+      "lend a hand",
+      "pitch in"
     ]
+  ],
+
+  gistContradictions: [
+    "sell more oil",
+    "selling oil",
+    "oil business",
+    "play with friends",
+    "hang out with friends",
+    "wanted to play",
+    "sleepy",
+    "wanted to sleep",
+    "needed a nap",
+    "finished homework",
+    "completed homework",
+    "homework was done",
+    "wanted to waste time",
+    "refused to help",
+    "disappoint everyone"
+  ]
 },
 
-
-
-
-
-
-
-
 {
-    id: "kaiwa19",
+  id: "kaiwa19",
 
-    summary:
+  summary:
     "A daughter struggles to settle down and focus when studying.",
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa19.wav",
 
-    speaker1: "おとうさん",
-    line1: "ねえ、なんで べんきょうするように たのまれると、いつも たいざんめいどう みたいな さわぎを おこすの？",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa19.wav",
 
-    speaker2: "むすめ",
-    line2: "まあ、からだを おしんでいる わけじゃないけど、こしを すえて とりくむのに てを やいているんだ。",
+  speaker1: "おとうさん",
+  line1: "ねえ、なんで べんきょうするように たのまれると、いつも たいざんめいどう みたいな さわぎを おこすの？",
 
-    question: "なぜ むすめは べんきょうするように たのまれると さわぎを おこしてしまいますか？",
+  speaker2: "むすめ",
+  line2: "まあ、からだを おしんでいる わけじゃないけど、こしを すえて とりくむのに てを やいているんだ。",
 
-    answer: "こしを すえて とりくむのに てを やいているから",
+  question: "なぜ むすめは べんきょうするように たのまれると さわぎを おこしてしまいますか？",
 
-    choices: [
-        "こしを すえて とりくむのに てを やいているから",
-        "からだを おしみたかったから",
-        "べんきょうが だいすきだから",
-        "ともだちと あそびたかったから",
-        "もう べんきょうが おわっていたから"
+  answer: "こしを すえて とりくむのに てを やいているから",
+
+  choices: [
+    "こしを すえて とりくむのに てを やいているから",
+    "からだを おしみたかったから",
+    "べんきょうが だいすきだから",
+    "ともだちと あそびたかったから",
+    "もう べんきょうが おわっていたから"
+  ],
+
+  acceptedAnswers: [
+    "She struggles to settle down and concentrate on studying.",
+    "She has difficulty sitting down and seriously focusing on her studies.",
+    "She finds it hard to commit herself to studying.",
+    "She has trouble settling in and working seriously on her schoolwork.",
+    "She struggles to focus and apply herself to studying.",
+    "She finds it difficult to sit down and give her studies her full attention.",
+    "She has trouble concentrating and working steadily when asked to study."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "studying",
+      "study",
+      "schoolwork",
+      "studies",
+      "academic work"
+    ],
+    [
+      "difficulty focusing",
+      "trouble concentrating",
+      "struggles to settle down",
+      "hard to commit",
+      "difficulty applying herself",
+      "trouble working steadily",
+      "cannot focus",
+      "struggles to concentrate"
     ]
+  ],
+
+  gistContradictions: [
+    "lazy on purpose",
+    "avoiding physical effort",
+    "refused to make an effort",
+    "loves studying",
+    "enjoys studying",
+    "studying is her favorite",
+    "play with friends",
+    "hang out with friends",
+    "wanted to play",
+    "already finished studying",
+    "completed her studies",
+    "homework was done",
+    "studies were finished",
+    "concentrates easily",
+    "no trouble focusing"
+  ]
 },
 
-
-
-
 {
-    id: "kaiwa20",
+  id: "kaiwa20",
 
-    summary:
+  summary:
     "A girl seems lost, but she is actually watching carefully for her bus.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa20.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa20.wav",
 
-    speaker1: "おとこのこ",
-    line1: "ねえ、なんで きみを みるたびに、うろうろして みちに まよっている みたいに みえるの？",
+  speaker1: "おとこのこ",
+  line1: "ねえ、なんで きみを みるたびに、うろうろして みちに まよっている みたいに みえるの？",
 
-    speaker2: "おんなのこ",
-    line2: "まあ、おおげさだなあ。バスを みのがさないように、めを ひからせているだけだよ。",
+  speaker2: "おんなのこ",
+  line2: "まあ、おおげさだなあ。バスを みのがさないように、めを ひからせているだけだよ。",
 
-    question: "なぜ おんなのこは うろうろしているように みえましたか？",
+  question: "なぜ おんなのこは うろうろしているように みえましたか？",
 
-    answer: "バスを みのがさないように、めを ひからせていたから",
+  answer: "バスを みのがさないように、めを ひからせていたから",
 
-    choices: [
-        "バスを みのがさないように、めを ひからせていたから",
-        "ほんとうに みちに まよっていたから",
-        "ともだちを さがしていたから",
-        "うんどうを していたから",
-        "かいものに いく ところだったから"
+  choices: [
+    "バスを みのがさないように、めを ひからせていたから",
+    "ほんとうに みちに まよっていたから",
+    "ともだちを さがしていたから",
+    "うんどうを していたから",
+    "かいものに いく ところだったから"
+  ],
+
+  acceptedAnswers: [
+    "She was watching carefully so she wouldn't miss her bus.",
+    "She looked restless because she was keeping an eye out for the bus.",
+    "She was scanning the area to make sure she didn't miss the bus.",
+    "She appeared to be wandering because she was watching for her bus.",
+    "She was staying alert and looking out for the bus.",
+    "She seemed lost, but she was actually keeping watch for her bus.",
+    "She was looking around carefully to avoid missing the bus."
+  ],
+
+  gistConcepts: [
+    [
+      "girl",
+      "she",
+      "her",
+      "the girl"
+    ],
+    [
+      "bus",
+      "her bus",
+      "the bus",
+      "approaching bus"
+    ],
+    [
+      "watching carefully",
+      "keeping an eye out",
+      "looking out",
+      "staying alert",
+      "scanning",
+      "keeping watch",
+      "not miss",
+      "avoid missing",
+      "looking around"
     ]
+  ],
+
+  gistContradictions: [
+    "actually lost",
+    "lost her way",
+    "didn't know where she was",
+    "looking for a friend",
+    "searching for friends",
+    "trying to find someone",
+    "exercising",
+    "working out",
+    "walking for exercise",
+    "going shopping",
+    "shopping trip",
+    "buying groceries",
+    "already missed the bus",
+    "not watching the bus"
+  ]
 },
 
-
-
-
-
 {
-    id: "kaiwa21",
+  id: "kaiwa21",
 
-    summary:
+  summary:
     "A father thought a hide-and-seek story would be funnier if his daughter stayed hidden longer.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa21.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa21.wav",
 
-    speaker1: "むすめ",
-    line1: "ええ、なんで かくれんぼじゅう、さがしに こなかったの？",
+  speaker1: "むすめ",
+  line1: "ええ、なんで かくれんぼじゅう、さがしに こなかったの？",
 
-    speaker2: "おとうさん",
-    line2: "まあ、きみが ひとつの ところに ながいあいだ みをひそめていたら、あとで おもしろおかしい はなしに なると おもったんだ。",
+  speaker2: "おとうさん",
+  line2: "まあ、きみが ひとつの ところに ながいあいだ みをひそめていたら、あとで おもしろおかしい はなしに なると おもったんだ。",
 
-    question: "なぜ おとうさんは さがしに いかなかったのですか？",
+  question: "なぜ おとうさんは さがしに いかなかったのですか？",
 
-    answer: "あとで おもしろおかしい はなしに なると おもったから",
+  answer: "あとで おもしろおかしい はなしに なると おもったから",
 
-    choices: [
-        "あとで おもしろおかしい はなしに なると おもったから",
-        "むすめが すぐに みつかると おもったから",
-        "かくれんぼを やめたと おもったから",
-        "べつの あそびを していたから",
-        "むすめが さがしに くると おもったから"
+  choices: [
+    "あとで おもしろおかしい はなしに なると おもったから",
+    "むすめが すぐに みつかると おもったから",
+    "かくれんぼを やめたと おもったから",
+    "べつの あそびを していたから",
+    "むすめが さがしに くると おもったから"
+  ],
+
+  acceptedAnswers: [
+    "He thought it would make a funny story later if she stayed hidden longer.",
+    "He didn't search for her because he believed her hiding for a long time would become an amusing story.",
+    "He thought leaving her hidden for a while would make the story funnier afterward.",
+    "He expected that her staying concealed for a long time would create a humorous story.",
+    "He believed it would be amusing to tell the story of how long she stayed hidden.",
+    "He didn't look for her because he thought the situation would make a funny story later.",
+    "He thought her remaining in one hiding place for a long time would become an entertaining anecdote."
+  ],
+
+  gistConcepts: [
+    [
+      "father",
+      "dad",
+      "daddy",
+      "he",
+      "him"
+    ],
+    [
+      "hide-and-seek",
+      "hiding",
+      "stayed hidden",
+      "remained concealed",
+      "hiding place",
+      "hidden for a long time",
+      "stayed in one place"
+    ],
+    [
+      "funny story",
+      "amusing story",
+      "humorous story",
+      "entertaining anecdote",
+      "funny later",
+      "amusing afterward",
+      "make a good story",
+      "something funny to tell"
     ]
+  ],
+
+  gistContradictions: [
+    "found immediately",
+    "found right away",
+    "quickly discovered",
+    "stopped playing hide-and-seek",
+    "game was over",
+    "quit the game",
+    "playing another game",
+    "different activity",
+    "another game",
+    "daughter would search",
+    "expected her to find him",
+    "she was the seeker",
+    "forgot about her",
+    "didn't know she was hiding"
+  ]
 },
 
 
 
 
 
-{
-    id: "kaiwa22",
 
-    summary:
+
+
+
+
+
+
+
+
+
+
+
+{
+  id: "kaiwa22",
+
+  summary:
     "A father says there was no way he could have missed such a bright light.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa22.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa22.wav",
 
-    speaker1: "むすめ",
-    line1: "ねえ、きゅうに きえる ひかりを みたの？",
+  speaker1: "むすめ",
+  line1: "ねえ、きゅうに きえる ひかりを みたの？",
 
-    speaker2: "おとうさん",
-    line2: "ええ、あんな ひかり、みない わけが ないでしょう。",
+  speaker2: "おとうさん",
+  line2: "ええ、あんな ひかり、みない わけが ないでしょう。",
 
-    question: "なぜ おとうさんは その ひかりを みたと いいましたか？",
+  question: "なぜ おとうさんは その ひかりを みたと いいましたか？",
 
-    answer: "あんな ひかりを みない わけが ないと おもったから",
+  answer: "あんな ひかりを みない わけが ないと おもったから",
 
-    choices: [
-        "あんな ひかりを みない わけが ないと おもったから",
-        "くらくて よく みえなかったから",
-        "だれかに おしえて もらったから",
-        "しゃしんで みたから",
-        "とおくに いて みえなかったから"
+  choices: [
+    "あんな ひかりを みない わけが ないと おもったから",
+    "くらくて よく みえなかったから",
+    "だれかに おしえて もらったから",
+    "しゃしんで みたから",
+    "とおくに いて みえなかったから"
+  ],
+
+  acceptedAnswers: [
+    "He thought there was no way he could have missed seeing such a noticeable light.",
+    "He said he saw it because a light like that would be impossible to miss.",
+    "He believed he couldn't possibly have failed to notice that light.",
+    "He thought the light was too noticeable for him not to see.",
+    "He was certain he had seen it because such a light would be hard to overlook.",
+    "He felt there was no chance he would have missed a light like that.",
+    "He said he saw the light because he couldn't imagine not noticing it."
+  ],
+
+  gistConcepts: [
+    [
+      "father",
+      "dad",
+      "he",
+      "him"
+    ],
+    [
+      "light",
+      "noticeable light",
+      "bright light",
+      "that light",
+      "flash of light"
+    ],
+    [
+      "impossible to miss",
+      "couldn't miss",
+      "could not miss",
+      "must have seen",
+      "certain he saw",
+      "couldn't overlook",
+      "no way he missed",
+      "couldn't fail to notice"
     ]
+  ],
+
+  gistContradictions: [
+    "too dark to see",
+    "could not see clearly",
+    "couldn't see",
+    "someone told him",
+    "heard about it",
+    "informed by someone",
+    "saw a photograph",
+    "saw a picture",
+    "only saw it in a photo",
+    "too far away",
+    "out of sight",
+    "did not notice",
+    "missed the light",
+    "never saw the light"
+  ]
 },
 
-
 {
-    id: "kaiwa23",
+  id: "kaiwa23",
 
-    summary:
+  summary:
     "A girl complains about a boy following her around, and he complains about her farting in class.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa23.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa23.wav",
 
-    speaker1: "おんなのこ",
-    line1: "ねえ、きみは はえみたいに つきまとってきて、ほんとうに しゃくにさわるんだけど。",
+  speaker1: "おんなのこ",
+  line1: "ねえ、きみは はえみたいに つきまとってきて、ほんとうに しゃくにさわるんだけど。",
 
-    speaker2: "おとこのこ",
-    line2: "へえ。でも、じゅぎょうちゅうの きみの おならも ぼくには めにあまるよう。",
+  speaker2: "おとこのこ",
+  line2: "へえ。でも、じゅぎょうちゅうの きみの おならも ぼくには めにあまるよう。",
 
-    question: "なぜ おとこのこは 「めに あまる」と いいましたか？",
+  question: "なぜ おとこのこは 「めに あまる」と いいましたか？",
 
-    answer: "おんなのこの おならが がまんできないほど ひどいと おもったから",
+  answer: "おんなのこの おならが がまんできないほど ひどいと おもったから",
 
-    choices: [
-        "おんなのこの おならが がまんできないほど ひどいと おもったから",
-        "おならを きいて うれしかったから",
-        "おならに きづかなかったから",
-        "おならの おとか すくなかったから",
-        "おならを ほめたかったから"
+  choices: [
+    "おんなのこの おならが がまんできないほど ひどいと おもったから",
+    "おならを きいて うれしかったから",
+    "おならに きづかなかったから",
+    "おならの おとか すくなかったから",
+    "おならを ほめたかったから"
+  ],
+
+  acceptedAnswers: [
+    "He thought the girl's farting during class was unbearable.",
+    "He felt her farting in class was too much to tolerate.",
+    "He complained because he couldn't stand her farting during lessons.",
+    "He considered her behavior in class unacceptable because of the farting.",
+    "He thought her farting during class had become intolerable.",
+    "He felt that her farting in class was excessive and difficult to put up with.",
+    "He used that expression because he found her farting during class unbearable."
+  ],
+
+  gistConcepts: [
+    [
+      "girl",
+      "her",
+      "the girl",
+      "she"
+    ],
+    [
+      "farting",
+      "farts",
+      "passing gas",
+      "flatulence",
+      "farting in class",
+      "during class"
+    ],
+    [
+      "unbearable",
+      "intolerable",
+      "unacceptable",
+      "couldn't stand",
+      "could not tolerate",
+      "too much to tolerate",
+      "excessive",
+      "difficult to put up with"
     ]
+  ],
+
+  gistContradictions: [
+    "happy about the fart",
+    "enjoyed hearing it",
+    "pleased by the sound",
+    "did not notice",
+    "didn't notice",
+    "unaware of the fart",
+    "barely audible",
+    "very quiet fart",
+    "little sound",
+    "praised her",
+    "complimented the fart",
+    "thought it was wonderful",
+    "didn't mind",
+    "found it acceptable"
+  ]
 },
 
-
-
-
-
 {
-    id: "kaiwa24",
+  id: "kaiwa24",
 
-    summary:
+  summary:
     "A girl tells a boy he is overreacting after a bad smell disappears.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa24.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa24.wav",
 
-    speaker1: "おとこのこ",
-    line1: "くさい おならの においが きえて、ほっと むねを なでおろした。",
+  speaker1: "おとこのこ",
+  line1: "くさい おならの においが きえて、ほっと むねを なでおろした。",
 
-    speaker2: "おんなのこ",
-    line2: "ねえ、むねが いっぱいに なるほどの ことじゃ ないよ。きを とりなおして。いつも きみは おおげさだよ。",
+  speaker2: "おんなのこ",
+  line2: "ねえ、むねが いっぱいに なるほどの ことじゃ ないよ。きを とりなおして。いつも きみは おおげさだよ。",
 
-    question: "なぜ おんなのこは 「むねが いっぱいに なるほどの ことじゃ ない」と いいましたか？",
+  question: "なぜ おんなのこは 「むねが いっぱいに なるほどの ことじゃ ない」と いいましたか？",
 
-    answer: "おとこのこが おならの においが きえたことに おおげさに はんのうしていたと おもったから",
+  answer: "おとこのこが おならの においが きえたことに おおげさに はんのうしていたと おもったから",
 
-    choices: [
-        "おとこのこが おならの においが きえたことに おおげさに はんのうしていたと おもったから",
-        "おんなのこも おならの においに かんどうしたから",
-        "おとこのこが おならの においを もっと たのしんでほしかったから",
-        "おとこのこが おならの においに きづかなかったから",
-        "おんなのこが おならの においを ほめたかったから"
+  choices: [
+    "おとこのこが おならの においが きえたことに おおげさに はんのうしていたと おもったから",
+    "おんなのこも おならの においに かんどうしたから",
+    "おとこのこが おならの においを もっと たのしんでほしかったから",
+    "おとこのこが おならの においに きづかなかったから",
+    "おんなのこが おならの においを ほめたかったから"
+  ],
+
+  acceptedAnswers: [
+    "She thought the boy was overreacting to the disappearance of the fart smell.",
+    "She felt he was making too big a deal out of the bad smell going away.",
+    "She believed his relief over the disappearing odor was exaggerated.",
+    "She thought he was being overly dramatic about the smell finally fading.",
+    "She told him he was exaggerating his reaction to the unpleasant odor disappearing.",
+    "She felt the disappearance of the smell wasn't important enough to justify such a big reaction.",
+    "She thought he was making an unnecessary fuss about the fart smell going away."
+  ],
+
+  gistConcepts: [
+    [
+      "boy",
+      "he",
+      "him",
+      "the boy"
+    ],
+    [
+      "fart smell",
+      "bad smell",
+      "unpleasant odor",
+      "fart odor",
+      "smell disappearing",
+      "odor fading",
+      "smell going away"
+    ],
+    [
+      "overreacting",
+      "exaggerating",
+      "overly dramatic",
+      "making a fuss",
+      "making a big deal",
+      "excessive reaction",
+      "unnecessary fuss",
+      "too much excitement"
     ]
+  ],
+
+  gistContradictions: [
+    "girl was impressed",
+    "she was moved",
+    "enjoyed the smell",
+    "wanted him to enjoy",
+    "liked the odor",
+    "did not notice the smell",
+    "unaware of the smell",
+    "praised the smell",
+    "complimented the odor",
+    "smell was pleasant",
+    "reaction was reasonable",
+    "not exaggerating",
+    "smell never disappeared"
+  ]
 },
 
-
-
-
-
-
 {
-    id: "kaiwa25",
+  id: "kaiwa25",
 
-    summary:
+  summary:
     "A husband says he becomes inconsiderate when he gets too absorbed in something.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa25.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa25.wav",
 
-    speaker1: "つま",
-    line1: "ねえ、なんで いそがしい ときって ぶさほうに なっちゃうの？",
+  speaker1: "つま",
+  line1: "ねえ、なんで いそがしい ときって ぶさほうに なっちゃうの？",
 
-    speaker2: "おっと",
-    line2: "うーん、いいわけに なるかも しれないけど、なにかに むちゅうに なっていると、まわりへの きくばりにまで きを つかえなく なってしまうような きが するんだよ。",
+  speaker2: "おっと",
+  line2: "うーん、いいわけに なるかも しれないけど、なにかに むちゅうに なっていると、まわりへの きくばりにまで きを つかえなく なってしまうような きが するんだよ。",
 
-    question: "なぜ おっとは ぶさほうに なってしまうことが あると いいましたか？",
+  question: "なぜ おっとは ぶさほうに なってしまうことが あると いいましたか？",
 
-    answer: "なにかに むちゅうに なると、まわりへの きくばりにまで きを つかえなく なってしまうと おもっているから",
+  answer: "なにかに むちゅうに なると、まわりへの きくばりにまで きを つかえなく なってしまうと おもっているから",
 
-    choices: [
-        "なにかに むちゅうに なると、まわりへの きくばりにまで きを つかえなく なってしまうと おもっているから",
-        "わざと まわりの ひとに しつれいな たいどを とりたいから",
-        "いそがしい ときほど ひとに やさしく したいと おもっているから",
-        "まわりの ひとが じぶんを たすけて くれないから",
-        "ぶさほうでいるほうが しごとが はやく おわると おもっているから"
+  choices: [
+    "なにかに むちゅうに なると、まわりへの きくばりにまで きを つかえなく なってしまうと おもっているから",
+    "わざと まわりの ひとに しつれいな たいどを とりたいから",
+    "いそがしい ときほど ひとに やさしく したいと おもっているから",
+    "まわりの ひとが じぶんを たすけて くれないから",
+    "ぶさほうでいるほうが しごとが はやく おわると おもっているから"
+  ],
+
+  acceptedAnswers: [
+    "He becomes inconsiderate because he gets so absorbed in something that he forgets to pay attention to others.",
+    "He feels that concentrating intensely on a task makes him less aware of the people around him.",
+    "He thinks he sometimes acts rudely because he is too focused on what he is doing.",
+    "When he becomes completely engrossed in something, he struggles to remain considerate of others.",
+    "He believes his intense concentration prevents him from paying enough attention to other people's needs.",
+    "He gets so caught up in his work that he neglects to show consideration for those around him.",
+    "He thinks being absorbed in an activity makes it difficult to remain attentive and courteous toward others."
+  ],
+
+  gistConcepts: [
+    [
+      "husband",
+      "he",
+      "him",
+      "the husband"
+    ],
+    [
+      "absorbed",
+      "engrossed",
+      "focused",
+      "intense concentration",
+      "caught up",
+      "preoccupied",
+      "deeply involved",
+      "immersed"
+    ],
+    [
+      "inconsiderate",
+      "less considerate",
+      "unaware of others",
+      "neglects others",
+      "forgets consideration",
+      "less attentive",
+      "doesn't notice others",
+      "fails to pay attention"
     ]
+  ],
+
+  gistContradictions: [
+    "intentionally rude",
+    "deliberately disrespectful",
+    "wants to insult",
+    "chooses to be impolite",
+    "more considerate when busy",
+    "kinder when busy",
+    "wants to be nicer",
+    "nobody helps him",
+    "others refuse to help",
+    "lack of assistance",
+    "finishes work faster",
+    "rudeness improves efficiency",
+    "purposely ignores everyone",
+    "always attentive"
+  ]
 },
 
-
-
-
-
 {
-    id: "kaiwa26",
+  id: "kaiwa26",
 
-    summary:
+  summary:
     "A father admits he enjoys watching his daughter's funny reactions when he scares her.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa26.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa26.wav",
 
-    speaker1: "むすめ",
-    line1: "おとうさん、なんで どうぶつみたいに じめんを コツンと たたいて、いつも わたしを こわがらせるのが すきなの？",
+  speaker1: "むすめ",
+  line1: "おとうさん、なんで どうぶつみたいに じめんを コツンと たたいて、いつも わたしを こわがらせるのが すきなの？",
 
-    speaker2: "ちち",
-    line2: "うーん、その はんのうを みるのが おもしろおかしいと おもっちゃうんだよね。",
+  speaker2: "ちち",
+  line2: "うーん、その はんのうを みるのが おもしろおかしいと おもっちゃうんだよね。",
 
-    question: "なぜ ちちは むすめを こわがらせるのが すきなのですか？",
+  question: "なぜ ちちは むすめを こわがらせるのが すきなのですか？",
 
-    answer: "むすめの はんのうを みるのが おもしろおかしいと おもっているから",
+  answer: "むすめの はんのうを みるのが おもしろおかしいと おもっているから",
 
-    choices: [
-        "むすめの はんのうを みるのが おもしろおかしいと おもっているから",
-        "どうぶつの まねを する れんしゅうを しているから",
-        "じめんが こわれていないか たしかめたいから",
-        "むすめに もっと ゆうきを つけてほしいから",
-        "コツンという おとが きらいだから"
+  choices: [
+    "むすめの はんのうを みるのが おもしろおかしいと おもっているから",
+    "どうぶつの まねを する れんしゅうを しているから",
+    "じめんが こわれていないか たしかめたいから",
+    "むすめに もっと ゆうきを つけてほしいから",
+    "コツンという おとが きらいだから"
+  ],
+
+  acceptedAnswers: [
+    "He likes scaring his daughter because he finds her reactions funny.",
+    "He enjoys watching how his daughter reacts when he frightens her.",
+    "He thinks her startled reactions are amusing.",
+    "He finds it entertaining to see his daughter's response when she gets scared.",
+    "He enjoys startling her because her reactions make him laugh.",
+    "He thinks watching her react to being frightened is funny.",
+    "He likes seeing her surprised reactions because he finds them humorous."
+  ],
+
+  gistConcepts: [
+    [
+      "father",
+      "dad",
+      "daddy",
+      "he",
+      "him"
+    ],
+    [
+      "daughter",
+      "his daughter",
+      "her",
+      "she",
+      "girl"
+    ],
+    [
+      "funny reactions",
+      "amusing reactions",
+      "startled reactions",
+      "finds it funny",
+      "entertaining response",
+      "enjoys her reactions",
+      "humorous reaction",
+      "likes watching her react"
     ]
+  ],
+
+  gistContradictions: [
+    "practicing animal imitation",
+    "imitating animals",
+    "animal training",
+    "checking the ground",
+    "ground was broken",
+    "testing the ground",
+    "building courage",
+    "making her brave",
+    "teaching bravery",
+    "hates the knocking sound",
+    "dislikes the sound",
+    "doesn't enjoy her reaction",
+    "accidentally scared her",
+    "wanted to protect her"
+  ]
 },
 
-
-
-
-
-
-
 {
-    id: "kaiwa27",
+  id: "kaiwa27",
 
-    summary:
+  summary:
     "A husband asks his wife to stay out of his embarrassing late-night study troubles.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa27.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa27.wav",
 
-    speaker1: "つま",
+  speaker1: "つま",
+  line1: "ねえ、きのう よふかししていたせいで、だいじな かいぎに まにあわないかもって、あさから うおうさおうしていたじゃない。おまけに、あわてていて ひに あぶらを そそぐような ことまで していたわよ。",
 
-    line1:
-        "ねえ、きのう よふかししていたせいで、だいじな かいぎに まにあわないかもって、あさから うおうさおうしていたじゃない。おまけに、あわてていて ひに あぶらを そそぐような ことまで していたわよ。",
+  speaker2: "おっと",
+  line2: "うーん、その はなしには くびを つっこまないで、みてみぬふりを しておいてよ。つまり、しらぬぞんぜぬで いるってこと。",
 
-    speaker2: "おっと",
+  question: "なぜ おっとは 「みてみぬふりを しておいてよ」と いいましたか？",
 
-    line2:
-        "うーん、その はなしには くびを つっこまないで、みてみぬふりを しておいてよ。つまり、しらぬぞんぜぬで いるってこと。",
+  answer: "その はなしに くびを つっこむと、さらに ややこしく なるかも しれないと おもったから",
 
-    question:
-        "なぜ おっとは 「みてみぬふりを しておいてよ」と いいましたか？",
+  choices: [
+    "その はなしに くびを つっこむと、さらに ややこしく なるかも しれないと おもったから",
+    "つまに もっと はやく おきてほしかったから",
+    "よふかしを つづけることが たいせつだと おもったから",
+    "うおうさおうすることが たのしいと おもったから",
+    "ひに あぶらを そそぐことを すすめたかったから"
+  ],
 
-    answer:
-        "その はなしに くびを つっこむと、さらに ややこしく なるかも しれないと おもったから",
+  acceptedAnswers: [
+    "He wanted his wife to stay out of the matter because he thought getting involved might make things more complicated.",
+    "He asked her to pretend not to notice because he didn't want the situation to become more troublesome.",
+    "He wanted her to leave the issue alone rather than make an already awkward situation worse.",
+    "He thought discussing or interfering with the matter might create further complications.",
+    "He wanted his wife to overlook what happened instead of getting involved.",
+    "He asked her to act as though she knew nothing because he wanted to avoid further trouble.",
+    "He preferred that she not interfere with the situation because it might become even more complicated."
+  ],
 
-    choices: [
-        "その はなしに くびを つっこむと、さらに ややこしく なるかも しれないと おもったから",
-        "つまに もっと はやく おきてほしかったから",
-        "よふかしを つづけることが たいせつだと おもったから",
-        "うおうさおうすることが たのしいと おもったから",
-        "ひに あぶらを そそぐことを すすめたかったから"
+  gistConcepts: [
+    [
+      "husband",
+      "he",
+      "him",
+      "the husband"
+    ],
+    [
+      "wife",
+      "her",
+      "his wife",
+      "she"
+    ],
+    [
+      "stay out of it",
+      "not interfere",
+      "leave it alone",
+      "pretend not to notice",
+      "look the other way",
+      "avoid involvement",
+      "avoid complications",
+      "not make things worse",
+      "act as though she knew nothing"
     ]
+  ],
+
+  gistContradictions: [
+    "wake up earlier",
+    "get up early",
+    "set an alarm",
+    "continue staying up late",
+    "stay awake longer",
+    "late nights are important",
+    "enjoyed panicking",
+    "liked rushing around",
+    "thought confusion was fun",
+    "make things worse deliberately",
+    "add fuel to the fire",
+    "encouraged more trouble",
+    "wanted her to interfere",
+    "asked her to investigate"
+  ]
 },
 
-
-
-
-
-
 {
-    id: "kaiwa28",
+  id: "kaiwa28",
 
-    summary:
+  summary:
     "A daughter doesn't want to waste her effort after finally motivating herself to study.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa28.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa28.wav",
 
-    speaker1: "おとうさん",
+  speaker1: "おとうさん",
+  line1: "まさか、よふけまで おもいがけず べんきょうしているとはね！",
 
-    line1:
-        "まさか、よふけまで おもいがけず べんきょうしているとはね！",
+  speaker2: "むすめ",
+  line2: "まあ、やっとの おもいで べんきょうするために おもいこしを あげたんだから、きたいを うらぎりたくないよ。",
 
-    speaker2: "むすめ",
+  question: "なぜ むすめは 「きたいを うらぎりたくない」と いいましたか？",
 
-    line2:
-        "まあ、やっとの おもいで べんきょうするために おもいこしを あげたんだから、きたいを うらぎりたくないよ。",
+  answer: "やっとの おもいで べんきょうを はじめたので、その どりょくを むだに したくないと おもったから",
 
-    question:
-        "なぜ むすめは 「きたいを うらぎりたくない」と いいましたか？",
+  choices: [
+    "やっとの おもいで べんきょうを はじめたので、その どりょくを むだに したくないと おもったから",
+    "よふけを することが いちばん たいせつだと おもったから",
+    "おとうさんに おこられたかったから",
+    "べんきょうを もう やめようと おもったから",
+    "きたいを うらぎることが よいことだと おもったから"
+  ],
 
-    answer:
-        "やっとの おもいで べんきょうを はじめたので、その どりょくを むだに したくないと おもったから",
+  acceptedAnswers: [
+    "She finally motivated herself to study and didn't want her effort to go to waste.",
+    "She had struggled to start studying and wanted to make her effort worthwhile.",
+    "She didn't want to waste the effort it took to finally begin studying.",
+    "She wanted to live up to expectations after finally getting herself to study.",
+    "She had finally overcome her reluctance to study and didn't want to give up.",
+    "She wanted to continue studying because it had taken so much effort to get started.",
+    "She didn't want to disappoint anyone after finally making the effort to begin studying."
+  ],
 
-    choices: [
-        "やっとの おもいで べんきょうを はじめたので、その どりょくを むだに したくないと おもったから",
-        "よふけを することが いちばん たいせつだと おもったから",
-        "おとうさんに おこられたかったから",
-        "べんきょうを もう やめようと おもったから",
-        "きたいを うらぎることが よいことだと おもったから"
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "studying",
+      "study",
+      "began studying",
+      "started studying",
+      "finally started",
+      "motivated herself",
+      "overcame reluctance"
+    ],
+    [
+      "not waste effort",
+      "effort worthwhile",
+      "avoid wasting effort",
+      "live up to expectations",
+      "not disappoint",
+      "didn't want to give up",
+      "continue her effort",
+      "make the effort count"
     ]
+  ],
+
+  gistContradictions: [
+    "staying up late was most important",
+    "wanted to stay awake",
+    "wanted father to scold her",
+    "wanted to be punished",
+    "wanted to quit studying",
+    "decided to stop studying",
+    "gave up studying",
+    "disappointing people is good",
+    "wanted to betray expectations",
+    "didn't care about effort",
+    "effort was meaningless",
+    "never started studying",
+    "refused to study"
+  ]
 },
 
-
-
 {
-    id: "kaiwa29",
+  id: "kaiwa29",
 
-    summary:
+  summary:
     "A girl doesn't care that she couldn't solve a problem.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa29.wav",
 
-    speaker1: "おとこのこ",
+  speaker1: "おとこのこ",
+  line1: "あや、もんだいを とけないとはね。",
 
-    line1:
-        "あや、もんだいを とけないとはね。",
+  speaker2: "おんなのこ",
+  line2: "ううん、それが どうしたの？",
 
-    speaker2: "おんなのこ",
+  question: "なぜ おんなのこは 「それが どうしたの？」と いいましたか？",
 
-    line2:
-        "ううん、それが どうしたの？",
+  answer: "もんだいを とけないことを きにしていないから",
 
-    question:
-        "なぜ おんなのこは 「それが どうしたの？」と いいましたか？",
+  choices: [
+    "もんだいを とけないことを きにしていないから",
+    "もんだいを かんたんに とけたから",
+    "おとこのこに ほめられたと おもったから",
+    "もんだいを みるのが はじめてだったから",
+    "もんだいを とくのを あきらめたかったから"
+  ],
 
-    answer:
-        "もんだいを とけないことを きにしていないから",
+  acceptedAnswers: [
+    "She didn't care that she couldn't solve the problem.",
+    "She wasn't bothered by her inability to solve the problem.",
+    "She thought failing to solve the problem wasn't a big deal.",
+    "She was unconcerned about not being able to find the answer.",
+    "She didn't think it mattered that she couldn't solve it.",
+    "She brushed off the boy's remark because she wasn't worried about the problem.",
+    "She felt that not solving the problem was nothing to make a fuss about."
+  ],
 
-    choices: [
-        "もんだいを とけないことを きにしていないから",
-        "もんだいを かんたんに とけたから",
-        "おとこのこに ほめられたと おもったから",
-        "もんだいを みるのが はじめてだったから",
-        "もんだいを とくのを あきらめたかったから"
+  gistConcepts: [
+    [
+      "girl",
+      "she",
+      "her",
+      "the girl"
+    ],
+    [
+      "problem",
+      "question",
+      "exercise",
+      "problem solving",
+      "solve the problem"
+    ],
+    [
+      "didn't care",
+      "not bothered",
+      "unconcerned",
+      "didn't mind",
+      "not worried",
+      "not a big deal",
+      "brushed it off",
+      "didn't think it mattered"
     ]
+  ],
+
+  gistContradictions: [
+    "solved it easily",
+    "found the answer",
+    "easy problem",
+    "boy praised her",
+    "received a compliment",
+    "thought she was praised",
+    "first time seeing the problem",
+    "never seen it before",
+    "unfamiliar question",
+    "wanted to give up",
+    "decided to quit",
+    "abandoned the problem",
+    "very worried",
+    "upset about failing"
+  ]
 },
 
-
-
-
-
 {
-    id: "kaiwa30",
+  id: "kaiwa30",
 
-    summary:
+  summary:
     "A girl tells a boy to either help with her homework or stop interfering.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa30.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa30.wav",
 
-    speaker1: "おとこのこ",
+  speaker1: "おとこのこ",
+  line1: "ねえ、きみ、なんで しゅくだいが おわってないの？ どういうこと？ なんで そんなに やるきが ないの？",
 
-    line1:
-        "ねえ、きみ、なんで しゅくだいが おわってないの？ どういうこと？ なんで そんなに やるきが ないの？",
+  speaker2: "おんなのこ",
+  line2: "ていうか、なんで いつも きみが くびを つっこむの？ できるなら、ひとはだ ぬいでよ。 じゃなきゃ、だまってて。",
 
-    speaker2: "おんなのこ",
+  question: "なぜ おんなのこは 「ひとはだ ぬいでよ。じゃなきゃ、だまってて。」と いいましたか？",
 
-    line2:
-        "ていうか、なんで いつも きみが くびを つっこむの？ できるなら、ひとはだ ぬいでよ。 じゃなきゃ、だまってて。",
+  answer: "てつだえないなら くちを ださないで ほしいから",
 
-    question:
-        "なぜ おんなのこは 「ひとはだ ぬいでよ。じゃなきゃ、だまってて。」と いいましたか？",
+  choices: [
+    "てつだえないなら くちを ださないで ほしいから",
+    "おとこのこに もっと しゅくだいを だして ほしいから",
+    "おとこのこが しゅくだいを おわらせてくれたから",
+    "しゅくだいが もう かんぺきに おわっているから",
+    "おとこのこに しゅくだいを おしえて あげたいから"
+  ],
 
-    answer:
-        "てつだえないなら くちを ださないで ほしいから",
+  acceptedAnswers: [
+    "She wanted him to help with her homework or stop interfering.",
+    "She told him that if he couldn't help, he should keep quiet.",
+    "She wanted him to lend a hand instead of criticizing her.",
+    "She didn't want him interfering unless he was willing to help.",
+    "She wanted practical assistance rather than unnecessary comments.",
+    "She was telling him to either contribute something useful or leave her alone.",
+    "She wanted him to stop meddling if he wasn't going to help."
+  ],
 
-    choices: [
-        "てつだえないなら くちを ださないで ほしいから",
-        "おとこのこに もっと しゅくだいを だして ほしいから",
-        "おとこのこが しゅくだいを おわらせてくれたから",
-        "しゅくだいが もう かんぺきに おわっているから",
-        "おとこのこに しゅくだいを おしえて あげたいから"
+  gistConcepts: [
+    [
+      "boy",
+      "he",
+      "him",
+      "the boy"
+    ],
+    [
+      "help",
+      "help out",
+      "lend a hand",
+      "assist",
+      "contribute",
+      "practical assistance",
+      "be useful"
+    ],
+    [
+      "stop interfering",
+      "stop meddling",
+      "keep quiet",
+      "be silent",
+      "leave her alone",
+      "stop criticizing",
+      "don't interfere",
+      "stop commenting"
     ]
+  ],
+
+  gistContradictions: [
+    "give more homework",
+    "assign additional homework",
+    "more assignments",
+    "already finished her homework",
+    "boy completed her homework",
+    "he finished it for her",
+    "homework was perfect",
+    "homework completely done",
+    "wanted to teach him",
+    "teach the boy homework",
+    "give him a lesson",
+    "wanted more criticism",
+    "asked him to interfere",
+    "refused all help"
+  ]
 },
 
-
-
-
 {
-    id: "kaiwa31",
+  id: "kaiwa31",
 
-    summary:
+  summary:
     "A girl says that taking part in a competition is important, even if she loses.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa31.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa31.wav",
 
-    speaker1: "おとこのこ",
+  speaker1: "おとこのこ",
+  line1: "ねえ、このままじゃ しあいに まけて ひとまえで かおむけできないよ。",
 
-    line1:
-        "ねえ、このままじゃ しあいに まけて ひとまえで かおむけできないよ。",
+  speaker2: "おんなのこ",
+  line2: "ていうか、すくなくとも、しあいには たずさわったよ。",
 
-    speaker2: "おんなのこ",
+  question: "なぜ おんなのこは 「すくなくとも、しあいには たずさわったよ。」と いいましたか？",
 
-    line2:
-        "ていうか、すくなくとも、しあいには たずさわったよ。",
+  answer: "まけるかもしれないけれど さんかしたことは たいせつだと おもっているから",
 
-    question:
-        "なぜ おんなのこは 「すくなくとも、しあいには たずさわったよ。」と いいましたか？",
+  choices: [
+    "まけるかもしれないけれど さんかしたことは たいせつだと おもっているから",
+    "しあいに まだ さんかしていないから",
+    "しあいに かならず かてると おもっているから",
+    "おとこのこが かわりに しあいに でるから",
+    "しあいが もう ちゅうしに なったから"
+  ],
 
-    answer:
-        "まけるかもしれないけれど さんかしたことは たいせつだと おもっているから",
+  acceptedAnswers: [
+    "She believed participating in the competition mattered even if she lost.",
+    "She thought taking part was important regardless of whether she won.",
+    "She valued having participated in the match despite the possibility of defeat.",
+    "She felt that at least she had taken part, even if the result wasn't favorable.",
+    "She believed the experience of participating was worthwhile even without winning.",
+    "She wanted to emphasize that joining the competition was an achievement in itself.",
+    "She thought it was better to participate and possibly lose than not participate at all."
+  ],
 
-    choices: [
-        "まけるかもしれないけれど さんかしたことは たいせつだと おもっているから",
-        "しあいに まだ さんかしていないから",
-        "しあいに かならず かてると おもっているから",
-        "おとこのこが かわりに しあいに でるから",
-        "しあいが もう ちゅうしに なったから"
+  gistConcepts: [
+    [
+      "girl",
+      "she",
+      "her",
+      "the girl"
+    ],
+    [
+      "competition",
+      "match",
+      "contest",
+      "game",
+      "tournament",
+      "sporting event"
+    ],
+    [
+      "participation matters",
+      "taking part is important",
+      "participated",
+      "joined",
+      "even if she loses",
+      "regardless of winning",
+      "worthwhile experience",
+      "participation is valuable"
     ]
+  ],
+
+  gistContradictions: [
+    "never participated",
+    "did not compete",
+    "hadn't joined",
+    "certain to win",
+    "guaranteed victory",
+    "definitely win",
+    "boy competed instead",
+    "boy replaced her",
+    "someone else participated",
+    "competition canceled",
+    "match was cancelled",
+    "event called off",
+    "participation was meaningless",
+    "winning was guaranteed"
+  ]
 },
 
-
-
-
 {
-    id: "kaiwa32",
+  id: "kaiwa32",
 
-    summary:
+  summary:
     "A daughter advises her father to drink something before he becomes dehydrated.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa32.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa32.wav",
 
-    speaker1: "おとうさん",
+  speaker1: "おとうさん",
+  line1: "ねえ、けさから なにも たべても のんでも いないから、だっすいしょうじょうに なりそうだよ。",
 
-    line1:
-        "ねえ、けさから なにも たべても のんでも いないから、だっすいしょうじょうに なりそうだよ。",
+  speaker2: "むすめ",
+  line2: "それじゃ、けんこうに ひがいを こうむるまえに、なにか のみものを のんだほうが いいよ。",
 
-    speaker2: "むすめ",
+  question: "なぜ むすめは 「けんこうに ひがいを こうむるまえに、なにか のみものを のんだほうが いいよ。」と いいましたか？",
 
-    line2:
-        "それじゃ、けんこうに ひがいを こうむるまえに、なにか のみものを のんだほうが いいよ。",
+  answer: "おとうさんが だっすいしょうじょうに なるかもしれないと おもったから",
 
-    question:
-        "なぜ むすめは 「けんこうに ひがいを こうむるまえに、なにか のみものを のんだほうが いいよ。」と いいましたか？",
+  choices: [
+    "おとうさんが だっすいしょうじょうに なるかもしれないと おもったから",
+    "おとうさんが たくさん のみものを のんでいたから",
+    "おとうさんが けんこうだったから",
+    "おとうさんが もう びょういんに いったから",
+    "おとうさんが たべすぎていたから"
+  ],
 
-    answer:
-        "おとうさんが だっすいしょうじょうに なるかもしれないと おもったから",
+  acceptedAnswers: [
+    "She was worried that her father might become dehydrated.",
+    "She advised him to drink because he hadn't had anything to drink since morning.",
+    "She thought he was at risk of dehydration and needed fluids.",
+    "She wanted him to drink something before dehydration affected his health.",
+    "She was concerned that not drinking anything could make her father dehydrated.",
+    "She encouraged him to drink to prevent dehydration.",
+    "She thought he needed something to drink because he might become dehydrated."
+  ],
 
-    choices: [
-        "おとうさんが だっすいしょうじょうに なるかもしれないと おもったから",
-        "おとうさんが たくさん のみものを のんでいたから",
-        "おとうさんが けんこうだったから",
-        "おとうさんが もう びょういんに いったから",
-        "おとうさんが たべすぎていたから"
+  gistConcepts: [
+    [
+      "father",
+      "dad",
+      "daddy",
+      "he",
+      "him"
+    ],
+    [
+      "dehydration",
+      "dehydrated",
+      "risk of dehydration",
+      "lack of fluids",
+      "not drinking enough",
+      "fluid shortage"
+    ],
+    [
+      "drink something",
+      "drink fluids",
+      "have a drink",
+      "prevent dehydration",
+      "stay hydrated",
+      "avoid dehydration",
+      "protect his health",
+      "needed fluids"
     ]
+  ],
+
+  gistContradictions: [
+    "drank plenty",
+    "drank lots of water",
+    "fully hydrated",
+    "perfectly healthy",
+    "no health concerns",
+    "already went to hospital",
+    "hospital visit completed",
+    "already received treatment",
+    "ate too much",
+    "overeating",
+    "too much food",
+    "didn't need water",
+    "no risk of dehydration",
+    "wanted him to stop drinking"
+  ]
 },
 
 
 
 
-{
-    id: "kaiwa33",
 
-    summary:
+
+
+
+
+
+
+
+
+
+
+{
+  id: "kaiwa33",
+
+  summary:
     "A daughter says she has no idea where the cat is.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa33.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa33.wav",
 
-    speaker1: "おとうさん",
+  speaker1: "おとうさん",
+  line1: "ねえ、ねこが どこにいるか しっている？",
 
-    line1:
-        "ねえ、ねこが どこにいるか しっている？",
+  speaker2: "むすめ",
+  line2: "そりゃ わかりませんよ。",
 
-    speaker2: "むすめ",
+  question: "なぜ むすめは 「そりゃ わかりませんよ。」と いいましたか？",
 
-    line2:
-        "そりゃ わかりませんよ。",
+  answer: "ねこが どこにいるか しらないから",
 
-    question:
-        "なぜ むすめは 「そりゃ わかりませんよ。」と いいましたか？",
+  choices: [
+    "ねこが どこにいるか しらないから",
+    "ねこが いえに いることを しっているから",
+    "ねこを さがしたくないから",
+    "ねこが そとに いると きめつけているから",
+    "おとうさんが もう ねこを みつけたから"
+  ],
 
-    answer:
-        "ねこが どこにいるか しらないから",
+  acceptedAnswers: [
+    "She said that because she didn't know where the cat was.",
+    "She had no idea where the cat was.",
+    "She couldn't tell her father the cat's location because she didn't know.",
+    "She was unaware of where the cat had gone.",
+    "She didn't know the whereabouts of the cat.",
+    "She couldn't answer because she didn't know where to find the cat.",
+    "She simply didn't know where the cat was located."
+  ],
 
-    choices: [
-        "ねこが どこにいるか しらないから",
-        "ねこが いえに いることを しっているから",
-        "ねこを さがしたくないから",
-        "ねこが そとに いると きめつけているから",
-        "おとうさんが もう ねこを みつけたから"
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "cat",
+      "the cat",
+      "kitty",
+      "pet cat"
+    ],
+    [
+      "didn't know",
+      "did not know",
+      "no idea",
+      "unaware",
+      "didn't know where",
+      "unknown location",
+      "whereabouts unknown",
+      "couldn't tell"
     ]
+  ],
+
+  gistContradictions: [
+    "cat was at home",
+    "knew it was inside",
+    "knew where the cat was",
+    "didn't want to search",
+    "refused to look",
+    "did not want to find",
+    "cat was outside",
+    "assumed it was outside",
+    "certain it was outdoors",
+    "father found the cat",
+    "dad already found it",
+    "cat had been found",
+    "knew the location"
+  ]
 },
-
-
-
-
 
 {
-    id: "kaiwa34",
+  id: "kaiwa34",
 
-    summary:
+  summary:
     "A daughter tells her father she had a great time with relatives at the theater.",
 
-    audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa34.wav",
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa34.wav",
 
-    speaker1: "おとうさん",
+  speaker1: "おとうさん",
+  line1: "ねえ、げきじょうで しんせきと たのしい じかんを すごせた？",
 
-    line1:
-        "ねえ、げきじょうで しんせきと たのしい じかんを すごせた？",
+  speaker2: "むすめ",
+  line2: "ううん、そりゃ とても たのしかったよ。",
 
-    speaker2: "むすめ",
+  question: "なぜ むすめは 「そりゃ とても たのしかったよ。」と いいましたか？",
 
-    line2:
-        "ううん、そりゃ とても たのしかったよ。",
+  answer: "しんせきと げきじょうで たのしい じかんを すごしたから",
 
-    question:
-        "なぜ むすめは 「そりゃ とても たのしかったよ。」と いいましたか？",
+  choices: [
+    "しんせきと げきじょうで たのしい じかんを すごしたから",
+    "げきじょうに いかなかったから",
+    "しんせきと けんかを したから",
+    "げきじょうが しまっていたから",
+    "えんげきを みるまえに かえったから"
+  ],
 
-    answer:
-        "しんせきと げきじょうで たのしい じかんを すごしたから",
+  acceptedAnswers: [
+    "She had a wonderful time with her relatives at the theater.",
+    "She enjoyed spending time with her family members at the theater.",
+    "She had a lot of fun at the theater with her relatives.",
+    "She was happy because she enjoyed the theater outing with her relatives.",
+    "She had an enjoyable experience at the theater with her family.",
+    "She said that because she had a great time with her relatives at the theater.",
+    "She enjoyed the time she spent with her relatives during the theater visit."
+  ],
 
-    choices: [
-        "しんせきと げきじょうで たのしい じかんを すごしたから",
-        "げきじょうに いかなかったから",
-        "しんせきと けんかを したから",
-        "げきじょうが しまっていたから",
-        "えんげきを みるまえに かえったから"
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "relatives",
+      "family members",
+      "extended family",
+      "her relatives",
+      "family"
+    ],
+    [
+      "theater",
+      "theatre",
+      "theater visit",
+      "theater outing",
+      "enjoyed",
+      "had fun",
+      "great time",
+      "wonderful time",
+      "enjoyable experience"
     ]
+  ],
+
+  gistContradictions: [
+    "didn't go to the theater",
+    "never visited the theater",
+    "did not attend",
+    "argued with relatives",
+    "fought with family",
+    "family argument",
+    "theater was closed",
+    "closed theater",
+    "couldn't enter",
+    "left before the play",
+    "went home early",
+    "didn't watch the performance",
+    "had a terrible time",
+    "did not enjoy"
+  ]
 },
-
-
 
 {
   id: "kaiwa35",
@@ -3028,20 +11445,14 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa35.wav",
 
   speaker1: "むすめ",
-
-  line1:
-    "ねえ、せいかいを えらぶ ばんだよ。",
+  line1: "ねえ、せいかいを えらぶ ばんだよ。",
 
   speaker2: "おとうさん",
+  line2: "いや、そんなに あたるなんて、おおめにみても カンニングしているとしか おもえないよ。",
 
-  line2:
-    "いや、そんなに あたるなんて、おおめにみても カンニングしているとしか おもえないよ。",
+  question: "なぜ おとうさんは 「カンニングしているとしか おもえないよ。」と いいましたか？",
 
-  question:
-    "なぜ おとうさんは 「カンニングしているとしか おもえないよ。」と いいましたか？",
-
-  answer:
-    "むすめが たくさん せいかいしていたから",
+  answer: "むすめが たくさん せいかいしていたから",
 
   choices: [
     "むすめが たくさん せいかいしていたから",
@@ -3049,11 +11460,60 @@ const kaiwaSentences = [
     "おとうさんが カンニングしていたから",
     "ゲームが こわれていたから",
     "むすめが ねむっていたから"
+  ],
+
+  acceptedAnswers: [
+    "He joked that she was cheating because she kept getting so many answers right.",
+    "He suspected cheating because his daughter answered correctly so often.",
+    "He thought she might be cheating because she was getting nearly everything correct.",
+    "He made the accusation because she kept choosing the right answers.",
+    "He was surprised by how many correct answers she was getting.",
+    "He jokingly accused her of cheating because she was doing so well.",
+    "He thought her unusually high number of correct answers was suspicious."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "correct answers",
+      "right answers",
+      "answered correctly",
+      "getting answers right",
+      "choosing correctly",
+      "many correct answers"
+    ],
+    [
+      "cheating",
+      "suspected cheating",
+      "accused of cheating",
+      "joked about cheating",
+      "suspicious",
+      "unusually successful",
+      "getting so many right"
+    ]
+  ],
+
+  gistContradictions: [
+    "all answers wrong",
+    "never answered correctly",
+    "couldn't get any right",
+    "father was cheating",
+    "dad cheated",
+    "game was broken",
+    "game malfunctioned",
+    "technical problem",
+    "daughter was sleeping",
+    "fell asleep",
+    "not playing",
+    "answered incorrectly",
+    "poor performance"
   ]
 },
-
-
-
 
 {
   id: "kaiwa36",
@@ -3064,35 +11524,76 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa36.wav",
 
   speaker1: "おとうさん",
-
-  line1:
-    "ねえ、きみが えんぴつで かくと、いちぎょうを はみだすことが あとをたたないね。どうしてなの？",
+  line1: "ねえ、きみが えんぴつで かくと、いちぎょうを はみだすことが あとをたたないね。どうしてなの？",
 
   speaker2: "むすめ",
+  line2: "まあ、そりゃ わかりませんよ。",
 
-  line2:
-    "まあ、そりゃ わかりませんよ。",
+  question: "なぜ むすめは 「まあ、そりゃ わかりませんよ。」と いいましたか？",
 
-  question:
-    "なぜ むすめは 「まあ、そりゃ わかりませんよ。」と いいましたか？",
-
-  answer:
-    "じぶんでも なぜ いちぎょうを はみだすのか わからないから",
+  answer: "じぶんでも なぜ いちぎょうを はみだすのか わからないから",
 
   choices: [
     "じぶんでも なぜ いちぎょうを はみだすのか わからないから",
-
     "えんぴつが わるいのかと おもったことは あったけれど ほんとうの りゆうは わからなかったから",
-
     "ノートの せんが みえにくかったことも あったけれど それだけが げんいんでは なかったから",
-
     "かくときに べつのことを かんがえていたことが あったので それが げんいんなのかも しれないから",
-
     "いちぎょうを はみださないように れんしゅうしていたけれど まだ うまく できていなかったから"
+  ],
+
+  acceptedAnswers: [
+    "She doesn't know why she keeps writing outside the lines.",
+    "She has no idea why her writing repeatedly goes beyond the lines.",
+    "She cannot explain why she keeps going outside the ruled lines.",
+    "She doesn't understand why she repeatedly writes past the line.",
+    "She is unsure why her pencil writing keeps crossing the lines.",
+    "She doesn't know the reason her writing keeps going beyond the boundaries.",
+    "She cannot figure out why she keeps writing outside the notebook lines."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "writing",
+      "pencil writing",
+      "writing with a pencil",
+      "notebook writing",
+      "handwriting"
+    ],
+    [
+      "outside the lines",
+      "crossing the lines",
+      "beyond the lines",
+      "past the line",
+      "doesn't know why",
+      "no idea why",
+      "cannot explain",
+      "unsure of the reason"
+    ]
+  ],
+
+  gistContradictions: [
+    "pencil was defective",
+    "bad pencil",
+    "pencil caused it",
+    "notebook lines were invisible",
+    "couldn't see the lines",
+    "faint notebook lines",
+    "thinking about something else",
+    "distracted while writing",
+    "daydreaming",
+    "practicing handwriting",
+    "not enough practice",
+    "needed more practice",
+    "knew exactly why",
+    "deliberately wrote outside"
   ]
 },
-
-
 
 {
   id: "kaiwa37",
@@ -3103,39 +11604,75 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa37.wav",
 
   speaker1: "おとうさん",
-
-  line1:
-    "ねえ、なんで がっこうに じかんどおりに まにあわなかったの？",
+  line1: "ねえ、なんで がっこうに じかんどおりに まにあわなかったの？",
 
   speaker2: "むすめ",
+  line2: "まあ、バスが おくれたのだよ。",
 
-  line2:
-    "まあ、バスが おくれたのだよ。",
+  question: "なぜ むすめは 「まあ、バスが おくれたのだよ。」と いいましたか？",
 
-  question:
-    "なぜ むすめは 「まあ、バスが おくれたのだよ。」と いいましたか？",
-
-  answer:
-    "バスが おくれたので がっこうに じかんどおりに まにあわなかったから",
+  answer: "バスが おくれたので がっこうに じかんどおりに まにあわなかったから",
 
   choices: [
     "バスが おくれたので がっこうに じかんどおりに まにあわなかったから",
-
     "はやく いえを でたけれど とちゅうで みちに まよってしまったから",
-
     "がっこうへ いくまえに ともだちと はなしていて おそくなったから",
-
     "じてんしゃで いこうと おもったけれど こわれていたから",
-
     "じかんどおりに つくつもりだったけれど とちゅうで わすれものに きづいて もどったから"
+  ],
+
+  acceptedAnswers: [
+    "She was late to school because her bus was delayed.",
+    "She didn't arrive at school on time because the bus was late.",
+    "The delayed bus caused her to miss her expected arrival time at school.",
+    "She couldn't get to school on time because her bus arrived late.",
+    "She was running late for school due to a bus delay.",
+    "She missed the start time at school because the bus was behind schedule.",
+    "Her bus was delayed, which made her late for school."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "bus",
+      "her bus",
+      "school bus",
+      "bus service"
+    ],
+    [
+      "delayed",
+      "bus was late",
+      "behind schedule",
+      "late to school",
+      "didn't arrive on time",
+      "missed arrival time",
+      "bus delay",
+      "couldn't get there on time"
+    ]
+  ],
+
+  gistContradictions: [
+    "got lost",
+    "lost her way",
+    "wrong direction",
+    "talked with friends",
+    "chatting before school",
+    "friend conversation",
+    "bicycle broke",
+    "broken bicycle",
+    "bike malfunction",
+    "forgot something",
+    "went back home",
+    "returned for belongings",
+    "arrived on time",
+    "bus was punctual"
   ]
 },
-
-
-
-
-
-
 
 {
   id: "kaiwa38",
@@ -3146,38 +11683,77 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa38.wav",
 
   speaker1: "おとうさん",
-
-  line1:
-    "ねえ、なんで がっこうに いく きに なれないの？",
+  line1: "ねえ、なんで がっこうに いく きに なれないの？",
 
   speaker2: "むすめ",
+  line2: "まあ、いじわるな おとこのこが いて、いやなんだよ。それに、そのこの いうことが きにさわるんだよ。",
 
-  line2:
-    "まあ、いじわるな おとこのこが いて、いやなんだよ。それに、そのこの いうことが きにさわるんだよ。",
+  question: "なぜ むすめは 「まあ、いじわるな おとこのこが いて、いやなんだよ。それに、そのこの いうことが きにさわるんだよ。」と いいましたか？",
 
-  question:
-    "なぜ むすめは 「まあ、いじわるな おとこのこが いて、いやなんだよ。それに、そのこの いうことが きにさわるんだよ。」と いいましたか？",
-
-  answer:
-    "いじわるな おとこのこが いて、そのこの いうことが きにさわるので がっこうに いきたくないから",
+  answer: "いじわるな おとこのこが いて、そのこの いうことが きにさわるので がっこうに いきたくないから",
 
   choices: [
     "いじわるな おとこのこが いて、そのこの いうことが きにさわるので がっこうに いきたくないから",
-
     "がっこうの べんきょうが むずかしすぎて ついていけないと おもったから",
-
     "あした テストが あるので しんぱいに なっているから",
-
     "ともだちと けんかをしてしまい はずかしい きもちに なったから",
-
     "あさ おきるのが おそくなって がっこうへ いく じゅんびが できなかったから"
+  ],
+
+  acceptedAnswers: [
+    "She doesn't want to go to school because a mean boy keeps saying things that annoy her.",
+    "She dislikes going to school because a boy there is unkind and his remarks upset her.",
+    "She feels uncomfortable at school because a mean boy says irritating things to her.",
+    "She doesn't feel like attending school because a boy's rude comments get on her nerves.",
+    "She wants to avoid school because an unpleasant boy keeps bothering her with his words.",
+    "She is reluctant to go to school because a boy there is mean and says upsetting things.",
+    "She doesn't want to attend school because a boy's hurtful remarks bother her."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "mean boy",
+      "unkind boy",
+      "rude boy",
+      "unpleasant boy",
+      "boy at school",
+      "hurtful boy"
+    ],
+    [
+      "annoying remarks",
+      "rude comments",
+      "hurtful words",
+      "gets on her nerves",
+      "upsets her",
+      "bothers her",
+      "doesn't want to go to school",
+      "reluctant to attend"
+    ]
+  ],
+
+  gistContradictions: [
+    "studies too difficult",
+    "can't keep up with schoolwork",
+    "academic difficulty",
+    "test tomorrow",
+    "worried about exam",
+    "exam anxiety",
+    "fought with a friend",
+    "argument with friend",
+    "embarrassed after fighting",
+    "woke up late",
+    "overslept",
+    "not ready for school",
+    "forgot school supplies",
+    "enjoys going to school"
   ]
 },
-
-
-
-
-
 
 {
   id: "kaiwa39",
@@ -3188,42 +11764,80 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa39.wav",
 
   speaker1: "おとうさん",
-
-  line1:
-    "ねえ、かったばかりの あめだま、どこに あるか しっているの？",
+  line1: "ねえ、かったばかりの あめだま、どこに あるか しっているの？",
 
   speaker2: "むすめ",
-
-  line2:
-    "えっと、しらないよ。",
+  line2: "えっと、しらないよ。",
 
   speaker3: "おとうさん",
+  line3: "へえ、また しらをきってるでしょう。",
 
-  line3:
-    "へえ、また しらをきってるでしょう。",
+  question: "なぜ おとうさんは 「へえ、また しらをきってるでしょう。」と いいましたか？",
 
-  question:
-    "なぜ おとうさんは 「へえ、また しらをきってるでしょう。」と いいましたか？",
-
-  answer:
-    "むすめが あめだまの ありかを しっているのに しらないふりを していると おもったから",
+  answer: "むすめが あめだまの ありかを しっているのに しらないふりを していると おもったから",
 
   choices: [
     "むすめが あめだまの ありかを しっているのに しらないふりを していると おもったから",
-
     "むすめが あめだまを かってきてほしいと いったから",
-
     "むすめが あめだまを ともだちに あげたと いったから",
-
     "むすめが あめだまを たべたことを しょうじきに はなしたから",
-
     "むすめが あめだまの ありかを しらないので さがすのを てつだったから"
+  ],
+
+  acceptedAnswers: [
+    "He thought his daughter knew where the candy was but was pretending not to know.",
+    "He suspected she was acting innocent about the candy's location.",
+    "He believed she was hiding the fact that she knew where the candy was.",
+    "He thought she was deliberately pretending to be unaware of the candy's whereabouts.",
+    "He suspected his daughter was feigning ignorance about the missing candy.",
+    "He believed she knew where the recently bought candy was and was denying it.",
+    "He thought she was playing dumb about the location of the candy."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "candy",
+      "sweets",
+      "candies",
+      "recently bought candy",
+      "candy's location",
+      "where the candy was"
+    ],
+    [
+      "pretending not to know",
+      "feigning ignorance",
+      "acting innocent",
+      "playing dumb",
+      "hiding what she knew",
+      "denying knowledge",
+      "knew but denied",
+      "pretended to be unaware"
+    ]
+  ],
+
+  gistContradictions: [
+    "asked to buy candy",
+    "wanted more candy",
+    "requested sweets",
+    "gave candy to a friend",
+    "shared candy with friends",
+    "gifted the candy",
+    "admitted eating candy",
+    "confessed to eating",
+    "honestly told him",
+    "helped search",
+    "looked for candy",
+    "genuinely didn't know",
+    "truly unaware",
+    "father found the candy"
   ]
 },
-
-
-
-
 
 {
   id: "kaiwa40",
@@ -3234,42 +11848,79 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa40.wav",
 
   speaker1: "むすめ",
-
-  line1:
-    "ちち、いりたまごを つくってくれませんか？",
+  line1: "ちち、いりたまごを つくってくれませんか？",
 
   speaker2: "ちち",
-
-  line2:
-    "まあ、きみくらいの としなら、いりたまごくらい じぶんで つくれる はずだよ。",
+  line2: "まあ、きみくらいの としなら、いりたまごくらい じぶんで つくれる はずだよ。",
 
   translation:
     "Daughter: Dad, could you make some scrambled eggs for me?\n\nFather: Well, if you're about your age, you should be able to make something as simple as scrambled eggs yourself.",
 
-  question:
-    "なぜ ちちは 「きみくらいの としなら、いりたまごくらい じぶんで つくれる はずだよ。」と いいましたか？",
+  question: "なぜ ちちは 「きみくらいの としなら、いりたまごくらい じぶんで つくれる はずだよ。」と いいましたか？",
 
-  answer:
-    "むすめなら もう じぶんで いりたまごを つくれると おもったから",
+  answer: "むすめなら もう じぶんで いりたまごを つくれると おもったから",
 
   choices: [
     "むすめなら もう じぶんで いりたまごを つくれると おもったから",
-
     "ちちが いりたまごの つくりかたを しらなかったから",
-
     "ちちが いりたまごを たべたく なかったから",
-
     "むすめが いりたまごを たべては いけなかったから",
-
     "むすめが いりたまごを かいに いきたいと いったから"
   ],
 
-  
+  acceptedAnswers: [
+    "He thought his daughter was old enough to make scrambled eggs herself.",
+    "He believed she should be able to cook scrambled eggs on her own.",
+    "He felt that making scrambled eggs was simple enough for someone her age.",
+    "He thought she was capable of preparing scrambled eggs without his help.",
+    "He believed his daughter could already make scrambled eggs independently.",
+    "He expected her to be able to cook something as simple as scrambled eggs herself.",
+    "He thought she had reached an age where she could prepare scrambled eggs on her own."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "scrambled eggs",
+      "scrambled egg",
+      "eggs",
+      "cooking eggs",
+      "preparing scrambled eggs"
+    ],
+    [
+      "old enough",
+      "capable",
+      "able to make",
+      "make herself",
+      "cook independently",
+      "without help",
+      "on her own",
+      "should be able"
+    ]
+  ],
+
+  gistContradictions: [
+    "father didn't know how",
+    "dad couldn't cook",
+    "didn't know the recipe",
+    "father didn't want to eat",
+    "not hungry",
+    "didn't want eggs",
+    "forbidden to eat eggs",
+    "not allowed to eat",
+    "couldn't eat scrambled eggs",
+    "wanted to buy eggs",
+    "go shopping for eggs",
+    "buy scrambled eggs",
+    "too young to cook",
+    "incapable of cooking"
+  ]
 },
-
-
-
-
 
 {
   id: "kaiwa41",
@@ -3280,43 +11931,80 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa41.wav",
 
   speaker1: "むすめ",
-
-  line1:
-    "ちち、なんで フライパンに あぶらを ひくの？",
+  line1: "ちち、なんで フライパンに あぶらを ひくの？",
 
   speaker2: "ちち",
-
-  line2:
-    "えっと、たまごが フライパンに くっつかないように。",
+  line2: "えっと、たまごが フライパンに くっつかないように。",
 
   translation:
     "Daughter: Dad, why do you put oil in the frying pan?\n\nFather: Um, so the egg won't stick to the frying pan.",
 
-  question:
-    "なぜ ちちは フライパンに あぶらを ひくと いいましたか？",
+  question: "なぜ ちちは フライパンに あぶらを ひくと いいましたか？",
 
-  answer:
-    "たまごが フライパンに くっつかないように するため",
+  answer: "たまごが フライパンに くっつかないように するため",
 
   choices: [
     "たまごが フライパンに くっつかないように するため",
-
     "たまごを あつく するため",
-
     "フライパンを あらうため",
-
     "たまごの いろを かえるため",
-
     "フライパンを つめたく するため"
   ],
 
-  
+  acceptedAnswers: [
+    "He puts oil in the pan to keep the egg from sticking.",
+    "The oil prevents the egg from sticking to the frying pan.",
+    "He uses oil so the egg won't stick to the pan.",
+    "He adds oil to make sure the egg doesn't stick while cooking.",
+    "He coats the pan with oil to prevent the egg from sticking.",
+    "He uses cooking oil to keep the egg from adhering to the frying pan.",
+    "He oils the frying pan so the egg can cook without sticking."
+  ],
+
+  gistConcepts: [
+    [
+      "egg",
+      "eggs",
+      "the egg",
+      "cooking eggs"
+    ],
+    [
+      "oil",
+      "cooking oil",
+      "oils the pan",
+      "coats with oil",
+      "adds oil",
+      "puts oil"
+    ],
+    [
+      "prevent sticking",
+      "won't stick",
+      "doesn't stick",
+      "keep from sticking",
+      "avoid sticking",
+      "not adhere",
+      "nonstick",
+      "sticking to the pan"
+    ]
+  ],
+
+  gistContradictions: [
+    "make the egg hot",
+    "heat the egg",
+    "increase temperature",
+    "wash the pan",
+    "clean the frying pan",
+    "washing",
+    "change the egg's color",
+    "color the egg",
+    "make the egg yellow",
+    "cool the pan",
+    "make the pan cold",
+    "lower the temperature",
+    "make the egg stick",
+    "remove the egg"
+  ]
 },
-
-
-
-
-
 
 {
   id: "kaiwa42",
@@ -3327,43 +12015,82 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa42.wav",
 
   speaker1: "むすめ",
-
-  line1:
-    "ちち、パンに バターを ぬって、サラダを ドレッシングで あえるのを てつだってくれませんか？",
+  line1: "ちち、パンに バターを ぬって、サラダを ドレッシングで あえるのを てつだってくれませんか？",
 
   speaker2: "ちち",
-
-  line2:
-    "わるいけど、いまは ちょっと てが はなせないんだ。おかあさんに てつだってもらったほうが いいよ。",
+  line2: "わるいけど、いまは ちょっと てが はなせないんだ。おかあさんに てつだってもらったほうが いいよ。",
 
   translation:
     "Daughter: Dad, could you help me spread butter on the bread and toss the salad with dressing?\n\nFather: Sorry, but my hands are full right now. It would be better to have Mom help you.",
 
-  question:
-    "なぜ ちちは 「おかあさんに てつだってもらったほうが いいよ。」と いいましたか？",
+  question: "なぜ ちちは 「おかあさんに てつだってもらったほうが いいよ。」と いいましたか？",
 
-  answer:
-    "いまは てが はなせないので、おかあさんに てつだってもらうことを すすめたから",
+  answer: "いまは てが はなせないので、おかあさんに てつだってもらうことを すすめたから",
 
   choices: [
     "いまは てが はなせないので、おかあさんに てつだってもらうことを すすめたから",
-
     "おかあさんの りょうりが きらいなので、てつだってほしく なかったから",
-
     "むすめに じぶんひとりで りょうりを させたいと おもったから",
-
     "サラダや パンの じゅんびの しかたが よく わからなかったから",
-
     "おかあさんが もう しょくじの じゅんびを おえていたから"
   ],
 
-  
+  acceptedAnswers: [
+    "He was busy and couldn't help, so he suggested asking her mother.",
+    "His hands were full, so he recommended that his daughter get help from Mom.",
+    "He couldn't stop what he was doing and advised her to ask her mother instead.",
+    "He was occupied with something else, so he suggested her mother help with the food.",
+    "He didn't have time to assist right then and recommended asking Mom.",
+    "He was too busy to help prepare the bread and salad, so he suggested her mother.",
+    "He couldn't spare his attention at the moment and told her to seek her mother's help."
+  ],
+
+  gistConcepts: [
+    [
+      "father",
+      "dad",
+      "he",
+      "him"
+    ],
+    [
+      "busy",
+      "occupied",
+      "hands full",
+      "couldn't stop",
+      "couldn't help",
+      "unavailable",
+      "no time",
+      "couldn't spare attention"
+    ],
+    [
+      "mother",
+      "mom",
+      "mum",
+      "ask her mother",
+      "get help from Mom",
+      "mother's help",
+      "ask Mom instead",
+      "suggested her mother"
+    ]
+  ],
+
+  gistContradictions: [
+    "disliked mother's cooking",
+    "hated mom's food",
+    "didn't want mother's help",
+    "wanted daughter to cook alone",
+    "refused all assistance",
+    "didn't know how to prepare",
+    "couldn't make salad",
+    "didn't understand recipe",
+    "mother already finished",
+    "meal was ready",
+    "food preparation completed",
+    "father had free time",
+    "father was available",
+    "didn't want to help anyone"
+  ]
 },
-
-
-
-
-
 
 {
   id: "kaiwa43",
@@ -3374,38 +12101,95 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa43.wav",
 
   speaker1: "むすめ",
-
-  line1:
-    "ちち、なんで きがえているとき、カーテンで まどを すっぽり おおうの？",
+  line1: "ちち、なんで きがえているとき、カーテンで まどを すっぽり おおうの？",
 
   speaker2: "ちち",
-
-  line2:
-    "まあ、だれにも みえないように。",
+  line2: "まあ、だれにも みえないように。",
 
   translation:
     "Daughter: Dad, why do you completely cover the window with a curtain when you're changing clothes?\n\nFather: Well, so that nobody can see me.",
 
-  question:
-    "なぜ ちちは カーテンで まどを すっぽり おおうと いいましたか？",
+  question: "なぜ ちちは カーテンで まどを すっぽり おおうと いいましたか？",
 
-  answer:
-    "きがえているところを だれにも みえないように するため",
+  answer: "きがえているところを だれにも みえないように するため",
 
   choices: [
     "きがえているところを だれにも みえないように するため",
-
     "へやの なかを もっと あかるく みせるために カーテンを つかったから",
-
     "まどの そとに ある けしきを ゆっくり ながめたかったから",
-
     "カーテンの あけしめを れんしゅうして みたかったから",
-
     "まどや カーテンを そうじしたあとで しっかり かわかしたかったから"
-  ]
+  ],
 
-  
+  acceptedAnswers: [
+    "He covers the window so nobody can see him changing clothes.",
+    "He closes the curtain completely to prevent anyone from seeing him get dressed.",
+    "He wants privacy while changing his clothes.",
+    "He uses the curtain to block the view into the room while changing.",
+    "He covers the window so people outside cannot see him changing.",
+    "He draws the curtains fully to keep himself out of sight while getting dressed.",
+    "He wants to make sure nobody can look inside while he changes clothes."
+  ],
+
+  gistConcepts: [
+    [
+      "father",
+      "dad",
+      "he",
+      "him"
+    ],
+    [
+      "curtain",
+      "curtains",
+      "window",
+      "covers the window",
+      "closes the curtains",
+      "draws the curtains",
+      "blocks the window"
+    ],
+    [
+      "privacy",
+      "changing clothes",
+      "getting dressed",
+      "nobody can see",
+      "prevent being seen",
+      "out of sight",
+      "block the view",
+      "cannot look inside"
+    ]
+  ],
+
+  gistContradictions: [
+    "make room brighter",
+    "increase brightness",
+    "let more light in",
+    "look at scenery",
+    "admire the view",
+    "watch outside",
+    "practice opening curtains",
+    "practice closing curtains",
+    "curtain practice",
+    "dry the curtains",
+    "dry the window",
+    "cleaned the window",
+    "cleaning curtains",
+    "wanted people to see him",
+    "opened the curtains"
+  ]
 },
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 {
@@ -3417,12 +12201,10 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa44.wav",
 
   speaker1: "ちち",
-
   line1:
     "ねえ、いちいち おおげさに さわぐと はもんを よぶよ。",
 
   speaker2: "むすめ",
-
   line2:
     "そうですね。でも、やぶを つついて へびを だす つもりじゃなくて、なかなか こしを すえるのは ほねが おれるんですよ。",
 
@@ -3437,21 +12219,66 @@ const kaiwaSentences = [
 
   choices: [
     "やぶを つついて へびを だす つもりはなく、こしを すえて かんがえたり とりくんだりするのが むずかしいため",
-
     "わざと はもんを よんで まわりを こまらせたいと おもっているため",
-
     "ちちの いうことに はんたいして あらそいを おこしたいため",
-
     "やぶの なかに いる へびを みつけたかったため",
-
     "なにも かんがえずに こうどうするのが たのしいため"
+  ],
+
+  acceptedAnswers: [
+    "She isn't trying to cause trouble; she simply finds it difficult to settle down and focus.",
+    "She makes a fuss because concentrating seriously is difficult for her, not because she wants problems.",
+    "She struggles to calm down and apply herself, even though she doesn't intend to stir up trouble.",
+    "She has trouble settling down to think carefully and isn't deliberately creating conflict.",
+    "She finds it hard to focus seriously on something and doesn't mean to cause unnecessary problems.",
+    "She isn't intentionally stirring things up; she just struggles to concentrate and stay settled.",
+    "She explains that her behavior comes from difficulty focusing rather than a desire to provoke trouble."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her"
+    ],
+    [
+      "difficulty focusing",
+      "hard to concentrate",
+      "struggles to settle down",
+      "trouble concentrating",
+      "difficulty applying herself",
+      "hard to stay focused",
+      "struggles to think carefully"
+    ],
+    [
+      "not trying to cause trouble",
+      "doesn't intend trouble",
+      "not deliberately stirring things up",
+      "doesn't want conflict",
+      "not intentionally provoking",
+      "no intention of causing problems",
+      "not trying to create conflict"
+    ]
+  ],
+
+  gistContradictions: [
+    "intentionally causing trouble",
+    "deliberately creating conflict",
+    "wanted to upset everyone",
+    "trying to provoke",
+    "wanted to argue with father",
+    "opposed her father",
+    "wanted a fight",
+    "looking for a snake",
+    "searching for snakes",
+    "snake in the bushes",
+    "enjoys acting without thinking",
+    "likes being reckless",
+    "purposely causing problems",
+    "concentrates easily"
   ]
-
-  
 },
-
-
-
 
 {
   id: "kaiwa45",
@@ -3480,23 +12307,68 @@ const kaiwaSentences = [
 
   choices: [
     "はらが たっても、じゅうまで かぞえて そのばを はなれること",
-
     "あいてに ひらてうちを みまって、いかりを しずめること",
-
     "かんじょうに まかせて、おもったことを すべて いうこと",
-
     "あいてが あやまるまで、そのばを はなれないこと",
-
     "はらが たったら、あいてと いいあいを つづけること"
+  ],
+
+  acceptedAnswers: [
+    "He advised her to count to ten and walk away when she feels angry.",
+    "He told her to avoid acting on anger by counting to ten and leaving the situation.",
+    "He suggested counting to ten and stepping away instead of letting emotions take over.",
+    "He recommended calming herself by counting to ten and walking away.",
+    "He said that even when she is extremely angry, she should count to ten and leave.",
+    "He advised her to control her emotions by counting to ten before removing herself from the situation.",
+    "He told her to resist being carried away by anger and walk away after counting to ten."
+  ],
+
+  gistConcepts: [
+    [
+      "anger",
+      "angry",
+      "furious",
+      "upset",
+      "losing temper",
+      "strong emotions",
+      "emotional control"
+    ],
+    [
+      "count to ten",
+      "counting to ten",
+      "count ten",
+      "count slowly to ten",
+      "count before reacting"
+    ],
+    [
+      "walk away",
+      "leave",
+      "step away",
+      "remove herself",
+      "leave the situation",
+      "distance herself",
+      "avoid acting on anger",
+      "control emotions"
+    ]
+  ],
+
+  gistContradictions: [
+    "slap the person",
+    "hit someone",
+    "strike the other person",
+    "act on anger",
+    "say everything angrily",
+    "let emotions take over",
+    "stay until apology",
+    "wait for an apology",
+    "refuse to leave",
+    "continue arguing",
+    "keep fighting",
+    "argue more",
+    "confront aggressively",
+    "lose control"
   ]
-
-  
 },
-
-
-
-
-
 
 {
   id: "kaiwa46",
@@ -3525,23 +12397,69 @@ const kaiwaSentences = [
 
   choices: [
     "すきなことに いっしんふらんに うちこむこと",
-
     "はらが たつたびに、あいてと いいあいを すること",
-
     "なにも せずに、いかりが おさまるまで じっと まつこと",
-
     "いやなことを なんども おもいだして、かんじょうを たかぶらせること",
-
     "すきなことを がまんして、いかりの げんいんだけを かんがえつづけること"
+  ],
+
+  acceptedAnswers: [
+    "He suggested immersing herself completely in something she enjoys.",
+    "He advised her to focus wholeheartedly on an activity she likes to distract herself.",
+    "He recommended getting deeply absorbed in a favorite activity to regain her composure.",
+    "He told her to take her mind off her anger by concentrating fully on something enjoyable.",
+    "He suggested throwing herself into something she loves to help calm down.",
+    "He advised her to devote her full attention to an enjoyable activity instead of dwelling on anger.",
+    "He recommended becoming completely absorbed in something she likes so she might regain her calm."
+  ],
+
+  gistConcepts: [
+    [
+      "favorite activity",
+      "something she enjoys",
+      "something she likes",
+      "enjoyable activity",
+      "something she loves",
+      "personal interest"
+    ],
+    [
+      "immerse herself",
+      "deeply absorbed",
+      "focus wholeheartedly",
+      "concentrate fully",
+      "devote full attention",
+      "throw herself into",
+      "completely absorbed"
+    ],
+    [
+      "distract herself",
+      "take her mind off",
+      "regain composure",
+      "calm down",
+      "regain calm",
+      "stop dwelling on anger",
+      "clear her mind",
+      "recover emotional balance"
+    ]
+  ],
+
+  gistContradictions: [
+    "argue every time",
+    "continue arguing",
+    "start a fight",
+    "do nothing",
+    "wait without doing anything",
+    "sit and wait",
+    "repeatedly remember upsetting things",
+    "dwell on bad memories",
+    "intensify anger",
+    "make emotions stronger",
+    "avoid favorite activities",
+    "give up enjoyable activities",
+    "focus only on anger",
+    "keep thinking about the cause"
   ]
-
-  
 },
-
-
-
-
-
 
 {
   id: "kaiwa47",
@@ -3570,17 +12488,71 @@ const kaiwaSentences = [
 
   choices: [
     "しゃかいで ちほを かためて めいよを えること",
-
     "できるだけ はやく にんきを てにいれること",
-
     "まわりの ひとに きにいられるために、なんでも いうとおりに すること",
-
     "めいよを えるために、ひとから ちゅうもくを あつめること",
-
     "しゃかいで ちほを かためるよりも、にんきを たかめること"
-  ]
+  ],
 
-  
+  acceptedAnswers: [
+    "He believes establishing oneself in society and earning honor are more important than popularity.",
+    "He values building a solid position in society and gaining respect over becoming popular.",
+    "He thinks earning honor and establishing a firm social standing matter more than popularity.",
+    "He believes long-term respect and social standing are more meaningful than being popular.",
+    "He thinks it is better to establish yourself and earn recognition through years of effort.",
+    "He considers building a respected position in society more important than gaining popularity.",
+    "He believes earning lasting respect and honor is more valuable than temporary popularity."
+  ],
+
+  gistConcepts: [
+    [
+      "establish oneself",
+      "establish yourself",
+      "firm position",
+      "social standing",
+      "solid position",
+      "secure a position",
+      "build a reputation",
+      "established in society"
+    ],
+    [
+      "honor",
+      "honour",
+      "respect",
+      "recognition",
+      "reputation",
+      "prestige",
+      "earn respect",
+      "gain honor"
+    ],
+    [
+      "more important than popularity",
+      "more valuable than popularity",
+      "popularity is insignificant",
+      "popularity matters less",
+      "lasting respect",
+      "long-term achievement",
+      "takes years",
+      "years of effort"
+    ]
+  ],
+
+  gistContradictions: [
+    "become popular quickly",
+    "instant popularity",
+    "gain popularity fast",
+    "please everyone",
+    "do whatever others say",
+    "obey everyone",
+    "seek attention",
+    "attract attention",
+    "get noticed",
+    "popularity above respect",
+    "popularity more important",
+    "social standing doesn't matter",
+    "honor is unimportant",
+    "only popularity matters"
+  ]
 },
 
 {
@@ -3592,12 +12564,10 @@ const kaiwaSentences = [
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa48.wav",
 
   speaker1: "ちち",
-
   line1:
     "ねえ、バスが いつ くるか、おかあさんに きいてくれる？",
 
   speaker2: "むすめ",
-
   line2:
     "うん、あと じゅっぷんで くるって いってたよ。",
 
@@ -3609,19 +12579,66 @@ const kaiwaSentences = [
 
   choices: [
     "あと じゅっぷんで くる",
-
     "あと ごふんで くる",
-
     "あと にじゅっぷんで くる",
-
     "バスは もう きている",
-
     "バスは きょう こない"
+  ],
+
+  acceptedAnswers: [
+    "She said the bus would arrive in ten minutes.",
+    "The mother said the bus was coming in ten minutes.",
+    "According to her mother, the bus would be there in ten minutes.",
+    "Her mother told her the bus would arrive after another ten minutes.",
+    "The bus was expected to arrive in ten minutes, according to Mom.",
+    "She reported that her mother said the bus was ten minutes away.",
+    "The mother said there were ten minutes left before the bus arrived."
+  ],
+
+  gistConcepts: [
+    [
+      "bus",
+      "the bus",
+      "bus arrival",
+      "bus coming"
+    ],
+    [
+      "ten minutes",
+      "10 minutes",
+      "another ten minutes",
+      "in ten minutes",
+      "ten minutes away",
+      "after ten minutes"
+    ],
+    [
+      "mother said",
+      "mom said",
+      "according to mother",
+      "according to Mom",
+      "she reported",
+      "mother told her",
+      "expected to arrive",
+      "would arrive"
+    ]
+  ],
+
+  gistContradictions: [
+    "five minutes",
+    "5 minutes",
+    "twenty minutes",
+    "20 minutes",
+    "already arrived",
+    "bus is already here",
+    "bus came earlier",
+    "not coming today",
+    "no bus today",
+    "bus canceled",
+    "bus cancelled",
+    "never arriving",
+    "arrived yesterday",
+    "one hour away"
   ]
 },
-
-
-
 
 {
   id: "kaiwa49",
@@ -3647,20 +12664,64 @@ const kaiwaSentences = [
 
   choices: [
     "じぶんが そこを とおりたかったから",
-
     "むすめに さきに とおってほしかったから",
-
     "むすめと いっしょに そとへ でかけたかったから",
-
     "むすめが どこへ いくのか しりたかったから",
-
     "むすめに そのばで まっていてほしかったから"
+  ],
+
+  acceptedAnswers: [
+    "He wanted his daughter to move aside so he could pass through.",
+    "He asked her to step aside because he needed to get past.",
+    "He wanted her to make room so he could walk by.",
+    "He asked his daughter to move out of the way so he could pass.",
+    "He needed to go through and wanted her to step to the side.",
+    "He asked her to give him some space to walk past.",
+    "He wanted to pass by, so he politely asked her to move aside."
+  ],
+
+  gistConcepts: [
+    [
+      "father",
+      "dad",
+      "he",
+      "him"
+    ],
+    [
+      "daughter",
+      "girl",
+      "her",
+      "she"
+    ],
+    [
+      "pass through",
+      "walk past",
+      "get past",
+      "move aside",
+      "step aside",
+      "make room",
+      "move out of the way",
+      "give space"
+    ]
+  ],
+
+  gistContradictions: [
+    "daughter go first",
+    "let daughter pass",
+    "wanted her to go ahead",
+    "go outside together",
+    "leave the house together",
+    "go for a walk together",
+    "asked where she was going",
+    "wanted to know her destination",
+    "where are you going",
+    "wait in place",
+    "stay there",
+    "remain where she was",
+    "didn't need to pass",
+    "blocked her way"
   ]
 },
-
-
-
-
 
 {
   id: "kaiwa50",
@@ -3686,17 +12747,64 @@ const kaiwaSentences = [
 
   choices: [
     "ぜひ いっしょに あそびたいと おもっている",
-
     "ゲームを するのは すきではない",
-
     "ひまなときでも ひとりで すごしたい",
-
     "むすめに ひとりで ゲームを してほしい",
-
     "ゲームより ほかのことを したい"
+  ],
+
+  acceptedAnswers: [
+    "Yes, he would love to play games with his daughter.",
+    "He enthusiastically agrees that he wants to play games together.",
+    "He definitely wants to play games with her when he has free time.",
+    "He is happy to play games with his daughter.",
+    "He eagerly says he would enjoy playing games together.",
+    "He absolutely wants to spend time playing games with his daughter.",
+    "He responds enthusiastically that he would gladly play games with her."
+  ],
+
+  gistConcepts: [
+    [
+      "father",
+      "dad",
+      "he",
+      "him"
+    ],
+    [
+      "daughter",
+      "girl",
+      "her",
+      "his daughter"
+    ],
+    [
+      "play games together",
+      "play video games",
+      "wants to play",
+      "would love to play",
+      "enthusiastically agrees",
+      "eager to play",
+      "happy to play",
+      "definitely wants to"
+    ]
+  ],
+
+  gistContradictions: [
+    "doesn't like games",
+    "dislikes gaming",
+    "hates video games",
+    "wants to be alone",
+    "spend time alone",
+    "prefers solitude",
+    "daughter play alone",
+    "wants her to play by herself",
+    "doesn't want to join",
+    "prefers another activity",
+    "rather do something else",
+    "refused to play",
+    "not interested",
+    "too busy to play"
   ]
 },
-
 
 
 
@@ -3882,6 +12990,75 @@ function normalizeYouryouInput(text) {
 
 
 /* ==========================================================
+   YOURYOU LOCAL GIST EVALUATION
+========================================================== */
+
+function checkYouryouAnswer(input) {
+
+    const item = Youryou.currentItem;
+
+    if (!item || !input.trim()) {
+        return false;
+    }
+
+    const normalize = text =>
+        String(text || "")
+            .toLowerCase()
+            .replace(/[^\p{L}\p{N}\s]/gu, " ")
+            .replace(/\s+/g, " ")
+            .trim();
+
+    const submitted = normalize(input);
+    const expected = normalize(item.answer);
+
+    // Exact matches remain valid.
+    if (submitted === expected) {
+        return true;
+    }
+
+    // Optional curated paraphrases for each item.
+    const acceptedAnswers =
+        item.original?.acceptedAnswers || [];
+
+    if (acceptedAnswers.some(
+        answer => normalize(answer) === submitted
+    )) {
+        return true;
+    }
+
+    // Optional required meaning groups.
+    // At least one phrase from every group must appear.
+    const gistConcepts =
+        item.original?.gistConcepts || [];
+
+    if (!gistConcepts.length) {
+        return false;
+    }
+
+    const matchesConcepts = gistConcepts.every(group =>
+        group.some(phrase =>
+            submitted.includes(normalize(phrase))
+        )
+    );
+
+    if (!matchesConcepts) {
+        return false;
+    }
+
+    // Optional contradictions.
+    const contradictions =
+        item.original?.gistContradictions || [];
+
+    const hasContradiction = contradictions.some(
+        phrase => submitted.includes(normalize(phrase))
+    );
+
+    return !hasContradiction;
+
+}
+
+
+/* ==========================================================
    AUTOMATIC ANSWER CHECK
 ========================================================== */
 
@@ -3965,22 +13142,20 @@ function submitYouryouAnswer(player) {
 
     const answer = input.value.trim();
 
-    if (!answer) {
-        console.log("Empty answer");
-        return;
-    }
+    if (!answer) return;
 
     Youryou.submitted[player] = true;
 
+    const correct = checkYouryouAnswer(answer);
+
     console.log(
         `Player ${player} submitted:`,
-        answer
+        answer,
+        "Correct:",
+        correct
     );
 
-    // Accept the player's own wording.
-    // No exact matching or automatic rejection.
-
-    finishYouryouRound(player);
+    finishYouryouRound(player, correct);
 
 }
 
@@ -3989,7 +13164,7 @@ function submitYouryouAnswer(player) {
    FINISH ROUND
 ========================================================== */
 
-function finishYouryouRound(player = 0) {
+function finishYouryouRound(player = 0, correct = false) {
 
     if (Youryou.revealed) return;
 
@@ -4000,16 +13175,16 @@ function finishYouryouRound(player = 0) {
 
     revealRound();
 
-    if (player === 1 || player === 2) {
+    if (correct && player !== 0) {
 
-        // First player to submit wins the round.
         awardRound(player);
 
     } else {
 
-        // Time expired without a submission.
         showYouryouResult(
-            "Time expired. Review the correct gist."
+            player === 0
+                ? "Time expired. Review the correct gist."
+                : "Answer not verified. Review the correct gist."
         );
 
     }
