@@ -3710,6 +3710,16 @@ const kaiwaSentences = [
 
 ];
 
+
+
+
+
+
+
+
+
+
+
 const blackHoleForHonyaku = blackHoleDataset.map(item => ({
     id: item.id,
     audio: item.audio,
@@ -3755,16 +3765,16 @@ console.log(
 
 
 
-
+/* ==========================================================
+   YOURYOU DATASET
+========================================================== */
 
 function buildYouryouDataset() {
 
     const kaiwaData = kaiwaSentences.map(item => ({
 
         id: item.id,
-
         sourceType: "kaiwa",
-
         audio: item.audio || "",
 
         answer:
@@ -3772,8 +3782,7 @@ function buildYouryouDataset() {
             item.answer ||
             "",
 
-        japanese:
-`
+        japanese: `
 ${item.speaker1 || ""}
 ${item.line1 || ""}
 
@@ -3784,59 +3793,31 @@ ${item.speaker3 || ""}
 ${item.line3 || ""}
 `.trim(),
 
-        hiragana:
-            item.hiragana || "",
-
+        hiragana: item.hiragana || "",
         original: item
 
     }));
-
 
     const honyakuData = honyakuSentences.map(item => ({
 
         id: item.id,
-
         sourceType: "honyaku",
-
-        audio:
-            item.audio || "",
-
-        answer:
-            item.answer || "",
-
-        japanese:
-            item.japanese || "",
-
-        hiragana:
-            item.hiragana || "",
-
+        audio: item.audio || "",
+        answer: item.answer || "",
+        japanese: item.japanese || "",
+        hiragana: item.hiragana || "",
         original: item
 
     }));
 
-
     const combinedData = [
-
         ...kaiwaData,
-
         ...honyakuData
-
     ];
 
-    console.log(
-        "Kaiwa:",
-        kaiwaData.length
-    );
-
-    console.log(
-        "Honyaku:",
-        honyakuData.length
-    );
-
-    console.log(
-        "Total:",
-        combinedData.length
-    );
+    console.log("Kaiwa:", kaiwaData.length);
+    console.log("Honyaku:", honyakuData.length);
+    console.log("Total:", combinedData.length);
 
     return combinedData;
 
@@ -3850,122 +3831,240 @@ ${item.line3 || ""}
 const Youryou = {
 
     dataset: [],
-
     currentItem: null,
 
     fighter1HP: 5,
     fighter2HP: 5,
 
     timer: null,
-
     audio: null,
 
     locked: false,
+    revealed: false,
+    gameOver: false,
 
-    round: 0
+    round: 0,
+
+    submitted: {
+        1: false,
+        2: false
+    },
+
+    results: {
+        1: false,
+        2: false
+    }
 
 };
 
-/* ==========================================================
-   DATASET COMBINE
-========================================================== */
-
 
 /* ==========================================================
-   LEVEL 12 INPUT NORMALIZATION
+   INPUT NORMALIZATION
 ========================================================== */
 
-function normalizeYouryouInput(text){
+function normalizeYouryouInput(text) {
 
-    if(!text) return "";
+    if (!text) return "";
 
-    let result = text;
+    let result = String(text);
 
-    if(typeof l12ConvertHybrid === "function"){
-
-        result =
-            l12ConvertHybrid(result);
-
+    if (typeof l12ConvertHybrid === "function") {
+        result = l12ConvertHybrid(result);
     }
 
-    result =
-        result.toLowerCase();
-
-    result =
-        result.replace(/\s+/g,"");
-
-    result =
-        result.replace(/[。、,.!?！？]/g,"");
-
-    return result.trim();
+    return result
+        .toLowerCase()
+        .replace(/\s+/g, "")
+        .replace(/[。、,.!?！？'’"“”]/g, "")
+        .trim();
 
 }
 
-function wireYouryouInputs(){
 
-    const inputs = [
+/* ==========================================================
+   AUTOMATIC ANSWER CHECK
+========================================================== */
 
-        document.getElementById(
-            "arenaInput1"
-        ),
 
-        document.getElementById(
-            "arenaInput2"
-        )
 
-    ];
 
-    inputs.forEach(input => {
+/* ==========================================================
+   INPUT HANDLING
+========================================================== */
 
-        if(!input) return;
+function wireYouryouInputs() {
 
-        input.addEventListener(
-            "input",
-            () => {
+    [1, 2].forEach(player => {
 
-                if(
-                    typeof l12ProcessUserInput ===
-                    "function"
-                ){
+        const input = document.getElementById(
+            `arenaInput${player}`
+        );
 
-                    l12ProcessUserInput(
-                        input
-                    );
+        if (!input) {
+            console.error(
+                `Player ${player} input not found`
+            );
+            return;
+        }
 
-                }
+        input.oninput = () => {
+
+            if (
+                typeof l12ProcessUserInput === "function"
+            ) {
+                l12ProcessUserInput(input);
+            }
+
+        };
+
+        input.onkeydown = event => {
+
+            if (
+                event.key === "Enter" &&
+                !event.shiftKey &&
+                !event.isComposing
+            ) {
+
+                event.preventDefault();
+
+                console.log(
+                    `Player ${player} pressed Enter`
+                );
+
+                submitYouryouAnswer(player);
 
             }
-        );
+
+        };
 
     });
 
 }
 
 
-function startJudgePhase() {
 
-    clearInterval(
-        Youryou.timer
+/* ==========================================================
+   SUBMIT ANSWER
+========================================================== */
+
+function submitYouryouAnswer(player) {
+
+    if (
+        Youryou.locked ||
+        Youryou.revealed ||
+        Youryou.gameOver
+    ) {
+        return;
+    }
+
+    const input = document.getElementById(
+        `arenaInput${player}`
     );
 
-    revealRound();
+    if (!input) return;
 
-    document.getElementById(
-        "p1Win"
-    ).disabled = false;
+    const answer = input.value.trim();
 
-    document.getElementById(
-        "p2Win"
-    ).disabled = false;
+    if (!answer) {
+        console.log("Empty answer");
+        return;
+    }
 
-    document.getElementById(
-        "tieWin"
-    ).disabled = false;
+    Youryou.submitted[player] = true;
+
+    console.log(
+        `Player ${player} submitted:`,
+        answer
+    );
+
+    // Accept the player's own wording.
+    // No exact matching or automatic rejection.
+
+    finishYouryouRound(player);
 
 }
 
 
+/* ==========================================================
+   FINISH ROUND
+========================================================== */
 
+function finishYouryouRound(player = 0) {
+
+    if (Youryou.revealed) return;
+
+    Youryou.revealed = true;
+    Youryou.locked = true;
+
+    clearInterval(Youryou.timer);
+
+    revealRound();
+
+    if (player === 1 || player === 2) {
+
+        // First player to submit wins the round.
+        awardRound(player);
+
+    } else {
+
+        // Time expired without a submission.
+        showYouryouResult(
+            "Time expired. Review the correct gist."
+        );
+
+    }
+
+    showYouryouNextButton();
+
+}
+
+
+/* ==========================================================
+   TIMER
+========================================================== */
+
+function startTimer() {
+
+    let timeLeft = 90;
+
+    const timerDisplay =
+        document.getElementById(
+            "youryouTimer"
+        );
+
+    if (timerDisplay) {
+        timerDisplay.textContent = timeLeft;
+    }
+
+    clearInterval(Youryou.timer);
+
+    Youryou.timer = setInterval(() => {
+
+        if (Youryou.revealed) {
+
+            clearInterval(Youryou.timer);
+            return;
+
+        }
+
+        timeLeft--;
+
+        if (timerDisplay) {
+            timerDisplay.textContent =
+                Math.max(0, timeLeft);
+        }
+
+        if (timeLeft <= 0) {
+
+            clearInterval(Youryou.timer);
+
+            finishYouryouRound(0, false);
+
+        }
+
+    }, 1000);
+
+}
 
 
 /* ==========================================================
@@ -3979,26 +4078,31 @@ function stopYouryouAudio() {
         try {
 
             Youryou.audio.pause();
-
             Youryou.audio.currentTime = 0;
 
-        } catch (e) {}
+        } catch (error) {
+
+            console.warn(error);
+
+        }
 
     }
 
 }
 
+
 function playYouryouAudio(file) {
 
     stopYouryouAudio();
 
-    Youryou.audio =
-        new Audio(file);
+    if (!file) return;
 
-    Youryou.audio.play()
-        .catch(() => {});
+    Youryou.audio = new Audio(file);
+
+    Youryou.audio.play().catch(() => {});
 
 }
+
 
 /* ==========================================================
    REPLAY
@@ -4006,18 +4110,16 @@ function playYouryouAudio(file) {
 
 function wireReplayButton() {
 
-    const btn =
+    const button =
         document.getElementById(
             "youryouReplayBtn"
         );
 
-    if (!btn) return;
+    if (!button) return;
 
-    btn.onclick = () => {
+    button.onclick = () => {
 
-        if (
-            Youryou.currentItem
-        ) {
+        if (Youryou.currentItem) {
 
             playYouryouAudio(
                 Youryou.currentItem.audio
@@ -4028,6 +4130,7 @@ function wireReplayButton() {
     };
 
 }
+
 
 /* ==========================================================
    HEALTH BARS
@@ -4045,63 +4148,44 @@ function updateHealthBars() {
             "fighter2Health"
         );
 
-    if (!p1 || !p2) return;
+    if (p1) {
 
-    p1.style.width =
-        (
-            Youryou.fighter1HP / 5
-        ) * 100 + "%";
+        p1.style.width =
+            Math.max(
+                0,
+                Youryou.fighter1HP / 5 * 100
+            ) + "%";
 
-    p2.style.width =
-        (
-            Youryou.fighter2HP / 5
-        ) * 100 + "%";
+    }
+
+    if (p2) {
+
+        p2.style.width =
+            Math.max(
+                0,
+                Youryou.fighter2HP / 5 * 100
+            ) + "%";
+
+    }
 
 }
+
 
 /* ==========================================================
-   TIMER
+   SAFE TEXT DISPLAY
 ========================================================== */
 
-function startTimer() {
+function escapeYouryouHTML(value) {
 
-    let timeLeft = 90;
-
-    const timer =
-        document.getElementById(
-            "youryouTimer"
-        );
-
-    timer.textContent =
-        timeLeft;
-
-    clearInterval(
-        Youryou.timer
-    );
-
-    Youryou.timer =
-        setInterval(() => {
-
-            timeLeft--;
-
-            timer.textContent =
-                timeLeft;
-
-            if (
-                timeLeft <= 0
-            ) {
-
-                clearInterval(
-                    Youryou.timer
-                );
-
-                startJudgePhase();
-
-            }
-
-        }, 1000);
+    return String(value ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
 
 }
+
 
 /* ==========================================================
    REVEAL
@@ -4119,41 +4203,36 @@ function revealRound() {
             "youryouRevealContent"
         );
 
+    if (!reveal || !content) return;
+
+    const item = Youryou.currentItem;
+
+    if (!item) return;
+
     const p1 =
         document.getElementById(
             "arenaInput1"
-        ).value.trim();
+        )?.value.trim() || "";
 
     const p2 =
         document.getElementById(
             "arenaInput2"
-        ).value.trim();
-
-    const p1Normalized =
-        normalizeYouryouInput(
-            p1
-        );
-
-    const p2Normalized =
-        normalizeYouryouInput(
-            p2
-        );
+        )?.value.trim() || "";
 
     const correctNormalized =
-        normalizeYouryouInput(
-            Youryou.currentItem.answer
-        );
+        normalizeYouryouInput(item.answer);
 
     content.innerHTML = `
 
-        <h2>Correct Gist</h2>
+        <h2>Correct Gist / Translation</h2>
 
         <div style="
             color:#7CFC00;
             font-size:26px;
             margin-bottom:20px;
+            white-space:pre-wrap;
         ">
-            ${Youryou.currentItem.answer || ""}
+            ${escapeYouryouHTML(item.answer)}
         </div>
 
         <hr>
@@ -4164,7 +4243,7 @@ function revealRound() {
             white-space:pre-wrap;
             margin-bottom:20px;
         ">
-            ${Youryou.currentItem.japanese || ""}
+            ${escapeYouryouHTML(item.japanese)}
         </div>
 
         <h3>Hiragana</h3>
@@ -4173,26 +4252,23 @@ function revealRound() {
             white-space:pre-wrap;
             margin-bottom:20px;
         ">
-            ${Youryou.currentItem.hiragana || ""}
+            ${escapeYouryouHTML(item.hiragana)}
         </div>
 
         <hr>
 
         <h3>Player 1</h3>
 
-        <div style="
-            margin-bottom:10px;
-        ">
-            ${p1 || "(blank)"}
+        <div style="margin-bottom:10px;">
+            ${escapeYouryouHTML(p1 || "(blank)")}
         </div>
 
         <details>
-            <summary>
-                Normalized
-            </summary>
-
+            <summary>Normalized</summary>
             <div>
-                ${p1Normalized || "(blank)"}
+                ${escapeYouryouHTML(
+                    normalizeYouryouInput(p1) || "(blank)"
+                )}
             </div>
         </details>
 
@@ -4200,19 +4276,16 @@ function revealRound() {
 
         <h3>Player 2</h3>
 
-        <div style="
-            margin-bottom:10px;
-        ">
-            ${p2 || "(blank)"}
+        <div style="margin-bottom:10px;">
+            ${escapeYouryouHTML(p2 || "(blank)")}
         </div>
 
         <details>
-            <summary>
-                Normalized
-            </summary>
-
+            <summary>Normalized</summary>
             <div>
-                ${p2Normalized || "(blank)"}
+                ${escapeYouryouHTML(
+                    normalizeYouryouInput(p2) || "(blank)"
+                )}
             </div>
         </details>
 
@@ -4221,15 +4294,88 @@ function revealRound() {
         <h3>Expected Normalized Answer</h3>
 
         <div>
-            ${correctNormalized || ""}
+            ${escapeYouryouHTML(correctNormalized)}
         </div>
+
+        <div
+            id="youryouResultMessage"
+            style="
+                margin-top:20px;
+                font-size:22px;
+                font-weight:bold;
+            "
+        ></div>
+
+        <button
+            type="button"
+            id="youryouNextBtn"
+            style="
+                display:none;
+                margin-top:20px;
+                padding:12px 24px;
+                background:#16a34a;
+                color:white;
+                border:none;
+                border-radius:8px;
+                cursor:pointer;
+                font-size:18px;
+            "
+        >
+            Next Round
+        </button>
 
     `;
 
-    reveal.style.display =
-        "block";
+    reveal.style.display = "block";
 
 }
+
+
+/* ==========================================================
+   RESULT MESSAGE
+========================================================== */
+
+function showYouryouResult(message) {
+
+    const result =
+        document.getElementById(
+            "youryouResultMessage"
+        );
+
+    if (result) {
+        result.textContent = message;
+    }
+
+}
+
+
+/* ==========================================================
+   NEXT BUTTON
+========================================================== */
+
+function showYouryouNextButton() {
+
+    const button =
+        document.getElementById(
+            "youryouNextBtn"
+        );
+
+    if (!button) return;
+
+    button.style.display = "inline-block";
+
+    button.disabled = Youryou.gameOver;
+
+    button.onclick = () => {
+
+        if (!Youryou.gameOver) {
+            nextRound();
+        }
+
+    };
+
+}
+
 
 /* ==========================================================
    PUNCH ANIMATION
@@ -4238,34 +4384,22 @@ function revealRound() {
 function playPunchAnimation(player) {
 
     const fighter1 =
-        document.getElementById(
-            "fighter1"
-        );
+        document.getElementById("fighter1");
 
     const fighter2 =
-        document.getElementById(
-            "fighter2"
-        );
+        document.getElementById("fighter2");
+
+    if (!fighter1 || !fighter2) return;
 
     if (player === 1) {
 
-        fighter1.classList.add(
-            "punchLeft"
-        );
-
-        fighter2.classList.add(
-            "hit"
-        );
+        fighter1.classList.add("punchLeft");
+        fighter2.classList.add("hit");
 
     } else {
 
-        fighter2.classList.add(
-            "punchRight"
-        );
-
-        fighter1.classList.add(
-            "hit"
-        );
+        fighter2.classList.add("punchRight");
+        fighter1.classList.add("hit");
 
     }
 
@@ -4285,35 +4419,34 @@ function playPunchAnimation(player) {
 
 }
 
+
 /* ==========================================================
-   JUDGE
+   AUTOMATIC ROUND AWARD
 ========================================================== */
 
 function awardRound(player) {
 
-    if (Youryou.locked) {
-        return;
-    }
-
-    Youryou.locked = true;
-
-    clearInterval(
-        Youryou.timer
-    );
-
     if (player === 1) {
 
-        Youryou.fighter2HP--;
+        Youryou.fighter2HP =
+            Math.max(0, Youryou.fighter2HP - 1);
 
         playPunchAnimation(1);
 
-    }
+        showYouryouResult(
+            "Player 1 wins the round!"
+        );
 
-    if (player === 2) {
+    } else if (player === 2) {
 
-        Youryou.fighter1HP--;
+        Youryou.fighter1HP =
+            Math.max(0, Youryou.fighter1HP - 1);
 
         playPunchAnimation(2);
+
+        showYouryouResult(
+            "Player 2 wins the round!"
+        );
 
     }
 
@@ -4323,6 +4456,7 @@ function awardRound(player) {
 
 }
 
+
 /* ==========================================================
    KO
 ========================================================== */
@@ -4330,53 +4464,37 @@ function awardRound(player) {
 function checkKO() {
 
     const f1 =
-        document.getElementById(
-            "fighter1"
-        );
+        document.getElementById("fighter1");
 
     const f2 =
-        document.getElementById(
-            "fighter2"
+        document.getElementById("fighter2");
+
+    if (Youryou.fighter1HP <= 0) {
+
+        Youryou.gameOver = true;
+
+        f1?.classList.add("knockout");
+        f2?.classList.add("victory");
+
+        showYouryouResult(
+            "KNOCKOUT! Player 2 wins!"
         );
 
-    if (
-        Youryou.fighter1HP <= 0
-    ) {
+    } else if (Youryou.fighter2HP <= 0) {
 
-        f1.classList.add(
-            "knockout"
+        Youryou.gameOver = true;
+
+        f2?.classList.add("knockout");
+        f1?.classList.add("victory");
+
+        showYouryouResult(
+            "KNOCKOUT! Player 1 wins!"
         );
-
-        f2.classList.add(
-            "victory"
-        );
-
-        return;
 
     }
-
-    if (
-        Youryou.fighter2HP <= 0
-    ) {
-
-        f2.classList.add(
-            "knockout"
-        );
-
-        f1.classList.add(
-            "victory"
-        );
-
-        return;
-
-    }
-
-    setTimeout(
-        nextRound,
-        1250
-    );
 
 }
+
 
 /* ==========================================================
    NEXT ROUND
@@ -4384,37 +4502,60 @@ function checkKO() {
 
 function nextRound() {
 
-    document.getElementById(
-        "p1Win"
-    ).disabled = true;
+    if (Youryou.gameOver) return;
 
-    document.getElementById(
-        "p2Win"
-    ).disabled = true;
-
-    document.getElementById(
-        "tieWin"
-    ).disabled = true;
+    clearInterval(Youryou.timer);
 
     Youryou.locked = false;
+    Youryou.revealed = false;
 
-    clearInterval(
-        Youryou.timer
-    );
+    Youryou.submitted = {
+        1: false,
+        2: false
+    };
 
-    document.getElementById(
-        "youryouReveal"
-    ).style.display = "none";
+    Youryou.results = {
+        1: false,
+        2: false
+    };
 
-    document.getElementById(
-        "arenaInput1"
-    ).value = "";
+    const reveal =
+        document.getElementById(
+            "youryouReveal"
+        );
 
-    document.getElementById(
-        "arenaInput2"
-    ).value = "";
+    if (reveal) {
+        reveal.style.display = "none";
+    }
 
-    Youryou.round++;
+    [1, 2].forEach(player => {
+
+        const input =
+            document.getElementById(
+                `arenaInput${player}`
+            );
+
+        if (input) {
+
+            input.value = "";
+            input.readOnly = false;
+
+        }
+
+    });
+
+    // Disable old manual judging buttons.
+    ["p1Win", "p2Win", "tieWin"].forEach(id => {
+
+        const button =
+            document.getElementById(id);
+
+        if (button) {
+            button.disabled = true;
+            button.style.display = "none";
+        }
+
+    });
 
     if (
         !Youryou.dataset ||
@@ -4426,7 +4567,10 @@ function nextRound() {
         );
 
         return;
+
     }
+
+    Youryou.round++;
 
     Youryou.currentItem =
         Youryou.dataset[
@@ -4436,8 +4580,6 @@ function nextRound() {
             )
         ];
 
-    stopYouryouAudio();
-
     playYouryouAudio(
         Youryou.currentItem.audio
     );
@@ -4446,28 +4588,6 @@ function nextRound() {
 
 }
 
-/* ==========================================================
-   JUDGE BUTTONS
-========================================================== */
-
-function wireJudgeButtons() {
-
-    document.getElementById(
-        "p1Win"
-    ).onclick =
-        () => awardRound(1);
-
-    document.getElementById(
-        "p2Win"
-    ).onclick =
-        () => awardRound(2);
-
-    document.getElementById(
-        "tieWin"
-    ).onclick =
-        () => nextRound();
-
-}
 
 /* ==========================================================
    START
@@ -4484,10 +4604,7 @@ function startYouryou() {
         "items"
     );
 
-    if (
-        !Youryou.dataset ||
-        Youryou.dataset.length === 0
-    ) {
+    if (!Youryou.dataset.length) {
 
         console.error(
             "Youryou dataset is empty."
@@ -4500,51 +4617,25 @@ function startYouryou() {
     Youryou.round = 0;
 
     Youryou.locked = false;
+    Youryou.revealed = false;
+    Youryou.gameOver = false;
 
     Youryou.fighter1HP = 5;
     Youryou.fighter2HP = 5;
 
-    clearInterval(
-        Youryou.timer
-    );
+    clearInterval(Youryou.timer);
 
     stopYouryouAudio();
 
     wireReplayButton();
-
-    wireJudgeButtons();
-
     wireYouryouInputs();
 
     updateHealthBars();
 
-    document.getElementById(
-        "arenaInput1"
-    ).value = "";
-
-    document.getElementById(
-        "arenaInput2"
-    ).value = "";
-
-    document.getElementById(
-        "youryouReveal"
-    ).style.display = "none";
-
-    document.getElementById(
-        "p1Win"
-    ).disabled = true;
-
-    document.getElementById(
-        "p2Win"
-    ).disabled = true;
-
-    document.getElementById(
-        "tieWin"
-    ).disabled = true;
-
     nextRound();
 
 }
+
 
 /* ==========================================================
    AUTO START
