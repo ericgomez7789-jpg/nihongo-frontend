@@ -22,7 +22,18 @@ const awaseruHonyaku = [
     "He maintained his calm in the face of danger.",
     "Even when faced with danger, he stayed composed.",
     "He managed to keep a cool head despite the dangerous circumstances.",
-    "He remained collected and did not lose his calm despite the danger."
+    "He remained collected and did not lose his calm despite the danger.",
+
+    "He stayed calm.",
+    "He didn't panic.",
+    "He kept his cool.",
+    "Calm despite danger.",
+    "Stayed calm in danger.",
+    "He remained composed.",
+    "He was calm despite the danger.",
+    "He kept calm under pressure.",
+    "He didn't lose his cool.",
+    "He stayed calm in a dangerous situation."
   ],
 
   gistConcepts: [
@@ -92,7 +103,18 @@ const awaseruHonyaku = [
     "He happened not to appear on that specific day.",
     "On that particular day, he unexpectedly failed to show up.",
     "He did not come out on that day of all days.",
-    "For once, he was nowhere to be seen on that particular day."
+    "For once, he was nowhere to be seen on that particular day.",
+
+    "He didn't show up that day.",
+    "He didn't come that day.",
+    "He was absent that day.",
+    "He never showed up that day.",
+    "He didn't appear that day.",
+    "He didn't turn up that day.",
+    "He was missing that day.",
+    "He didn't come out that day.",
+    "He failed to show up that day.",
+    "That day he didn't show up."
   ],
 
   gistConcepts: [
@@ -159,7 +181,18 @@ const awaseruHonyaku = [
     "I went back to that town after a ten-year absence.",
     "I revisited the town after not going there for ten years.",
     "After a decade away, I finally visited that town again.",
-    "I made my first visit to that town in ten years."
+    "I made my first visit to that town in ten years.",
+
+    "I returned after ten years.",
+    "I visited again after ten years.",
+    "Back in town after ten years.",
+    "I revisited the town.",
+    "I returned to town after a decade.",
+    "Ten years since my last visit.",
+    "I went back after ten years.",
+    "I visited the town again after a decade.",
+    "I hadn't visited in ten years.",
+    "Back after a decade."
   ],
 
   gistConcepts: [
@@ -227,7 +260,18 @@ const awaseruHonyaku = [
     "While watching TV, I was eating something sweet.",
     "I snacked while I watched television.",
     "I was enjoying some treats while watching TV.",
-    "I was eating sweets and watching television simultaneously."
+    "I was eating sweets and watching television simultaneously.",
+
+    "Eating snacks while watching TV.",
+    "I ate snacks watching TV.",
+    "Snacking while watching television.",
+    "I watched TV and ate snacks.",
+    "Eating sweets while watching TV.",
+    "I was snacking in front of the TV.",
+    "I had snacks while watching TV.",
+    "Watching TV while eating snacks.",
+    "I ate treats while watching television.",
+    "TV and snacks at the same time."
   ],
 
   gistConcepts: [
@@ -296,7 +340,18 @@ const awaseruHonyaku = [
     "Following exercise, he was absolutely dripping with sweat.",
     "He became thoroughly sweaty after exercising.",
     "After physical activity, he was drenched from sweating.",
-    "He was completely sweat-soaked after his workout."
+    "He was completely sweat-soaked after his workout.",
+
+    "He was drenched in sweat.",
+    "Sweaty after exercising.",
+    "He was soaked in sweat.",
+    "He was sweating heavily after exercise.",
+    "He was covered in sweat.",
+    "He was dripping with sweat.",
+    "He was very sweaty after working out.",
+    "Drenched after his workout.",
+    "He was soaked after exercising.",
+    "He was sweating a lot after exercise."
   ],
 
   gistConcepts: [
@@ -365,7 +420,18 @@ const awaseruHonyaku = [
     "It was ultimately decided that only one parcel would be delivered.",
     "In the end, only a single package was expected to arrive.",
     "Ultimately, things worked out so that just one package would be delivered.",
-    "The final outcome was that only one parcel would arrive."
+    "The final outcome was that only one parcel would arrive.",
+
+    "Only one package would arrive.",
+    "Just one package in the end.",
+    "Only one parcel was coming.",
+    "One package would be delivered.",
+    "Only one delivery in the end.",
+    "Just one parcel would arrive.",
+    "Only one package ended up coming.",
+    "In the end, just one package.",
+    "One package was expected.",
+    "Ultimately, only one parcel."
   ],
 
   gistConcepts: [
@@ -435,7 +501,18 @@ const awaseruHonyaku = [
     "I lack sufficient practice, so winning is out of reach and I keep losing.",
     "I never win my matches because I have not practiced nearly enough.",
     "I am nowhere near ready to win because I do not train enough and always lose.",
-    "My practice is insufficient, so I lose whenever I compete instead of winning."
+    "My practice is insufficient, so I lose whenever I compete instead of winning.",
+
+    "I lose because I don't practice enough.",
+    "Not enough practice, so I lose.",
+    "I always lose my matches.",
+    "I can't win without enough practice.",
+    "I keep losing because I don't train enough.",
+    "Winning is impossible without practice.",
+    "I don't practice enough to win.",
+    "I lose every time I compete.",
+    "Too little training, too many losses.",
+    "I never win because I barely practice."
   ],
 
   gistConcepts: [
@@ -507,7 +584,18 @@ const awaseruHonyaku = [
     "I am uncertain whether I could defend myself if someone suddenly came at me.",
     "If someone unexpectedly attacked me with determination, I would not know whether I could protect myself.",
     "I am not sure I could defend myself if someone suddenly launched an attack.",
-    "If someone abruptly decided to attack me, I would be unsure of my ability to protect myself."
+    "If someone abruptly decided to attack me, I would be unsure of my ability to protect myself.",
+
+    "I might not defend myself.",
+    "I don't know if I could defend myself.",
+    "Unsure if I could protect myself.",
+    "I might not handle a sudden attack.",
+    "I don't know if I could stop an attacker.",
+    "I might not protect myself if attacked.",
+    "Not sure I could defend against an attack.",
+    "I don't know if I could defend against a sudden attack.",
+    "Someone could attack, and I might not defend myself.",
+    "I'm unsure I could protect myself from an attacker."
   ],
 
   gistConcepts: [
@@ -578,7 +666,18 @@ const awaseruHonyaku = [
     "My cat is practically family to me, and I adore it.",
     "I care deeply for my cat and see it as part of my family.",
     "I spoil my cat with affection because it is like family.",
-    "I am very fond of my cat and think of it as a member of the family."
+    "I am very fond of my cat and think of it as a member of the family.",
+
+    "My cat is family.",
+    "I love my cat like family.",
+    "My cat is like family.",
+    "I adore my cat.",
+    "I treat my cat like family.",
+    "My cat is part of the family.",
+    "I cherish my cat like family.",
+    "My cat means a lot to me.",
+    "I love my cat dearly.",
+    "My cat is practically family."
   ],
 
   gistConcepts: [
@@ -648,7 +747,18 @@ const awaseruHonyaku = [
     "I plan to go to the gathering only after the rain has stopped.",
     "I intend to hold off on leaving for the gathering until the rain clears.",
     "I am going to wait until it stops raining before going to the gathering.",
-    "My plan is to wait for the rain to end before attending the gathering."
+    "My plan is to wait for the rain to end before attending the gathering.",
+
+    "I'll wait until the rain stops.",
+    "Waiting for the rain before going.",
+    "I'll go when the rain stops.",
+    "I'll wait for the rain to end.",
+    "Waiting until it stops raining.",
+    "I'll attend after the rain stops.",
+    "I'll wait before going to the gathering.",
+    "I'll leave once the rain stops.",
+    "I'll go to the gathering after the rain.",
+    "Wait for the rain, then go."
   ],
 
   gistConcepts: [
@@ -697,6 +807,17 @@ const awaseruHonyaku = [
   ]
 },
 
+// Keep your existing honyaku11 and subsequent objects here.
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -711,7 +832,7 @@ const awaseruHonyaku = [
 
 {
   id: "honyaku11",
-  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru11.wav",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru11",
 
   japanese: "君の年頃では、もっと分別があって然るべきだ。",
   hiragana: "きみ の としごろ では、もっと ふんべつ が あって しかるべき だ。",
@@ -732,7 +853,18 @@ const awaseruHonyaku = [
     "At your stage in life, you should demonstrate greater maturity and judgment.",
     "You are old enough to know better.",
     "A person your age should exercise better judgment.",
-    "You should have developed more discretion by your age."
+    "You should have developed more discretion by your age.",
+
+    "You should know better.",
+    "Act your age.",
+    "You need better judgment.",
+    "Be more sensible.",
+    "You should be more mature.",
+    "Use better judgment.",
+    "You're old enough to know better.",
+    "You need more common sense.",
+    "At your age, be wiser.",
+    "You should show more maturity."
   ],
 
   gistConcepts: [
@@ -805,7 +937,18 @@ const awaseruHonyaku = [
     "It is drizzling softly.",
     "A gentle drizzle is falling.",
     "The rain is falling quietly and steadily.",
-    "It is raining lightly and softly."
+    "It is raining lightly and softly.",
+
+    "It's drizzling.",
+    "Light rain.",
+    "Gentle rain.",
+    "It's raining lightly.",
+    "Soft rainfall.",
+    "A light drizzle.",
+    "It's raining softly.",
+    "The rain is gentle.",
+    "A soft drizzle.",
+    "It's lightly raining."
   ],
 
   gistConcepts: [
@@ -874,7 +1017,18 @@ const awaseruHonyaku = [
     "The stars are shimmering.",
     "The stars are sparkling brightly.",
     "The stars are gleaming and twinkling.",
-    "The stars are shining with a sparkling light."
+    "The stars are shining with a sparkling light.",
+
+    "Stars are shining.",
+    "Twinkling stars.",
+    "The stars sparkle.",
+    "Stars are glittering.",
+    "The stars shine brightly.",
+    "Sparkling stars.",
+    "Stars are twinkling.",
+    "The stars shimmer.",
+    "Bright shining stars.",
+    "The stars are glowing."
   ],
 
   gistConcepts: [
@@ -942,7 +1096,18 @@ const awaseruHonyaku = [
     "A gentle rustling sound comes from the leaves in the wind.",
     "The leaves whisper softly as they are blown by the breeze.",
     "The wind blows through the leaves, making them rustle quietly.",
-    "The leaves make a light swishing sound in the wind."
+    "The leaves make a light swishing sound in the wind.",
+
+    "Leaves rustling in the wind.",
+    "The leaves rustle.",
+    "Rustling leaves.",
+    "The wind rustles the leaves.",
+    "Leaves make a soft sound.",
+    "The leaves swish in the breeze.",
+    "Soft rustling leaves.",
+    "Leaves rustle gently.",
+    "The leaves whisper in the wind.",
+    "Wind blowing through leaves."
   ],
 
   gistConcepts: [
@@ -1012,7 +1177,18 @@ const awaseruHonyaku = [
     "Rain is pouring down hard.",
     "It is raining very hard.",
     "The rain is falling heavily.",
-    "A strong downpour of rain is falling."
+    "A strong downpour of rain is falling.",
+
+    "Heavy rain.",
+    "It's pouring.",
+    "It's raining hard.",
+    "A heavy downpour.",
+    "Pouring rain.",
+    "It's raining heavily.",
+    "Rain is pouring.",
+    "A strong downpour.",
+    "The rain is intense.",
+    "It's pouring outside."
   ],
 
   gistConcepts: [
@@ -1081,7 +1257,18 @@ const awaseruHonyaku = [
     "The snow is falling in a fluttering motion.",
     "Snowflakes are softly dancing through the air.",
     "The snow is lightly drifting down from the sky.",
-    "Snowflakes are fluttering gently as they fall."
+    "Snowflakes are fluttering gently as they fall.",
+
+    "Snow is falling gently.",
+    "Fluttering snowflakes.",
+    "Snowflakes drifting down.",
+    "The snow is falling softly.",
+    "Snow is floating down.",
+    "Gentle snowfall.",
+    "Snowflakes are falling.",
+    "The snow drifts down.",
+    "Snowflakes dancing in the air.",
+    "Softly falling snow."
   ],
 
   gistConcepts: [
@@ -1150,7 +1337,18 @@ const awaseruHonyaku = [
     "The grass is moving in a gentle swaying motion.",
     "The grass is softly waving.",
     "The blades of grass are gently shifting back and forth.",
-    "The grass is swaying slowly and rhythmically."
+    "The grass is swaying slowly and rhythmically.",
+
+    "Grass swaying.",
+    "The grass moves gently.",
+    "Swaying grass.",
+    "The grass is waving.",
+    "Grass moving back and forth.",
+    "The grass sways.",
+    "The grass is rocking gently.",
+    "Grass moving softly.",
+    "The grass waves slowly.",
+    "The grass sways back and forth."
   ],
 
   gistConcepts: [
@@ -1218,7 +1416,18 @@ const awaseruHonyaku = [
     "The breeze is blowing softly.",
     "The wind is moving gently.",
     "A mild wind is blowing.",
-    "A soft breeze is flowing through the air."
+    "A soft breeze is flowing through the air.",
+
+    "Gentle breeze.",
+    "Soft wind.",
+    "A light breeze.",
+    "The wind blows softly.",
+    "A gentle wind.",
+    "Light wind blowing.",
+    "The breeze is gentle.",
+    "Softly blowing wind.",
+    "A mild breeze.",
+    "The wind is light."
   ],
 
   gistConcepts: [
@@ -1287,7 +1496,18 @@ const awaseruHonyaku = [
     "Waves surge and splash along the shoreline.",
     "The waves crash and splash against the beach.",
     "At the water's edge, waves roll in with splashing sounds.",
-    "The waves wash ashore with a loud splashing sound."
+    "The waves wash ashore with a loud splashing sound.",
+
+    "Waves crashing on shore.",
+    "The waves splash.",
+    "Waves hitting the beach.",
+    "The waves crash ashore.",
+    "Waves washing onto shore.",
+    "The waves roll in.",
+    "Waves splashing at the shore.",
+    "The sea waves crash.",
+    "Waves hitting the shoreline.",
+    "The waves splash against the beach."
   ],
 
   gistConcepts: [
@@ -1358,7 +1578,18 @@ const awaseruHonyaku = [
     "The waterfall rushed down with a thunderous sound.",
     "The waterfall poured down with a deep, powerful roar.",
     "The water thundered down the falls with a mighty rumble.",
-    "The waterfall came rushing down loudly and forcefully."
+    "The waterfall came rushing down loudly and forcefully.",
+
+    "The waterfall roars.",
+    "Roaring waterfall.",
+    "Water rushing down loudly.",
+    "The waterfall crashes down.",
+    "Waterfall roaring loudly.",
+    "The falls thunder down.",
+    "The waterfall rushes down.",
+    "Loud rushing waterfall.",
+    "Water crashing down the falls.",
+    "The waterfall thunders."
   ],
 
   gistConcepts: [
@@ -1416,6 +1647,15 @@ const awaseruHonyaku = [
 
 
 
+
+
+
+
+
+
+
+
+
 {
   id: "honyaku21",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru21.wav",
@@ -1439,7 +1679,18 @@ const awaseruHonyaku = [
     "Someone slammed the door closed with a loud noise.",
     "The door was banged shut forcefully.",
     "He closed the door violently, making a loud bang.",
-    "The door slammed shut with a sharp banging sound."
+    "The door slammed shut with a sharp banging sound.",
+
+    "He slammed the door.",
+    "The door slammed shut.",
+    "Door slammed loudly.",
+    "He banged the door shut.",
+    "The door closed with a bang.",
+    "A loud door slam.",
+    "Someone slammed the door.",
+    "The door was slammed.",
+    "He shut the door hard.",
+    "The door banged shut."
   ],
 
   gistConcepts: [
@@ -1505,7 +1756,18 @@ const awaseruHonyaku = [
     "The flame on the candle is gently flickering.",
     "The candle flame is wavering back and forth.",
     "The candlelight is trembling and flickering.",
-    "The flame of the candle dances gently."
+    "The flame of the candle dances gently.",
+
+    "Candle flame flickering.",
+    "The candle flickers.",
+    "The flame flickers.",
+    "Flickering candlelight.",
+    "The candle flame moves.",
+    "The flame wavers.",
+    "The candlelight dances.",
+    "A flickering flame.",
+    "The candle flame trembles.",
+    "The flame dances gently."
   ],
 
   gistConcepts: [
@@ -1571,7 +1833,18 @@ const awaseruHonyaku = [
     "I was playfully splashing ocean water at the water's edge.",
     "I was making splashes with seawater along the beach.",
     "At the seaside, I was splashing the water about.",
-    "I was splashing ocean water upward while standing near the shore."
+    "I was splashing ocean water upward while standing near the shore.",
+
+    "I splashed seawater.",
+    "Splashing water at the beach.",
+    "I was splashing at the shore.",
+    "Splashing ocean water.",
+    "I splashed water by the sea.",
+    "I was playing in the seawater.",
+    "Splashing water near shore.",
+    "I splashed water around.",
+    "I was splashing at the beach.",
+    "Seawater splashing at the shore."
   ],
 
   gistConcepts: [
@@ -1640,7 +1913,18 @@ const awaseruHonyaku = [
     "The bath is giving off thick, billowing steam.",
     "Clouds of steam are steadily rising from the hot bath.",
     "Steam rises from the bathtub in thick, rolling clouds.",
-    "The hot bath produces dense clouds of rising steam."
+    "The hot bath produces dense clouds of rising steam.",
+
+    "Steam rising from the bath.",
+    "The bath is steaming.",
+    "Steam billowing upward.",
+    "Thick steam from the bathtub.",
+    "Steam rises from the water.",
+    "The bath gives off steam.",
+    "Clouds of steam rising.",
+    "Hot steam rising.",
+    "Steam coming from the bath.",
+    "The bathtub is steaming."
   ],
 
   gistConcepts: [
@@ -1710,7 +1994,18 @@ const awaseruHonyaku = [
     "Water is dripping steadily from the saturated clothing.",
     "Droplets are falling from clothes that are completely wet.",
     "The drenched garments are dripping with water.",
-    "Water keeps dripping off the thoroughly soaked clothes."
+    "Water keeps dripping off the thoroughly soaked clothes.",
+
+    "Wet clothes dripping water.",
+    "Water dripping from clothes.",
+    "The clothes are soaked.",
+    "Dripping wet clothes.",
+    "Water drops from wet clothes.",
+    "The clothes are dripping.",
+    "Soaked clothes dripping.",
+    "Water falling from clothes.",
+    "The clothes are drenched.",
+    "Droplets dripping from clothes."
   ],
 
   gistConcepts: [
@@ -1781,7 +2076,18 @@ const awaseruHonyaku = [
     "The sun starts shining with a calm, gentle warmth.",
     "Soft, warm sunshine begins to appear.",
     "The sunlight starts glowing serenely.",
-    "The sun begins to shine in a mild and peaceful way."
+    "The sun begins to shine in a mild and peaceful way.",
+
+    "Warm sunlight.",
+    "The sun shines gently.",
+    "Soft sunshine.",
+    "The sunlight is warm.",
+    "Gentle sunlight.",
+    "The sun begins shining.",
+    "Warm sunshine appears.",
+    "The sun glows softly.",
+    "Peaceful sunshine.",
+    "The sunlight shines softly."
   ],
 
   gistConcepts: [
@@ -1854,7 +2160,18 @@ const awaseruHonyaku = [
     "A sudden flash of lightning occurred.",
     "Lightning flashed brightly in a split second.",
     "A bright flash of lightning appeared without warning.",
-    "Lightning suddenly illuminated the sky."
+    "Lightning suddenly illuminated the sky.",
+
+    "Lightning flashed.",
+    "A lightning flash.",
+    "Sudden lightning.",
+    "Lightning lit up the sky.",
+    "A quick lightning flash.",
+    "Lightning flashed suddenly.",
+    "A bright lightning flash.",
+    "Lightning appeared instantly.",
+    "Lightning flashed quickly.",
+    "A sudden flash."
   ],
 
   gistConcepts: [
@@ -1923,7 +2240,18 @@ const awaseruHonyaku = [
     "Thunder rolled through the sky.",
     "A low, rumbling sound of thunder echoed.",
     "Thunder sounded with a deep rumble.",
-    "The sound of thunder rolled and rumbled."
+    "The sound of thunder rolled and rumbled.",
+
+    "Thunder rumbled.",
+    "Rumbling thunder.",
+    "The thunder rolled.",
+    "A loud thunder rumble.",
+    "Thunder made noise.",
+    "The sky rumbled with thunder.",
+    "Thunder was rumbling.",
+    "A deep thunder sound.",
+    "The thunder echoed.",
+    "Thunder rolling loudly."
   ],
 
   gistConcepts: [
@@ -1991,7 +2319,18 @@ const awaseruHonyaku = [
     "Are your study preparations complete?",
     "Have you finished getting ready to study?",
     "Are you all set to begin studying?",
-    "Have you made the necessary preparations for studying?"
+    "Have you made the necessary preparations for studying?",
+
+    "Ready to study?",
+    "Are you prepared?",
+    "Ready for studying?",
+    "All set to study?",
+    "Have you prepared?",
+    "Are you ready for your studies?",
+    "Prepared for schoolwork?",
+    "Ready to begin studying?",
+    "Are you set to study?",
+    "Study preparations done?"
   ],
 
   gistConcepts: [
@@ -2059,7 +2398,18 @@ const awaseruHonyaku = [
     "I want you to get everything ready for studying.",
     "I would appreciate it if you prepared to study.",
     "I want you to make sure you are ready to begin studying.",
-    "I would like you to complete your study preparations."
+    "I would like you to complete your study preparations.",
+
+    "Get ready to study.",
+    "Please prepare to study.",
+    "I want you ready to study.",
+    "Prepare for studying.",
+    "I want you to get ready.",
+    "Please get ready for your studies.",
+    "You should prepare to study.",
+    "Get prepared for studying.",
+    "I want you prepared.",
+    "Please prepare for your schoolwork."
   ],
 
   gistConcepts: [
@@ -2126,7 +2476,18 @@ const awaseruHonyaku = [
     "Who made the light come on?",
     "Who was the person who lit the light?",
     "Who caused the light to shine?",
-    "Who was responsible for turning on the light?"
+    "Who was responsible for turning on the light?",
+
+    "Who turned it on?",
+    "Who switched on the light?",
+    "Who lit it?",
+    "Who made the light shine?",
+    "Who turned the lights on?",
+    "Who switched the lights on?",
+    "Who illuminated it?",
+    "Who made the light come on?",
+    "Who turned on the lights?",
+    "Who lit up the room?"
   ],
 
   gistConcepts: [
@@ -2182,6 +2543,16 @@ const awaseruHonyaku = [
 
 
 
+
+
+
+
+
+
+
+
+
+
 {
   id: "honyaku32",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru32.wav",
@@ -2205,7 +2576,18 @@ const awaseruHonyaku = [
     "The water started gushing out, became a smooth flow, and finally trickled from the faucet.",
     "At first, water burst out of the tap, then ran gently, and eventually became a weak trickle.",
     "The faucet produced a powerful stream of water that gradually weakened until only a trickle remained.",
-    "Water rushed out of the faucet, gradually settled into a smooth flow, and eventually slowed to a thin stream."
+    "Water rushed out of the faucet, gradually settled into a smooth flow, and eventually slowed to a thin stream.",
+
+    "The faucet went from gushing to trickling.",
+    "Water gushed out, then slowed to a trickle.",
+    "The tap started strong, then slowed down.",
+    "The water flow gradually weakened.",
+    "Water rushed out before slowing down.",
+    "The faucet's strong flow became a trickle.",
+    "The water started gushing and ended trickling.",
+    "The tap water slowed from a gush to a trickle.",
+    "Water flowed strongly, then gently, then trickled.",
+    "The faucet water gradually slowed to a trickle."
   ],
 
   gistConcepts: [
@@ -2275,7 +2657,18 @@ const awaseruHonyaku = [
     "I will join you on the trip if you are determined that I should.",
     "If you insist strongly enough, I'll come along on the journey.",
     "I'll go on the trip together with you if you really want me to.",
-    "If you are adamant about it, I will accompany you on your travels."
+    "If you are adamant about it, I will accompany you on your travels.",
+
+    "If you insist, I'll come along.",
+    "I'll travel with you if you insist.",
+    "If you really want, I'll go with you.",
+    "I'll join your trip if you insist.",
+    "I'll go along if you insist.",
+    "If you insist, we'll travel together.",
+    "I'll accompany you if you insist.",
+    "If you really insist, I'll join you.",
+    "I'll come on the trip if you insist.",
+    "If you insist, I'll travel with you."
   ],
 
   gistConcepts: [
@@ -2346,7 +2739,18 @@ const awaseruHonyaku = [
     "The clothing is spread haphazardly throughout the room.",
     "There are clothes scattered in every part of the room.",
     "The room is messy, with clothes strewn everywhere.",
-    "Clothing is scattered randomly all across the room."
+    "Clothing is scattered randomly all across the room.",
+
+    "Clothes everywhere in the room.",
+    "The room is full of scattered clothes.",
+    "Clothes are all over the floor.",
+    "The clothes are everywhere.",
+    "The room is messy with clothes.",
+    "Clothing scattered around the room.",
+    "Clothes lying everywhere.",
+    "The room has clothes all over.",
+    "Clothes are strewn around.",
+    "Messy clothes throughout the room."
   ],
 
   gistConcepts: [
@@ -2414,7 +2818,18 @@ const awaseruHonyaku = [
     "We're already here together, so why not play a game of tag?",
     "Since we're spending time together, would you like to play tag?",
     "While we're together, how about a game of tag?",
-    "Since we have the opportunity to be together, let's play tag."
+    "Since we have the opportunity to be together, let's play tag.",
+
+    "Let's play tag.",
+    "Shall we play tag?",
+    "How about playing tag?",
+    "We're together, so let's play tag.",
+    "Why don't we play tag?",
+    "Want to play tag?",
+    "Let's play tag together.",
+    "Since we're here, let's play tag.",
+    "We should play tag.",
+    "How about a game of tag?"
   ],
 
   gistConcepts: [
@@ -2483,7 +2898,18 @@ const awaseruHonyaku = [
     "Whenever you face a mirror, your reflection is clearly visible.",
     "You can always see yourself clearly when looking in a mirror.",
     "Looking into a mirror allows you to see your own image clearly.",
-    "Your reflection is always clearly shown when you look into a mirror."
+    "Your reflection is always clearly shown when you look into a mirror.",
+
+    "I can see myself clearly in the mirror.",
+    "The mirror shows my reflection.",
+    "You can see yourself in a mirror.",
+    "My reflection is clear.",
+    "The mirror reflects my image.",
+    "I see my reflection clearly.",
+    "A clear reflection in the mirror.",
+    "The mirror shows me clearly.",
+    "Your reflection appears clearly.",
+    "I can clearly see my reflection."
   ],
 
   gistConcepts: [
@@ -2551,7 +2977,18 @@ const awaseruHonyaku = [
     "It was clearly a fragile bottle, and it broke into countless pieces when it hit the ground.",
     "The bottle seemed very breakable, so it shattered the moment it fell.",
     "The delicate-looking bottle immediately broke into pieces after being dropped.",
-    "The bottle looked as though it would break easily, and it shattered upon falling."
+    "The bottle looked as though it would break easily, and it shattered upon falling.",
+
+    "The fragile bottle shattered when it fell.",
+    "The bottle broke after falling.",
+    "The bottle shattered on impact.",
+    "A fragile bottle broke into pieces.",
+    "The bottle smashed when dropped.",
+    "The bottle shattered immediately.",
+    "It fell and broke into pieces.",
+    "The bottle was fragile and shattered.",
+    "The bottle broke into tiny pieces.",
+    "A delicate bottle shattered when dropped."
   ],
 
   gistConcepts: [
@@ -2620,7 +3057,18 @@ const awaseruHonyaku = [
     "No matter how much effort I put into grooming, my appearance ends up a mess.",
     "Even after carefully arranging my clothes and appearance, I become completely disheveled.",
     "I try to keep myself well-groomed, but my appearance always ends up messy.",
-    "Regardless of how carefully I prepare my appearance, I end up looking extremely unkempt."
+    "Regardless of how carefully I prepare my appearance, I end up looking extremely unkempt.",
+
+    "I always end up looking messy.",
+    "My appearance becomes messy.",
+    "I groom myself but still look untidy.",
+    "No matter what, I look disheveled.",
+    "I fix my appearance, but it gets messy.",
+    "I try to look neat but end up messy.",
+    "My clothes always become untidy.",
+    "I can't keep my appearance neat.",
+    "I end up looking unkempt.",
+    "Even after grooming, I look messy."
   ],
 
   gistConcepts: [
@@ -2692,7 +3140,18 @@ const awaseruHonyaku = [
     "Strong winds whistled loudly and blew violently.",
     "The wind howled fiercely as it swept through the area.",
     "A powerful wind was whistling and raging uncontrollably.",
-    "The wind blew furiously with a sharp howling sound."
+    "The wind blew furiously with a sharp howling sound.",
+
+    "The wind was howling.",
+    "Strong winds were blowing.",
+    "The wind raged fiercely.",
+    "Howling winds.",
+    "The wind blew violently.",
+    "Fierce winds were howling.",
+    "The wind whistled loudly.",
+    "A powerful wind was raging.",
+    "The wind blew wildly.",
+    "Strong howling wind."
   ],
 
   gistConcepts: [
@@ -2763,7 +3222,18 @@ const awaseruHonyaku = [
     "At the gathering, I was speaking in a low voice.",
     "I was quietly whispering while attending a gathering.",
     "I spoke softly and discreetly during the gathering.",
-    "I was having a hushed conversation at the gathering."
+    "I was having a hushed conversation at the gathering.",
+
+    "I whispered at the gathering.",
+    "Whispering during a meeting.",
+    "I spoke quietly at the event.",
+    "I was talking softly.",
+    "Quiet conversation at the gathering.",
+    "I spoke in whispers.",
+    "I was whispering.",
+    "Talking quietly at a gathering.",
+    "I spoke in a low voice.",
+    "Whispering at the event."
   ],
 
   gistConcepts: [
@@ -2833,7 +3303,18 @@ const awaseruHonyaku = [
     "Despite being exhausted and fed up after staying awake all night, I finally completed my studies.",
     "I studied all night until I was completely drained, but I managed to finish with great effort.",
     "After a sleepless night of studying, I was exhausted and frustrated, but finally got it done.",
-    "I was completely worn out from studying all night, yet I managed to finish after struggling."
+    "I was completely worn out from studying all night, yet I managed to finish after struggling.",
+
+    "I studied all night but finally finished.",
+    "Exhausted from studying, but I finished.",
+    "I stayed up all night and finished studying.",
+    "I was tired of studying but finally finished.",
+    "After an all-nighter, I completed my studies.",
+    "I finished studying despite exhaustion.",
+    "I was worn out but got it done.",
+    "Studied all night and finally finished.",
+    "I struggled but finished studying.",
+    "I was exhausted and fed up, but finished."
   ],
 
   gistConcepts: [
@@ -2884,6 +3365,30 @@ const awaseruHonyaku = [
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "honyaku42",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru42.wav",
@@ -2907,7 +3412,18 @@ const awaseruHonyaku = [
     "You are always watching television and lazing about rather than being active.",
     "You keep watching TV and idling around while avoiding hard work.",
     "You spend your time watching television, doing nothing, and conserving your energy.",
-    "You are always glued to the television and avoiding any physical exertion."
+    "You are always glued to the television and avoiding any physical exertion.",
+
+    "You just watch TV and laze around.",
+    "You watch TV all day doing nothing.",
+    "You're always watching TV instead of working.",
+    "You sit around watching television.",
+    "You keep watching TV and being lazy.",
+    "All you do is watch TV and relax.",
+    "You watch TV and avoid doing anything.",
+    "You spend your time watching TV and slacking off.",
+    "You're lazy and always watching television.",
+    "You watch TV instead of being active."
   ],
 
   gistConcepts: [
@@ -2955,18 +3471,6 @@ const awaseruHonyaku = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
-
-
 {
   id: "honyaku43",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru43.wav",
@@ -2990,7 +3494,18 @@ const awaseruHonyaku = [
     "Despite struggling with the problem, I eventually succeeded just barely.",
     "Solving the problem was painful and difficult, but I somehow pulled through.",
     "I barely managed to overcome the difficult problem after considerable struggle.",
-    "The problem caused me a lot of trouble, but I managed to solve it in the end."
+    "The problem caused me a lot of trouble, but I managed to solve it in the end.",
+
+    "I barely solved the difficult problem.",
+    "I struggled but managed to solve it.",
+    "The problem was hard, but I succeeded.",
+    "I barely overcame the problem.",
+    "It was difficult, but I got through it.",
+    "I struggled and barely succeeded.",
+    "I managed to solve it after struggling.",
+    "The problem was tough, but I made it.",
+    "I barely managed to finish the problem.",
+    "I had trouble but eventually solved it."
   ],
 
   gistConcepts: [
@@ -3062,7 +3577,18 @@ const awaseruHonyaku = [
     "I finally came upon a vacant log cabin after getting lost in the forest, and the wind made its windows rattle.",
     "Lost in the woods, I eventually reached an empty cabin where powerful winds caused the windows to shake.",
     "After becoming lost in the forest, I found a deserted wooden cabin with windows rattling in the roaring wind.",
-    "I wandered through the forest until I reached an empty log cabin, where the howling wind shook the windows."
+    "I wandered through the forest until I reached an empty log cabin, where the howling wind shook the windows.",
+
+    "Lost in the forest, I found a cabin with rattling windows.",
+    "I got lost and found an empty cabin in strong wind.",
+    "The wind rattled the cabin windows after I got lost.",
+    "I found an empty cabin after getting lost in the woods.",
+    "Lost in the woods, I reached a windy cabin.",
+    "I reached a log cabin where the windows rattled.",
+    "After getting lost, I found a cabin in the howling wind.",
+    "The cabin windows rattled in the strong wind.",
+    "I got lost in the forest and reached an empty cabin.",
+    "Lost in the forest, I found a cabin shaken by wind."
   ],
 
   gistConcepts: [
@@ -3136,7 +3662,18 @@ const awaseruHonyaku = [
     "A plane was flying across the sky while making a loud rumbling sound.",
     "An airplane thundered through the sky.",
     "A passing aircraft produced a loud roaring sound overhead.",
-    "The airplane made a deep roaring noise as it flew through the sky."
+    "The airplane made a deep roaring noise as it flew through the sky.",
+
+    "A plane roared overhead.",
+    "The airplane made a loud noise.",
+    "A roaring airplane flew by.",
+    "A plane flew across the sky loudly.",
+    "An airplane thundered overhead.",
+    "The plane was roaring.",
+    "A loud airplane passed overhead.",
+    "A plane made a roaring sound.",
+    "An aircraft roared through the sky.",
+    "The airplane flew by with a roar."
   ],
 
   gistConcepts: [
@@ -3205,7 +3742,18 @@ const awaseruHonyaku = [
     "The wooden door closed with a heavy clunking sound.",
     "The wooden door made a sudden clunk as it closed.",
     "As the wooden door shut, it produced a clunking noise.",
-    "The wooden door closed with a distinct clunk."
+    "The wooden door closed with a distinct clunk.",
+
+    "The wooden door clunked shut.",
+    "The door closed with a clunk.",
+    "A wooden door made a clunk.",
+    "The door shut loudly.",
+    "The wooden door made a noise.",
+    "The door clunked when closing.",
+    "A loud clunk from the door.",
+    "The door shut with a heavy sound.",
+    "The wooden door closed noisily.",
+    "The door made a clunking noise."
   ],
 
   gistConcepts: [
@@ -3274,7 +3822,18 @@ const awaseruHonyaku = [
     "The sound of someone huffing and puffing can be heard.",
     "I can hear loud, labored breathing.",
     "Someone is breathing heavily with a panting sound.",
-    "I hear the repeated sound of someone gasping for breath."
+    "I hear the repeated sound of someone gasping for breath.",
+
+    "Someone is breathing heavily.",
+    "I hear heavy breathing.",
+    "Someone is panting.",
+    "Heavy breathing sounds.",
+    "I hear someone panting.",
+    "Someone is huffing and puffing.",
+    "A panting sound.",
+    "Loud breathing.",
+    "Someone is breathing hard.",
+    "I can hear panting."
   ],
 
   gistConcepts: [
@@ -3344,7 +3903,18 @@ const awaseruHonyaku = [
     "When I stood at the edge of the cliff, I became nervous and my heart raced.",
     "My heart was pounding as I stood dangerously close to the cliff's edge.",
     "I experienced a racing heartbeat while standing near the edge of a cliff.",
-    "As I stood at the cliff's edge, my heart thumped with nervous excitement."
+    "As I stood at the cliff's edge, my heart thumped with nervous excitement.",
+
+    "My heart raced at the cliff's edge.",
+    "Standing near the cliff made me nervous.",
+    "My heart pounded near the cliff.",
+    "I was nervous at the cliff's edge.",
+    "The cliff made my heart race.",
+    "My heart was pounding.",
+    "I felt nervous standing by the cliff.",
+    "My heart raced near the cliff.",
+    "I stood by the cliff feeling nervous.",
+    "The cliff edge made me anxious."
   ],
 
   gistConcepts: [
@@ -3415,7 +3985,18 @@ const awaseruHonyaku = [
     "Rather than fooling around, I wish you would make an effort to help.",
     "Instead of wasting time doing nothing, I would like you to assist.",
     "I wish you would stop idling and give us a helping hand.",
-    "Rather than standing around doing nothing, I would appreciate your help."
+    "Rather than standing around doing nothing, I would appreciate your help.",
+
+    "Stop loafing and help out.",
+    "Instead of wasting time, help me.",
+    "Quit slacking and lend a hand.",
+    "I'd rather you help than idle around.",
+    "Stop fooling around and help.",
+    "Please help instead of doing nothing.",
+    "Don't waste time, pitch in.",
+    "I wish you'd help out.",
+    "Stop idling and give me a hand.",
+    "Help out instead of loafing."
   ],
 
   gistConcepts: [
@@ -3487,7 +4068,18 @@ const awaseruHonyaku = [
     "I remained concealed and paid close attention to sounds, but no one searched for me.",
     "During hide-and-seek, I listened carefully from my hiding place, but nobody came looking.",
     "I kept hiding and listened attentively, yet no one came to seek me out.",
-    "While playing hide-and-seek, I stayed quiet and alert, but nobody came to find me."
+    "While playing hide-and-seek, I stayed quiet and alert, but nobody came to find me.",
+
+    "I hid, but nobody came looking.",
+    "Nobody searched for me during hide-and-seek.",
+    "I stayed hidden, but no one came.",
+    "I listened carefully, but nobody found me.",
+    "No one came looking while I hid.",
+    "I was hiding, but nobody searched.",
+    "During hide-and-seek, nobody came for me.",
+    "I hid quietly, but nobody looked.",
+    "No one came to find me.",
+    "I stayed hidden and listened, but nobody came."
   ],
 
   gistConcepts: [
@@ -3558,7 +4150,18 @@ const awaseruHonyaku = [
     "Rather than ringing the bell, the man knocked lightly on the door.",
     "The man chose to give the door a gentle tap instead of ringing the bell.",
     "Instead of making the bell ring, the man lightly tapped the door.",
-    "The man knocked softly on the door in place of ringing the bell."
+    "The man knocked softly on the door in place of ringing the bell.",
+
+    "He knocked instead of ringing the bell.",
+    "The man tapped the door lightly.",
+    "He chose to knock, not ring.",
+    "The man knocked gently.",
+    "Instead of the bell, he knocked.",
+    "He lightly knocked on the door.",
+    "The man tapped instead of ringing.",
+    "He knocked softly instead of ringing.",
+    "The man gave the door a light tap.",
+    "He didn't ring; he knocked."
   ],
 
   gistConcepts: [
@@ -3626,7 +4229,18 @@ const awaseruHonyaku = [
     "The cat went meow.",
     "A meowing sound came from the cat.",
     "The cat gave a little meow.",
-    "The cat made its characteristic meow."
+    "The cat made its characteristic meow.",
+
+    "Cat meowing.",
+    "A cat meowed.",
+    "The kitty meowed.",
+    "Meow from the cat.",
+    "The cat said meow.",
+    "A meowing cat.",
+    "The kitty went meow.",
+    "The cat made a meow.",
+    "I heard a cat meow.",
+    "A cat made a meowing noise."
   ],
 
   gistConcepts: [
@@ -3670,6 +4284,25 @@ const awaseruHonyaku = [
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "honyaku53",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru53.wav",
@@ -3693,7 +4326,18 @@ const awaseruHonyaku = [
     "The tiger gave a powerful roar.",
     "A loud roar came from the tiger.",
     "The tiger let out a loud growling roar.",
-    "The tiger roared with a deep sound."
+    "The tiger roared with a deep sound.",
+
+    "A tiger roared.",
+    "Tiger roaring.",
+    "The tiger gave a roar.",
+    "A roaring tiger.",
+    "The tiger made a loud roar.",
+    "The tiger let out a loud sound.",
+    "A tiger made a roaring noise.",
+    "The tiger roared loudly.",
+    "The tiger gave a mighty roar.",
+    "A loud tiger roar."
   ],
 
   gistConcepts: [
@@ -3738,18 +4382,6 @@ const awaseruHonyaku = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
-
-
 {
   id: "honyaku54",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru54.wav",
@@ -3773,7 +4405,18 @@ const awaseruHonyaku = [
     "Wow, you actually devoted your free time to studying until late at night.",
     "It's surprising that you kept studying deep into the night with your spare time.",
     "I never expected you to spend your leisure time studying so late.",
-    "Wow, you made use of your free time to study well into the night."
+    "Wow, you made use of your free time to study well into the night.",
+
+    "You studied late into the night.",
+    "Wow, studying so late!",
+    "You spent your free time studying.",
+    "You studied until late at night.",
+    "I'm surprised you studied so late.",
+    "Studying late during your free time.",
+    "You used your spare time to study.",
+    "Wow, you studied all evening.",
+    "You kept studying late at night.",
+    "You studied late instead of relaxing."
   ],
 
   gistConcepts: [
@@ -3841,7 +4484,18 @@ const awaseruHonyaku = [
     "I hurt my ankle during a wild storm and had an absolutely dreadful experience.",
     "I suffered a sprained ankle amid the raging storm, and it was a complete disaster.",
     "While caught in a violent storm, I twisted my ankle and had a really rough time.",
-    "I injured my ankle in the fierce storm, and the whole experience was miserable."
+    "I injured my ankle in the fierce storm, and the whole experience was miserable.",
+
+    "I twisted my ankle in a storm.",
+    "The storm was terrible, and I hurt my ankle.",
+    "I sprained my ankle during the storm.",
+    "I hurt my foot in a violent storm.",
+    "I twisted my ankle and had a terrible time.",
+    "The raging storm left me injured.",
+    "I hurt my ankle in the storm.",
+    "A terrible storm and a sprained ankle.",
+    "I injured my foot during the storm.",
+    "I sprained my ankle in awful weather."
   ],
 
   gistConcepts: [
@@ -3911,7 +4565,18 @@ const awaseruHonyaku = [
     "After drawing the bow tightly and shooting, the arrow struck the target with a heavy thump.",
     "The arrow was fitted to the bow, drawn back firmly, and fired straight into the target.",
     "After nocking and drawing the arrow, it was released and landed in the target with a solid thud.",
-    "The bowstring was drawn tight before the arrow was released and embedded itself in the target."
+    "The bowstring was drawn tight before the arrow was released and embedded itself in the target.",
+
+    "The arrow hit the target.",
+    "He shot an arrow into the target.",
+    "The arrow struck the target.",
+    "The bow fired an arrow that hit.",
+    "An arrow was shot into the target.",
+    "He drew the bow and hit the target.",
+    "The arrow landed in the target.",
+    "He released the arrow and hit the target.",
+    "The arrow struck with a thud.",
+    "He shot the arrow successfully."
   ],
 
   gistConcepts: [
@@ -3982,7 +4647,18 @@ const awaseruHonyaku = [
     "The other person was swallowed by the darkness and became completely invisible.",
     "As it grew completely dark, the person disappeared from view.",
     "The person was entirely concealed in the darkness and could not be seen.",
-    "It was pitch-dark, and the other person was completely obscured from sight."
+    "It was pitch-dark, and the other person was completely obscured from sight.",
+
+    "It was too dark to see the person.",
+    "The person disappeared in the darkness.",
+    "I couldn't see them in the dark.",
+    "Darkness hid the other person.",
+    "The person was invisible in the darkness.",
+    "It became dark, and I couldn't see them.",
+    "The person was hidden by darkness.",
+    "I lost sight of the person in the dark.",
+    "It was pitch-dark, and they vanished from sight.",
+    "The darkness made the person impossible to see."
   ],
 
   gistConcepts: [
@@ -4052,7 +4728,18 @@ const awaseruHonyaku = [
     "Despite asking you to make an effort to help, the final result was surprisingly small.",
     "I requested your assistance, but after all the excitement, hardly anything was accomplished.",
     "I asked you to pitch in, but the great buildup led to a very minor outcome.",
-    "I wanted you to help out, but all the noise and anticipation amounted to very little."
+    "I wanted you to help out, but all the noise and anticipation amounted to very little.",
+
+    "I asked for help, but little happened.",
+    "All that fuss for almost nothing.",
+    "I asked you to help, but the result was small.",
+    "Big expectations, tiny results.",
+    "I requested help, but barely anything happened.",
+    "A lot of fuss for very little.",
+    "I asked for assistance, but got little result.",
+    "All that commotion led to almost nothing.",
+    "I wanted help, but the outcome disappointed.",
+    "Much noise, little result."
   ],
 
   gistConcepts: [
@@ -4125,7 +4812,18 @@ const awaseruHonyaku = [
     "He keeps causing a commotion over trivial matters.",
     "He exaggerates and makes a scene over every small problem.",
     "He never stops making unnecessary fusses about little things.",
-    "He repeatedly blows minor issues out of proportion."
+    "He repeatedly blows minor issues out of proportion.",
+
+    "He overreacts to everything.",
+    "He makes a fuss over nothing.",
+    "Always making a big deal.",
+    "He exaggerates every little thing.",
+    "He keeps overreacting.",
+    "He makes a scene over small things.",
+    "He blows everything out of proportion.",
+    "He fusses about everything.",
+    "He always makes a big fuss.",
+    "He gets dramatic over little things."
   ],
 
   gistConcepts: [
@@ -4196,7 +4894,18 @@ const awaseruHonyaku = [
     "He felt a wave of relief and sighed after hearing the positive news.",
     "When he heard the welcome news, he relaxed and let out a relieved sigh.",
     "He was greatly relieved when he heard the good news.",
-    "After hearing the encouraging news, he finally breathed easier."
+    "After hearing the encouraging news, he finally breathed easier.",
+
+    "He felt relieved after the good news.",
+    "The good news brought relief.",
+    "He sighed with relief.",
+    "He relaxed after hearing good news.",
+    "The news made him feel better.",
+    "He was relieved by the news.",
+    "He breathed easier after the news.",
+    "Good news made him relax.",
+    "He let out a relieved sigh.",
+    "He felt relief after hearing the news."
   ],
 
   gistConcepts: [
@@ -4268,7 +4977,18 @@ const awaseruHonyaku = [
     "Your constant exaggeration makes me more and more annoyed.",
     "The more you make a scene over trivial matters, the more it irritates me.",
     "As you keep overreacting to small things, my anger continues to grow.",
-    "The more you blow little problems out of proportion, the more upset I become."
+    "The more you blow little problems out of proportion, the more upset I become.",
+
+    "The more you fuss, the angrier I get.",
+    "Your overreacting makes me angry.",
+    "You keep fussing, and I get annoyed.",
+    "The more you exaggerate, the more irritated I become.",
+    "Your constant fussing irritates me.",
+    "You make a fuss, and I get angry.",
+    "The more dramatic you get, the angrier I become.",
+    "Your overreactions make me upset.",
+    "The more you complain, the more annoyed I get.",
+    "You keep making a fuss, and it irritates me."
   ],
 
   gistConcepts: [
@@ -4322,7 +5042,6 @@ const awaseruHonyaku = [
 
 
 
-
 ];
 
 
@@ -4331,9 +5050,8 @@ const awaseruHonyaku = [
 
 
 
-
 const blackHoleDataset = [
- {
+{
   id: "blackhole1",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole1.wav",
 
@@ -4353,7 +5071,18 @@ const blackHoleDataset = [
     "I said good morning to my boss politely.",
     "I greeted my superior respectfully in the morning.",
     "I respectfully said good morning to my boss.",
-    "I used a polite greeting when I met my boss in the morning."
+    "I used a polite greeting when I met my boss in the morning.",
+
+    "I said good morning to my boss.",
+    "I greeted my boss in the morning.",
+    "Good morning to my boss.",
+    "I politely greeted my manager.",
+    "I greeted my superior with good morning.",
+    "I respectfully greeted my boss.",
+    "I said good morning to my manager.",
+    "A polite morning greeting to my boss.",
+    "I greeted my supervisor politely.",
+    "I wished my boss good morning."
   ],
 
   gistConcepts: [
@@ -4387,16 +5116,6 @@ const blackHoleDataset = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
 {
   id: "blackhole2",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole2.wav",
@@ -4419,7 +5138,18 @@ const blackHoleDataset = [
     "I introduced myself to the department head for the first time.",
     "I respectfully introduced myself to the department director.",
     "I met the department chief for the first time and introduced myself politely.",
-    "I gave a polite self introduction to the department head."
+    "I gave a polite self introduction to the department head.",
+
+    "I introduced myself to the department chief.",
+    "I politely introduced myself to my manager.",
+    "I met the department head and introduced myself.",
+    "A formal introduction to the department chief.",
+    "I respectfully introduced myself to the boss.",
+    "I told the department head my name.",
+    "I introduced myself formally.",
+    "I greeted the department chief for the first time.",
+    "I politely gave my name to the department head.",
+    "I introduced myself respectfully to the chief."
   ],
 
   gistConcepts: [
@@ -4462,16 +5192,6 @@ const blackHoleDataset = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
 {
   id: "blackhole3",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole3.wav",
@@ -4494,7 +5214,18 @@ const blackHoleDataset = [
     "I excused myself politely as the event ended.",
     "I formally said farewell at the end of the gathering.",
     "I respectfully said goodbye when the event was over.",
-    "I took my leave politely at the conclusion of the ceremony."
+    "I took my leave politely at the conclusion of the ceremony.",
+
+    "I politely said goodbye at the event.",
+    "I excused myself at the end.",
+    "I respectfully took my leave.",
+    "I said farewell politely.",
+    "I politely left the gathering.",
+    "I said goodbye after the event.",
+    "A polite farewell at the ceremony.",
+    "I respectfully excused myself.",
+    "I politely departed after the event.",
+    "I took my leave at the end."
   ],
 
   gistConcepts: [
@@ -4540,16 +5271,6 @@ const blackHoleDataset = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
 {
   id: "blackhole4",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole4.wav",
@@ -4572,7 +5293,18 @@ const blackHoleDataset = [
     "I offered polite words of appreciation to a colleague.",
     "I thanked my colleague for their efforts.",
     "I showed appreciation to a coworker for their work.",
-    "I politely recognized the hard work of my colleague."
+    "I politely recognized the hard work of my colleague.",
+
+    "I thanked my coworker.",
+    "I appreciated my colleague's hard work.",
+    "I praised my coworker's efforts.",
+    "I politely thanked my colleague.",
+    "I acknowledged my coworker's hard work.",
+    "I showed gratitude to a coworker.",
+    "I thanked my colleague for working hard.",
+    "I expressed appreciation at work.",
+    "I recognized my coworker's effort.",
+    "I respectfully thanked a colleague."
   ],
 
   gistConcepts: [
@@ -4636,7 +5368,18 @@ const blackHoleDataset = [
     "I politely acknowledged that it had been a long time since I last saw my department head.",
     "I respectfully greeted my department director after a long time.",
     "I greeted my department chief after a long period without meeting.",
-    "I politely said it had been a while since I last saw my department head."
+    "I politely said it had been a while since I last saw my department head.",
+
+    "I greeted my chief after a long time.",
+    "I politely greeted my department head.",
+    "I said hello after a long absence.",
+    "I respectfully greeted my manager after a while.",
+    "I hadn't seen my department chief in ages.",
+    "I greeted the department head after a long time.",
+    "A polite greeting after a long absence.",
+    "I said it's been a while to my boss.",
+    "I greeted my chief respectfully.",
+    "I politely acknowledged our long absence."
   ],
 
   gistConcepts: [
@@ -4703,7 +5446,18 @@ const blackHoleDataset = [
     "I politely told one of my husband's acquaintances that I was his wife.",
     "I introduced myself formally to a person connected with my husband.",
     "I respectfully identified myself as the wife of my husband.",
-    "I politely explained my relationship to my husband when introducing myself."
+    "I politely explained my relationship to my husband when introducing myself.",
+
+    "I introduced myself as his wife.",
+    "I politely identified myself as my husband's wife.",
+    "I introduced myself to my husband's acquaintance.",
+    "I formally said I was his wife.",
+    "I politely introduced myself to his associate.",
+    "I explained that I was my husband's wife.",
+    "I respectfully stated I was his wife.",
+    "I introduced myself to someone who knew my husband.",
+    "I identified myself as the wife.",
+    "I politely told someone I was his wife."
   ],
 
   gistConcepts: [
@@ -4766,7 +5520,18 @@ const blackHoleDataset = [
     "I politely acknowledged someone who opened the door for me at the office.",
     "I thanked an unfamiliar person at my workplace for opening the door.",
     "I expressed polite appreciation when a stranger opened the door for me.",
-    "I respectfully thanked someone I had never met for opening the door at my company."
+    "I respectfully thanked someone I had never met for opening the door at my company.",
+
+    "I thanked a stranger for opening the door.",
+    "I politely thanked someone at work.",
+    "I thanked someone for holding the door.",
+    "A stranger opened the door, and I thanked them.",
+    "I expressed gratitude for the open door.",
+    "I politely thanked an unfamiliar person.",
+    "I thanked someone who opened the door.",
+    "I showed appreciation for someone opening the door.",
+    "I respectfully thanked the stranger.",
+    "I thanked a stranger at the office."
   ],
 
   gistConcepts: [
@@ -4830,7 +5595,18 @@ const blackHoleDataset = [
     "I respectfully expressed regret for accidentally stepping on someone's foot.",
     "I offered a formal apology after stepping on another person's foot at work.",
     "I apologized very politely for accidentally stepping on someone's foot.",
-    "I expressed a sincere apology after stepping on someone's foot at my workplace."
+    "I expressed a sincere apology after stepping on someone's foot at my workplace.",
+
+    "I apologized for stepping on someone's foot.",
+    "I said sorry after stepping on a foot.",
+    "I accidentally stepped on someone's foot and apologized.",
+    "I apologized politely at work.",
+    "I sincerely said sorry for stepping on someone's foot.",
+    "I apologized after stepping on their foot.",
+    "I formally said sorry for the accident.",
+    "I stepped on someone's foot and apologized.",
+    "I expressed regret for stepping on a foot.",
+    "I politely apologized for the accident."
   ],
 
   gistConcepts: [
@@ -4896,7 +5672,18 @@ const blackHoleDataset = [
     "I courteously informed someone who cut in line where the line ended.",
     "I respectfully indicated the back of the queue after someone cut in.",
     "I politely explained where the end of the line was to someone who cut ahead.",
-    "I courteously directed someone who jumped the queue toward the end of the line."
+    "I courteously directed someone who jumped the queue toward the end of the line.",
+
+    "I told someone where the line ended.",
+    "I politely directed someone to the back of the line.",
+    "I pointed out the end of the queue.",
+    "Someone cut in line, so I corrected them politely.",
+    "I told the person to go to the end of the line.",
+    "I politely showed where the queue ended.",
+    "I directed the line cutter to the back.",
+    "I explained where the last position was.",
+    "I politely told them where to line up.",
+    "I pointed to the back of the line."
   ],
 
   gistConcepts: [
@@ -4962,7 +5749,18 @@ const blackHoleDataset = [
     "I respectfully expressed appreciation for someone's kindness in lending me money.",
     "I offered formal thanks to someone who helped me financially by lending me money.",
     "I expressed gratitude after a kind person lent me money when I was struggling.",
-    "I respectfully thanked someone for lending me money when I had run out of spending money."
+    "I respectfully thanked someone for lending me money when I had run out of spending money.",
+
+    "I thanked someone for lending me money.",
+    "I was grateful for the money loan.",
+    "Someone lent me money, and I thanked them.",
+    "I politely thanked the person who helped me financially.",
+    "I expressed gratitude for borrowed money.",
+    "I thanked someone who loaned me cash.",
+    "I appreciated someone lending me money.",
+    "I thanked the person for their kindness.",
+    "I was grateful when someone lent me money.",
+    "I expressed thanks for financial help."
   ],
 
   gistConcepts: [
@@ -5008,6 +5806,33 @@ const blackHoleDataset = [
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "blackhole11",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole11.wav",
@@ -5030,7 +5855,18 @@ const blackHoleDataset = [
     "I expressed sincere gratitude for the nurse's kindness toward my mother.",
     "I thanked the nurse for helping and caring for my mother at the hospital.",
     "I politely expressed gratitude to the nurse who had cared for my mother.",
-    "I respectfully acknowledged the care and assistance a nurse provided to my mother."
+    "I respectfully acknowledged the care and assistance a nurse provided to my mother.",
+
+    "I thanked the nurse for helping my mother.",
+    "I appreciated the nurse caring for my mom.",
+    "I thanked the nurse for my mother's care.",
+    "The nurse helped my mother, so I thanked her.",
+    "I expressed gratitude to my mother's nurse.",
+    "I politely thanked the nurse.",
+    "I appreciated the nurse's kindness to my mother.",
+    "I thanked the hospital nurse for caring for Mom.",
+    "I was grateful for the nurse's help.",
+    "I thanked the nurse who looked after Mom."
   ],
 
   gistConcepts: [
@@ -5096,7 +5932,18 @@ const blackHoleDataset = [
     "I respectfully offered my seat to my grandmother as she walked by.",
     "I politely asked my grandmother to take my seat when I saw her approaching.",
     "I offered to give up my seat for my grandmother when she passed nearby.",
-    "I courteously invited my grandmother to sit in my place when she walked past."
+    "I courteously invited my grandmother to sit in my place when she walked past.",
+
+    "I offered Grandma my seat.",
+    "I gave my seat to my grandmother.",
+    "I politely asked Grandma to sit.",
+    "I let my grandmother take my seat.",
+    "I invited Grandma to sit down.",
+    "I offered my chair to Grandma.",
+    "I gave up my seat for my grandmother.",
+    "I respectfully offered Grandma a seat.",
+    "I asked my grandmother to take my place.",
+    "I offered Grandma a place to sit."
   ],
 
   gistConcepts: [
@@ -5160,7 +6007,18 @@ const blackHoleDataset = [
     "I politely admitted that I was not familiar with the surroundings.",
     "I apologized and explained that I did not know the local area very well.",
     "I courteously told a stranger that I could not provide directions because I was unfamiliar with the area.",
-    "I politely said I did not know the area well enough to give directions."
+    "I politely said I did not know the area well enough to give directions.",
+
+    "I said I didn't know the area.",
+    "I apologized for not knowing the directions.",
+    "I politely said I was unfamiliar with the neighborhood.",
+    "I couldn't give directions because I didn't know.",
+    "I told the person I didn't know the way.",
+    "I politely admitted I didn't know the area.",
+    "I said sorry, I don't know this neighborhood.",
+    "I explained that I couldn't give directions.",
+    "I respectfully said I wasn't familiar with the place.",
+    "I apologized and said I didn't know the way."
   ],
 
   gistConcepts: [
@@ -5229,7 +6087,18 @@ const blackHoleDataset = [
     "I courteously explained that the new outfit did not fit.",
     "I politely stated that the size of the new clothes was unsuitable.",
     "I explained respectfully that the new clothes did not fit when asked to try them on.",
-    "I politely informed someone that the clothing was not my size."
+    "I politely informed someone that the clothing was not my size.",
+
+    "The clothes didn't fit me.",
+    "I said the clothes were the wrong size.",
+    "The new outfit didn't fit.",
+    "I politely said the size was wrong.",
+    "The clothing wasn't my size.",
+    "I explained that the clothes didn't fit.",
+    "I said the outfit was too big or small.",
+    "I politely told them the clothes didn't fit.",
+    "The size wasn't right for me.",
+    "I said the new clothes were unsuitable."
   ],
 
   gistConcepts: [
@@ -5278,16 +6147,6 @@ const blackHoleDataset = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
 {
   id: "blackhole15",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole15.wav",
@@ -5310,7 +6169,18 @@ const blackHoleDataset = [
     "I kindly asked a person who looked unwell if everything was alright.",
     "I courteously approached someone who seemed sick and asked what was wrong.",
     "I politely expressed concern for someone who appeared to be unwell.",
-    "I respectfully asked someone who looked ill whether they needed assistance."
+    "I respectfully asked someone who looked ill whether they needed assistance.",
+
+    "I asked if the sick person was okay.",
+    "I politely checked on someone feeling unwell.",
+    "I asked what was wrong.",
+    "I asked if the person was alright.",
+    "I checked on someone who looked sick.",
+    "I politely asked if they were okay.",
+    "I showed concern for someone who looked ill.",
+    "I asked the unwell person what happened.",
+    "I kindly asked if something was wrong.",
+    "I asked if the person needed help."
   ],
 
   gistConcepts: [
@@ -5377,7 +6247,18 @@ const blackHoleDataset = [
     "I politely described the way to a place and said it would take around fifteen minutes.",
     "I explained the directions respectfully while giving an estimated travel time of fifteen minutes.",
     "I politely guided someone toward their destination and said it was roughly fifteen minutes away.",
-    "I respectfully provided directions and explained that the journey would take about fifteen minutes."
+    "I respectfully provided directions and explained that the journey would take about fifteen minutes.",
+
+    "I gave directions and said fifteen minutes.",
+    "I said it takes about fifteen minutes.",
+    "I politely explained the route.",
+    "I told them it was fifteen minutes away.",
+    "I gave directions to a nearby place.",
+    "I said the trip takes around fifteen minutes.",
+    "I explained the way and travel time.",
+    "I politely said it was about fifteen minutes.",
+    "I directed someone and estimated fifteen minutes.",
+    "I explained how to get there in fifteen minutes."
   ],
 
   gistConcepts: [
@@ -5446,7 +6327,18 @@ const blackHoleDataset = [
     "I courteously asked whether I could order takeout, and the employee said it was fine.",
     "I politely checked if taking food home was allowed, and the staff member confirmed.",
     "I respectfully asked if takeaway was possible, and the restaurant worker said it was.",
-    "I politely requested permission to take food home, and the employee agreed."
+    "I politely requested permission to take food home, and the employee agreed.",
+
+    "I asked if takeout was allowed, and they said yes.",
+    "The employee said takeout was okay.",
+    "I politely asked about takeout.",
+    "I asked to take food home, and they agreed.",
+    "Takeout was allowed at the restaurant.",
+    "I asked for takeaway, and the staff approved.",
+    "I checked if food could be taken home.",
+    "The restaurant said takeout was fine.",
+    "I politely asked if I could get food to go.",
+    "I asked about takeout, and the worker said yes."
   ],
 
   gistConcepts: [
@@ -5517,7 +6409,18 @@ const blackHoleDataset = [
     "I warmly congratulated their son and daughter on their employment and future accomplishments.",
     "I sincerely celebrated their children's successful employment and wished them prosperity.",
     "I politely congratulated their children on beginning their careers and wished them great success.",
-    "I expressed sincere congratulations on their children's employment and hoped for their continued achievements."
+    "I expressed sincere congratulations on their children's employment and hoped for their continued achievements.",
+
+    "I congratulated their children on getting jobs.",
+    "I wished their son and daughter success.",
+    "I congratulated the children on their new jobs.",
+    "I wished them success in their careers.",
+    "I celebrated their children's employment.",
+    "I congratulated their children and wished them well.",
+    "I offered congratulations on their new jobs.",
+    "I wished their children future success.",
+    "I congratulated the son and daughter on finding work.",
+    "I sent best wishes for their children's careers."
   ],
 
   gistConcepts: [
@@ -5588,7 +6491,18 @@ const blackHoleDataset = [
     "I warmly wished them a happy birthday and said they looked younger than expected.",
     "I politely celebrated their birthday and complimented them on looking youthful.",
     "I respectfully offered birthday congratulations and praised their youthful appearance.",
-    "I wished someone a happy birthday and politely told them they looked young."
+    "I wished someone a happy birthday and politely told them they looked young.",
+
+    "I wished them happy birthday and said they looked young.",
+    "I complimented their youthful appearance on their birthday.",
+    "I said happy birthday and praised their looks.",
+    "I wished them a happy birthday and said they looked youthful.",
+    "I politely said they looked young.",
+    "I gave birthday wishes and a compliment.",
+    "I congratulated them and said they looked young.",
+    "I complimented them for looking youthful.",
+    "I said they looked young on their birthday.",
+    "I wished them happy birthday and praised their appearance."
   ],
 
   gistConcepts: [
@@ -5654,7 +6568,18 @@ const blackHoleDataset = [
     "I respectfully wished them a happy birthday and complimented their formal clothing and charming smile.",
     "I warmly congratulated them on their birthday and praised how well their outfit suited them.",
     "I politely celebrated their birthday and admired their beautiful attire and lovely smile.",
-    "I offered birthday wishes while complimenting their festive clothing and wonderful smile."
+    "I offered birthday wishes while complimenting their festive clothing and wonderful smile.",
+
+    "I wished them happy birthday and complimented their outfit.",
+    "I praised their beautiful clothes and smile.",
+    "I congratulated them and said they looked lovely.",
+    "I said their outfit suited them and their smile was nice.",
+    "I wished them happy birthday and praised their smile.",
+    "I complimented their formal clothes and smile.",
+    "I said happy birthday and admired their appearance.",
+    "I praised how well their outfit suited them.",
+    "I complimented their lovely smile on their birthday.",
+    "I wished them happy birthday and said they looked wonderful."
   ],
 
   gistConcepts: [
@@ -5701,6 +6626,28 @@ const blackHoleDataset = [
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "blackhole21",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole21.wav",
@@ -5723,7 +6670,18 @@ const blackHoleDataset = [
     "I offered congratulations on their child starting school and expressed hope for their continued development.",
     "I warmly congratulated them on their child's entrance into school and anticipated their future progress.",
     "I politely congratulated the family on their child's school entrance and said their growth would be wonderful to see.",
-    "I respectfully celebrated their child's school admission and expressed anticipation for their development."
+    "I respectfully celebrated their child's school admission and expressed anticipation for their development.",
+
+    "I congratulated their child on starting school.",
+    "I wished their child success in school.",
+    "I celebrated their child's school entrance.",
+    "I congratulated them on their child's enrollment.",
+    "I looked forward to their child's growth.",
+    "I congratulated the family on school admission.",
+    "I wished their child continued growth.",
+    "I celebrated the child's new school journey.",
+    "I congratulated them and wished their child well.",
+    "I praised their child's school entrance."
   ],
 
   gistConcepts: [
@@ -5793,7 +6751,18 @@ const blackHoleDataset = [
     "I respectfully offered congratulations on their baby's birth and praised the girl's health.",
     "I congratulated the family on their new baby girl and said she was strong and healthy.",
     "I politely celebrated the birth of their daughter and mentioned that she was lively and well.",
-    "I offered heartfelt congratulations on their newborn baby girl and remarked on her good health."
+    "I offered heartfelt congratulations on their newborn baby girl and remarked on her good health.",
+
+    "I congratulated them on their baby girl.",
+    "I celebrated the birth of their healthy daughter.",
+    "I said their baby girl was healthy.",
+    "I congratulated them on their newborn.",
+    "I praised their healthy baby girl.",
+    "I wished them well on their daughter's birth.",
+    "I congratulated the family on their baby.",
+    "I said their newborn daughter was lively.",
+    "I celebrated their healthy baby girl.",
+    "I congratulated them on having a daughter."
   ],
 
   gistConcepts: [
@@ -5864,7 +6833,18 @@ const blackHoleDataset = [
     "I expressed gratitude to my superior for their kindness in lending me money.",
     "I formally thanked my supervisor for the financial assistance they provided through a loan.",
     "I respectfully acknowledged my boss's generosity in lending me money.",
-    "I politely expressed thanks to my manager for kindly allowing me to borrow money."
+    "I politely expressed thanks to my manager for kindly allowing me to borrow money.",
+
+    "I thanked my boss for lending me money.",
+    "I appreciated my supervisor's financial help.",
+    "My boss lent me money, and I thanked them.",
+    "I politely thanked my manager for the loan.",
+    "I was grateful for my boss's kindness.",
+    "I thanked my superior for the money.",
+    "I expressed gratitude for the loan.",
+    "I appreciated my supervisor lending me cash.",
+    "I thanked my boss for helping me financially.",
+    "I respectfully thanked my manager for lending money."
   ],
 
   gistConcepts: [
@@ -5933,7 +6913,18 @@ const blackHoleDataset = [
     "I expressed heartfelt appreciation for their careful delivery of the goods.",
     "I formally thanked someone for delivering the items with such care.",
     "I politely acknowledged the effort they made to deliver the goods carefully.",
-    "I sincerely expressed thanks for the courteous and careful delivery of the products."
+    "I sincerely expressed thanks for the courteous and careful delivery of the products.",
+
+    "I thanked them for delivering the goods.",
+    "I appreciated the careful delivery.",
+    "I sincerely thanked the delivery person.",
+    "I thanked them for bringing the items.",
+    "I appreciated their thoughtful delivery.",
+    "I politely thanked them for the products.",
+    "I expressed gratitude for the delivered goods.",
+    "I thanked them for handling the delivery carefully.",
+    "I appreciated the effort of delivering the items.",
+    "I thanked them for their careful service."
   ],
 
   gistConcepts: [
@@ -6003,7 +6994,18 @@ const blackHoleDataset = [
     "I politely acknowledged all the help they provided while caring for my dog.",
     "I expressed heartfelt appreciation for their kindness in looking after my dog.",
     "I formally thanked someone for taking the trouble to care for my dog.",
-    "I respectfully expressed thanks for their assistance and the care they gave my dog."
+    "I respectfully expressed thanks for their assistance and the care they gave my dog.",
+
+    "I thanked them for taking care of my dog.",
+    "I appreciated their help with my dog.",
+    "I politely thanked the dog sitter.",
+    "I thanked someone for looking after my pet.",
+    "I expressed gratitude for my dog's care.",
+    "I thanked them for helping with my dog.",
+    "I appreciated someone caring for my dog.",
+    "I thanked the person who watched my dog.",
+    "I was grateful for their help with my pet.",
+    "I thanked them for dog sitting."
   ],
 
   gistConcepts: [
@@ -6051,17 +7053,6 @@ const blackHoleDataset = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
-
 {
   id: "blackhole26",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole26.wav",
@@ -6084,7 +7075,18 @@ const blackHoleDataset = [
     "I warmly congratulated them on their newly constructed house and admired its surroundings.",
     "I respectfully congratulated them on their new home and remarked that it was in a beautiful natural setting.",
     "I congratulated someone on their new house and said it was a wonderful place surrounded by nature.",
-    "I politely celebrated their new home and praised the area's abundant natural beauty."
+    "I politely celebrated their new home and praised the area's abundant natural beauty.",
+
+    "I congratulated them on their new house.",
+    "I praised their beautiful natural surroundings.",
+    "I congratulated them on their lovely home.",
+    "I said their new house was in a nice area.",
+    "I admired the nature around their home.",
+    "I congratulated them and praised the location.",
+    "I said their new home was surrounded by nature.",
+    "I complimented their newly built house.",
+    "I praised the greenery near their home.",
+    "I congratulated them on their house and its surroundings."
   ],
 
   gistConcepts: [
@@ -6153,7 +7155,18 @@ const blackHoleDataset = [
     "I politely conveyed my heartfelt sympathies for the hardship they endured during the disaster.",
     "I sincerely offered words of comfort to someone affected by a disaster.",
     "I respectfully expressed concern for someone who had suffered because of the disaster.",
-    "I acknowledged the difficult experience caused by the disaster and offered sincere sympathy."
+    "I acknowledged the difficult experience caused by the disaster and offered sincere sympathy.",
+
+    "I expressed sympathy for the disaster.",
+    "I offered comfort to someone affected by the disaster.",
+    "I felt sorry for their hardship.",
+    "I expressed concern for the disaster victims.",
+    "I offered heartfelt sympathy.",
+    "I acknowledged their suffering.",
+    "I expressed condolences for the disaster.",
+    "I offered kind words after the disaster.",
+    "I sympathized with their difficult experience.",
+    "I respectfully expressed my concern."
   ],
 
   gistConcepts: [
@@ -6222,7 +7235,18 @@ const blackHoleDataset = [
     "I courteously said goodbye to the sick person and wished them good health.",
     "I respectfully told the patient to take good care of themselves before leaving.",
     "I politely expressed concern for the sick person's health as I departed.",
-    "At the end of my visit, I respectfully wished the sick person a good recovery."
+    "At the end of my visit, I respectfully wished the sick person a good recovery.",
+
+    "I told the patient to take care.",
+    "I wished the sick person well before leaving.",
+    "I politely said get well soon.",
+    "I wished them a good recovery.",
+    "I said take care as I left.",
+    "I respectfully wished the patient good health.",
+    "I told them to look after themselves.",
+    "I wished them well after my visit.",
+    "I said goodbye and wished them recovery.",
+    "I politely told the sick person to get well."
   ],
 
   gistConcepts: [
@@ -6292,7 +7316,18 @@ const blackHoleDataset = [
     "I expressed gratitude for their daily care of the sick person and hoped they would not become exhausted.",
     "I sincerely appreciated their everyday caregiving and encouraged them to avoid overworking themselves.",
     "I respectfully thanked them for looking after the patient and wished them continued well-being.",
-    "I politely acknowledged their daily caregiving efforts and encouraged them to take care of themselves."
+    "I politely acknowledged their daily caregiving efforts and encouraged them to take care of themselves.",
+
+    "I thanked them for caring for the patient.",
+    "I appreciated their daily caregiving.",
+    "I told the caregiver to take care of themselves.",
+    "I thanked them and wished them good health.",
+    "I appreciated their hard work caring for someone.",
+    "I thanked them for their daily care.",
+    "I wished the caregiver good health.",
+    "I expressed gratitude and concern for their well-being.",
+    "I thanked them and told them not to overwork.",
+    "I appreciated their care and wished them well."
   ],
 
   gistConcepts: [
@@ -6363,7 +7398,18 @@ const blackHoleDataset = [
     "I politely excused myself as I entered the patient's room for a visit.",
     "I respectfully said excuse my intrusion upon entering the hospital room.",
     "I politely acknowledged my entrance into the sick person's hospital room.",
-    "I courteously greeted the patient with an excuse me as I entered the room."
+    "I courteously greeted the patient with an excuse me as I entered the room.",
+
+    "I said excuse me when entering the hospital room.",
+    "I politely entered the patient's room.",
+    "I said pardon my intrusion.",
+    "I respectfully entered the hospital room.",
+    "I politely announced my arrival.",
+    "I said excuse me as I came in.",
+    "I entered the sickroom politely.",
+    "I politely greeted the patient when entering.",
+    "I said excuse my intrusion before entering.",
+    "I respectfully said excuse me at the hospital."
   ],
 
   gistConcepts: [
@@ -6408,6 +7454,32 @@ const blackHoleDataset = [
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "blackhole31",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole31.wav",
@@ -6430,7 +7502,18 @@ const blackHoleDataset = [
     "I politely expressed relief that the patient appeared to be doing well.",
     "I encouraged the sick person by saying I was glad they looked healthy.",
     "I respectfully told the patient that seeing them looking well put my mind at ease.",
-    "I politely reassured the patient by expressing happiness that they seemed to be recovering."
+    "I politely reassured the patient by expressing happiness that they seemed to be recovering.",
+
+    "I was relieved the patient looked well.",
+    "I told the patient they looked better.",
+    "I felt reassured seeing the patient well.",
+    "I encouraged the patient during my visit.",
+    "I said I was glad they looked healthy.",
+    "I felt relieved seeing them doing well.",
+    "I politely said the patient looked good.",
+    "I told them they seemed to be recovering.",
+    "I was happy the patient looked well.",
+    "I reassured the patient and expressed relief."
   ],
 
   gistConcepts: [
@@ -6499,7 +7582,18 @@ const blackHoleDataset = [
     "I politely checked on the patient's well-being during my visit.",
     "I respectfully asked how the patient was doing while visiting them.",
     "I politely inquired whether the patient was feeling better.",
-    "I respectfully asked about the patient's physical condition during the hospital visit."
+    "I respectfully asked about the patient's physical condition during the hospital visit.",
+
+    "I asked the patient how they felt.",
+    "I politely checked on the patient's health.",
+    "I asked if the patient was feeling better.",
+    "I asked how the sick person was doing.",
+    "I checked on the patient's condition.",
+    "I politely asked about their health.",
+    "I asked the patient if they were okay.",
+    "I respectfully asked how they felt.",
+    "I inquired about the patient's well-being.",
+    "I asked how the patient was feeling."
   ],
 
   gistConcepts: [
@@ -6567,7 +7661,18 @@ const blackHoleDataset = [
     "I courteously checked how long it would take for my ordered meal to arrive.",
     "I politely asked about my food because I had been waiting for quite a while.",
     "I respectfully asked how much longer I needed to wait for my meal.",
-    "I politely inquired when my order would be ready after waiting a long time."
+    "I politely inquired when my order would be ready after waiting a long time.",
+
+    "I asked how much longer my food would take.",
+    "My food was late, so I asked about it.",
+    "I asked when my order would arrive.",
+    "I politely checked on my delayed meal.",
+    "I asked how long I had to wait.",
+    "My meal hadn't arrived, so I asked.",
+    "I asked when the food would be ready.",
+    "I politely asked about the wait time.",
+    "I checked how much longer my order needed.",
+    "I asked the staff about my late food."
   ],
 
   gistConcepts: [
@@ -6635,7 +7740,18 @@ const blackHoleDataset = [
     "My superior invited me to dinner and paid, so I politely thanked them at the end.",
     "I respectfully thanked my boss for buying me a meal and said the food was excellent.",
     "My supervisor treated me to lunch, and I expressed sincere appreciation for the delicious meal.",
-    "I politely thanked my superior after they paid for our meal and complimented the food."
+    "I politely thanked my superior after they paid for our meal and complimented the food.",
+
+    "My boss treated me to a meal, and I thanked them.",
+    "I thanked my supervisor for the delicious food.",
+    "My manager paid for dinner, and I thanked them.",
+    "I appreciated my boss buying me a meal.",
+    "My boss treated me, and I said it was delicious.",
+    "I thanked my superior for lunch.",
+    "My supervisor bought me food, and I was grateful.",
+    "I thanked my boss after the meal.",
+    "My manager paid, and I complimented the food.",
+    "I thanked my supervisor for treating me."
   ],
 
   gistConcepts: [
@@ -6705,7 +7821,18 @@ const blackHoleDataset = [
     "I politely asked the restaurant staff whether I could order my meal.",
     "I respectfully called the server and said I was ready to order.",
     "I politely requested the waiter to take my food order.",
-    "I courteously asked the restaurant employee if I could place my order."
+    "I courteously asked the restaurant employee if I could place my order.",
+
+    "I politely asked to order food.",
+    "I called the waiter to take my order.",
+    "I asked the server if I could order.",
+    "I politely requested to place an order.",
+    "I told the waiter I was ready to order.",
+    "I asked the restaurant staff to take my order.",
+    "I called the server politely.",
+    "I asked if I could order my meal.",
+    "I politely got the waiter's attention.",
+    "I requested to order at the restaurant."
   ],
 
   gistConcepts: [
@@ -6771,7 +7898,18 @@ const blackHoleDataset = [
     "I courteously told my companion not to wait for my meal and to enjoy theirs.",
     "I respectfully suggested that the other person eat first since their food had arrived.",
     "I politely encouraged my dining companion to start eating before the food cooled down.",
-    "I told the other person to go ahead and eat their meal while it was still warm."
+    "I told the other person to go ahead and eat their meal while it was still warm.",
+
+    "I told them to eat before the food got cold.",
+    "Their food came first, so I said go ahead.",
+    "I politely told my companion to start eating.",
+    "I said they should eat while it was hot.",
+    "I encouraged them to eat first.",
+    "I told them not to wait for me.",
+    "I said please eat before it gets cold.",
+    "I politely invited them to eat first.",
+    "Their meal arrived first, so I encouraged them.",
+    "I told my companion to enjoy their food."
   ],
 
   gistConcepts: [
@@ -6819,19 +7957,6 @@ const blackHoleDataset = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 {
   id: "blackhole37",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole37.wav",
@@ -6854,7 +7979,18 @@ const blackHoleDataset = [
     "At a restaurant, I courteously acknowledged my companion's permission to start my meal first.",
     "When my meal was served before theirs, I respectfully said I would go ahead and eat.",
     "I politely thanked my companion for letting me begin eating before their food arrived.",
-    "I respectfully announced that I would start eating first after being encouraged to do so."
+    "I respectfully announced that I would start eating first after being encouraged to do so.",
+
+    "My food came first, so I politely started eating.",
+    "I said I'd eat first after being invited.",
+    "I politely accepted the invitation to eat.",
+    "I said excuse me, I'll eat first.",
+    "My companion told me to start, so I did.",
+    "I respectfully began eating first.",
+    "I thanked them and started my meal.",
+    "I politely said I would go ahead and eat.",
+    "I accepted permission to eat first.",
+    "I started eating after my companion encouraged me."
   ],
 
   gistConcepts: [
@@ -6922,7 +8058,18 @@ const blackHoleDataset = [
     "I politely said I had enough to drink and would not have any more.",
     "When I started feeling tipsy, I respectfully said I would stop drinking.",
     "I politely informed everyone that I had reached my limit and would stop.",
-    "At a drinking gathering, I courteously declined another drink because I had already had enough."
+    "At a drinking gathering, I courteously declined another drink because I had already had enough.",
+
+    "I said I had enough to drink.",
+    "I politely declined more alcohol.",
+    "I was getting drunk, so I stopped.",
+    "I said no more drinks for me.",
+    "I told them I had reached my limit.",
+    "I politely said I'd stop drinking.",
+    "I declined another drink.",
+    "I said I was already tipsy.",
+    "I had enough alcohol and stopped.",
+    "I politely refused more drinks."
   ],
 
   gistConcepts: [
@@ -6991,7 +8138,18 @@ const blackHoleDataset = [
     "I politely asked if the other person wanted a drink.",
     "I respectfully offered someone a glass of alcohol.",
     "I courteously suggested that someone have a drink.",
-    "I politely asked whether they would care for an alcoholic beverage."
+    "I politely asked whether they would care for an alcoholic beverage.",
+
+    "I offered someone a drink.",
+    "I politely asked if they wanted alcohol.",
+    "I asked would you like a drink.",
+    "I offered them some sake.",
+    "I politely invited someone to drink.",
+    "I asked if they wanted a glass.",
+    "I offered an alcoholic beverage.",
+    "I politely suggested having a drink.",
+    "I asked if they'd like some alcohol.",
+    "I respectfully offered a drink."
   ],
 
   gistConcepts: [
@@ -7058,7 +8216,18 @@ const blackHoleDataset = [
     "I courteously apologized and asked whether the other person would like more to drink.",
     "I respectfully acknowledged that I had not noticed their empty glass and offered another serving.",
     "I politely asked if they wanted another drink after apologizing for my oversight.",
-    "I apologized for failing to notice their empty glass and courteously offered to refill it."
+    "I apologized for failing to notice their empty glass and courteously offered to refill it.",
+
+    "I apologized and offered a refill.",
+    "Their glass was empty, so I offered more.",
+    "I asked if they wanted another drink.",
+    "I politely offered to refill their glass.",
+    "I said sorry for not noticing the empty glass.",
+    "I apologized and asked if they wanted more.",
+    "I offered another drink after noticing the empty glass.",
+    "I politely asked about a refill.",
+    "I said sorry and offered more to drink.",
+    "I noticed their empty glass and offered a refill."
   ],
 
   gistConcepts: [
@@ -7126,7 +8295,18 @@ const blackHoleDataset = [
     "I politely declined alcohol by explaining that I was not accustomed to drinking.",
     "I respectfully said that alcohol was not really my strong point.",
     "I politely responded to the offer by saying I was not good with alcohol.",
-    "I courteously explained that I was not someone who drank very much."
+    "I courteously explained that I was not someone who drank very much.",
+
+    "I said I'm not much of a drinker.",
+    "I politely declined the alcohol.",
+    "I said I don't drink much.",
+    "I explained I'm not good with alcohol.",
+    "I politely refused the drink.",
+    "I said alcohol isn't my strong point.",
+    "I told them I rarely drink.",
+    "I said I can't drink much.",
+    "I politely said I'm not used to drinking.",
+    "I explained that I'm a light drinker."
   ],
 
   gistConcepts: [
@@ -7170,6 +8350,31 @@ const blackHoleDataset = [
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "blackhole42",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole42.wav",
@@ -7192,7 +8397,18 @@ const blackHoleDataset = [
     "I kindly invited the two of them to visit if they wanted.",
     "I courteously encouraged both people to come if it suited them.",
     "I warmly extended an optional invitation to two people.",
-    "I politely said that both people were welcome to attend if they liked."
+    "I politely said that both people were welcome to attend if they liked.",
+
+    "I invited both people politely.",
+    "I said both were welcome to come.",
+    "I warmly invited the two of them.",
+    "I told both guests they could come.",
+    "I invited two people if they wanted.",
+    "I politely asked both to attend.",
+    "I welcomed both people to visit.",
+    "I invited the two guests warmly.",
+    "I said please come if you'd like.",
+    "I politely invited both of them."
   ],
 
   gistConcepts: [
@@ -7262,7 +8478,18 @@ const blackHoleDataset = [
     "I warmly encouraged three people to visit even though I could not provide elaborate hospitality.",
     "I courteously invited the three of them while modestly downplaying what I could offer.",
     "I politely asked three people to come despite saying my hospitality would be simple.",
-    "I warmly extended an invitation to three guests while humbly saying I could not do much for them."
+    "I warmly extended an invitation to three guests while humbly saying I could not do much for them.",
+
+    "I invited three people despite limited hospitality.",
+    "I warmly asked all three to come.",
+    "I said please come, though I can't offer much.",
+    "I invited the three guests modestly.",
+    "I welcomed three people despite simple hospitality.",
+    "I politely invited all three guests.",
+    "I asked three people to visit my home.",
+    "I invited them while apologizing for limited hospitality.",
+    "I warmly welcomed the three of them.",
+    "I said I couldn't offer much but invited them."
   ],
 
   gistConcepts: [
@@ -7331,7 +8558,18 @@ const blackHoleDataset = [
     "I warmly welcomed everyone to attend and said I looked forward to their arrival.",
     "I courteously invited the group and expressed anticipation about seeing everyone.",
     "I politely asked everyone to come and said I was looking forward to meeting them.",
-    "I warmly extended an invitation and expressed how much I anticipated seeing the guests."
+    "I warmly extended an invitation and expressed how much I anticipated seeing the guests.",
+
+    "I invited everyone and looked forward to seeing them.",
+    "I warmly asked everyone to come.",
+    "I said please come, we're excited to see you.",
+    "I welcomed everyone and anticipated their visit.",
+    "I politely invited the whole group.",
+    "I said I was looking forward to seeing everyone.",
+    "I encouraged everyone to attend.",
+    "I invited the guests warmly.",
+    "I asked everyone to come and visit.",
+    "I welcomed the group and looked forward to meeting them."
   ],
 
   gistConcepts: [
@@ -7400,7 +8638,18 @@ const blackHoleDataset = [
     "I politely greeted the reception staff and expressed appreciation for being invited.",
     "I respectfully acknowledged the invitation and thanked the hosts at the reception.",
     "I courteously expressed thanks for being invited to the formal gathering.",
-    "At the formal event's reception, I politely thanked them for inviting me."
+    "At the formal event's reception, I politely thanked them for inviting me.",
+
+    "I thanked them for inviting me.",
+    "I politely thanked the hosts.",
+    "I expressed gratitude for the invitation.",
+    "I said thank you for inviting me today.",
+    "I thanked the organizers at the reception.",
+    "I politely appreciated the invitation.",
+    "I thanked them at the formal event.",
+    "I respectfully thanked the hosts for inviting me.",
+    "I expressed thanks at the reception.",
+    "I said I was grateful to be invited."
   ],
 
   gistConcepts: [
@@ -7467,7 +8716,18 @@ const blackHoleDataset = [
     "I respectfully complimented the food's richness and smooth flavor.",
     "I praised the dish for its full-bodied yet gentle taste.",
     "I politely remarked that the food had a rich and rounded flavor.",
-    "I complimented the cooking by saying its taste was rich, smooth, and mellow."
+    "I complimented the cooking by saying its taste was rich, smooth, and mellow.",
+
+    "The food tasted rich and mellow.",
+    "I praised the dish's rich flavor.",
+    "The dish had a smooth, rich taste.",
+    "I complimented the mellow flavor.",
+    "I said the food was rich and smooth.",
+    "The meal had a deep flavor.",
+    "I praised the food's taste.",
+    "I said the dish tasted mellow.",
+    "The flavor was rich and pleasant.",
+    "I complimented the dish's smooth taste."
   ],
 
   gistConcepts: [
@@ -7536,7 +8796,18 @@ const blackHoleDataset = [
     "I politely praised the cooking and requested instructions for making the dish.",
     "I complimented someone's meal and asked if they could teach me the recipe.",
     "I respectfully said the food tasted wonderful and asked how to cook it.",
-    "I praised the delicious dish and politely asked the person to explain how to make it."
+    "I praised the delicious dish and politely asked the person to explain how to make it.",
+
+    "I said the food was delicious and asked for the recipe.",
+    "I praised the cooking and asked how to make it.",
+    "I complimented the dish and requested the recipe.",
+    "The food was tasty, so I asked how it was made.",
+    "I asked for the recipe because it was delicious.",
+    "I praised the meal and asked for cooking instructions.",
+    "I said it tasted great and asked how to cook it.",
+    "I complimented their cooking and asked for the recipe.",
+    "I asked them to teach me how to make the dish.",
+    "I praised the delicious food and asked for the method."
   ],
 
   gistConcepts: [
@@ -7585,9 +8856,6 @@ const blackHoleDataset = [
   ]
 },
 
-
-
-
 {
   id: "blackhole48",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole48.wav",
@@ -7610,7 +8878,18 @@ const blackHoleDataset = [
     "I respectfully introduced myself as Gomez after some conversation and asked what their name was.",
     "I politely said I should have introduced myself earlier, gave my name, and asked for theirs.",
     "After chatting for some time, I formally introduced myself as Gomez and asked their name.",
-    "I courteously introduced myself after our conversation had begun and asked the other person to tell me their name."
+    "I courteously introduced myself after our conversation had begun and asked the other person to tell me their name.",
+
+    "I introduced myself as Gomez and asked their name.",
+    "After talking, I politely introduced myself.",
+    "I said my name was Gomez and asked theirs.",
+    "I apologized for introducing myself late.",
+    "I introduced myself and asked who they were.",
+    "I politely asked their name after giving mine.",
+    "I said I was Gomez and requested their name.",
+    "I gave my name and asked for theirs.",
+    "I introduced myself after our conversation started.",
+    "I politely exchanged names after talking."
   ],
 
   gistConcepts: [
@@ -7678,7 +8957,18 @@ const blackHoleDataset = [
     "I respectfully said long time no see and asked how the person had been.",
     "I politely acknowledged that it had been a long time since we met and asked if they were doing well.",
     "I greeted an acquaintance after a long absence and asked whether they had been keeping well.",
-    "I warmly greeted someone I had not seen recently and asked how they were."
+    "I warmly greeted someone I had not seen recently and asked how they were.",
+
+    "I said long time no see and asked how they were.",
+    "I greeted someone after a long absence.",
+    "I asked how they'd been after a long time.",
+    "I said it's been a while, are you well?",
+    "I greeted an old acquaintance.",
+    "I politely asked how they had been.",
+    "I said long time no see.",
+    "I greeted someone I hadn't seen in ages.",
+    "I asked if they were doing well.",
+    "I welcomed someone after not seeing them for a while."
   ],
 
   gistConcepts: [
@@ -7747,7 +9037,18 @@ const blackHoleDataset = [
     "I politely greeted someone for the first time and told them my name.",
     "I introduced myself respectfully by saying pleased to meet you and my name is Gomez.",
     "I courteously gave my name as Gomez when meeting someone new.",
-    "I politely said hello for the first time and introduced myself as Gomez."
+    "I politely said hello for the first time and introduced myself as Gomez.",
+
+    "I introduced myself as Gomez.",
+    "I said nice to meet you, I'm Gomez.",
+    "I politely gave my name.",
+    "I introduced myself to someone new.",
+    "I said my name was Gomez.",
+    "I politely said nice to meet you.",
+    "I gave a formal self introduction.",
+    "I greeted someone and told them my name.",
+    "I introduced myself respectfully.",
+    "I said hello and introduced myself as Gomez."
   ],
 
   gistConcepts: [
@@ -7812,7 +9113,18 @@ const blackHoleDataset = [
     "I politely invited the guest to follow me to the reception room.",
     "I respectfully offered to lead the visitor to the reception area.",
     "I guided the company guest by saying I would show them to the reception room.",
-    "I politely directed the visitor toward the reception room and asked them to follow me."
+    "I politely directed the visitor toward the reception room and asked them to follow me.",
+
+    "I guided the guest to the reception room.",
+    "I politely showed the visitor the way.",
+    "I escorted the guest to the reception area.",
+    "I said this way please to the visitor.",
+    "I led the guest to the reception room.",
+    "I politely directed the company visitor.",
+    "I showed the guest where to go.",
+    "I guided the visitor inside.",
+    "I offered to escort the guest.",
+    "I respectfully led the visitor to the room."
   ],
 
   gistConcepts: [
@@ -7880,7 +9192,18 @@ const blackHoleDataset = [
     "I respectfully reported that the visitor, Mr. Gomez, had arrived.",
     "I politely informed the 담당 staff that Mr. Gomez had come to visit.",
     "I courteously notified the responsible person of Mr. Gomez's arrival.",
-    "I respectfully announced that Mr. Gomez was present."
+    "I respectfully announced that Mr. Gomez was present.",
+
+    "I announced that Mr. Gomez had arrived.",
+    "I told the person in charge Gomez was here.",
+    "I politely reported Mr. Gomez's arrival.",
+    "I informed the staff that Gomez had arrived.",
+    "I said Mr. Gomez was here.",
+    "I respectfully announced the visitor's arrival.",
+    "I notified the person in charge about Gomez.",
+    "I politely said the guest had arrived.",
+    "I reported that Mr. Gomez was present.",
+    "I informed the responsible person of the visitor."
   ],
 
   gistConcepts: [
@@ -7926,6 +9249,29 @@ const blackHoleDataset = [
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "blackhole53",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole53.wav",
@@ -7948,7 +9294,18 @@ const blackHoleDataset = [
     "I acknowledged their demanding wedding preparations and wished them good health.",
     "I politely reminded them to take care of themselves despite being busy with wedding arrangements.",
     "I expressed understanding of their busy wedding schedule and encouraged them to stay healthy.",
-    "I respectfully wished them good health while they were occupied with wedding preparations."
+    "I respectfully wished them good health while they were occupied with wedding preparations.",
+
+    "I told them to take care during wedding preparations.",
+    "Wedding preparations are busy, so stay healthy.",
+    "I wished them good health while preparing for marriage.",
+    "I reminded them not to overwork during wedding planning.",
+    "I said take care while preparing for the wedding.",
+    "I expressed concern for their health during wedding preparations.",
+    "I told them to look after themselves while busy.",
+    "I wished them well during their wedding preparations.",
+    "I acknowledged their busy wedding schedule and said take care.",
+    "I politely encouraged them to stay healthy."
   ],
 
   gistConcepts: [
@@ -8015,7 +9372,18 @@ const blackHoleDataset = [
     "I sincerely prayed for the couple's enduring happiness in my wedding invitation response.",
     "I respectfully wished the couple a long and happy married life.",
     "I expressed heartfelt hopes for the couple's lasting happiness in a wedding reply.",
-    "I politely offered sincere wishes for the future happiness of the two people getting married."
+    "I politely offered sincere wishes for the future happiness of the two people getting married.",
+
+    "I wished the couple lifelong happiness.",
+    "I prayed for their lasting happiness.",
+    "I wished the newlyweds a happy life.",
+    "I sent heartfelt wishes to the couple.",
+    "I wished the bride and groom happiness.",
+    "I hoped their marriage would be happy.",
+    "I wished them a lifetime of happiness.",
+    "I expressed good wishes for their marriage.",
+    "I wished the couple lasting joy.",
+    "I sincerely wished them happiness together."
   ],
 
   gistConcepts: [
@@ -8082,7 +9450,18 @@ const blackHoleDataset = [
     "I politely offered renewed thanks in my reply to the wedding invitation.",
     "I respectfully expressed appreciation once more in my wedding response.",
     "I included a message of gratitude again when replying to the wedding invitation.",
-    "I formally repeated my thanks in the wedding invitation response."
+    "I formally repeated my thanks in the wedding invitation response.",
+
+    "I thanked them again for the wedding invitation.",
+    "I expressed gratitude once more.",
+    "I politely repeated my thanks.",
+    "I said thank you again.",
+    "I expressed appreciation in my wedding reply.",
+    "I thanked them once again.",
+    "I reiterated my gratitude.",
+    "I offered thanks again in my response.",
+    "I expressed renewed appreciation.",
+    "I respectfully thanked them again."
   ],
 
   gistConcepts: [
@@ -8148,7 +9527,18 @@ const blackHoleDataset = [
     "I respectfully said I had difficulty deciding on a gift but chose this after careful consideration.",
     "I explained that I thought carefully about what to give and finally selected this present.",
     "I politely mentioned that I considered different gifts before making my decision.",
-    "I said I was uncertain what would be suitable but chose this thank-you gift after much thought."
+    "I said I was uncertain what would be suitable but chose this thank-you gift after much thought.",
+
+    "I thought carefully before choosing the gift.",
+    "I wasn't sure what to buy but decided on this.",
+    "I considered many gifts before choosing.",
+    "I carefully selected this thank-you present.",
+    "I had trouble deciding but finally chose this.",
+    "I gave the gift a lot of thought.",
+    "I chose this present after careful consideration.",
+    "I wasn't sure which gift was best.",
+    "I thought about it and chose this gift.",
+    "I carefully decided on this thank-you gift."
   ],
 
   gistConcepts: [
@@ -8216,7 +9606,18 @@ const blackHoleDataset = [
     "I respectfully explained that the thank-you gift would be useful even if they had similar items.",
     "I chose a useful item as a gift because having several would not make it unnecessary.",
     "I politely said I thought this practical gift would be appreciated because it could always be used.",
-    "I explained that I selected a practical thank-you present since it would remain useful even in multiples."
+    "I explained that I selected a practical thank-you present since it would remain useful even in multiples.",
+
+    "I chose a practical thank-you gift.",
+    "I thought they could always use another one.",
+    "I gave something useful as thanks.",
+    "I selected a gift they could use often.",
+    "I chose a useful item for them.",
+    "I thought the gift would be practical.",
+    "I gave a present that would always be useful.",
+    "I chose something useful even if they had several.",
+    "I selected a practical item as a gift.",
+    "I thought they could use more than one."
   ],
 
   gistConcepts: [
@@ -8284,7 +9685,18 @@ const blackHoleDataset = [
     "I gave a modest gift to someone as a way of celebrating their happy occasion.",
     "I politely congratulated the recipient and said the present was only a small token.",
     "I warmly offered a small celebratory present along with congratulations.",
-    "I respectfully presented a modest congratulatory gift to mark the occasion."
+    "I respectfully presented a modest congratulatory gift to mark the occasion.",
+
+    "I gave a small congratulatory gift.",
+    "I congratulated them and handed over a present.",
+    "I offered a modest celebration gift.",
+    "I gave a small present to celebrate.",
+    "I politely presented a congratulatory gift.",
+    "I offered congratulations with a gift.",
+    "I handed them a small celebratory present.",
+    "I congratulated someone with a modest gift.",
+    "I gave a little gift for the occasion.",
+    "I presented a small gift with congratulations."
   ],
 
   gistConcepts: [
@@ -8331,11 +9743,6 @@ const blackHoleDataset = [
   ]
 },
 
-
-
-
-
-
 {
   id: "blackhole59",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole59.wav",
@@ -8349,7 +9756,6 @@ const blackHoleDataset = [
   answer: "These are words used when introducing yourself to someone for the first time at a wedding. The speaker says they attended university with the bride.",
 
   japanese: "けっこんしきで しょうたいめん を ひとに あいさつすることばです。はじめまして。しんぷと だいがくで ごいっしょして おりました。ごめすと もうします。",
-
   hiragana: "けっこんしきで しょうたいめん を ひとに あいさつすることばです。はじめまして。しんぷと だいがくで ごいっしょして おりました。ごめすと もうします。",
 
   acceptedAnswers: [
@@ -8359,7 +9765,18 @@ const blackHoleDataset = [
     "I introduced myself as Gomez and explained that I was a university acquaintance of the bride.",
     "At the wedding, I politely said my name was Gomez and that I had attended the same university as the bride.",
     "I respectfully introduced myself to a wedding guest and said I had studied alongside the bride.",
-    "I politely greeted someone new at the wedding and explained my university connection to the bride."
+    "I politely greeted someone new at the wedding and explained my university connection to the bride.",
+
+    "I introduced myself at the wedding.",
+    "I said I went to college with the bride.",
+    "I introduced myself as Gomez at the wedding.",
+    "I told someone I studied with the bride.",
+    "I greeted a wedding guest and introduced myself.",
+    "I explained my connection to the bride.",
+    "I said the bride and I attended university together.",
+    "I politely introduced myself to a wedding guest.",
+    "I said my name was Gomez and knew the bride from college.",
+    "I introduced myself and mentioned studying with the bride."
   ],
 
   gistConcepts: [
@@ -8403,11 +9820,6 @@ const blackHoleDataset = [
   ]
 },
 
-
-
-
-
-
 {
   id: "blackhole60",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole60.wav",
@@ -8430,7 +9842,18 @@ const blackHoleDataset = [
     "I respectfully explained that I sent cash because I believed it was the most suitable expression of thanks.",
     "I wrote that I had considered whether sending money was appropriate but chose it to express gratitude.",
     "I politely explained that I sent money as a token of appreciation despite worrying it might be discourteous.",
-    "I expressed gratitude by sending cash and explained that I believed it was the best choice."
+    "I expressed gratitude by sending cash and explained that I believed it was the best choice.",
+
+    "I sent cash to express my thanks.",
+    "I chose money as a thank-you gift.",
+    "I sent money because I felt it was best.",
+    "I expressed gratitude by sending cash.",
+    "I thought cash was the best way to thank them.",
+    "I sent money as a token of appreciation.",
+    "I chose to send cash despite worrying it was impolite.",
+    "I thanked them by sending money.",
+    "I felt sending cash would express my gratitude.",
+    "I sent cash because I wanted to show appreciation."
   ],
 
   gistConcepts: [
@@ -8499,7 +9922,18 @@ const blackHoleDataset = [
     "I politely expressed my wish that the thank-you present would be appreciated.",
     "I respectfully hoped that the recipient would find the chosen gift pleasing.",
     "I wrote that I hoped the person would enjoy the present I had selected as thanks.",
-    "I politely said I would be glad if the recipient liked the gift."
+    "I politely said I would be glad if the recipient liked the gift.",
+
+    "I hoped they would like the gift.",
+    "I wished the recipient would enjoy the present.",
+    "I hoped my thank-you gift would be appreciated.",
+    "I said I hoped they liked what I chose.",
+    "I wanted them to be happy with the gift.",
+    "I hoped the present would please them.",
+    "I wished they would enjoy the item.",
+    "I expressed hope that they liked the gift.",
+    "I hoped they appreciated my present.",
+    "I wanted the recipient to like the gift."
   ],
 
   gistConcepts: [
@@ -8567,7 +10001,18 @@ const blackHoleDataset = [
     "I thanked a familiar person managing the wedding reception and recognized their efforts.",
     "At the wedding reception desk, I politely thanked an acquaintance for their work and said we would meet later.",
     "I courteously acknowledged the efforts of someone I knew working at wedding reception and thanked them.",
-    "I politely expressed gratitude to an acquaintance helping with wedding reception and said goodbye for now."
+    "I politely expressed gratitude to an acquaintance helping with wedding reception and said goodbye for now.",
+
+    "I thanked my acquaintance at the wedding reception.",
+    "I appreciated their work at the reception desk.",
+    "I thanked the wedding receptionist and said see you later.",
+    "I acknowledged my acquaintance's hard work.",
+    "I said thanks for handling the wedding reception.",
+    "I thanked someone I knew at the wedding.",
+    "I appreciated their effort and said goodbye for now.",
+    "I thanked the receptionist for their help.",
+    "I told my acquaintance thanks and see you later.",
+    "I politely thanked the person managing reception."
   ],
 
   gistConcepts: [
@@ -8634,7 +10079,18 @@ const blackHoleDataset = [
     "As a friend of the newlyweds, I offered congratulations when greeting the wedding reception staff.",
     "I politely greeted the people handling wedding reception and conveyed my congratulations.",
     "I expressed my congratulations as a friend of the bride and groom while greeting the reception staff.",
-    "At the wedding ceremony, I respectfully greeted the receptionist and expressed my happiness for the couple."
+    "At the wedding ceremony, I respectfully greeted the receptionist and expressed my happiness for the couple.",
+
+    "I congratulated the couple at the wedding reception.",
+    "I greeted the reception staff and offered congratulations.",
+    "I expressed wedding congratulations as a friend.",
+    "I politely greeted the wedding receptionist.",
+    "I congratulated the bride and groom through the reception staff.",
+    "I offered celebratory wishes at the wedding.",
+    "I greeted the staff as a friend of the couple.",
+    "I expressed happiness for the newlyweds.",
+    "I congratulated the couple while greeting reception.",
+    "I politely conveyed congratulations at the wedding."
   ],
 
   gistConcepts: [
@@ -8678,10 +10134,6 @@ const blackHoleDataset = [
   ]
 },
 
-
-
-
-
 {
   id: "blackhole64",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole64.wav",
@@ -8704,7 +10156,18 @@ const blackHoleDataset = [
     "At the wedding ceremony, I told the bride that she looked lovely in her wedding dress.",
     "I respectfully complimented the bride and said that her wedding gown suited her perfectly.",
     "I told the bride that her wedding dress looked very flattering on her.",
-    "At the wedding, I expressed admiration for how well the bride's wedding dress suited her."
+    "At the wedding, I expressed admiration for how well the bride's wedding dress suited her.",
+
+    "I complimented the bride's wedding dress.",
+    "I said the dress suited the bride.",
+    "The bride looked beautiful in her wedding gown.",
+    "I told her the wedding dress looked lovely.",
+    "I praised how well the dress suited her.",
+    "I complimented the bride at her wedding.",
+    "I said her wedding gown looked wonderful.",
+    "The bride's dress suited her perfectly.",
+    "I admired the bride's wedding dress.",
+    "I told the bride she looked lovely in her gown."
   ],
 
   gistConcepts: [
@@ -8755,7 +10218,6 @@ const blackHoleDataset = [
 
 
 
-
 ];
 
 
@@ -8797,7 +10259,18 @@ const kaiwaSentences = [
     "She stayed restless throughout the night because of the exam.",
     "She barely slept because she was concerned about her test.",
     "Her anxiety about the upcoming exam kept her awake.",
-    "She couldn't get much sleep because she was nervous about the test."
+    "She couldn't get much sleep because she was nervous about the test.",
+
+    "She couldn't sleep because of the exam.",
+    "She was worried about her test.",
+    "The exam kept her awake.",
+    "She was nervous about the exam.",
+    "She barely slept because of the test.",
+    "She was anxious and couldn't sleep.",
+    "She lost sleep worrying about the exam.",
+    "She had trouble sleeping before her test.",
+    "She was restless because of the exam.",
+    "She couldn't sleep well due to exam anxiety."
   ],
 
   gistConcepts: [
@@ -8875,7 +10348,18 @@ const kaiwaSentences = [
     "She wants to skip studying because she doesn't feel motivated.",
     "She simply isn't feeling up to studying.",
     "She doesn't feel mentally ready to study today.",
-    "She lacks the desire to study at the moment."
+    "She lacks the desire to study at the moment.",
+
+    "She doesn't want to study.",
+    "She isn't motivated to study.",
+    "She doesn't feel like studying today.",
+    "She's not in the mood to study.",
+    "She wants to skip studying.",
+    "She has no motivation to study.",
+    "She doesn't feel up to studying.",
+    "She isn't interested in studying today.",
+    "She doesn't want to do schoolwork.",
+    "She isn't feeling motivated."
   ],
 
   gistConcepts: [
@@ -8952,7 +10436,18 @@ const kaiwaSentences = [
     "Her phone ran out of power, which caused her trouble.",
     "She was frustrated because her smartphone battery was dead.",
     "Her phone lost power because the battery was empty.",
-    "She was having trouble because her phone needed charging."
+    "She was having trouble because her phone needed charging.",
+
+    "Her phone died.",
+    "Her phone battery was dead.",
+    "She ran out of phone battery.",
+    "Her smartphone lost power.",
+    "Her phone had no charge.",
+    "Her battery ran out.",
+    "She forgot to charge her phone.",
+    "Her phone needed charging.",
+    "Her smartphone battery died.",
+    "Her phone was out of power."
   ],
 
   gistConcepts: [
@@ -9030,7 +10525,18 @@ const kaiwaSentences = [
     "He wanted her to help put things away in the kitchen.",
     "He asked his daughter to help organize the kitchen.",
     "He wanted some help cleaning up the kitchen.",
-    "He requested his daughter's help with the kitchen cleanup."
+    "He requested his daughter's help with the kitchen cleanup.",
+
+    "He asked her to clean the kitchen.",
+    "He wanted help in the kitchen.",
+    "Dad needed help cleaning.",
+    "He asked his daughter to tidy up.",
+    "He wanted her to help clean.",
+    "He needed help organizing the kitchen.",
+    "He asked for kitchen cleanup help.",
+    "He wanted his daughter to help.",
+    "Dad asked her to help tidy the kitchen.",
+    "He requested help cleaning the kitchen."
   ],
 
   gistConcepts: [
@@ -9107,7 +10613,18 @@ const kaiwaSentences = [
     "She was upset because her teacher scolded her for fighting.",
     "The teacher reprimanded her after an argument with a boy.",
     "She thought the day was awful because she was scolded at school.",
-    "She got into an argument with a boy and was scolded by her teacher."
+    "She got into an argument with a boy and was scolded by her teacher.",
+
+    "Her teacher scolded her.",
+    "She got in trouble at school.",
+    "She was scolded for fighting.",
+    "The teacher told her off.",
+    "She argued with a boy and got scolded.",
+    "She had a bad day because of her teacher.",
+    "She was reprimanded at school.",
+    "Her teacher got angry with her.",
+    "She was scolded after an argument.",
+    "She got in trouble for arguing."
   ],
 
   gistConcepts: [
@@ -9183,7 +10700,18 @@ const kaiwaSentences = [
     "She had worked out very hard the previous day.",
     "Her slow walking was because of the demanding exercise she did yesterday.",
     "She was walking at a slow pace after exercising intensely the day before.",
-    "She had done a difficult workout yesterday, which explained her slow pace."
+    "She had done a difficult workout yesterday, which explained her slow pace.",
+
+    "She exercised hard yesterday.",
+    "She was walking slowly after working out.",
+    "Yesterday's workout made her walk slowly.",
+    "She was tired from exercising.",
+    "She worked out hard the day before.",
+    "Her slow pace was from yesterday's exercise.",
+    "She walked slowly because of her workout.",
+    "She had done intense exercise.",
+    "She was moving slowly after exercising.",
+    "She exercised a lot yesterday."
   ],
 
   gistConcepts: [
@@ -9259,7 +10787,18 @@ const kaiwaSentences = [
     "He works out every day to keep himself healthy.",
     "He exercises daily because he wants to stay fit and healthy.",
     "He does physical exercise every day for his well-being.",
-    "He exercises each day to look after his health."
+    "He exercises each day to look after his health.",
+
+    "He exercises for his health.",
+    "He works out to stay healthy.",
+    "He exercises every day.",
+    "He wants to stay fit.",
+    "He works out for good health.",
+    "He exercises to stay healthy.",
+    "He trains daily for his health.",
+    "He wants to maintain his health.",
+    "He exercises to keep fit.",
+    "He works out every day to be healthy."
   ],
 
   gistConcepts: [
@@ -9338,7 +10877,18 @@ const kaiwaSentences = [
     "The sound coming from next door was too loud to ignore.",
     "Because the music was loud enough for everyone to hear.",
     "The music from next door was so noisy that it couldn't go unheard.",
-    "Because the volume of the music next door was very high."
+    "Because the volume of the music next door was very high.",
+
+    "The music next door was loud.",
+    "The neighbors were playing loud music.",
+    "The music was too loud to ignore.",
+    "The sound next door was very loud.",
+    "The music was impossible not to hear.",
+    "The neighbors had the volume up.",
+    "The music was extremely noisy.",
+    "The sound was coming loudly from next door.",
+    "The music was playing at high volume.",
+    "The neighbors' music was very loud."
   ],
 
   gistConcepts: [
@@ -9417,7 +10967,18 @@ const kaiwaSentences = [
     "She became distracted by a conversation with a friend.",
     "She lost track of her homework while talking to a friend.",
     "She couldn't complete her homework because she was busy chatting with a friend.",
-    "She got sidetracked by talking with her friend instead of finishing her homework."
+    "She got sidetracked by talking with her friend instead of finishing her homework.",
+
+    "She got distracted talking to a friend.",
+    "She didn't finish her homework because of her friend.",
+    "She was chatting instead of doing homework.",
+    "Talking with a friend distracted her.",
+    "She lost focus while talking.",
+    "She got sidetracked by her friend.",
+    "She was distracted and didn't finish homework.",
+    "She forgot about homework while chatting.",
+    "She didn't complete homework because she was talking.",
+    "She got distracted by a conversation."
   ],
 
   gistConcepts: [
@@ -9493,7 +11054,18 @@ const kaiwaSentences = [
     "Passing the exam made her happy.",
     "She is excited because she succeeded on her test.",
     "She is pleased because she received a passing result on her exam.",
-    "She is joyful because she managed to pass the examination."
+    "She is joyful because she managed to pass the examination.",
+
+    "She passed her exam.",
+    "She was happy about passing the test.",
+    "She succeeded on her exam.",
+    "She passed the test and was excited.",
+    "She was celebrating her exam result.",
+    "She was happy she passed.",
+    "She got a passing grade.",
+    "She was delighted about the exam.",
+    "She passed and felt happy.",
+    "She was excited about passing."
   ],
 
   gistConcepts: [
@@ -9540,24 +11112,9 @@ const kaiwaSentences = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 {
   id: "kaiwa11",
-
-  summary:
-    "A daughter is hurrying because she wants to catch a bus.",
+  summary: "A daughter is hurrying because she wants to catch a bus.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa11.wav",
 
@@ -9586,7 +11143,18 @@ const kaiwaSentences = [
     "She is in a hurry to catch her bus.",
     "She is rushing because she needs to reach the bus before it leaves.",
     "She is trying to get to the bus stop in time.",
-    "She is hurrying to avoid missing the bus."
+    "She is hurrying to avoid missing the bus.",
+
+    "She is rushing to catch the bus.",
+    "She doesn't want to miss the bus.",
+    "She wants to catch her bus.",
+    "She is hurrying for the bus.",
+    "She needs to reach the bus on time.",
+    "She is rushing to the bus stop.",
+    "She wants to make the bus.",
+    "She is in a hurry for her bus.",
+    "She is trying not to miss the bus.",
+    "She is rushing because of the bus."
   ],
 
   gistConcepts: [
@@ -9633,11 +11201,36 @@ const kaiwaSentences = [
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "kaiwa12",
 
-  summary:
-    "A husband got lost in the forest because it became dark and he took the wrong path.",
+  summary: "A husband got lost in the forest because it became dark and he took the wrong path.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa12.wav",
 
@@ -9666,7 +11259,18 @@ const kaiwaSentences = [
     "He became lost because the forest grew dark and he went the wrong way.",
     "As it got darker, he mistakenly followed the wrong path.",
     "He lost his way after choosing an incorrect route in the dark forest.",
-    "He got confused about the path as darkness fell and ended up lost."
+    "He got confused about the path as darkness fell and ended up lost.",
+
+    "He got lost in the dark forest.",
+    "He took the wrong path when it got dark.",
+    "He lost his way because of the darkness.",
+    "It got dark, and he went the wrong way.",
+    "He chose the wrong route in the forest.",
+    "He got lost after taking a wrong turn.",
+    "The darkness made him lose his way.",
+    "He took the wrong path in the dark.",
+    "He got lost because he couldn't see well.",
+    "He lost his way as it became dark."
   ],
 
   gistConcepts: [
@@ -9717,8 +11321,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa13",
 
-  summary:
-    "A husband suggests checking the map again after getting lost in the forest.",
+  summary: "A husband suggests checking the map again after getting lost in the forest.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa13.wav",
 
@@ -9747,7 +11350,18 @@ const kaiwaSentences = [
     "He suggests taking another look at the map.",
     "He thinks they should recheck the map.",
     "He proposes examining the map again to find their way.",
-    "He suggests consulting the map again after getting lost."
+    "He suggests consulting the map again after getting lost.",
+
+    "He wants to check the map again.",
+    "He suggests reviewing the map.",
+    "He says to look at the map again.",
+    "He wants another look at the map.",
+    "He proposes rechecking the map.",
+    "He suggests consulting the map.",
+    "He thinks they should review the map.",
+    "He wants to examine the map again.",
+    "He suggests looking over the map.",
+    "He says they should check the map."
   ],
 
   gistConcepts: [
@@ -9796,8 +11410,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa14",
 
-  summary:
-    "A daughter was crying because her mother scolded her.",
+  summary: "A daughter was crying because her mother scolded her.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa14.wav",
 
@@ -9826,7 +11439,18 @@ const kaiwaSentences = [
     "She cried after being scolded by her mother for not following instructions.",
     "Her mother got angry with her for not listening, which made her cry.",
     "She was crying because she got in trouble for ignoring what her mother said.",
-    "She was reprimanded for disobeying her mother and became upset."
+    "She was reprimanded for disobeying her mother and became upset.",
+
+    "Her mother scolded her.",
+    "She cried because Mom got angry.",
+    "She was scolded for not listening.",
+    "She disobeyed her mother and got in trouble.",
+    "Mom told her off.",
+    "She cried after being reprimanded.",
+    "Her mother got upset because she didn't listen.",
+    "She was punished for disobeying.",
+    "She didn't listen to Mom and got scolded.",
+    "She was crying because she got in trouble."
   ],
 
   gistConcepts: [
@@ -9875,8 +11499,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa15",
 
-  summary:
-    "A daughter is excited because she is looking forward to a wonderful event.",
+  summary: "A daughter is excited because she is looking forward to a wonderful event.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa15.wav",
 
@@ -9905,7 +11528,18 @@ const kaiwaSentences = [
     "She feels excited about an upcoming wonderful occasion.",
     "She is looking forward to going to a great event soon.",
     "She is thrilled because she will soon attend an enjoyable gathering.",
-    "She is excited about a special event she is going to attend."
+    "She is excited about a special event she is going to attend.",
+
+    "She is excited about an upcoming event.",
+    "She can't wait for the special event.",
+    "She is looking forward to the event.",
+    "She is excited to attend a gathering.",
+    "She is thrilled about the upcoming occasion.",
+    "She can't wait to go.",
+    "She is happy about the event.",
+    "She is eagerly waiting for the event.",
+    "She is excited to attend something special.",
+    "She looks forward to a wonderful occasion."
   ],
 
   gistConcepts: [
@@ -9957,8 +11591,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa16",
 
-  summary:
-    "A boy teases a girl about her messy hair, and she teases him back.",
+  summary: "A boy teases a girl about her messy hair, and she teases him back.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa16.wav",
 
@@ -9987,7 +11620,18 @@ const kaiwaSentences = [
     "He made fun of her because her hair was all over the place.",
     "He mocked her because her hair looked completely disarranged.",
     "He teased the girl because her hair was tousled and messy.",
-    "He made fun of her untidy hairstyle and suggested she didn't care about her appearance."
+    "He made fun of her untidy hairstyle and suggested she didn't care about her appearance.",
+
+    "He teased her messy hair.",
+    "Her hair was messy.",
+    "He made fun of her hairstyle.",
+    "Her hair looked untidy.",
+    "He teased her for having messy hair.",
+    "Her hair was all over the place.",
+    "He mocked her unkempt hair.",
+    "He laughed at her messy hairstyle.",
+    "Her hair was disheveled.",
+    "He teased her because her hair was a mess."
   ],
 
   gistConcepts: [
@@ -10036,8 +11680,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa17",
 
-  summary:
-    "A boy teases a girl about snoring and drooling, and she insults him in return.",
+  summary: "A boy teases a girl about snoring and drooling, and she insults him in return.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa17.wav",
 
@@ -10066,7 +11709,18 @@ const kaiwaSentences = [
     "He mocked her sleeping habits because she snored and let saliva drip from her mouth.",
     "He made fun of her because she snored loudly and drooled while asleep.",
     "He teased the girl about her snoring and excessive drooling during sleep.",
-    "He laughed at her because she snored and drooled when she slept."
+    "He laughed at her because she snored and drooled when she slept.",
+
+    "She snored and drooled while sleeping.",
+    "He teased her for snoring.",
+    "He made fun of her drooling.",
+    "She snored loudly in her sleep.",
+    "She drooled like a baby.",
+    "He mocked her sleeping habits.",
+    "She snored and drooled.",
+    "He teased her about her snoring and drooling.",
+    "He laughed because she drooled while sleeping.",
+    "She made snoring sounds and drooled."
   ],
 
   gistConcepts: [
@@ -10116,8 +11770,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa18",
 
-  summary:
-    "A daughter promises to work hard and not disappoint people's expectations.",
+  summary: "A daughter promises to work hard and not disappoint people's expectations.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa18.wav",
 
@@ -10146,7 +11799,18 @@ const kaiwaSentences = [
     "She wanted to stop wasting time and avoid disappointing others.",
     "She decided to pitch in because she wanted to live up to people's expectations.",
     "She wanted to help out rather than waste time and fail to meet expectations.",
-    "She promised to make an effort and avoid letting others down."
+    "She promised to make an effort and avoid letting others down.",
+
+    "She wanted to help instead of wasting time.",
+    "She didn't want to disappoint anyone.",
+    "She promised to work hard.",
+    "She wanted to meet expectations.",
+    "She decided to lend a hand.",
+    "She wanted to be useful.",
+    "She didn't want to waste time.",
+    "She promised not to let people down.",
+    "She agreed to help out.",
+    "She wanted to work hard and meet expectations."
   ],
 
   gistConcepts: [
@@ -10198,8 +11862,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa19",
 
-  summary:
-    "A daughter struggles to settle down and focus when studying.",
+  summary: "A daughter struggles to settle down and focus when studying.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa19.wav",
 
@@ -10228,7 +11891,18 @@ const kaiwaSentences = [
     "She has trouble settling in and working seriously on her schoolwork.",
     "She struggles to focus and apply herself to studying.",
     "She finds it difficult to sit down and give her studies her full attention.",
-    "She has trouble concentrating and working steadily when asked to study."
+    "She has trouble concentrating and working steadily when asked to study.",
+
+    "She has trouble focusing on studying.",
+    "She can't settle down to study.",
+    "She struggles to concentrate.",
+    "She finds studying hard to focus on.",
+    "She has difficulty applying herself.",
+    "She can't focus on schoolwork.",
+    "She struggles to study seriously.",
+    "She has trouble sitting down to study.",
+    "She finds it hard to concentrate.",
+    "She can't settle into studying."
   ],
 
   gistConcepts: [
@@ -10279,8 +11953,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa20",
 
-  summary:
-    "A girl seems lost, but she is actually watching carefully for her bus.",
+  summary: "A girl seems lost, but she is actually watching carefully for her bus.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa20.wav",
 
@@ -10309,7 +11982,18 @@ const kaiwaSentences = [
     "She appeared to be wandering because she was watching for her bus.",
     "She was staying alert and looking out for the bus.",
     "She seemed lost, but she was actually keeping watch for her bus.",
-    "She was looking around carefully to avoid missing the bus."
+    "She was looking around carefully to avoid missing the bus.",
+
+    "She was watching for her bus.",
+    "She didn't want to miss the bus.",
+    "She was keeping an eye out for the bus.",
+    "She was looking around for the bus.",
+    "She was staying alert for her bus.",
+    "She was scanning for the bus.",
+    "She was waiting and watching for the bus.",
+    "She looked lost but was watching for the bus.",
+    "She was checking for the approaching bus.",
+    "She was trying not to miss her bus."
   ],
 
   gistConcepts: [
@@ -10356,11 +12040,34 @@ const kaiwaSentences = [
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "kaiwa21",
 
-  summary:
-    "A father thought a hide-and-seek story would be funnier if his daughter stayed hidden longer.",
+  summary: "A father thought a hide-and-seek story would be funnier if his daughter stayed hidden longer.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa21.wav",
 
@@ -10389,7 +12096,18 @@ const kaiwaSentences = [
     "He expected that her staying concealed for a long time would create a humorous story.",
     "He believed it would be amusing to tell the story of how long she stayed hidden.",
     "He didn't look for her because he thought the situation would make a funny story later.",
-    "He thought her remaining in one hiding place for a long time would become an entertaining anecdote."
+    "He thought her remaining in one hiding place for a long time would become an entertaining anecdote.",
+
+    "He thought it would make a funny story.",
+    "He wanted her to stay hidden longer for a laugh.",
+    "He thought her hiding would be amusing later.",
+    "He wanted a funny hide-and-seek story.",
+    "He believed it would be funny afterward.",
+    "He thought the situation would become a joke.",
+    "He wanted the story to be more entertaining.",
+    "He thought leaving her hidden would be funny.",
+    "He expected a humorous story from the game.",
+    "He thought her long hiding time would be amusing."
   ],
 
   gistConcepts: [
@@ -10439,27 +12157,10 @@ const kaiwaSentences = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 {
   id: "kaiwa22",
 
-  summary:
-    "A father says there was no way he could have missed such a bright light.",
+  summary: "A father says there was no way he could have missed such a bright light.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa22.wav",
 
@@ -10488,7 +12189,18 @@ const kaiwaSentences = [
     "He thought the light was too noticeable for him not to see.",
     "He was certain he had seen it because such a light would be hard to overlook.",
     "He felt there was no chance he would have missed a light like that.",
-    "He said he saw the light because he couldn't imagine not noticing it."
+    "He said he saw the light because he couldn't imagine not noticing it.",
+
+    "The light was impossible to miss.",
+    "He couldn't have missed that light.",
+    "The light was too bright to ignore.",
+    "He definitely saw the light.",
+    "He said the light was very noticeable.",
+    "There was no way he didn't see it.",
+    "The bright light caught his attention.",
+    "He was sure he saw the light.",
+    "He couldn't overlook such a light.",
+    "The light was obvious to see."
   ],
 
   gistConcepts: [
@@ -10538,8 +12250,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa23",
 
-  summary:
-    "A girl complains about a boy following her around, and he complains about her farting in class.",
+  summary: "A girl complains about a boy following her around, and he complains about her farting in class.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa23.wav",
 
@@ -10568,7 +12279,18 @@ const kaiwaSentences = [
     "He considered her behavior in class unacceptable because of the farting.",
     "He thought her farting during class had become intolerable.",
     "He felt that her farting in class was excessive and difficult to put up with.",
-    "He used that expression because he found her farting during class unbearable."
+    "He used that expression because he found her farting during class unbearable.",
+
+    "He couldn't stand her farting.",
+    "Her farting in class annoyed him.",
+    "He thought her farting was unbearable.",
+    "He was bothered by her farting.",
+    "Her farting during class was too much.",
+    "He found her farting intolerable.",
+    "He complained about her farting in class.",
+    "He couldn't tolerate her farting.",
+    "Her farting was unacceptable to him.",
+    "He thought her behavior in class was too much."
   ],
 
   gistConcepts: [
@@ -10619,8 +12341,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa24",
 
-  summary:
-    "A girl tells a boy he is overreacting after a bad smell disappears.",
+  summary: "A girl tells a boy he is overreacting after a bad smell disappears.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa24.wav",
 
@@ -10649,7 +12370,18 @@ const kaiwaSentences = [
     "She thought he was being overly dramatic about the smell finally fading.",
     "She told him he was exaggerating his reaction to the unpleasant odor disappearing.",
     "She felt the disappearance of the smell wasn't important enough to justify such a big reaction.",
-    "She thought he was making an unnecessary fuss about the fart smell going away."
+    "She thought he was making an unnecessary fuss about the fart smell going away.",
+
+    "He overreacted when the smell disappeared.",
+    "She thought he was being dramatic.",
+    "He made too big a deal about the smell.",
+    "She said he was exaggerating.",
+    "The boy overreacted to the odor going away.",
+    "She thought his reaction was excessive.",
+    "He made a fuss when the smell faded.",
+    "She said it wasn't a big deal.",
+    "He was overly relieved about the smell.",
+    "She thought he was overreacting."
   ],
 
   gistConcepts: [
@@ -10700,8 +12432,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa25",
 
-  summary:
-    "A husband says he becomes inconsiderate when he gets too absorbed in something.",
+  summary: "A husband says he becomes inconsiderate when he gets too absorbed in something.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa25.wav",
 
@@ -10730,7 +12461,18 @@ const kaiwaSentences = [
     "When he becomes completely engrossed in something, he struggles to remain considerate of others.",
     "He believes his intense concentration prevents him from paying enough attention to other people's needs.",
     "He gets so caught up in his work that he neglects to show consideration for those around him.",
-    "He thinks being absorbed in an activity makes it difficult to remain attentive and courteous toward others."
+    "He thinks being absorbed in an activity makes it difficult to remain attentive and courteous toward others.",
+
+    "He gets too focused and forgets others.",
+    "He becomes inconsiderate when busy.",
+    "He gets absorbed in work and ignores others.",
+    "He loses awareness of people around him.",
+    "He focuses so much that he forgets to be considerate.",
+    "He gets carried away with what he's doing.",
+    "He becomes less attentive when deeply focused.",
+    "He forgets about others when concentrating.",
+    "He gets too caught up in his tasks.",
+    "He neglects others when absorbed in something."
   ],
 
   gistConcepts: [
@@ -10783,8 +12525,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa26",
 
-  summary:
-    "A father admits he enjoys watching his daughter's funny reactions when he scares her.",
+  summary: "A father admits he enjoys watching his daughter's funny reactions when he scares her.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa26.wav",
 
@@ -10813,7 +12554,18 @@ const kaiwaSentences = [
     "He finds it entertaining to see his daughter's response when she gets scared.",
     "He enjoys startling her because her reactions make him laugh.",
     "He thinks watching her react to being frightened is funny.",
-    "He likes seeing her surprised reactions because he finds them humorous."
+    "He likes seeing her surprised reactions because he finds them humorous.",
+
+    "He finds her reactions funny.",
+    "He likes watching her get scared.",
+    "Her reactions make him laugh.",
+    "He enjoys startling his daughter.",
+    "He thinks her reactions are amusing.",
+    "He likes seeing her surprised.",
+    "He enjoys her funny reactions.",
+    "He scares her because it's funny to him.",
+    "He likes her startled expressions.",
+    "He thinks her scared reactions are entertaining."
   ],
 
   gistConcepts: [
@@ -10864,8 +12616,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa27",
 
-  summary:
-    "A husband asks his wife to stay out of his embarrassing late-night study troubles.",
+  summary: "A husband asks his wife to stay out of his embarrassing late-night study troubles.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa27.wav",
 
@@ -10894,7 +12645,18 @@ const kaiwaSentences = [
     "He thought discussing or interfering with the matter might create further complications.",
     "He wanted his wife to overlook what happened instead of getting involved.",
     "He asked her to act as though she knew nothing because he wanted to avoid further trouble.",
-    "He preferred that she not interfere with the situation because it might become even more complicated."
+    "He preferred that she not interfere with the situation because it might become even more complicated.",
+
+    "He wanted her to stay out of it.",
+    "He asked her not to interfere.",
+    "He wanted her to ignore the situation.",
+    "He didn't want things to get worse.",
+    "He asked her to pretend she knew nothing.",
+    "He wanted her to leave the matter alone.",
+    "He didn't want more complications.",
+    "He asked her to look the other way.",
+    "He wanted her not to get involved.",
+    "He preferred she stay out of his troubles."
   ],
 
   gistConcepts: [
@@ -10944,8 +12706,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa28",
 
-  summary:
-    "A daughter doesn't want to waste her effort after finally motivating herself to study.",
+  summary: "A daughter doesn't want to waste her effort after finally motivating herself to study.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa28.wav",
 
@@ -10974,7 +12735,18 @@ const kaiwaSentences = [
     "She wanted to live up to expectations after finally getting herself to study.",
     "She had finally overcome her reluctance to study and didn't want to give up.",
     "She wanted to continue studying because it had taken so much effort to get started.",
-    "She didn't want to disappoint anyone after finally making the effort to begin studying."
+    "She didn't want to disappoint anyone after finally making the effort to begin studying.",
+
+    "She didn't want her effort to go to waste.",
+    "She finally started studying and wanted to continue.",
+    "She worked hard to start studying.",
+    "She didn't want to give up after starting.",
+    "She wanted to make her effort count.",
+    "She finally motivated herself to study.",
+    "She wanted to meet expectations.",
+    "She didn't want to waste her hard work.",
+    "She wanted to keep studying after finally starting.",
+    "She didn't want to disappoint anyone."
   ],
 
   gistConcepts: [
@@ -11025,8 +12797,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa29",
 
-  summary:
-    "A girl doesn't care that she couldn't solve a problem.",
+  summary: "A girl doesn't care that she couldn't solve a problem.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa29.wav",
 
@@ -11055,7 +12826,18 @@ const kaiwaSentences = [
     "She was unconcerned about not being able to find the answer.",
     "She didn't think it mattered that she couldn't solve it.",
     "She brushed off the boy's remark because she wasn't worried about the problem.",
-    "She felt that not solving the problem was nothing to make a fuss about."
+    "She felt that not solving the problem was nothing to make a fuss about.",
+
+    "She didn't care about the problem.",
+    "She wasn't bothered by failing.",
+    "She thought it wasn't a big deal.",
+    "She didn't mind not solving it.",
+    "She wasn't worried about the problem.",
+    "She brushed off the boy's comment.",
+    "She didn't think it mattered.",
+    "She wasn't upset about failing.",
+    "She didn't care that she couldn't solve it.",
+    "She thought it was nothing important."
   ],
 
   gistConcepts: [
@@ -11105,8 +12887,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa30",
 
-  summary:
-    "A girl tells a boy to either help with her homework or stop interfering.",
+  summary: "A girl tells a boy to either help with her homework or stop interfering.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa30.wav",
 
@@ -11135,7 +12916,18 @@ const kaiwaSentences = [
     "She didn't want him interfering unless he was willing to help.",
     "She wanted practical assistance rather than unnecessary comments.",
     "She was telling him to either contribute something useful or leave her alone.",
-    "She wanted him to stop meddling if he wasn't going to help."
+    "She wanted him to stop meddling if he wasn't going to help.",
+
+    "Help me or stay quiet.",
+    "She wanted him to stop interfering.",
+    "She told him to help or leave her alone.",
+    "She didn't want his criticism.",
+    "She wanted help, not comments.",
+    "She told him to stop meddling.",
+    "She asked him to help with homework.",
+    "She wanted him to be useful or silent.",
+    "She told him to quit interfering.",
+    "She said help out or keep quiet."
   ],
 
   gistConcepts: [
@@ -11187,8 +12979,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa31",
 
-  summary:
-    "A girl says that taking part in a competition is important, even if she loses.",
+  summary: "A girl says that taking part in a competition is important, even if she loses.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa31.wav",
 
@@ -11217,7 +13008,18 @@ const kaiwaSentences = [
     "She felt that at least she had taken part, even if the result wasn't favorable.",
     "She believed the experience of participating was worthwhile even without winning.",
     "She wanted to emphasize that joining the competition was an achievement in itself.",
-    "She thought it was better to participate and possibly lose than not participate at all."
+    "She thought it was better to participate and possibly lose than not participate at all.",
+
+    "At least she participated.",
+    "She thought taking part was important.",
+    "She valued participation over winning.",
+    "She joined even if she might lose.",
+    "She believed participating mattered.",
+    "She thought trying was worthwhile.",
+    "She cared about taking part, not just winning.",
+    "She was glad she participated.",
+    "She thought joining the competition was enough.",
+    "She believed the experience mattered more than winning."
   ],
 
   gistConcepts: [
@@ -11268,8 +13070,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa32",
 
-  summary:
-    "A daughter advises her father to drink something before he becomes dehydrated.",
+  summary: "A daughter advises her father to drink something before he becomes dehydrated.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa32.wav",
 
@@ -11298,7 +13099,18 @@ const kaiwaSentences = [
     "She wanted him to drink something before dehydration affected his health.",
     "She was concerned that not drinking anything could make her father dehydrated.",
     "She encouraged him to drink to prevent dehydration.",
-    "She thought he needed something to drink because he might become dehydrated."
+    "She thought he needed something to drink because he might become dehydrated.",
+
+    "She was worried about dehydration.",
+    "She told her father to drink water.",
+    "He needed fluids to avoid dehydration.",
+    "She wanted him to stay hydrated.",
+    "She thought he might get dehydrated.",
+    "She advised him to drink something.",
+    "She was concerned about his lack of fluids.",
+    "She wanted to prevent dehydration.",
+    "She told Dad to drink before getting dehydrated.",
+    "She thought he needed water."
   ],
 
   gistConcepts: [
@@ -11347,25 +13159,10 @@ const kaiwaSentences = [
   ]
 },
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 {
   id: "kaiwa33",
 
-  summary:
-    "A daughter says she has no idea where the cat is.",
+  summary: "A daughter says she has no idea where the cat is.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa33.wav",
 
@@ -11394,7 +13191,18 @@ const kaiwaSentences = [
     "She was unaware of where the cat had gone.",
     "She didn't know the whereabouts of the cat.",
     "She couldn't answer because she didn't know where to find the cat.",
-    "She simply didn't know where the cat was located."
+    "She simply didn't know where the cat was located.",
+
+    "She didn't know where the cat was.",
+    "She had no idea about the cat.",
+    "She didn't know the cat's location.",
+    "She couldn't find the cat.",
+    "She didn't know where it went.",
+    "She had no clue where the cat was.",
+    "She wasn't sure where the cat was.",
+    "She didn't know the cat's whereabouts.",
+    "She couldn't say where the cat was.",
+    "She had no idea where to find the cat."
   ],
 
   gistConcepts: [
@@ -11439,6 +13247,28 @@ const kaiwaSentences = [
   ]
 },
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "kaiwa34",
 
@@ -11472,7 +13302,18 @@ const kaiwaSentences = [
     "She was happy because she enjoyed the theater outing with her relatives.",
     "She had an enjoyable experience at the theater with her family.",
     "She said that because she had a great time with her relatives at the theater.",
-    "She enjoyed the time she spent with her relatives during the theater visit."
+    "She enjoyed the time she spent with her relatives during the theater visit.",
+
+    "She had fun at the theater with her family.",
+    "She enjoyed the theater with her relatives.",
+    "She had a great time with family.",
+    "She enjoyed going to the theater.",
+    "She had fun with her relatives.",
+    "The theater outing was enjoyable.",
+    "She loved spending time with her relatives.",
+    "She had a wonderful theater visit.",
+    "She enjoyed the performance with family.",
+    "She had a great time at the theater."
   ],
 
   gistConcepts: [
@@ -11553,7 +13394,18 @@ const kaiwaSentences = [
     "He made the accusation because she kept choosing the right answers.",
     "He was surprised by how many correct answers she was getting.",
     "He jokingly accused her of cheating because she was doing so well.",
-    "He thought her unusually high number of correct answers was suspicious."
+    "He thought her unusually high number of correct answers was suspicious.",
+
+    "She kept getting the answers right.",
+    "He thought she was cheating.",
+    "She answered correctly too often.",
+    "He joked about her cheating.",
+    "She got almost every answer correct.",
+    "Her correct answers seemed suspicious.",
+    "He was surprised she kept winning.",
+    "He suspected she was getting help.",
+    "She was doing unusually well.",
+    "He accused her because she kept answering correctly."
   ],
 
   gistConcepts: [
@@ -11632,7 +13484,18 @@ const kaiwaSentences = [
     "She doesn't understand why she repeatedly writes past the line.",
     "She is unsure why her pencil writing keeps crossing the lines.",
     "She doesn't know the reason her writing keeps going beyond the boundaries.",
-    "She cannot figure out why she keeps writing outside the notebook lines."
+    "She cannot figure out why she keeps writing outside the notebook lines.",
+
+    "She doesn't know why she writes outside the lines.",
+    "She has no idea why her writing crosses the lines.",
+    "She keeps writing beyond the lines.",
+    "She can't explain her handwriting problem.",
+    "She doesn't understand why it happens.",
+    "She doesn't know why her pencil goes past the lines.",
+    "She keeps going outside the notebook lines.",
+    "She doesn't know why she can't stay within the lines.",
+    "Her writing crosses the lines, and she doesn't know why.",
+    "She has no explanation for writing outside the lines."
   ],
 
   gistConcepts: [
@@ -11712,7 +13575,18 @@ const kaiwaSentences = [
     "She couldn't get to school on time because her bus arrived late.",
     "She was running late for school due to a bus delay.",
     "She missed the start time at school because the bus was behind schedule.",
-    "Her bus was delayed, which made her late for school."
+    "Her bus was delayed, which made her late for school.",
+
+    "The bus was late.",
+    "Her bus was delayed.",
+    "She was late because of the bus.",
+    "The bus delay made her late.",
+    "She couldn't reach school on time.",
+    "Her bus arrived late.",
+    "She missed school time because of the bus.",
+    "The bus was behind schedule.",
+    "She was delayed on her way to school.",
+    "She arrived late because the bus was delayed."
   ],
 
   gistConcepts: [
@@ -11791,7 +13665,18 @@ const kaiwaSentences = [
     "She doesn't feel like attending school because a boy's rude comments get on her nerves.",
     "She wants to avoid school because an unpleasant boy keeps bothering her with his words.",
     "She is reluctant to go to school because a boy there is mean and says upsetting things.",
-    "She doesn't want to attend school because a boy's hurtful remarks bother her."
+    "She doesn't want to attend school because a boy's hurtful remarks bother her.",
+
+    "A mean boy at school annoys her.",
+    "She doesn't want to go because of a mean boy.",
+    "A boy's rude comments upset her.",
+    "She dislikes school because of his remarks.",
+    "The boy's words get on her nerves.",
+    "She is bothered by a mean boy.",
+    "She doesn't want to see the rude boy.",
+    "A boy at school keeps upsetting her.",
+    "She avoids school because his comments hurt.",
+    "She doesn't want to attend because he is mean."
   ],
 
   gistConcepts: [
@@ -11875,7 +13760,18 @@ const kaiwaSentences = [
     "He thought she was deliberately pretending to be unaware of the candy's whereabouts.",
     "He suspected his daughter was feigning ignorance about the missing candy.",
     "He believed she knew where the recently bought candy was and was denying it.",
-    "He thought she was playing dumb about the location of the candy."
+    "He thought she was playing dumb about the location of the candy.",
+
+    "He thought she was pretending not to know.",
+    "She was playing dumb about the candy.",
+    "He suspected she knew where the candy was.",
+    "He thought she was hiding something.",
+    "She pretended she didn't know.",
+    "He believed she was lying about the candy.",
+    "He thought she knew but wouldn't admit it.",
+    "She was acting innocent about the sweets.",
+    "He suspected she was feigning ignorance.",
+    "He thought she knew the candy's location."
   ],
 
   gistConcepts: [
@@ -11959,7 +13855,18 @@ const kaiwaSentences = [
     "He thought she was capable of preparing scrambled eggs without his help.",
     "He believed his daughter could already make scrambled eggs independently.",
     "He expected her to be able to cook something as simple as scrambled eggs herself.",
-    "He thought she had reached an age where she could prepare scrambled eggs on her own."
+    "He thought she had reached an age where she could prepare scrambled eggs on her own.",
+
+    "She was old enough to cook scrambled eggs.",
+    "He thought she could make eggs herself.",
+    "She should be able to cook on her own.",
+    "He believed scrambled eggs were easy enough for her.",
+    "He wanted her to make the eggs herself.",
+    "She was capable of cooking scrambled eggs.",
+    "He thought she didn't need his help.",
+    "She could prepare the eggs independently.",
+    "He expected her to cook her own eggs.",
+    "He thought she was mature enough to make scrambled eggs."
   ],
 
   gistConcepts: [
@@ -12042,7 +13949,18 @@ const kaiwaSentences = [
     "He adds oil to make sure the egg doesn't stick while cooking.",
     "He coats the pan with oil to prevent the egg from sticking.",
     "He uses cooking oil to keep the egg from adhering to the frying pan.",
-    "He oils the frying pan so the egg can cook without sticking."
+    "He oils the frying pan so the egg can cook without sticking.",
+
+    "To keep the egg from sticking.",
+    "So the egg won't stick.",
+    "Oil prevents the egg from sticking.",
+    "He uses oil to prevent sticking.",
+    "The egg won't stick to the pan.",
+    "He oils the pan for the eggs.",
+    "The oil keeps the eggs from sticking.",
+    "He puts oil in the frying pan.",
+    "To stop the egg from sticking to the pan.",
+    "He uses oil so the eggs cook without sticking."
   ],
 
   gistConcepts: [
@@ -12126,7 +14044,18 @@ const kaiwaSentences = [
     "He was occupied with something else, so he suggested her mother help with the food.",
     "He didn't have time to assist right then and recommended asking Mom.",
     "He was too busy to help prepare the bread and salad, so he suggested her mother.",
-    "He couldn't spare his attention at the moment and told her to seek her mother's help."
+    "He couldn't spare his attention at the moment and told her to seek her mother's help.",
+
+    "He was busy, so he told her to ask Mom.",
+    "He couldn't help right now.",
+    "His hands were full.",
+    "He suggested asking her mother.",
+    "Dad was too busy to help.",
+    "He told her to get help from Mom.",
+    "He was occupied with something else.",
+    "He couldn't stop what he was doing.",
+    "He recommended that Mom help instead.",
+    "He was busy and unavailable to help."
   ],
 
   gistConcepts: [
@@ -12212,7 +14141,18 @@ const kaiwaSentences = [
     "He uses the curtain to block the view into the room while changing.",
     "He covers the window so people outside cannot see him changing.",
     "He draws the curtains fully to keep himself out of sight while getting dressed.",
-    "He wants to make sure nobody can look inside while he changes clothes."
+    "He wants to make sure nobody can look inside while he changes clothes.",
+
+    "He wants privacy while changing.",
+    "So nobody can see him.",
+    "He doesn't want anyone watching him change.",
+    "He closes the curtains for privacy.",
+    "He covers the window while getting dressed.",
+    "He doesn't want people looking inside.",
+    "He wants to change clothes privately.",
+    "He blocks the window so nobody sees him.",
+    "He closes the curtains to avoid being seen.",
+    "He wants privacy when getting dressed."
   ],
 
   gistConcepts: [
@@ -12276,6 +14216,23 @@ const kaiwaSentences = [
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 {
   id: "kaiwa44",
 
@@ -12316,7 +14273,18 @@ const kaiwaSentences = [
     "She has trouble settling down to think carefully and isn't deliberately creating conflict.",
     "She finds it hard to focus seriously on something and doesn't mean to cause unnecessary problems.",
     "She isn't intentionally stirring things up; she just struggles to concentrate and stay settled.",
-    "She explains that her behavior comes from difficulty focusing rather than a desire to provoke trouble."
+    "She explains that her behavior comes from difficulty focusing rather than a desire to provoke trouble.",
+
+    "She struggles to focus but doesn't mean to cause trouble.",
+    "She isn't causing problems on purpose; she just can't settle down.",
+    "She has trouble concentrating, not an intention to upset anyone.",
+    "She doesn't want conflict but finds it hard to stay focused.",
+    "She finds settling down difficult and isn't trying to stir things up.",
+    "She struggles to think calmly without intending to cause problems.",
+    "She isn't deliberately making trouble; focusing is difficult for her.",
+    "She has difficulty staying settled, not a desire to create conflict.",
+    "She doesn't mean to cause trouble but struggles to concentrate.",
+    "Her difficulty focusing makes her fuss, not a wish to provoke trouble."
   ],
 
   gistConcepts: [
@@ -12404,7 +14372,18 @@ const kaiwaSentences = [
     "He recommended calming herself by counting to ten and walking away.",
     "He said that even when she is extremely angry, she should count to ten and leave.",
     "He advised her to control her emotions by counting to ten before removing herself from the situation.",
-    "He told her to resist being carried away by anger and walk away after counting to ten."
+    "He told her to resist being carried away by anger and walk away after counting to ten.",
+
+    "Count to ten and walk away.",
+    "She should count to ten before leaving.",
+    "He told her to count to ten and leave.",
+    "When angry, count to ten and step away.",
+    "She should calm down by counting to ten and walking away.",
+    "Count to ten, then leave the situation.",
+    "He advised counting to ten and avoiding confrontation.",
+    "She should count to ten and remove herself.",
+    "He suggested counting to ten before walking away.",
+    "Control anger by counting to ten and leaving."
   ],
 
   gistConcepts: [
@@ -12494,7 +14473,18 @@ const kaiwaSentences = [
     "He told her to take her mind off her anger by concentrating fully on something enjoyable.",
     "He suggested throwing herself into something she loves to help calm down.",
     "He advised her to devote her full attention to an enjoyable activity instead of dwelling on anger.",
-    "He recommended becoming completely absorbed in something she likes so she might regain her calm."
+    "He recommended becoming completely absorbed in something she likes so she might regain her calm.",
+
+    "She should immerse herself in something she enjoys.",
+    "He suggested focusing completely on a favorite activity.",
+    "She should get absorbed in something she loves.",
+    "He advised doing something enjoyable to calm down.",
+    "She should concentrate fully on something she likes.",
+    "He suggested distracting herself with a favorite activity.",
+    "She should devote her attention to something enjoyable.",
+    "He recommended losing herself in a favorite hobby.",
+    "She should focus on something she enjoys instead of anger.",
+    "He advised immersing herself in an enjoyable activity."
   ],
 
   gistConcepts: [
@@ -12585,7 +14575,18 @@ const kaiwaSentences = [
     "He believes long-term respect and social standing are more meaningful than being popular.",
     "He thinks it is better to establish yourself and earn recognition through years of effort.",
     "He considers building a respected position in society more important than gaining popularity.",
-    "He believes earning lasting respect and honor is more valuable than temporary popularity."
+    "He believes earning lasting respect and honor is more valuable than temporary popularity.",
+
+    "Earning respect matters more than popularity.",
+    "He values honor and social standing over popularity.",
+    "Building a reputation is more important than being popular.",
+    "He believes lasting respect matters more than fame.",
+    "He thinks social standing and honor are more valuable.",
+    "Establishing yourself in society matters more than popularity.",
+    "He values earning honor over gaining popularity.",
+    "He believes a respected position takes years to build.",
+    "He thinks long-term respect is better than popularity.",
+    "He values a strong reputation and honor over popularity."
   ],
 
   gistConcepts: [
@@ -12676,7 +14677,18 @@ const kaiwaSentences = [
     "Her mother told her the bus would arrive after another ten minutes.",
     "The bus was expected to arrive in ten minutes, according to Mom.",
     "She reported that her mother said the bus was ten minutes away.",
-    "The mother said there were ten minutes left before the bus arrived."
+    "The mother said there were ten minutes left before the bus arrived.",
+
+    "The bus will arrive in ten minutes.",
+    "The bus is ten minutes away.",
+    "Mom said ten minutes.",
+    "It will come in ten minutes.",
+    "The bus arrives in ten minutes.",
+    "Her mother said the bus is coming soon, in ten minutes.",
+    "Ten more minutes until the bus arrives.",
+    "The bus should be here in ten minutes.",
+    "She said the bus is ten minutes away.",
+    "The bus is coming in ten minutes."
   ],
 
   gistConcepts: [
@@ -12761,7 +14773,18 @@ const kaiwaSentences = [
     "He asked his daughter to move out of the way so he could pass.",
     "He needed to go through and wanted her to step to the side.",
     "He asked her to give him some space to walk past.",
-    "He wanted to pass by, so he politely asked her to move aside."
+    "He wanted to pass by, so he politely asked her to move aside.",
+
+    "He wanted to get past her.",
+    "He needed room to walk through.",
+    "He asked her to move so he could pass.",
+    "He wanted her to step aside.",
+    "He needed to walk past his daughter.",
+    "She was in his way, and he needed to pass.",
+    "He asked her to make room for him.",
+    "He wanted to pass through.",
+    "He needed her to move out of the way.",
+    "He asked her to step aside so he could walk by."
   ],
 
   gistConcepts: [
@@ -12844,7 +14867,18 @@ const kaiwaSentences = [
     "He is happy to play games with his daughter.",
     "He eagerly says he would enjoy playing games together.",
     "He absolutely wants to spend time playing games with his daughter.",
-    "He responds enthusiastically that he would gladly play games with her."
+    "He responds enthusiastically that he would gladly play games with her.",
+
+    "Yes, he wants to play games with her.",
+    "He would love to play together.",
+    "He definitely wants to play.",
+    "Yes, he is excited to play games.",
+    "He happily agrees to play with his daughter.",
+    "He wants to play video games together.",
+    "He eagerly agrees to join her.",
+    "Yes, he would gladly play with her.",
+    "He is enthusiastic about playing together.",
+    "He would love to play games when he has time."
   ],
 
   gistConcepts: [
@@ -12898,8 +14932,6 @@ const kaiwaSentences = [
 
 
 
-
-
 ];
 
 
@@ -12913,13 +14945,9 @@ const kaiwaSentences = [
 
 
 const blackHoleForHonyaku = blackHoleDataset.map(item => ({
-    id: item.id,
-    audio: item.audio,
-    answer: item.answer,
-    choices: item.choices,
-    japanese: item.japanese,
-    hiragana: item.hiragana
+    ...item
 }));
+
 
 const honyakuSentences = [
     ...awaseruHonyaku,
@@ -13081,28 +15109,246 @@ function checkYouryouAnswer(input) {
 
     const item = Youryou.currentItem;
 
-    if (!item || !input.trim()) {
+    if (!item || !String(input ?? "").trim()) {
         return false;
     }
 
-    const normalize = text =>
-        String(text || "")
+    /* ==========================================================
+       NORMALIZATION
+    ========================================================== */
+
+    const normalize = text => {
+
+        let value = String(text ?? "")
             .toLowerCase()
+            .normalize("NFKC")
+            .replace(/[’‘]/g, "'");
+
+        const contractions = [
+            [/\bcan't\b/g, "cannot"],
+            [/\bwon't\b/g, "will not"],
+            [/\bdoesn't\b/g, "does not"],
+            [/\bdidn't\b/g, "did not"],
+            [/\bisn't\b/g, "is not"],
+            [/\baren't\b/g, "are not"],
+            [/\bwasn't\b/g, "was not"],
+            [/\bweren't\b/g, "were not"],
+            [/\bcouldn't\b/g, "could not"],
+            [/\bwouldn't\b/g, "would not"],
+            [/\bshouldn't\b/g, "should not"],
+            [/\bhasn't\b/g, "has not"],
+            [/\bhaven't\b/g, "have not"],
+            [/\bhadn't\b/g, "had not"],
+            [/\bdon't\b/g, "do not"],
+            [/\bain't\b/g, "is not"]
+        ];
+
+        contractions.forEach(([pattern, replacement]) => {
+            value = value.replace(pattern, replacement);
+        });
+
+        value = value
+            .replace(/\b10\b/g, "ten")
+            .replace(/\b20\b/g, "twenty")
+            .replace(/\bmins?\b/g, "minutes")
+            .replace(/\bmum\b/g, "mom")
+            .replace(/\bmother\b/g, "mom")
+            .replace(/\bdaddy\b/g, "dad")
+            .replace(/\bfather\b/g, "dad")
+            .replace(/\btheatre\b/g, "theater")
+            .replace(/\bhonour\b/g, "honor")
+            .replace(/\bcolour\b/g, "color")
+            .replace(/\bcentre\b/g, "center")
             .replace(/[^\p{L}\p{N}\s]/gu, " ")
             .replace(/\s+/g, " ")
             .trim();
 
+        return value;
+
+    };
+
     const submitted = normalize(input);
     const expected = normalize(item.answer);
 
-    // Exact matches remain valid.
+    if (!submitted) {
+        return false;
+    }
+
+    const original = item.original || {};
+
+    const acceptedAnswers = Array.isArray(original.acceptedAnswers)
+        ? original.acceptedAnswers
+        : [];
+
+    const gistConcepts = Array.isArray(original.gistConcepts)
+        ? original.gistConcepts
+        : [];
+
+    const gistContradictions = Array.isArray(original.gistContradictions)
+        ? original.gistContradictions
+        : [];
+
+    /* ==========================================================
+       TOKEN AND PHRASE MATCHING
+    ========================================================== */
+
+    const tokenize = text =>
+        normalize(text).split(" ").filter(Boolean);
+
+    const containsPhrase = (text, phrase) => {
+
+        const normalizedPhrase = normalize(phrase);
+
+        if (!normalizedPhrase) {
+            return false;
+        }
+
+        return (` ${text} `).includes(
+            ` ${normalizedPhrase} `
+        );
+
+    };
+
+    /* ==========================================================
+       LIGHTWEIGHT WORD VARIATION MATCHING
+    ========================================================== */
+
+    const stem = word => {
+
+        if (word.length <= 4) {
+            return word;
+        }
+
+        if (word.endsWith("ies")) {
+            return word.slice(0, -3) + "y";
+        }
+
+        if (word.endsWith("ing") && word.length > 6) {
+            return word.slice(0, -3);
+        }
+
+        if (word.endsWith("ed") && word.length > 5) {
+            return word.slice(0, -2);
+        }
+
+        if (word.endsWith("s") && !word.endsWith("ss")) {
+            return word.slice(0, -1);
+        }
+
+        return word;
+
+    };
+
+    const meaningfulWords = text => {
+
+        const stopWords = new Set([
+            "a", "an", "the", "to", "of", "for",
+            "with", "in", "on", "at", "by",
+            "and", "or", "but", "that", "this",
+            "it", "is", "are", "was", "were",
+            "be", "been", "being", "as",
+            "he", "she", "they", "her", "him",
+            "his", "their", "them", "you",
+            "i", "we", "my", "your", "our"
+        ]);
+
+        return tokenize(text)
+            .filter(word => !stopWords.has(word))
+            .map(stem);
+
+    };
+
+    /* ==========================================================
+       CONTRADICTION DETECTION
+    ========================================================== */
+
+    const hasListedContradiction = gistContradictions.some(
+        phrase => containsPhrase(submitted, phrase)
+    );
+
+    if (hasListedContradiction) {
+        return false;
+    }
+
+    /* ==========================================================
+       NEGATION DETECTION
+       Detect common negations of positive gist statements.
+    ========================================================== */
+
+    const negationWords = new Set([
+        "not",
+        "never",
+        "no",
+        "cannot",
+        "without",
+        "neither",
+        "nor"
+    ]);
+
+    const positiveActionWords = new Set([
+        "enjoy",
+        "enjoyed",
+        "like",
+        "liked",
+        "love",
+        "loved",
+        "want",
+        "wanted",
+        "agree",
+        "agreed",
+        "able",
+        "can",
+        "could",
+        "arrive",
+        "arrived",
+        "coming",
+        "come",
+        "help",
+        "helped",
+        "play",
+        "played",
+        "know",
+        "knew"
+    ]);
+
+    const words = tokenize(submitted);
+
+    const hasSuspiciousNegation = words.some((word, index) => {
+
+        if (!negationWords.has(word)) {
+            return false;
+        }
+
+        const nearby = words.slice(index + 1, index + 4);
+
+        return nearby.some(
+            nearbyWord => positiveActionWords.has(nearbyWord)
+        );
+
+    });
+
+    /*
+       Do not reject every negation automatically.
+
+       Some correct answers require negative meaning:
+       "She does not know why."
+       "He does not want anyone to see him."
+
+       Suspicious negations are evaluated conservatively
+       against curated answers below.
+    */
+
+    /* ==========================================================
+       EXACT EXPECTED ANSWER
+    ========================================================== */
+
     if (submitted === expected) {
         return true;
     }
 
-    // Optional curated paraphrases for each item.
-    const acceptedAnswers =
-        item.original?.acceptedAnswers || [];
+    /* ==========================================================
+       CURATED ACCEPTED ANSWERS
+    ========================================================== */
 
     if (acceptedAnswers.some(
         answer => normalize(answer) === submitted
@@ -13110,36 +15356,121 @@ function checkYouryouAnswer(input) {
         return true;
     }
 
-    // Optional required meaning groups.
-    // At least one phrase from every group must appear.
-    const gistConcepts =
-        item.original?.gistConcepts || [];
+    /* ==========================================================
+       CONCEPT GROUP MATCHING
+    ========================================================== */
 
     if (!gistConcepts.length) {
         return false;
     }
 
-    const matchesConcepts = gistConcepts.every(group =>
-        group.some(phrase =>
-            submitted.includes(normalize(phrase))
-        )
-    );
+    const conceptMatches = gistConcepts.map(group => {
 
-    if (!matchesConcepts) {
+        if (!Array.isArray(group) || !group.length) {
+            return false;
+        }
+
+        return group.some(
+            phrase => containsPhrase(submitted, phrase)
+        );
+
+    });
+
+    const matchedCount = conceptMatches.filter(Boolean).length;
+    const totalGroups = gistConcepts.length;
+
+    /* ==========================================================
+       COMPLETE CONCEPT MATCH
+    ========================================================== */
+
+    if (matchedCount === totalGroups) {
+
+        if (hasSuspiciousNegation) {
+            return false;
+        }
+
+        return true;
+
+    }
+
+    /* ==========================================================
+       FLEXIBLE PARAPHRASE MATCHING
+       Compare important words with curated accepted answers.
+    ========================================================== */
+
+    const submittedWords = meaningfulWords(submitted);
+
+    if (submittedWords.length < 2) {
         return false;
     }
 
-    // Optional contradictions.
-    const contradictions =
-        item.original?.gistContradictions || [];
+    const submittedSet = new Set(submittedWords);
 
-    const hasContradiction = contradictions.some(
-        phrase => submitted.includes(normalize(phrase))
-    );
+    const candidates = [
+        expected,
+        ...acceptedAnswers.map(normalize)
+    ].filter(Boolean);
 
-    return !hasContradiction;
+    let bestSimilarity = 0;
+
+    for (const candidate of candidates) {
+
+        const candidateWords = meaningfulWords(candidate);
+
+        if (!candidateWords.length) {
+            continue;
+        }
+
+        const candidateSet = new Set(candidateWords);
+
+        const sharedWords = [...submittedSet].filter(
+            word => candidateSet.has(word)
+        ).length;
+
+        const precision =
+            sharedWords / submittedSet.size;
+
+        const recall =
+            sharedWords / candidateSet.size;
+
+        const similarity =
+            precision + recall === 0
+                ? 0
+                : (2 * precision * recall) /
+                  (precision + recall);
+
+        bestSimilarity = Math.max(
+            bestSimilarity,
+            similarity
+        );
+
+    }
+
+    /* ==========================================================
+       FINAL DECISION
+
+       Require strong similarity and supporting gist concepts.
+
+       Do not accept based on one matching keyword.
+    ========================================================== */
+
+    if (hasSuspiciousNegation) {
+        return false;
+    }
+
+    if (
+        bestSimilarity >= 0.85 &&
+        matchedCount >= Math.min(2, totalGroups)
+    ) {
+        return true;
+    }
+
+    return false;
 
 }
+
+
+
 
 
 /* ==========================================================
