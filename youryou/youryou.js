@@ -10321,7 +10321,7 @@ const kaiwaSentences = [
   id: "kaiwa2",
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa2.wav",
 
-  summary: "A daughter doesn't feel like studying, but her mother tells her she must study every day.",
+  summary: "summary: A daughter doesn't feel like studying, but her mother tells her she must study every day except Sunday.",
 
   speaker1: "むすめ",
   line1: "おかあさん、あのね。きょうは べんきょうしなくても いいですか？ べんきょうする きに なれないから。",
@@ -14366,6 +14366,9 @@ const kaiwaSentences = [
   ],
 
   acceptedAnswers: [
+
+    // ORIGINAL ACCEPTED ANSWERS
+
     "He advised her to count to ten and walk away when she feels angry.",
     "He told her to avoid acting on anger by counting to ten and leaving the situation.",
     "He suggested counting to ten and stepping away instead of letting emotions take over.",
@@ -14383,10 +14386,24 @@ const kaiwaSentences = [
     "He advised counting to ten and avoiding confrontation.",
     "She should count to ten and remove herself.",
     "He suggested counting to ten before walking away.",
-    "Control anger by counting to ten and leaving."
+    "Control anger by counting to ten and leaving.",
+
+    // ADDITIONAL ACCEPTED ANSWERS
+
+    "He advised her to count to ten to avoid slapping someone.",
+    "The daughter asks about difficult people, and her father advises counting to ten.",
+    "The daughter asks what to do when dealing with difficult people. Her father says to count to ten to prevent slapping anyone.",
+    "He tells her to count to ten instead of hitting someone.",
+    "Her father recommends counting to ten to avoid reacting violently.",
+    "She should count to ten to avoid losing control.",
+    "Her father advises her to count to ten when dealing with difficult people."
+
   ],
 
   gistConcepts: [
+
+    // ANGER AND DIFFICULT PEOPLE
+
     [
       "anger",
       "angry",
@@ -14394,15 +14411,31 @@ const kaiwaSentences = [
       "upset",
       "losing temper",
       "strong emotions",
-      "emotional control"
+      "emotional control",
+
+      "difficult people",
+      "dealing with difficult people",
+      "difficult person",
+      "losing control",
+      "getting mad",
+      "getting angry"
     ],
+
+    // COUNTING TO TEN
+
     [
       "count to ten",
       "counting to ten",
       "count ten",
       "count slowly to ten",
-      "count before reacting"
+      "count before reacting",
+
+      "count to 10",
+      "counting to 10"
     ],
+
+    // WALKING AWAY OR AVOIDING AN ANGRY REACTION
+
     [
       "walk away",
       "leave",
@@ -14411,8 +14444,20 @@ const kaiwaSentences = [
       "leave the situation",
       "distance herself",
       "avoid acting on anger",
-      "control emotions"
+      "control emotions",
+
+      "prevent slapping",
+      "avoid slapping",
+      "prevent hitting",
+      "avoid hitting",
+      "not hit anyone",
+      "keep from hitting",
+      "prevent slapping anyone",
+      "avoid hurting someone",
+      "avoid reacting violently",
+      "prevent violence"
     ]
+
   ],
 
   gistContradictions: [
@@ -14432,6 +14477,11 @@ const kaiwaSentences = [
     "lose control"
   ]
 },
+
+
+
+
+
 
 {
   id: "kaiwa46",
@@ -15164,7 +15214,6 @@ function checkYouryouAnswer(input) {
             .trim();
 
         return value;
-
     };
 
     const submitted = normalize(input);
@@ -15206,7 +15255,6 @@ function checkYouryouAnswer(input) {
         return (` ${text} `).includes(
             ` ${normalizedPhrase} `
         );
-
     };
 
     /* ==========================================================
@@ -15236,7 +15284,6 @@ function checkYouryouAnswer(input) {
         }
 
         return word;
-
     };
 
     const meaningfulWords = text => {
@@ -15255,7 +15302,6 @@ function checkYouryouAnswer(input) {
         return tokenize(text)
             .filter(word => !stopWords.has(word))
             .map(stem);
-
     };
 
     /* ==========================================================
@@ -15271,8 +15317,16 @@ function checkYouryouAnswer(input) {
     }
 
     /* ==========================================================
-       NEGATION DETECTION
-       Detect common negations of positive gist statements.
+       CONTEXT-AWARE NEGATION DETECTION
+
+       Preserve legitimate negative expressions such as:
+
+       "does not feel like studying"
+       "does not want to study"
+       "does not know why"
+
+       Do not automatically reject negation when it matches
+       the meaning of an expected or accepted answer.
     ========================================================== */
 
     const negationWords = new Set([
@@ -15313,6 +15367,11 @@ function checkYouryouAnswer(input) {
 
     const words = tokenize(submitted);
 
+    const candidates = [
+        expected,
+        ...acceptedAnswers.map(normalize)
+    ].filter(Boolean);
+
     const hasSuspiciousNegation = words.some((word, index) => {
 
         if (!negationWords.has(word)) {
@@ -15321,22 +15380,71 @@ function checkYouryouAnswer(input) {
 
         const nearby = words.slice(index + 1, index + 4);
 
-        return nearby.some(
+        const positiveAction = nearby.some(
             nearbyWord => positiveActionWords.has(nearbyWord)
         );
 
+        if (!positiveAction) {
+            return false;
+        }
+
+        const negatedPhrase = words
+            .slice(Math.max(0, index - 1), index + 4)
+            .join(" ");
+
+        const supportedNegation = candidates.some(candidate => {
+
+            const candidateWords = tokenize(candidate);
+
+            return candidateWords.some((candidateWord, candidateIndex) => {
+
+                if (!negationWords.has(candidateWord)) {
+                    return false;
+                }
+
+                const candidateNearby = candidateWords.slice(
+                    candidateIndex + 1,
+                    candidateIndex + 4
+                );
+
+                return nearby.some(
+                    nearbyWord => candidateNearby.includes(nearbyWord)
+                );
+
+            });
+
+        });
+
+        if (supportedNegation) {
+            return false;
+        }
+
+        const supportedConcept = gistConcepts.some(group => {
+
+            if (!Array.isArray(group)) {
+                return false;
+            }
+
+            return group.some(phrase => {
+
+                const normalizedPhrase = normalize(phrase);
+
+                return (
+                    normalizedPhrase.includes("not") &&
+                    containsPhrase(submitted, phrase)
+                );
+
+            });
+
+        });
+
+        if (supportedConcept) {
+            return false;
+        }
+
+        return true;
+
     });
-
-    /*
-       Do not reject every negation automatically.
-
-       Some correct answers require negative meaning:
-       "She does not know why."
-       "He does not want anyone to see him."
-
-       Suspicious negations are evaluated conservatively
-       against curated answers below.
-    */
 
     /* ==========================================================
        EXACT EXPECTED ANSWER
@@ -15390,12 +15498,10 @@ function checkYouryouAnswer(input) {
         }
 
         return true;
-
     }
 
     /* ==========================================================
        FLEXIBLE PARAPHRASE MATCHING
-       Compare important words with curated accepted answers.
     ========================================================== */
 
     const submittedWords = meaningfulWords(submitted);
@@ -15405,11 +15511,6 @@ function checkYouryouAnswer(input) {
     }
 
     const submittedSet = new Set(submittedWords);
-
-    const candidates = [
-        expected,
-        ...acceptedAnswers.map(normalize)
-    ].filter(Boolean);
 
     let bestSimilarity = 0;
 
@@ -15443,15 +15544,10 @@ function checkYouryouAnswer(input) {
             bestSimilarity,
             similarity
         );
-
     }
 
     /* ==========================================================
        FINAL DECISION
-
-       Require strong similarity and supporting gist concepts.
-
-       Do not accept based on one matching keyword.
     ========================================================== */
 
     if (hasSuspiciousNegation) {
@@ -15466,7 +15562,6 @@ function checkYouryouAnswer(input) {
     }
 
     return false;
-
 }
 
 
