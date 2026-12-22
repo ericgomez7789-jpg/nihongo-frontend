@@ -10934,7 +10934,7 @@ const kaiwaSentences = [
   id: "kaiwa8",
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa8.wav",
 
-  summary: "A mother says the music next door is too loud to miss.",
+  summary: "Someone hears music coming from next door, and another person responds that it is impossible not to hear because it is so loud.",
 
   speaker1: "むすめ",
   line1: "ねえ、となりから おんがくが きこえるの。",
@@ -10972,7 +10972,16 @@ const kaiwaSentences = [
     "The music was extremely noisy.",
     "The sound was coming loudly from next door.",
     "The music was playing at high volume.",
-    "The neighbors' music was very loud."
+    "The neighbors' music was very loud.",
+
+    // Conversational gist alternatives
+    "Someone asks if the music next door can be heard, and another person says how could you not hear it.",
+    "One person hears the neighbor's music and another says it's impossible not to hear.",
+    "Someone asks about hearing music next door and gets a response saying how could you not.",
+    "A person asks if someone can hear the neighbor's music and the other person says of course.",
+    "Someone mentions the music next door and another person says how could anyone not hear it.",
+    "The daughter asks about music next door and the mother says it is impossible not to hear.",
+    "The neighbor's music can be heard and someone responds that it is obviously audible."
   ],
 
   gistConcepts: [
@@ -10998,7 +11007,18 @@ const kaiwaSentences = [
       "too loud",
       "noisy",
       "impossible not to hear",
-      "couldn't go unheard"
+      "couldn't go unheard",
+
+      // Indirect expressions of audibility
+      "how could you not",
+      "how can you not",
+      "how could anyone not hear",
+      "how can anyone not hear",
+      "of course you can hear",
+      "obviously you can hear",
+      "impossible to miss",
+      "can't miss it",
+      "cannot miss it"
     ]
   ],
 
@@ -11019,6 +11039,11 @@ const kaiwaSentences = [
     "no music playing"
   ]
 },
+
+
+
+
+
 
 {
   id: "kaiwa9",
