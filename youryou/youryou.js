@@ -12950,6 +12950,9 @@ const kaiwaSentences = [
   ],
 
   acceptedAnswers: [
+
+    // ORIGINAL ACCEPTED ANSWERS
+
     "She wanted him to help with her homework or stop interfering.",
     "She told him that if he couldn't help, he should keep quiet.",
     "She wanted him to lend a hand instead of criticizing her.",
@@ -12967,16 +12970,36 @@ const kaiwaSentences = [
     "She asked him to help with homework.",
     "She wanted him to be useful or silent.",
     "She told him to quit interfering.",
-    "She said help out or keep quiet."
+    "She said help out or keep quiet.",
+
+    // ADDITIONAL ACCEPTED ANSWERS
+
+    "Girs tells boy not to interfere with her affairs unless he is willing to help.",
+    "Girl tells boy not to interfere with her affairs unless he is willing to help.",
+    "The girl tells the boy not to interfere unless he is willing to help.",
+    "She tells him to stay out of her affairs unless he wants to help.",
+    "The girl says he should mind his own business if he cannot help.",
+    "She tells him not to get involved unless he is going to help.",
+    "She wants him to refrain from interfering unless he offers assistance.",
+    "The boy should either help her or stop getting involved.",
+    "She tells him to stay out of it if he is not helping.",
+    "She says he should quit interfering unless he is prepared to help."
+
   ],
 
   gistConcepts: [
+
+    // BOY
+
     [
       "boy",
       "he",
       "him",
       "the boy"
     ],
+
+    // HELPING
+
     [
       "help",
       "help out",
@@ -12986,6 +13009,9 @@ const kaiwaSentences = [
       "practical assistance",
       "be useful"
     ],
+
+    // NOT INTERFERING
+
     [
       "stop interfering",
       "stop meddling",
@@ -12994,8 +13020,20 @@ const kaiwaSentences = [
       "leave her alone",
       "stop criticizing",
       "don't interfere",
-      "stop commenting"
+      "stop commenting",
+
+      "not to interfere",
+      "not interfere",
+      "avoid interfering",
+      "quit interfering",
+      "refrain from interfering",
+      "stay out of her affairs",
+      "mind his own business",
+      "stop getting involved",
+      "not get involved",
+      "stay out of it"
     ]
+
   ],
 
   gistContradictions: [
@@ -13015,6 +13053,12 @@ const kaiwaSentences = [
     "refused all help"
   ]
 },
+
+
+
+
+
+
 
 {
   id: "kaiwa31",
