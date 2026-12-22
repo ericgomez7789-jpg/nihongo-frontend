@@ -2587,7 +2587,14 @@ const awaseruHonyaku = [
     "The water started gushing and ended trickling.",
     "The tap water slowed from a gush to a trickle.",
     "Water flowed strongly, then gently, then trickled.",
-    "The faucet water gradually slowed to a trickle."
+    "The faucet water gradually slowed to a trickle.",
+
+    // Additional acceptable conversational interpretations
+    "Water splashes then gradually pours then gradually drips from the faucet.",
+    "Water splashes from the faucet, then pours more gently, and finally drips.",
+    "Water initially splashes out, gradually pours, and eventually slows to a trickle.",
+    "Water comes out forcefully, then gradually flows and finally drips.",
+    "The faucet water splashes, flows steadily, and eventually becomes a trickle."
   ],
 
   gistConcepts: [
@@ -2604,7 +2611,15 @@ const awaseruHonyaku = [
       "rushed out",
       "poured forcefully",
       "strong rush",
-      "powerful stream"
+      "powerful stream",
+
+      // Additional forceful water movement expressions
+      "splashes",
+      "splashing",
+      "splashed",
+      "water splashes",
+      "splashes out",
+      "comes out forcefully"
     ],
     [
       "gradually slowed",
@@ -2614,7 +2629,17 @@ const awaseruHonyaku = [
       "smooth flow",
       "thin stream",
       "weak trickle",
-      "flow weakened"
+      "flow weakened",
+
+      // Additional gradual weakening expressions
+      "gradually drips",
+      "finally drips",
+      "eventually drips",
+      "slows to dripping",
+      "slowed to dripping",
+      "gradually pours",
+      "pours more gently",
+      "becomes a small flow"
     ]
   ],
 
