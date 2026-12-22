@@ -8196,6 +8196,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole40",
+
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole40.wav",
 
   choices: [
@@ -8207,9 +8208,13 @@ const blackHoleDataset = [
   answer: "When I noticed the other person's glass was empty, I politely said, 'My apologies for not noticing. Would you like a refill?'",
 
   japanese: "相手のグラスが空になっていたら、「気がつかず、失礼いたしました。おかわりはいかがですか」と申し上げます。",
+
   hiragana: "あいての ぐらすが からに なっていたら、「きがつかず、しつれい いたしました。おかわりは いかがですか」と もうしあげます。",
 
   acceptedAnswers: [
+
+    // ORIGINAL ACCEPTED ANSWERS
+
     "I apologized for not noticing their empty glass and politely offered another drink.",
     "I respectfully asked if they wanted a refill after realizing their glass was empty.",
     "I politely expressed regret for overlooking the empty glass and offered a refill.",
@@ -8227,10 +8232,24 @@ const blackHoleDataset = [
     "I offered another drink after noticing the empty glass.",
     "I politely asked about a refill.",
     "I said sorry and offered more to drink.",
-    "I noticed their empty glass and offered a refill."
+    "I noticed their empty glass and offered a refill.",
+
+    // ADDITIONAL ACCEPTED ANSWERS
+
+    "I noticed that the other person's glass was empty and I offered more.",
+    "I noticed their glass was empty and offered more.",
+    "The other person's glass was empty, so I offered more.",
+    "I saw their empty glass and offered another drink.",
+    "I noticed the empty glass and offered them more.",
+    "The glass was empty, so I asked if they wanted more.",
+    "I offered more because their glass was empty."
+
   ],
 
   gistConcepts: [
+
+    // EMPTY GLASS
+
     [
       "glass",
       "empty glass",
@@ -8238,6 +8257,9 @@ const blackHoleDataset = [
       "drinking glass",
       "glass was empty"
     ],
+
+    // APOLOGY OR NOTICING THE EMPTY GLASS
+
     [
       "apologized",
       "apology",
@@ -8245,8 +8267,19 @@ const blackHoleDataset = [
       "did not notice",
       "hadn't noticed",
       "overlooked",
-      "my oversight"
+      "my oversight",
+
+      "noticed",
+      "i noticed",
+      "saw the empty glass",
+      "realized the glass was empty",
+      "realized their glass was empty",
+      "noticed their glass was empty",
+      "noticed the empty glass"
     ],
+
+    // OFFERING A REFILL
+
     [
       "refill",
       "another drink",
@@ -8255,6 +8288,7 @@ const blackHoleDataset = [
       "offered more",
       "asked if they wanted more"
     ]
+
   ],
 
   gistContradictions: [
@@ -8272,6 +8306,12 @@ const blackHoleDataset = [
     "poured it out"
   ]
 },
+
+
+
+
+
+
 
 {
   id: "blackhole41",
@@ -13849,6 +13889,9 @@ const kaiwaSentences = [
   ],
 
   acceptedAnswers: [
+
+    // ORIGINAL ACCEPTED ANSWERS
+
     "He thought his daughter was old enough to make scrambled eggs herself.",
     "He believed she should be able to cook scrambled eggs on her own.",
     "He felt that making scrambled eggs was simple enough for someone her age.",
@@ -13866,16 +13909,36 @@ const kaiwaSentences = [
     "He thought she didn't need his help.",
     "She could prepare the eggs independently.",
     "He expected her to cook her own eggs.",
-    "He thought she was mature enough to make scrambled eggs."
+    "He thought she was mature enough to make scrambled eggs.",
+
+    // ADDITIONAL ACCEPTED ANSWERS
+
+    "Dad, could you make scrambled eggs for me. Dad says, well a girl your age should know how to.",
+    "The daughter asks Dad to make scrambled eggs, but he says she should know how to.",
+    "She asks her father to make eggs, and he says a girl her age should know how.",
+    "Dad tells her that someone her age should know how to make scrambled eggs.",
+    "He says she is old enough to know how to cook scrambled eggs.",
+    "Her father believes she should already know how to prepare eggs.",
+    "He thinks a girl her age should be able to cook eggs herself.",
+    "She asks Dad for scrambled eggs, but he expects her to make them.",
+    "Dad says she should know how to make her own scrambled eggs.",
+    "He tells her she is old enough to cook scrambled eggs without help."
+
   ],
 
   gistConcepts: [
+
+    // DAUGHTER
+
     [
       "daughter",
       "girl",
       "she",
       "her"
     ],
+
+    // SCRAMBLED EGGS
+
     [
       "scrambled eggs",
       "scrambled egg",
@@ -13883,6 +13946,9 @@ const kaiwaSentences = [
       "cooking eggs",
       "preparing scrambled eggs"
     ],
+
+    // AGE / ABILITY / INDEPENDENCE
+
     [
       "old enough",
       "capable",
@@ -13891,8 +13957,21 @@ const kaiwaSentences = [
       "cook independently",
       "without help",
       "on her own",
-      "should be able"
+      "should be able",
+
+      "your age",
+      "her age",
+      "girl your age",
+      "someone her age",
+      "should know how",
+      "know how to",
+      "already know how",
+      "old enough to know",
+      "make her own eggs",
+      "cook for herself",
+      "make them herself"
     ]
+
   ],
 
   gistContradictions: [
@@ -13912,6 +13991,12 @@ const kaiwaSentences = [
     "incapable of cooking"
   ]
 },
+
+
+
+
+
+
 
 {
   id: "kaiwa41",
