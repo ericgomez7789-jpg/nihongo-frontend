@@ -14038,6 +14038,9 @@ const kaiwaSentences = [
   ],
 
   acceptedAnswers: [
+
+    // ORIGINAL ACCEPTED ANSWERS
+
     "He was busy and couldn't help, so he suggested asking her mother.",
     "His hands were full, so he recommended that his daughter get help from Mom.",
     "He couldn't stop what he was doing and advised her to ask her mother instead.",
@@ -14055,16 +14058,36 @@ const kaiwaSentences = [
     "He was occupied with something else.",
     "He couldn't stop what he was doing.",
     "He recommended that Mom help instead.",
-    "He was busy and unavailable to help."
+    "He was busy and unavailable to help.",
+
+    // ADDITIONAL ACCEPTED ANSWERS
+
+    "Daughter asks help buttering her bread. Father says he is tied up and should ask mom for help instead.",
+    "The daughter asks her father for help, but he is tied up and tells her to ask Mom.",
+    "Her father is tied up, so he recommends getting help from her mother.",
+    "Dad says he's tied up and suggests asking Mom instead.",
+    "He is tied up and cannot help with the food preparation.",
+    "The father is occupied and recommends asking the mother for help.",
+    "She asks Dad to help with the bread, but he is busy and suggests Mom.",
+    "He can't help because he's tied up with something else.",
+    "Her father has his hands full and tells her to ask her mother instead.",
+    "Dad is busy and tells his daughter to get help from Mom."
+
   ],
 
   gistConcepts: [
+
+    // FATHER
+
     [
       "father",
       "dad",
       "he",
       "him"
     ],
+
+    // BUSY / UNAVAILABLE
+
     [
       "busy",
       "occupied",
@@ -14073,8 +14096,20 @@ const kaiwaSentences = [
       "couldn't help",
       "unavailable",
       "no time",
-      "couldn't spare attention"
+      "couldn't spare attention",
+
+      "tied up",
+      "is tied up",
+      "he is tied up",
+      "he's tied up",
+      "busy right now",
+      "occupied right now",
+      "can't help right now",
+      "unable to help"
     ],
+
+    // ASK MOTHER FOR HELP
+
     [
       "mother",
       "mom",
@@ -14085,6 +14120,7 @@ const kaiwaSentences = [
       "ask Mom instead",
       "suggested her mother"
     ]
+
   ],
 
   gistContradictions: [
@@ -14104,6 +14140,11 @@ const kaiwaSentences = [
     "didn't want to help anyone"
   ]
 },
+
+
+
+
+
 
 {
   id: "kaiwa43",
