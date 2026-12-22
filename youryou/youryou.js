@@ -33,7 +33,14 @@ const awaseruHonyaku = [
     "He was calm despite the danger.",
     "He kept calm under pressure.",
     "He didn't lose his cool.",
-    "He stayed calm in a dangerous situation."
+    "He stayed calm in a dangerous situation.",
+
+    // Additional natural paraphrases
+    "He kept his calm in an otherwise bad situation.",
+    "He maintained his composure in a bad situation.",
+    "He stayed calm despite being in a difficult situation.",
+    "He kept his cool even when things were bad.",
+    "He remained calm despite unfavorable circumstances."
   ],
 
   gistConcepts: [
@@ -49,7 +56,14 @@ const awaseruHonyaku = [
       "dangerous circumstances",
       "in danger",
       "faced with danger",
-      "despite the danger"
+      "despite the danger",
+
+      // Additional descriptions of difficult circumstances
+      "bad situation",
+      "difficult situation",
+      "unfavorable situation",
+      "troubling situation",
+      "serious situation"
     ],
     [
       "remained calm",
@@ -60,7 +74,14 @@ const awaseruHonyaku = [
       "did not panic",
       "kept a cool head",
       "stayed composed",
-      "remained collected"
+      "remained collected",
+
+      // Additional expressions of composure
+      "kept his calm",
+      "maintained his calm",
+      "kept his cool",
+      "did not lose his calm",
+      "remained calm"
     ]
   ],
 
@@ -79,6 +100,12 @@ const awaseruHonyaku = [
     "was unaware of the danger"
   ]
 },
+
+
+
+
+
+
 
 {
   id: "honyaku2",
@@ -595,7 +622,19 @@ const awaseruHonyaku = [
     "Not sure I could defend against an attack.",
     "I don't know if I could defend against a sudden attack.",
     "Someone could attack, and I might not defend myself.",
-    "I'm unsure I could protect myself from an attacker."
+    "I'm unsure I could protect myself from an attacker.",
+
+    // Additional interpretations involving determination
+    "I do not know if I could defend myself if someone wholeheartedly wanted to attack me.",
+    "I don't know if I could defend myself if someone wholeheartedly wanted to attack me.",
+    "I am unsure whether I could protect myself if someone wholeheartedly intended to attack me.",
+    "If someone was wholeheartedly determined to attack me, I might not be able to defend myself.",
+    "If someone firmly decided to attack me, I don't know whether I could protect myself.",
+    "I am not sure I could defend myself against someone determined to attack me.",
+    "If someone was completely determined to attack me, I might not be able to protect myself.",
+    "I don't know whether I could defend myself if someone was fully committed to attacking me.",
+    "If someone attacked me with strong determination, I might not be able to defend myself.",
+    "I am uncertain whether I could protect myself against someone intent on attacking me."
   ],
 
   gistConcepts: [
@@ -613,7 +652,17 @@ const awaseruHonyaku = [
       "came at me",
       "launched an attack",
       "decided to attack",
-      "without warning"
+      "without warning",
+
+      // Additional expressions of determination
+      "wholeheartedly wanted to attack",
+      "wholeheartedly intended to attack",
+      "wholeheartedly determined to attack",
+      "firmly decided to attack",
+      "determined to attack",
+      "fully committed to attacking",
+      "attacked with strong determination",
+      "intent on attacking"
     ],
     [
       "protect myself",
@@ -642,6 +691,11 @@ const awaseruHonyaku = [
     "guaranteed safety"
   ]
 },
+
+
+
+
+
 
 {
   id: "honyaku9",
@@ -12309,7 +12363,7 @@ const kaiwaSentences = [
 {
   id: "kaiwa22",
 
-  summary: "A father says there was no way he could have missed such a bright light.",
+  summary: "Someone asks whether a light suddenly disappeared, and another person says there was no way they could have missed seeing it.",
 
   audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa22.wav",
 
@@ -12349,16 +12403,27 @@ const kaiwaSentences = [
     "The bright light caught his attention.",
     "He was sure he saw the light.",
     "He couldn't overlook such a light.",
-    "The light was obvious to see."
+    "The light was obvious to see.",
+
+    // Conversational gist alternatives
+    "Did you see the light suddenly vanish? How you I miss such a thing?",
+    "Did you see the light suddenly vanish? How could I miss such a thing?",
+    "Did you see the light disappear? How could I miss it?",
+    "Someone asks if the light suddenly disappeared and another person says how could I miss it.",
+    "One person asks whether someone saw the light vanish and the response is that it was impossible to miss.",
+    "Someone asks about a disappearing light and another person says of course they saw it.",
+    "Did you see that light disappear? Of course I saw it.",
+    "A person asks if someone noticed the light suddenly vanish and they respond that they couldn't have missed it.",
+    "Someone saw a light suddenly disappear and says it was impossible not to notice.",
+    "How could I possibly miss a light like that?",
+    "How could anyone miss that light?",
+    "There was no way I could have missed seeing that light.",
+    "I couldn't possibly have missed that light.",
+    "Of course I saw the light.",
+    "The light suddenly vanished and someone says they couldn't have missed it."
   ],
 
   gistConcepts: [
-    [
-      "father",
-      "dad",
-      "he",
-      "him"
-    ],
     [
       "light",
       "noticeable light",
@@ -12374,7 +12439,25 @@ const kaiwaSentences = [
       "certain he saw",
       "couldn't overlook",
       "no way he missed",
-      "couldn't fail to notice"
+      "couldn't fail to notice",
+
+      // Natural conversational expressions
+      "how could i miss",
+      "how could you miss",
+      "how could anyone miss",
+      "how could i not see",
+      "how could you not see",
+      "how could anyone not see",
+      "no way i missed",
+      "impossible not to see",
+      "impossible not to notice",
+      "of course i saw",
+      "of course they saw",
+      "definitely saw",
+      "couldn't possibly miss",
+      "could not possibly miss",
+      "impossible to overlook",
+      "how you i miss"
     ]
   ],
 
@@ -12395,6 +12478,12 @@ const kaiwaSentences = [
     "never saw the light"
   ]
 },
+
+
+
+
+
+
 
 {
   id: "kaiwa23",
