@@ -9314,6 +9314,7 @@ const blackHoleDataset = [
 
 {
   id: "blackhole53",
+
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/blackhole53.wav",
 
   choices: [
@@ -9325,9 +9326,13 @@ const blackHoleDataset = [
   answer: "I understand you must be very busy with your wedding preparations, but please take good care of yourself.",
 
   japanese: "ごけっこん の ごじゅんび で なにかと ごたよう の ことと ぞんじます が、どうぞ おからだ を たいせつ に なさって ください。",
+
   hiragana: "ごけっこんの ごじゅんびで なにかと ごたようの ことと ぞんじますが、どうぞ おからだを たいせつに なさってください。",
 
   acceptedAnswers: [
+
+    // ORIGINAL ACCEPTED ANSWERS
+
     "I acknowledged how busy they were preparing for their wedding and encouraged them to take care of their health.",
     "I politely expressed concern for their well-being during their busy wedding preparations.",
     "I respectfully told them to look after themselves while preparing for the wedding.",
@@ -9345,10 +9350,27 @@ const blackHoleDataset = [
     "I told them to look after themselves while busy.",
     "I wished them well during their wedding preparations.",
     "I acknowledged their busy wedding schedule and said take care.",
-    "I politely encouraged them to stay healthy."
+    "I politely encouraged them to stay healthy.",
+
+    // ADDITIONAL ACCEPTED ANSWERS
+
+    "You have a lot to do for wedding preparations. Please take care of your health and body.",
+    "You have a lot to do for your wedding, so please take care of yourself.",
+    "There is a lot to do for the wedding, so please stay healthy.",
+    "You have so much to do preparing for your wedding. Please take care.",
+    "Wedding preparations give you a lot to do, so look after yourself.",
+    "You have many things to prepare for your wedding, so take care of your health.",
+    "There is plenty to do before the wedding, but please don't neglect your health.",
+    "You must have lots to do for your wedding preparations. Please stay healthy.",
+    "I know you have a lot to prepare for your wedding, so please take care.",
+    "You have a busy schedule preparing for your wedding, so look after your health."
+
   ],
 
   gistConcepts: [
+
+    // WEDDING PREPARATIONS
+
     [
       "wedding",
       "marriage",
@@ -9356,14 +9378,30 @@ const blackHoleDataset = [
       "wedding arrangements",
       "preparing for the wedding"
     ],
+
+    // BUSY / HAVING MANY THINGS TO DO
+
     [
       "busy",
       "very busy",
       "occupied",
       "demanding schedule",
       "hectic",
-      "many preparations"
+      "many preparations",
+
+      "a lot to do",
+      "have a lot to do",
+      "lots to do",
+      "so much to do",
+      "many things to do",
+      "plenty to do",
+      "much to prepare",
+      "lots of preparations",
+      "busy preparing"
     ],
+
+    // HEALTH / WELL-BEING
+
     [
       "take care",
       "take care of yourself",
@@ -9373,6 +9411,7 @@ const blackHoleDataset = [
       "well-being",
       "protect your health"
     ]
+
   ],
 
   gistContradictions: [
@@ -9389,6 +9428,11 @@ const blackHoleDataset = [
     "demanded faster work"
   ]
 },
+
+
+
+
+
 
 {
   id: "blackhole54",
