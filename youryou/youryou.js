@@ -11288,16 +11288,22 @@ const kaiwaSentences = [
     "She wants to make the bus.",
     "She is in a hurry for her bus.",
     "She is trying not to miss the bus.",
-    "She is rushing because of the bus."
+    "She is rushing because of the bus.",
+
+    // Conversational gist alternatives
+    "Why are you in such a hurry? I want to be on time for the bus.",
+    "Someone asks why the other person is in a hurry, and they say they want to catch the bus.",
+    "One person asks why someone is rushing, and the answer is to catch the bus.",
+    "The father asks why she is hurrying, and the daughter says she wants to make the bus.",
+    "Someone is rushing because they want to be on time for the bus.",
+    "A person asks why someone is in a hurry, and the response is that they need to catch a bus.",
+    "Why are you rushing? Because I need to catch the bus.",
+    "Someone asks why they are hurrying, and they explain that they don't want to miss the bus.",
+    "The daughter wants to arrive in time for the bus.",
+    "She is in a hurry because she wants to be on time for the bus."
   ],
 
   gistConcepts: [
-    [
-      "daughter",
-      "girl",
-      "she",
-      "her"
-    ],
     [
       "bus",
       "the bus",
@@ -11313,7 +11319,17 @@ const kaiwaSentences = [
       "hurrying",
       "rushing",
       "in a hurry",
-      "reach in time"
+      "reach in time",
+      "such a hurry",
+      "why are you in such a hurry",
+      "why are you rushing",
+      "why are you hurrying",
+      "be on time for the bus",
+      "on time for the bus",
+      "get to the bus on time",
+      "make the bus",
+      "before the bus leaves",
+      "trying to catch the bus"
     ]
   ],
 
@@ -11334,7 +11350,6 @@ const kaiwaSentences = [
     "not in a hurry"
   ]
 },
-
 
 
 
