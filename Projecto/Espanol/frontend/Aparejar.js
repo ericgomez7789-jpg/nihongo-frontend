@@ -1246,6 +1246,54 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar26",
+
+  audio: "audio/spanish/aparejar26.wav",
+
+  choices: [
+    "The sunlight begins to shine in a warm and peaceful way.",
+    "The sunlight slowly disappears behind the clouds.",
+    "The bright sunlight shines strongly throughout the afternoon.",
+    "The warm sunlight begins to fade as evening approaches."
+  ],
+
+  answer:
+    "The sunlight begins to shine in a warm and peaceful way.",
+
+  fun: [
+    {
+      es: "la luz del sol",
+      en: "the sunlight"
+    },
+
+    {
+      es: "comienza a brillar",
+      en: "begins to shine"
+    },
+
+    {
+      es: "de manera cálida",
+      en: "in a warm way"
+    },
+
+    {
+      es: "y serena",
+      en: "and peaceful"
+    }
+  ],
+
+  chunks: [
+    "la luz del sol",
+    "comienza a brillar",
+    "de manera cálida",
+    "y serena"
+  ]
+},
+
+
+
+
 
 
 
