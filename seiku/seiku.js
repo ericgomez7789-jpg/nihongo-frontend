@@ -1663,6 +1663,36 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa52",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa52.wav",
+
+  idiom:
+    "骨が折れる",
+
+  meaning:
+    "to be difficult / to require considerable effort / to be demanding or laborious / an expression describing a task that takes significant effort to accomplish",
+
+  choices: [
+    "to be difficult / to require considerable effort / to be demanding or laborious / an expression describing a task that takes significant effort to accomplish",
+
+    "to break a bone / to suffer a physical injury / an expression describing an actual bone fracture",
+
+    "to give up easily / to abandon a difficult task / an expression describing someone who refuses to make an effort",
+
+    "to finish something quickly / to complete a task effortlessly / an expression describing work that requires very little effort",
+
+    "to become physically stronger / to build strength through exercise / an expression describing improvements in physical fitness"
+  ],
+
+  example:
+    "へえ、そういうあなたこそ、時間どおりに宿題を終わらせるのは骨が折れるんじゃないの？"
+},
+
+
+
+
 
 
 

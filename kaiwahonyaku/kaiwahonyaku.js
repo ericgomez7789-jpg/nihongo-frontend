@@ -2727,6 +2727,64 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa52",
+
+  summary:
+    "A boy criticizes a girl for arriving late to school almost every day, accusing her of pretending to live far away even though she actually lives right next to the school. The girl sarcastically turns the criticism back on him, pointing out that he struggles to finish his homework on time and suggesting that he even gets help from the teacher.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa52.wav",
+
+  speaker1: "おとこのこ",
+  line1:
+    "あのね、きみが ほとんど まいにち がっこうに おくれていることに きづいたよ。おまけに、がっこうの すぐ となりに すんでいるくせに、ずっと とおくに すんでいる ふりを しているんだね。",
+
+  speaker2: "おんなのこ",
+  line2:
+    "へえ、そういう あなたこそ、じかんどおりに しゅくだいを おわらせるのは ほねが おれるんじゃないの？それに、せんせいに てつだって もらっちゃうんでしょ？",
+
+  translation:
+    "Boy: Hey, I've noticed that you're late to school almost every day. On top of that, even though you live right next to the school, you pretend to live far away.\n\nGirl: Oh, really? You're one to talk! Isn't it a struggle for you to finish your homework on time? And don't you end up getting help from the teacher?",
+
+  question:
+    "なぜ おんなのこは おとこのこの しゅくだいや せんせいの てつだいについて もちだして はんろんしましたか？",
+
+  answer:
+    "じぶんが がっこうに おくれることを ひはんされたので、おとこのこにも しゅくだいを じかんどおりに おわらせるのが むずかしいという もんだいが あることを してきしたかったから",
+
+  choices: [
+    "じぶんが がっこうに おくれることを ひはんされたので、おとこのこにも しゅくだいを じかんどおりに おわらせるのが むずかしいという もんだいが あることを してきしたかったから",
+
+    "おとこのこが いつも しゅくだいを はやく おわらせているので、その どりょくを ほめたかったから",
+
+    "おとこのこが せんせいの しごとを てつだっていると おもい、かんしんしたから",
+
+    "おとこのこに じぶんの しゅくだいを てつだってもらいたかったから",
+
+    "おとこのこが がっこうの ちかくに すんでいることを しり、なぜ ちこくしないのか ききたかったから"
+  ],
+
+  translationChoices: [
+    "Boy: Hey, I've noticed that you're late to school almost every day. On top of that, even though you live right next to the school, you pretend to live far away.\n\nGirl: Oh, really? You're one to talk! Isn't it a struggle for you to finish your homework on time? And don't you end up getting help from the teacher?",
+
+    "Boy: Hey, I've noticed that you're late to school almost every day. On top of that, even though you live right next to the school, you pretend to live far away.\n\nGirl: Actually, you always finish your homework early. I think you work really hard, and I admire your dedication.",
+
+    "Boy: Hey, I've noticed that you're late to school almost every day. On top of that, even though you live right next to the school, you pretend to live far away.\n\nGirl: I heard that you help the teacher with schoolwork. That's really impressive, and I admire how helpful you are.",
+
+    "Boy: Hey, I've noticed that you're late to school almost every day. On top of that, even though you live right next to the school, you pretend to live far away.\n\nGirl: I'm having trouble with my homework. Could you help me finish it? I'd really appreciate your assistance.",
+
+    "Boy: Hey, I've noticed that you're late to school almost every day. On top of that, even though you live right next to the school, you pretend to live far away.\n\nGirl: You live close to school too, don't you? How do you always manage to arrive on time without being late?"
+  ]
+},
+
+
+
+
+
+
+
+
+
 
 
 

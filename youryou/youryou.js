@@ -15641,6 +15641,164 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa52",
+
+  summary:
+    "A boy confronts a girl about arriving late to school almost every day, accusing her of pretending to live far away even though she actually lives right next to the school. The girl sarcastically turns the criticism back on him, pointing out that he struggles to finish his homework on time and suggesting that he even gets help from the teacher.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa52.wav",
+
+  speaker1: "おとこのこ",
+  line1:
+    "あのね、きみが ほとんど まいにち がっこうに おくれていることに きづいたよ。おまけに、がっこうの すぐ となりに すんでいるくせに、ずっと とおくに すんでいる ふりを しているんだね。",
+
+  speaker2: "おんなのこ",
+  line2:
+    "へえ、そういう あなたこそ、じかんどおりに しゅくだいを おわらせるのは ほねが おれるんじゃないの？それに、せんせいに てつだって もらっちゃうんでしょ？",
+
+  question:
+    "おんなのこは おとこのこの しゅくだいについて なんと いっていますか？",
+
+  answer:
+    "じかんどおりに しゅくだいを おわらせるのに くろうしていて、せんせいに てつだって もらっていると いっている",
+
+  choices: [
+    "じかんどおりに しゅくだいを おわらせるのに くろうしていて、せんせいに てつだって もらっていると いっている",
+    "いつも じかんどおりに しゅくだいを おわらせていると ほめている",
+    "おとこのこは がっこうの となりに すんでいると いっている",
+    "おとこのこは せんせいの しゅくだいを てつだっていると いっている",
+    "おとこのこは しゅくだいを まったく していないと いっている"
+  ],
+
+  acceptedAnswers: [
+    "The girl criticizes the boy for struggling to finish his homework on time and needing help from the teacher.",
+    "She sarcastically points out that the boy has difficulty completing his homework on time and gets assistance from his teacher.",
+    "The girl retaliates by accusing the boy of having trouble finishing his homework without the teacher's help.",
+    "She says that completing homework on time is difficult for him and suggests that his teacher helps him.",
+    "The girl turns the boy's criticism back on him by questioning his ability to complete homework independently.",
+    "She mocks him for struggling with homework deadlines and relying on the teacher for assistance.",
+    "She suggests that the boy cannot easily finish his homework on time without getting help.",
+    "The girl responds sarcastically, saying that the boy struggles with homework and even receives help from his teacher.",
+    "She points out that he has trouble completing assignments on time and questions whether the teacher helps him.",
+    "The girl criticizes the boy's difficulty with homework and his dependence on the teacher.",
+
+    "She says he struggles to finish his homework on time.",
+    "She says he has difficulty completing homework.",
+    "She says he needs help from the teacher.",
+    "She accuses him of relying on his teacher for homework.",
+    "She mocks him for struggling with homework.",
+    "She says finishing homework on time is difficult for him.",
+    "She says he cannot easily finish his assignments on time.",
+    "She points out that he gets help from the teacher.",
+    "She says he struggles with deadlines.",
+    "She criticizes his homework habits.",
+    "She says he has trouble finishing homework.",
+    "She suggests that his teacher helps him finish assignments.",
+    "She says homework is hard for him.",
+    "She teases him about needing help with homework.",
+    "She says he struggles to complete schoolwork independently.",
+    "She accuses him of having difficulty finishing assignments.",
+    "She says he has trouble getting his homework done on time.",
+    "She mocks his inability to finish homework easily.",
+    "She turns the criticism around by mentioning his homework problems.",
+    "She criticizes him for struggling with school assignments."
+  ],
+
+  gistConcepts: [
+    [
+      "girl",
+      "she",
+      "her",
+      "female speaker",
+      "the girl"
+    ],
+    [
+      "boy",
+      "he",
+      "him",
+      "his",
+      "male speaker",
+      "the boy"
+    ],
+    [
+      "criticizes",
+      "mocks",
+      "teases",
+      "accuses",
+      "questions",
+      "sarcastically responds",
+      "retaliates",
+      "fires back",
+      "turns the criticism around",
+      "points out",
+      "suggests"
+    ],
+    [
+      "homework",
+      "assignments",
+      "schoolwork",
+      "school assignments",
+      "homework problems",
+      "struggles with homework",
+      "difficulty completing homework",
+      "trouble finishing homework",
+      "cannot finish on time",
+      "doesn't finish on time",
+      "homework deadlines",
+      "finishing assignments on time",
+      "hard to complete homework",
+      "homework is difficult",
+      "needs help",
+      "teacher helps him",
+      "teacher assistance",
+      "help from the teacher",
+      "gets help from his teacher",
+      "relies on the teacher",
+      "cannot finish independently",
+      "difficulty finishing assignments",
+      "struggles to complete schoolwork",
+      "trouble meeting deadlines"
+    ]
+  ],
+
+  gistContradictions: [
+    "the girl compliments the boy",
+    "she praises his homework",
+    "she says he always finishes homework on time",
+    "he completes every assignment early",
+    "he never struggles with homework",
+    "homework is easy for him",
+    "he does not need help with homework",
+    "he finishes homework without difficulty",
+    "she admires his study habits",
+    "she praises his academic performance",
+    "he always completes assignments independently",
+    "the teacher never helps him",
+    "he refuses help from the teacher",
+    "he helps the teacher with homework",
+    "he completes the teacher's assignments",
+    "the girl asks the boy to help with her homework",
+    "the girl offers to do his homework",
+    "she says he is excellent at homework",
+    "she says he has no trouble meeting deadlines",
+    "he always submits assignments ahead of time",
+    "she congratulates him for finishing homework",
+    "she says he never receives assistance",
+    "she apologizes for being late to school",
+    "she thanks him for his criticism",
+    "she agrees that he is better at homework"
+  ]
+},
+
+
+
+
+
+
+
+
+
 
 
 ];
