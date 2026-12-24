@@ -801,19 +801,27 @@ const honyakuSentences = [
   ]
 },
 
-
-
-
-
 {
+  id: "honyaku61",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru61.wav",
-  audio: "audio/awaseru61.wav",
   answer: "The more you make a huge fuss over every little thing, the more annoyed I become.",
   choices: [
     "The more you make a huge fuss over every little thing, the more annoyed I become.",
     "The more calmly you explain the situation, the more I understand it.",
     "Even though you were making a fuss, I found it amusing and relaxing.",
     "You stayed quiet the whole time, so nobody became upset."
+  ]
+},
+
+{
+  id: "honyaku62",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru62.wav",
+  answer: "Do you know how to tell whether you're really in a slum? You poop by the roadside, take two or three steps forward, and when you turn around, someone has already stolen it before you even realize it.",
+  choices: [
+    "Do you know how to tell whether you're really in a slum? You poop by the roadside, take two or three steps forward, and when you turn around, someone has already stolen it before you even realize it.",
+    "Do you know how to tell whether you're in a wealthy neighborhood? You leave something valuable by the roadside, walk a few steps, and discover that nobody has touched it.",
+    "When you're walking through a poor neighborhood, someone warns you not to leave your belongings unattended because thieves might steal them.",
+    "After using a public restroom, you walk a few steps forward and turn around to discover that someone has cleaned the area."
   ]
 },
 

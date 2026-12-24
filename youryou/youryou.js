@@ -5121,6 +5121,154 @@ const awaseruHonyaku = [
 
 
 
+
+{
+  id: "honyaku62",
+
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru62.wav",
+
+  japanese:
+    "本当に貧民街にいるかどうか、どうやってわかるか知ってる？道端でうんこをして、二、三歩前に進んで振り返ると、あっという間にいつの間にか誰かに盗まれてるんだよ。",
+
+  hiragana:
+    "ほんとうに ひんみんがいに いるかどうか、どうやって わかるか しってる？みちばたで うんこを して、に、さんぽ まえに すすんで ふりかえると、あっというまに いつのまにか だれかに ぬすまれてるんだよ。",
+
+  answer:
+    "Do you know how to tell whether you're really in a slum? You poop by the roadside, take two or three steps forward, and when you turn around, someone has already stolen it before you even realize it.",
+
+  choices: [
+    "Do you know how to tell whether you're really in a slum? You poop by the roadside, take two or three steps forward, and when you turn around, someone has already stolen it before you even realize it.",
+
+    "Do you know how to tell whether you're in a wealthy neighborhood? You leave something valuable by the roadside, walk a few steps, and discover that nobody has touched it.",
+
+    "When you're walking through a poor neighborhood, someone warns you not to leave your belongings unattended because thieves might steal them.",
+
+    "After using a public restroom, you walk a few steps forward and turn around to discover that someone has cleaned the area."
+  ],
+
+  acceptedAnswers: [
+    "Someone explains an absurd way to tell whether you're in a slum: poop by the roadside, walk a few steps, and discover that someone has already stolen it.",
+    "The speaker jokes that if you poop by the road and walk a few steps away, someone will steal it almost immediately.",
+    "The joke says you can recognize a slum because even poop left by the roadside disappears almost instantly.",
+    "A person defecates beside the road, walks two or three steps forward, turns around, and discovers that someone has stolen it.",
+    "The speaker humorously claims that someone will steal your poop before you even realize it.",
+    "The speaker describes an absurd situation in which poop is stolen almost immediately after someone leaves it by the roadside.",
+    "The joke exaggerates how quickly something can be stolen, claiming that even human waste disappears within moments.",
+
+    "Someone steals poop almost immediately.",
+    "A person poops by the road and someone steals it.",
+    "Someone steals it after the person walks away.",
+    "The poop disappears after a few steps.",
+    "They turn around and discover their poop is gone.",
+    "Even poop gets stolen in the joke.",
+    "Someone steals human waste by the roadside.",
+    "A person walks a few steps and finds it stolen.",
+    "The speaker jokes about poop being stolen.",
+    "The joke is about someone stealing poop.",
+    "Someone takes the poop before the person notices.",
+    "The person turns around and finds it missing.",
+    "The poop is stolen almost instantly.",
+    "Someone steals it while the person isn't looking.",
+    "The speaker describes an absurdly quick theft.",
+    "A person leaves poop by the roadside and it gets stolen.",
+    "The joke says even poop isn't safe from thieves."
+  ],
+
+  gistConcepts: [
+    [
+      "slum",
+      "poor neighborhood",
+      "impoverished area",
+      "poverty-stricken neighborhood",
+      "rough neighborhood",
+      "poor area"
+    ],
+    [
+      "poop",
+      "poo",
+      "feces",
+      "human waste",
+      "excrement",
+      "defecate",
+      "defecation",
+      "take a dump",
+      "take a poop"
+    ],
+    [
+      "roadside",
+      "side of the road",
+      "by the road",
+      "street",
+      "road"
+    ],
+    [
+      "walk a few steps",
+      "two or three steps",
+      "move forward",
+      "walk away",
+      "turn around",
+      "look back",
+      "after walking away"
+    ],
+    [
+      "stolen",
+      "steal",
+      "steals",
+      "someone takes it",
+      "someone stole it",
+      "disappears",
+      "goes missing",
+      "taken away",
+      "already gone",
+      "theft"
+    ],
+    [
+      "almost instantly",
+      "immediately",
+      "very quickly",
+      "in an instant",
+      "before you know it",
+      "without noticing",
+      "before realizing",
+      "in no time",
+      "suddenly"
+    ]
+  ],
+
+  gistContradictions: [
+    "wealthy neighborhood",
+    "rich neighborhood",
+    "affluent area",
+    "valuable belongings",
+    "expensive possessions",
+    "nothing was stolen",
+    "nobody touched it",
+    "left untouched",
+    "remained there",
+    "still there",
+    "not stolen",
+    "warned about thieves",
+    "warning about theft",
+    "public restroom",
+    "public toilet",
+    "someone cleaned the area",
+    "cleaned up",
+    "disposed of properly",
+    "threw it away",
+    "walked a long distance",
+    "returned the next day",
+    "took several hours",
+    "stolen money",
+    "stolen wallet",
+    "stolen phone",
+    "lost belongings",
+    "found their belongings",
+    "gave it back"
+  ]
+},
+
+
+
 ];
 
 

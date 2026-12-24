@@ -3356,6 +3356,174 @@ const awaseruSentences = [
 
 
 
+{
+  id: "awaseru62",
+
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru62.wav",
+
+  choices: [
+    "Do you know how to tell whether you're really in a slum? You poop by the roadside, take two or three steps forward, and when you turn around, someone has already stolen it before you even realize it.",
+
+    "Do you know how to tell whether you're in a wealthy neighborhood? You leave something valuable by the roadside, walk a few steps, and discover that nobody has touched it.",
+
+    "When you're walking through a poor neighborhood, someone warns you not to leave your belongings unattended because thieves might steal them.",
+
+    "After using a public restroom, you walk a few steps forward and turn around to discover that someone has cleaned the area."
+  ],
+
+  answer:
+    "Do you know how to tell whether you're really in a slum? You poop by the roadside, take two or three steps forward, and when you turn around, someone has already stolen it before you even realize it.",
+
+  fun: [
+    {
+      jp: "ほんとうに",
+      romaji: "hontou ni",
+      en: "really; truly"
+    },
+    {
+      jp: "ひんみんがい",
+      romaji: "hinmingai",
+      en: "slum; impoverished neighborhood"
+    },
+    {
+      jp: "〜かどうか",
+      romaji: "~ka dou ka",
+      en: "whether or not"
+    },
+    {
+      jp: "どうやって",
+      romaji: "dou yatte",
+      en: "how; by what means"
+    },
+    {
+      jp: "わかる",
+      romaji: "wakaru",
+      en: "to know; to understand; to tell"
+    },
+    {
+      jp: "しってる",
+      romaji: "shitteru",
+      en: "do you know; knowing"
+    },
+    {
+      jp: "みちばた",
+      romaji: "michibata",
+      en: "roadside; side of the road"
+    },
+    {
+      jp: "うんこをする",
+      romaji: "unko wo suru",
+      en: "to poop; to defecate"
+    },
+    {
+      jp: "に、さんぽ",
+      romaji: "ni, sanpo",
+      en: "two or three steps"
+    },
+    {
+      jp: "まえにすすむ",
+      romaji: "mae ni susumu",
+      en: "to move forward; to advance"
+    },
+    {
+      jp: "ふりかえる",
+      romaji: "furikaeru",
+      en: "to turn around; to look back"
+    },
+    {
+      jp: "〜と",
+      romaji: "~to",
+      en: "when; upon doing something"
+    },
+    {
+      jp: "あっというまに",
+      romaji: "atto iu ma ni",
+      en: "in an instant; in the blink of an eye"
+    },
+    {
+      jp: "いつのまにか",
+      romaji: "itsu no ma ni ka",
+      en: "before one realizes; without noticing"
+    },
+    {
+      jp: "だれかに",
+      romaji: "dareka ni",
+      en: "by someone"
+    },
+    {
+      jp: "ぬすまれる",
+      romaji: "nusumareru",
+      en: "to be stolen; passive form of ぬすむ"
+    },
+    {
+      jp: "ぬすまれてる",
+      romaji: "nusumareteru",
+      en: "has been stolen; is already stolen"
+    },
+    {
+      jp: "〜んだよ",
+      romaji: "~n da yo",
+      en: "explanatory emphasis; you see; I'm telling you"
+    },
+    {
+      jp: "ほんとうにひんみんがいにいるかどうか",
+      romaji: "hontou ni hinmingai ni iru ka dou ka",
+      en: "whether you're really in a slum"
+    },
+    {
+      jp: "どうやってわかるかしってる",
+      romaji: "dou yatte wakaru ka shitteru",
+      en: "do you know how to tell"
+    },
+    {
+      jp: "みちばたでうんこをして",
+      romaji: "michibata de unko wo shite",
+      en: "poop by the roadside and"
+    },
+    {
+      jp: "に、さんぽまえにすすんで",
+      romaji: "ni, sanpo mae ni susunde",
+      en: "take two or three steps forward and"
+    },
+    {
+      jp: "ふりかえると",
+      romaji: "furikaeru to",
+      en: "when you turn around"
+    },
+    {
+      jp: "あっというまにいつのまにか",
+      romaji: "atto iu ma ni itsu no ma ni ka",
+      en: "almost instantly, before you even realize it"
+    },
+    {
+      jp: "だれかにぬすまれてるんだよ",
+      romaji: "dareka ni nusumareterun da yo",
+      en: "someone has already stolen it"
+    }
+  ],
+
+  chunks: [
+    "ほんとうに",
+    "ひんみんがいに",
+    "いるかどうか",
+    "どうやって",
+    "わかるか",
+    "しってる",
+    "みちばたで",
+    "うんこをして",
+    "に、さんぽ",
+    "まえにすすんで",
+    "ふりかえると",
+    "あっというまに",
+    "いつのまにか",
+    "だれかに",
+    "ぬすまれてるんだよ"
+  ]
+},
+
+
+
+
 
 
 

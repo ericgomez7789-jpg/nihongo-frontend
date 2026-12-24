@@ -885,6 +885,32 @@ const awaseruHonyaku = [
 
 
 
+{
+  id: "honyaku62",
+
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru62.wav",
+
+  japanese:
+    "本当に貧民街にいるかどうか、どうやってわかるか知ってる？道端でうんこをして、二、三歩前に進んで振り返ると、あっという間にいつの間にか誰かに盗まれてるんだよ。",
+
+  hiragana:
+    "ほんとうに ひんみんがいに いるかどうか、どうやって わかるか しってる？みちばたで うんこを して、に、さんぽ まえに すすんで ふりかえると、あっというまに いつのまにか だれかに ぬすまれてるんだよ。",
+
+  answer:
+    "Do you know how to tell whether you're really in a slum? You poop by the roadside, take two or three steps forward, and when you turn around, someone has already stolen it before you even realize it.",
+
+  choices: [
+    "Do you know how to tell whether you're really in a slum? You poop by the roadside, take two or three steps forward, and when you turn around, someone has already stolen it before you even realize it.",
+
+    "Do you know how to tell whether you're in a wealthy neighborhood? You leave something valuable by the roadside, walk a few steps, and discover that nobody has touched it.",
+
+    "When you're walking through a poor neighborhood, someone warns you not to leave your belongings unattended because thieves might steal them.",
+
+    "After using a public restroom, you walk a few steps forward and turn around to discover that someone has cleaned the area."
+  ]
+},
+
+
 
 
 

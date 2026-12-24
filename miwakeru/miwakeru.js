@@ -680,18 +680,23 @@ const miwakeruSentences = [
   ]
 },
 
-
-
-
-
-
 {
+  id: "miwakeru61",
   audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru61.wav",
-  audio: "audio/awaseru61.wav",
   answer: "The more you make a huge fuss over every little thing, the more annoyed I become.",
   choices: [
     "The more you make a huge fuss over every little thing, the more annoyed I become.",
     "The more calmly you explain the situation, the more I understand it."
+  ]
+},
+
+{
+  id: "miwakeru62",
+  audio: "../audio/fun-awaseru-honyaku-miwakeru-boxing/awaseru62.wav",
+  answer: "Do you know how to tell whether you're really in a slum? You poop by the roadside, take two or three steps forward, and when you turn around, someone has already stolen it before you even realize it.",
+  choices: [
+    "Do you know how to tell whether you're really in a slum? You poop by the roadside, take two or three steps forward, and when you turn around, someone has already stolen it before you even realize it.",
+    "After using a public restroom, you walk a few steps forward and turn around to discover that someone has cleaned the area."
   ]
 },
 
