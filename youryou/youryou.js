@@ -15347,6 +15347,151 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa51",
+
+  summary:
+    "A boy criticizes a girl's messy hair and sloppy appearance, asking whether she cares what other people think. The girl sarcastically turns the criticism back on him, saying he wears the same clothes almost every day, looks homeless, and seems not to have brushed his teeth in years because food particles stick out between his teeth whenever he smiles.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa51.wav",
+
+  speaker1: "おとこのこ",
+  line1:
+    "ねえ、かみのけ ぼさぼさだし、なんか だらしなく みえるよ。ひとめとか きにならないの？",
+
+  speaker2: "おんなのこ",
+  line2:
+    "へえ、そういう あなたこそ、ほとんど まいにち おなじ ふく きてて、まるで ホームレスみたいじゃん。おまけに、なんねんも はを みがいてないんじゃない？わらうたびに はのあいだから たべかすが はみだしてるよ。",
+
+  question:
+    "おんなのこは おとこのこの みためについて なんと いっていますか？",
+
+  answer:
+    "ほとんど まいにち おなじ ふくを きていて、はも みがいていないように みえると いっている",
+
+  choices: [
+    "ほとんど まいにち おなじ ふくを きていて、はも みがいていないように みえると いっている",
+    "いつも きれいな ふくを きていて、みだしなみが いいと ほめている",
+    "おとこのこの かみのけが ぼさぼさだと いっている",
+    "おとこのこは まいにち ちがう ふくを きていると いっている",
+    "おとこのこは はを きちんと みがいていると いっている"
+  ],
+
+  acceptedAnswers: [
+    "The girl criticizes the boy for wearing the same clothes almost every day and having poor dental hygiene.",
+    "She says he looks homeless because he wears the same clothes almost every day and appears not to brush his teeth.",
+    "She sarcastically points out that his clothes are always the same and food particles stick out between his teeth.",
+    "The girl retaliates by criticizing the boy's clothing and dirty teeth.",
+    "She says the boy wears the same clothes almost every day and looks as though he hasn't brushed his teeth in years.",
+    "She mocks his appearance by comparing him to a homeless person and pointing out food stuck between his teeth.",
+    "The girl responds to his criticism by saying he looks unkempt and has food particles between his teeth.",
+    "She turns the boy's criticism back on him, accusing him of dressing poorly and neglecting his teeth.",
+    "She says he looks homeless, wears the same clothes nearly every day, and has food sticking out between his teeth whenever he smiles.",
+    "The girl sarcastically criticizes the boy's appearance and personal hygiene.",
+
+    "She says he wears the same clothes every day and has dirty teeth.",
+    "He wears the same clothes almost every day and doesn't seem to brush his teeth.",
+    "She criticizes his clothes and teeth.",
+    "She says he looks homeless and has food between his teeth.",
+    "She mocks him for wearing the same clothes and having food stuck in his teeth.",
+    "She says he looks messy and doesn't brush his teeth.",
+    "She insults his appearance and hygiene.",
+    "She says his clothes are always the same and his teeth are dirty.",
+    "She points out that he wears the same outfit and has food between his teeth.",
+    "She says he looks unkempt and has poor dental hygiene.",
+    "She criticizes the boy for looking sloppy.",
+    "She says he looks homeless.",
+    "She says he never seems to change his clothes.",
+    "She says he looks like he hasn't brushed his teeth in years.",
+    "She notices food sticking out between his teeth.",
+    "She says food particles stick out whenever he smiles.",
+    "She makes fun of his clothing and hygiene.",
+    "She fires back at him with insults about his appearance.",
+    "She says he wears the same clothes and has food stuck in his teeth.",
+    "She thinks he looks dirty and poorly dressed."
+  ],
+
+  gistConcepts: [
+    [
+      "girl",
+      "she",
+      "her",
+      "female speaker",
+      "the girl"
+    ],
+    [
+      "boy",
+      "he",
+      "him",
+      "his",
+      "male speaker",
+      "the boy"
+    ],
+    [
+      "criticizes",
+      "mocks",
+      "insults",
+      "makes fun of",
+      "teases",
+      "sarcastically responds",
+      "retaliates",
+      "fires back",
+      "turns the criticism around",
+      "points out"
+    ],
+    [
+      "same clothes",
+      "same outfit",
+      "wears the same clothes",
+      "almost every day",
+      "nearly every day",
+      "poorly dressed",
+      "looks homeless",
+      "unkempt appearance",
+      "dirty teeth",
+      "doesn't brush his teeth",
+      "hasn't brushed his teeth",
+      "poor dental hygiene",
+      "food between his teeth",
+      "food stuck in his teeth",
+      "food particles",
+      "food sticking out",
+      "messy appearance",
+      "sloppy appearance"
+    ]
+  ],
+
+  gistContradictions: [
+    "the girl compliments the boy",
+    "she praises his appearance",
+    "she says he looks handsome",
+    "she says he dresses well",
+    "he wears clean clothes every day",
+    "he changes his clothes every day",
+    "he wears different clothes every day",
+    "he has excellent hygiene",
+    "he brushes his teeth regularly",
+    "his teeth are perfectly clean",
+    "there is no food between his teeth",
+    "she admires his clothing",
+    "she likes his fashion sense",
+    "she apologizes to him",
+    "she agrees with his criticism",
+    "she thanks him for his advice",
+    "she asks him to buy her clothes",
+    "she offers to brush his teeth",
+    "she says his hair is messy",
+    "she compliments his smile",
+    "she says he looks neat and tidy",
+    "she says he has good grooming habits",
+    "she says he looks fashionable",
+    "she praises his dental hygiene"
+  ]
+},
+
+
+
+
 
 
 

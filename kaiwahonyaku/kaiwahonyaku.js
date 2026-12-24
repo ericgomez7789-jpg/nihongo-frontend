@@ -2671,6 +2671,59 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa51",
+
+  summary:
+    "A boy criticizes a girl's messy hair and sloppy appearance, asking whether she cares what others think. The girl sarcastically turns the criticism back on him, pointing out that he wears the same clothes almost every day, looks homeless, and seems not to have brushed his teeth in years because food particles stick out between his teeth whenever he smiles.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa51.wav",
+
+  speaker1: "おとこのこ",
+  line1:
+    "ねえ、かみのけ ぼさぼさだし、なんか だらしなく みえるよ。ひとめとか きにならないの？",
+
+  speaker2: "おんなのこ",
+  line2:
+    "へえ、そういう あなたこそ、ほとんど まいにち おなじ ふく きてて、まるで ホームレスみたいじゃん。おまけに、なんねんも はを みがいてないんじゃない？わらうたびに はのあいだから たべかすが はみだしてるよ。",
+
+  translation:
+    "Boy: Hey, your hair is all messy, and you look kind of sloppy. Don't you care what other people think?\n\nGirl: Oh, really? You're one to talk! You wear the same clothes almost every day and practically look homeless. On top of that, haven't you brushed your teeth in years? Every time you smile, food particles stick out from between your teeth!",
+
+  question:
+    "なぜ おんなのこは おとこのこの ふくそうや はのことを もちだして はんろんしましたか？",
+
+  answer:
+    "じぶんの みためを ひはんされたので、おとこのこも みだしなみに きをつけていないことを してきしたかったから",
+
+  choices: [
+    "じぶんの みためを ひはんされたので、おとこのこも みだしなみに きをつけていないことを してきしたかったから",
+
+    "おとこのこの ふくそうが すてきだと おもい、みだしなみを ほめたかったから",
+
+    "おとこのこが まいにち ちがう ふくを きていることに きづき、うらやましく おもったから",
+
+    "おとこのこの はが いたそうだったので、はいしゃに いくように すすめたかったから",
+
+    "おとこのこに じぶんと おなじ ふくを きてもらい、いっしょに おしゃれを たのしみたかったから"
+  ],
+
+  translationChoices: [
+    "Boy: Hey, your hair is all messy, and you look kind of sloppy. Don't you care what other people think?\n\nGirl: Oh, really? You're one to talk! You wear the same clothes almost every day and practically look homeless. On top of that, haven't you brushed your teeth in years? Every time you smile, food particles stick out from between your teeth!",
+
+    "Boy: Hey, your hair is all messy, and you look kind of sloppy. Don't you care what other people think?\n\nGirl: Actually, I think your clothes look wonderful. You always dress so neatly, and I really admire how well you take care of your appearance.",
+
+    "Boy: Hey, your hair is all messy, and you look kind of sloppy. Don't you care what other people think?\n\nGirl: I'm jealous because you wear different clothes every day. You have so many outfits, and I wish I could dress like you.",
+
+    "Boy: Hey, your hair is all messy, and you look kind of sloppy. Don't you care what other people think?\n\nGirl: Your teeth look painful. I'm worried something might be wrong, so I think you should visit a dentist.",
+
+    "Boy: Hey, your hair is all messy, and you look kind of sloppy. Don't you care what other people think?\n\nGirl: Why don't you wear the same kind of clothes as me? We could dress alike and have fun choosing fashionable outfits together."
+  ]
+},
+
+
+
+
 
 
 

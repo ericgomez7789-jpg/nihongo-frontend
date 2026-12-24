@@ -1631,6 +1631,37 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa51",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa51.wav",
+
+  idiom:
+    "そういうあなたこそ",
+
+  meaning:
+    "you're one to talk / look who's talking / the same criticism applies to you / an expression used to turn someone's criticism back on them",
+
+  choices: [
+    "you're one to talk / look who's talking / the same criticism applies to you / an expression used to turn someone's criticism back on them",
+
+    "you're absolutely right / I completely agree / an expression of agreement with someone's criticism",
+
+    "don't worry about it / it's not a big deal / an expression used to reassure someone",
+
+    "speaking of you / changing the subject to another person / a neutral expression used to introduce a new topic",
+
+    "I apologize for my behavior / I'll be more careful / an expression of regret after receiving criticism"
+  ],
+
+  example:
+    "へえ、そういうあなたこそ、ほとんど毎日同じ服着てて、まるでホームレスみたいじゃん。"
+},
+
+
+
+
+
 
 
 
