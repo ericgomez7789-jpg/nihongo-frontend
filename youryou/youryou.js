@@ -15796,6 +15796,192 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa53",
+
+  summary:
+    "A father tells his daughter that he was minding his own business when she suddenly appeared out of nowhere. His daughter playfully responds that if he had not been so completely absorbed in what he was doing, he probably would have noticed her arrival.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa53.wav",
+
+  speaker1: "おとうさん",
+  line1:
+    "ねえ、ふつうに してたら、いきなり どこからともなく きみが あらわれたんだよ。",
+
+  speaker2: "むすめ",
+  line2:
+    "まあ、そんなに むがむちゅうに なってなかったら、わたしが きたことに きづいたんじゃない？",
+
+  question:
+    "むすめは おとうさんが じぶんの とうじょうに きづかなかった りゆうを なんだと いっていますか？",
+
+  answer:
+    "おとうさんが なにかに むがむちゅうに なっていたから、むすめが きたことに きづかなかったと いっている",
+
+  choices: [
+    "おとうさんが なにかに むがむちゅうに なっていたから、むすめが きたことに きづかなかったと いっている",
+    "むすめが おとうさんに みつからないように かくれていたと いっている",
+    "おとうさんが ねむっていたから きづかなかったと いっている",
+    "むすめが とつぜん おおきな こえを だしたと いっている",
+    "おとうさんが むすめの とうじょうを まっていたと いっている"
+  ],
+
+  acceptedAnswers: [
+    "The daughter says her father was so absorbed in what he was doing that he failed to notice her arrival.",
+    "She suggests that her father would have noticed her if he had not been completely absorbed in something.",
+    "The daughter explains that her father was too engrossed in his activity to notice her coming.",
+    "She playfully points out that her father was so focused on something that he did not see her arrive.",
+    "She says that if her father had not been so preoccupied, he probably would have noticed her.",
+    "The daughter suggests that her father failed to notice her because he was completely absorbed in what he was doing.",
+    "She responds that her father was too distracted by his own activity to notice her arrival.",
+    "She implies that her father's intense concentration prevented him from noticing her.",
+    "The daughter teases her father for being so engrossed in something that he missed her arrival.",
+    "She suggests that her father was paying so much attention to something else that he did not notice her.",
+    "She tells her father that he would have noticed her if he had been paying attention.",
+    "She explains that her father was too focused on his own activity to realize she had arrived.",
+    "She points out that her father's absorption in something caused him to overlook her arrival.",
+    "The daughter says her father was so caught up in what he was doing that her appearance surprised him.",
+    "She suggests that her father was not paying attention because he was deeply absorbed in something.",
+
+    "She says he was too absorbed to notice her.",
+    "She says he was completely engrossed in something.",
+    "She says he was too focused to notice her arrival.",
+    "She says he was not paying attention.",
+    "She says he was distracted by what he was doing.",
+    "She says he would have noticed her if he had paid attention.",
+    "She says he was too preoccupied to notice her.",
+    "She says he was deeply absorbed in an activity.",
+    "She says he was too caught up in something.",
+    "She says he failed to notice her because he was distracted.",
+    "She says he was concentrating too hard on something else.",
+    "She says he was so engrossed that he missed her arrival.",
+    "She says he was absorbed in his own world.",
+    "She says he was not aware of his surroundings.",
+    "She says he was too occupied to see her coming.",
+    "She says his concentration prevented him from noticing her.",
+    "She says he would have seen her if he had not been so engrossed.",
+    "She says he was focused on something else.",
+    "She says he was too immersed in what he was doing.",
+    "She says he was not observant because he was preoccupied."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her",
+      "female speaker",
+      "the daughter",
+      "his daughter"
+    ],
+    [
+      "father",
+      "dad",
+      "he",
+      "him",
+      "his",
+      "male speaker",
+      "the father",
+      "her father"
+    ],
+    [
+      "says",
+      "explains",
+      "suggests",
+      "points out",
+      "responds",
+      "replies",
+      "teases",
+      "playfully responds",
+      "implies",
+      "remarks",
+      "tells him"
+    ],
+    [
+      "absorbed",
+      "engrossed",
+      "preoccupied",
+      "distracted",
+      "focused",
+      "concentrating",
+      "immersed",
+      "caught up",
+      "deeply involved",
+      "completely absorbed",
+      "lost in thought",
+      "lost in his own world",
+      "not paying attention",
+      "too focused",
+      "too distracted",
+      "too engrossed",
+      "intensely concentrating",
+      "occupied with something",
+      "absorbed in an activity",
+      "focused on something else"
+    ],
+    [
+      "did not notice",
+      "failed to notice",
+      "didn't see",
+      "didn't realize",
+      "missed her arrival",
+      "did not notice her arrival",
+      "failed to see her coming",
+      "unaware of her arrival",
+      "did not realize she was there",
+      "would have noticed",
+      "would have seen her",
+      "would have realized she arrived",
+      "didn't pay attention",
+      "was unaware",
+      "did not detect her presence",
+      "overlooked her arrival",
+      "did not see her appear",
+      "failed to recognize her arrival",
+      "did not notice his daughter",
+      "missed her appearance",
+      "was surprised by her appearance"
+    ]
+  ],
+
+  gistContradictions: [
+    "the daughter says her father was paying close attention",
+    "she says her father noticed her immediately",
+    "she says her father was watching her arrive",
+    "she says her father was waiting for her",
+    "she says her father was not distracted",
+    "she says her father was completely aware of his surroundings",
+    "she says her father was concentrating on her",
+    "she says her father saw her coming from far away",
+    "she says her father deliberately ignored her",
+    "she says her father pretended not to notice her",
+    "she says her father was sleeping",
+    "she says her father was unconscious",
+    "she says her father was looking for her",
+    "she says her father was hiding from her",
+    "she says her father was trying to surprise her",
+    "she says her father knew exactly when she would arrive",
+    "she says her father had been expecting her",
+    "she says her father was paying attention to everything",
+    "she says her father noticed every movement she made",
+    "she says her father was not absorbed in anything",
+    "she says her father was completely focused on his surroundings",
+    "she says her father was intentionally avoiding her",
+    "she says her father was pretending to be distracted",
+    "she says her father was watching the door",
+    "she says her father was waiting patiently for his daughter",
+    "the daughter apologizes for arriving late",
+    "the daughter says she was hiding from her father",
+    "the daughter says she deliberately frightened her father",
+    "the daughter says she was trying to sneak past him",
+    "the daughter says her father was too tired to recognize her"
+  ]
+},
+
+
+
+
 
 
 

@@ -1695,6 +1695,36 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa53",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa53.wav",
+
+  idiom:
+    "普通にしてたら",
+
+  meaning:
+    "while minding one's own business / while just going about one's usual activities / while doing nothing unusual / a conversational expression used to describe an ordinary situation before something unexpected happens",
+
+  choices: [
+    "while minding one's own business / while just going about one's usual activities / while doing nothing unusual / a conversational expression used to describe an ordinary situation before something unexpected happens",
+
+    "to suddenly appear out of nowhere / to arrive unexpectedly / an expression describing someone appearing without warning",
+
+    "to become completely absorbed in something / to lose awareness of one's surroundings / an expression describing intense concentration",
+
+    "to deliberately interfere in someone else's affairs / to involve oneself in another person's business / an expression describing unwanted interference",
+
+    "to behave unusually or suspiciously / to act in an unexpected manner / an expression describing strange or abnormal behavior"
+  ],
+
+  example:
+    "ねえ、普通にしてたら、いきなりどこからともなく君が現れたんだよ。"
+},
+
+
+
+
 
 
 

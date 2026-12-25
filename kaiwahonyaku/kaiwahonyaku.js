@@ -2781,6 +2781,59 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa53",
+
+  summary:
+    "A father tells his daughter that he was minding his own business when she suddenly appeared out of nowhere. His daughter playfully responds that if he had not been so completely absorbed in what he was doing, he probably would have noticed her arrival.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa53.wav",
+
+  speaker1: "おとうさん",
+  line1:
+    "ねえ、ふつうに してたら、いきなり どこからともなく きみが あらわれたんだよ。",
+
+  speaker2: "むすめ",
+  line2:
+    "まあ、そんなに むがむちゅうに なってなかったら、わたしが きたことに きづいたんじゃない？",
+
+  translation:
+    "Father: Hey, I was just minding my own business when you suddenly appeared out of nowhere!\n\nDaughter: Well, if you hadn't been so completely absorbed in what you were doing, wouldn't you have noticed me coming?",
+
+  question:
+    "なぜ むすめは おとうさんが じぶんの とうじょうに きづかなかったと かんがえていますか？",
+
+  answer:
+    "おとうさんが なにかに むがむちゅうに なっていて、まわりに ちゅういを はらっていなかったから",
+
+  choices: [
+    "おとうさんが なにかに むがむちゅうに なっていて、まわりに ちゅういを はらっていなかったから",
+
+    "むすめが おとうさんを おどろかせようと こっそり ちかづいたから",
+
+    "おとうさんが ねむっていて、むすめが きたことに きづかなかったから",
+
+    "むすめが いつもと ちがう ふくを きていたので、おとうさんが だれなのか わからなかったから",
+
+    "おとうさんが むすめの とうじょうを まっていて、わざと きづかない ふりを していたから"
+  ],
+
+  translationChoices: [
+    "Father: Hey, I was just minding my own business when you suddenly appeared out of nowhere!\n\nDaughter: Well, if you hadn't been so completely absorbed in what you were doing, wouldn't you have noticed me coming?",
+
+    "Father: Hey, I was just minding my own business when you suddenly appeared out of nowhere!\n\nDaughter: Actually, I was trying to surprise you, so I deliberately approached you quietly without letting you notice me.",
+
+    "Father: Hey, I was just minding my own business when you suddenly appeared out of nowhere!\n\nDaughter: Well, you were sleeping when I arrived, so of course you didn't notice me coming.",
+
+    "Father: Hey, I was just minding my own business when you suddenly appeared out of nowhere!\n\nDaughter: Well, I was wearing different clothes than usual, so you probably didn't recognize me when I appeared.",
+
+    "Father: Hey, I was just minding my own business when you suddenly appeared out of nowhere!\n\nDaughter: You were actually waiting for me to arrive, weren't you? You just pretended not to notice me."
+  ]
+},
+
+
+
+
 
 
 
