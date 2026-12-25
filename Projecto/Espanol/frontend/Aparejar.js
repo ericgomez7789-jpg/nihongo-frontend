@@ -1296,6 +1296,48 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar27",
+
+  audio: "audio/spanish/aparejar27.wav",
+
+  choices: [
+    "A flash of lightning shone for an instant.",
+    "A flash of lightning illuminated the sky for several minutes.",
+    "A sudden flash of lightning appeared behind the clouds.",
+    "A bright flash of lightning continued shining throughout the night."
+  ],
+
+  answer:
+    "A flash of lightning shone for an instant.",
+
+  fun: [
+    {
+      es: "Un relámpago",
+      en: "A flash of lightning"
+    },
+
+    {
+      es: "brilló",
+      en: "shone"
+    },
+
+    {
+      es: "en un instante",
+      en: "for an instant"
+    }
+  ],
+
+  chunks: [
+    "Un relámpago",
+    "brilló",
+    "en un instante"
+  ]
+},
+
+
+
+
 
 
 
