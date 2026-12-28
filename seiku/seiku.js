@@ -1757,6 +1757,36 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa55",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa55.wav",
+
+  idiom:
+    "頭に血が上る",
+
+  meaning:
+    "to lose one's temper / to become extremely angry / to get carried away by anger / an idiomatic expression describing a sudden surge of anger that makes it difficult to remain calm or think rationally",
+
+  choices: [
+    "to lose one's temper / to become extremely angry / to get carried away by anger / an idiomatic expression describing a sudden surge of anger that makes it difficult to remain calm or think rationally",
+
+    "to remain calm and composed / to maintain emotional self-control / an expression describing the ability to stay levelheaded even under intense pressure",
+
+    "to suffer humiliation or disgrace / to experience deep embarrassment or dishonor / an expression describing the emotional impact of being treated disrespectfully",
+
+    "to become impossible to overlook / to be so excessive or outrageous that it cannot be ignored / an expression describing behavior that exceeds acceptable limits",
+
+    "to suppress one's feelings completely / to hide all emotional reactions from others / an expression describing the deliberate concealment of emotions"
+  ],
+
+  example:
+    "ねえ、どんなに悔しいことがあろうとも、どんな屈辱を受けようとも、頭に血が上らないようにすることが大切なんだよ。"
+},
+
+
+
+
 
 
 

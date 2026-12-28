@@ -16182,6 +16182,50 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa55",
+
+  summary:
+    "A father advises his daughter that no matter how frustrating a situation becomes or how much humiliation she experiences, it is important to remain calm and avoid losing her temper. His daughter challenges this advice by asking what she should do when someone's contemptuous or insulting words become so excessive and offensive that they are impossible to overlook.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa55.wav",
+
+  speaker1: "おとうさん",
+  line1:
+    "ねえ、どんなに くやしいことが あろうとも、どんな くつじょくを うけようとも、あたまに ちが のぼらないように することが たいせつなんだよ。",
+
+  speaker2: "むすめ",
+  line2:
+    "でも、ぶべつてきな ことばが めに あまるほど ひどかったら、どうしたら いいの？",
+
+  question:
+    "むすめは おとうさんの ちゅうこくに たいして、どのような ぎもんを もっていますか？",
+
+  answer:
+    "あいての ぶべつてきな ことばが がまんできないほど ひどい ばあいでも、れいせいで いなければ ならないのかと ぎもんに おもっている",
+
+  choices: [
+    "あいての ぶべつてきな ことばが がまんできないほど ひどい ばあいでも、れいせいで いなければ ならないのかと ぎもんに おもっている",
+
+    "どんなに ひどい ことを いわれても、あいての ことばを すべて うけいれて したがうべきだと かんがえている",
+
+    "おとうさんの ちゅうこくは まちがっていて、いやな ことが あれば すぐに いかりを ぶつけるべきだと かんがえている",
+
+    "あいてが ぶべつてきな ことばを つかった りゆうを しらべてから、じぶんの たいどを きめたいと かんがえている",
+
+    "どんな じょうきょうでも かんじょうを まったく ひょうげんせず、なにも いわずに がまんすることが いちばん たいせつだと かんがえている"
+  ],
+
+
+
+
+
+
+  
+
+
+
+
 
 ];
 

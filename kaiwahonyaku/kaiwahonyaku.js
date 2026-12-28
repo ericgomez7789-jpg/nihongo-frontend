@@ -2892,6 +2892,59 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa55",
+
+  summary:
+    "A father advises his daughter that no matter how frustrating a situation becomes or how much humiliation she experiences, it is important to remain calm and avoid losing her temper. His daughter challenges this advice by asking what she should do when someone's contemptuous or insulting words become so excessive and offensive that they are impossible to overlook.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa55.wav",
+
+  speaker1: "おとうさん",
+  line1:
+    "ねえ、どんなに くやしいことが あろうとも、どんな くつじょくを うけようとも、あたまに ちが のぼらないように することが たいせつなんだよ。",
+
+  speaker2: "むすめ",
+  line2:
+    "でも、ぶべつてきな ことばが めに あまるほど ひどかったら、どうしたら いいの？",
+
+  translation:
+    "Father: Listen, no matter how frustrating things get or how much humiliation you suffer, it's important to keep your cool and avoid losing your temper.\n\nDaughter: But what should I do if someone's contemptuous words become so outrageous that they're impossible to overlook?",
+
+  question:
+    "むすめは おとうさんの ちゅうこくに たいして、どのような ぎもんを もっていますか？",
+
+  answer:
+    "あいての ぶべつてきな ことばが がまんできないほど ひどい ばあいでも、れいせいで いなければ ならないのかと ぎもんに おもっている",
+
+  choices: [
+    "あいての ぶべつてきな ことばが がまんできないほど ひどい ばあいでも、れいせいで いなければ ならないのかと ぎもんに おもっている",
+
+    "どんなに ひどい ことを いわれても、あいての ことばを すべて うけいれて したがうべきだと かんがえている",
+
+    "おとうさんの ちゅうこくは まちがっていて、いやな ことが あれば すぐに いかりを ぶつけるべきだと かんがえている",
+
+    "あいてが ぶべつてきな ことばを つかった りゆうを しらべてから、じぶんの たいどを きめたいと かんがえている",
+
+    "どんな じょうきょうでも かんじょうを まったく ひょうげんせず、なにも いわずに がまんすることが いちばん たいせつだと かんがえている"
+  ],
+
+  translationChoices: [
+    "Father: Listen, no matter how frustrating things get or how much humiliation you suffer, it's important to keep your cool and avoid losing your temper.\n\nDaughter: But what should I do if someone's contemptuous words become so outrageous that they're impossible to overlook?",
+
+    "Father: Listen, no matter how frustrating things get or how much humiliation you suffer, it's important to keep your cool and avoid losing your temper.\n\nDaughter: I think that no matter how badly someone insults me, I should accept everything they say and obey them.",
+
+    "Father: Listen, no matter how frustrating things get or how much humiliation you suffer, it's important to keep your cool and avoid losing your temper.\n\nDaughter: I think your advice is wrong. Whenever something upsets me, I should immediately express my anger toward the other person.",
+
+    "Father: Listen, no matter how frustrating things get or how much humiliation you suffer, it's important to keep your cool and avoid losing your temper.\n\nDaughter: I want to find out why someone used contemptuous words before deciding how I should respond.",
+
+    "Father: Listen, no matter how frustrating things get or how much humiliation you suffer, it's important to keep your cool and avoid losing your temper.\n\nDaughter: I think the most important thing is to never express any emotions and silently endure everything, regardless of the situation."
+  ]
+},
+
+
+
+
 
 
 ];
