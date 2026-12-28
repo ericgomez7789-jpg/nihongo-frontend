@@ -15984,6 +15984,202 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa54",
+
+  summary:
+    "A father asks his daughter why she is always thinking about food. His daughter playfully explains that no matter what she does, she always ends up feeling hungry, which is why food is constantly on her mind.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa54.wav",
+
+  speaker1: "おとうさん",
+  line1:
+    "ねえ、なんで いつも たべものの ことばかり かんがえてるの？",
+
+  speaker2: "むすめ",
+  line2:
+    "えー、だって なにを しても おなかが すくんだもん！",
+
+  question:
+    "むすめは いつも たべものの ことを かんがえている りゆうを なんだと いっていますか？",
+
+  answer:
+    "なにを しても おなかが すくから、いつも たべものの ことを かんがえていると いっている",
+
+  choices: [
+    "なにを しても おなかが すくから、いつも たべものの ことを かんがえていると いっている",
+    "おとうさんが いつも おいしい りょうりを つくってくれるからだと いっている",
+    "きょうは まだ なにも たべていないからだと いっている",
+    "たべものの ことを かんがえるのが しゅみだからだと いっている",
+    "おとうさんに おかしを かってほしいからだと いっている"
+  ],
+
+  acceptedAnswers: [
+    "The daughter says she always thinks about food because everything she does makes her hungry.",
+    "She explains that no matter what she does, she always gets hungry.",
+    "The daughter says that doing anything makes her feel hungry.",
+    "She says she constantly thinks about food because she is always getting hungry.",
+    "She explains that every activity seems to make her hungry.",
+    "The daughter playfully responds that she gets hungry regardless of what she does.",
+    "She says that whatever she does, she ends up feeling hungry.",
+    "She explains that she thinks about food because she gets hungry doing practically anything.",
+    "The daughter says that everything she does seems to increase her appetite.",
+    "She tells her father that she cannot help thinking about food because she always feels hungry.",
+    "She explains that her constant hunger is why she thinks about food so much.",
+    "She says that no matter what activity she does, she eventually gets hungry.",
+    "The daughter suggests that her appetite is the reason food is always on her mind.",
+    "She responds that she thinks about food because everything makes her hungry.",
+    "She playfully explains that she gets hungry no matter what she is doing.",
+
+    "She says everything makes her hungry.",
+    "She says she is always hungry.",
+    "She says she gets hungry no matter what she does.",
+    "She says whatever she does makes her hungry.",
+    "She says every activity makes her hungry.",
+    "She says she cannot stop getting hungry.",
+    "She says food is always on her mind because she gets hungry.",
+    "She says doing anything makes her hungry.",
+    "She says she feels hungry regardless of what she does.",
+    "She says she is constantly getting hungry.",
+    "She says she always ends up hungry.",
+    "She says everything she does gives her an appetite.",
+    "She says she gets hungry from doing anything.",
+    "She says no matter what she is doing, she feels hungry.",
+    "She says her hunger makes her think about food.",
+    "She says she is hungry all the time.",
+    "She says she gets hungry doing practically anything.",
+    "She says all her activities make her hungry.",
+    "She says she cannot help being hungry.",
+    "She says whatever she does leaves her feeling hungry."
+  ],
+
+  gistConcepts: [
+    [
+      "daughter",
+      "girl",
+      "she",
+      "her",
+      "female speaker",
+      "the daughter",
+      "his daughter"
+    ],
+    [
+      "father",
+      "dad",
+      "he",
+      "him",
+      "his",
+      "male speaker",
+      "the father",
+      "her father"
+    ],
+    [
+      "says",
+      "explains",
+      "suggests",
+      "points out",
+      "responds",
+      "replies",
+      "playfully responds",
+      "remarks",
+      "tells him",
+      "answers",
+      "states",
+      "mentions"
+    ],
+    [
+      "everything",
+      "anything",
+      "whatever she does",
+      "no matter what she does",
+      "every activity",
+      "all activities",
+      "doing anything",
+      "regardless of what she does",
+      "whatever activity",
+      "every task",
+      "anything she does",
+      "all the things she does",
+      "no matter the activity",
+      "practically anything",
+      "everything she does",
+      "any activity",
+      "whatever she is doing",
+      "doing practically anything",
+      "regardless of the activity",
+      "all her activities"
+    ],
+    [
+      "hungry",
+      "hunger",
+      "gets hungry",
+      "feels hungry",
+      "always hungry",
+      "constantly hungry",
+      "makes her hungry",
+      "feeling hungry",
+      "becomes hungry",
+      "ends up hungry",
+      "ends up feeling hungry",
+      "increases her appetite",
+      "gives her an appetite",
+      "constant hunger",
+      "always getting hungry",
+      "feels hungry all the time",
+      "keeps getting hungry",
+      "makes her feel hungry",
+      "leaves her hungry",
+      "leaves her feeling hungry",
+      "cannot stop getting hungry",
+      "cannot help feeling hungry",
+      "gets an appetite",
+      "always feels hungry",
+      "hunger makes her think about food",
+      "thinks about food because she is hungry",
+      "food is always on her mind because she gets hungry",
+      "constantly thinks about food due to hunger",
+      "keeps thinking about eating",
+      "her appetite makes her think about food"
+    ]
+  ],
+
+  gistContradictions: [
+    "the daughter says she never feels hungry",
+    "she says she rarely thinks about food",
+    "she says she does not like eating",
+    "she says she has completely lost her appetite",
+    "she says she only thinks about food when she is bored",
+    "she says she thinks about food because her father is cooking",
+    "she says she wants her father to buy her candy",
+    "she says she is thinking about food because she skipped breakfast",
+    "she says she only gets hungry after exercising",
+    "she says she never gets hungry when she is busy",
+    "she says she is trying to lose weight",
+    "she says she is following a strict diet",
+    "she says she dislikes all kinds of food",
+    "she says she is already too full to eat",
+    "she says she only thinks about food at dinner",
+    "she says she is preparing a meal for her father",
+    "she says her father is always thinking about food",
+    "she says her father is the one who is constantly hungry",
+    "she says she is not interested in food",
+    "she says she only gets hungry when she does nothing",
+    "she says she never feels hungry after activities",
+    "she says she is thinking about food because she wants to become a chef",
+    "she says she is worried about running out of food",
+    "she says she wants to stop eating altogether",
+    "she says she is thinking about food because she saw a restaurant",
+    "she says she only gets hungry when she watches television",
+    "she says she does not understand why people enjoy eating",
+    "she says she has already eaten too much",
+    "she says she is thinking about food because her friends invited her to dinner",
+    "she says she is never hungry regardless of what she does"
+  ]
+},
+
+
+
+
 
 
 

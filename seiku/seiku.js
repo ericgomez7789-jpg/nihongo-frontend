@@ -1726,6 +1726,36 @@ const seikuData = [
 
 
 
+{
+  id: "kaiwa54",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa54.wav",
+
+  idiom:
+    "何をしても",
+
+  meaning:
+    "no matter what one does / regardless of what one does / whatever one does / a conversational expression emphasizing that the same result occurs regardless of the action or activity",
+
+  choices: [
+    "no matter what one does / regardless of what one does / whatever one does / a conversational expression emphasizing that the same result occurs regardless of the action or activity",
+
+    "to constantly think about something / to have something on one's mind all the time / an expression describing repeated or excessive thoughts about a particular subject",
+
+    "to become hungry after physical activity / to develop an appetite through exercise / an expression describing hunger caused specifically by physical exertion",
+
+    "to do something only when necessary / to act depending on the circumstances / an expression describing actions taken under particular conditions",
+
+    "to become completely absorbed in an activity / to concentrate so intensely that one forgets everything else / an expression describing total immersion in something"
+  ],
+
+  example:
+    "えー、だって何をしてもお腹が空くんだもん！"
+},
+
+
+
+
 
 
 

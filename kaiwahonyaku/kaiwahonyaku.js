@@ -2836,6 +2836,59 @@ const kaiwaSentences = [
 
 
 
+{
+  id: "kaiwa54",
+
+  summary:
+    "A father asks his daughter why she is always thinking about food. His daughter playfully explains that no matter what she does, she always ends up feeling hungry, which is why food is constantly on her mind.",
+
+  audio: "../audio/kaiwa-seiku-bokushingu-kaiwahonyaku/kaiwa54.wav",
+
+  speaker1: "おとうさん",
+  line1:
+    "ねえ、なんで いつも たべものの ことばかり かんがえてるの？",
+
+  speaker2: "むすめ",
+  line2:
+    "えー、だって なにを しても おなかが すくんだもん！",
+
+  translation:
+    "Father: Hey, why are you always thinking about food?\n\nDaughter: Well, because no matter what I do, I always end up getting hungry!",
+
+  question:
+    "なぜ むすめは いつも たべものの ことばかり かんがえているのですか？",
+
+  answer:
+    "なにを しても おなかが すいてしまい、いつも たべものの ことが あたまに うかぶから",
+
+  choices: [
+    "なにを しても おなかが すいてしまい、いつも たべものの ことが あたまに うかぶから",
+
+    "おとうさんが いつも おいしい りょうりを つくってくれるので、つぎの しょくじが たのしみだから",
+
+    "きょうは あさごはんを たべわすれてしまい、いつもより おなかが すいているから",
+
+    "しょうらい りょうりにんに なりたいと おもっていて、たべものについて べんきょうしているから",
+
+    "おとうさんに おかしを かってもらいたくて、たべものの はなしを しているから"
+  ],
+
+  translationChoices: [
+    "Father: Hey, why are you always thinking about food?\n\nDaughter: Well, because no matter what I do, I always end up getting hungry!",
+
+    "Father: Hey, why are you always thinking about food?\n\nDaughter: Well, because you always cook delicious meals for me, and I can't wait for the next one!",
+
+    "Father: Hey, why are you always thinking about food?\n\nDaughter: Well, I forgot to eat breakfast today, so I'm much hungrier than usual!",
+
+    "Father: Hey, why are you always thinking about food?\n\nDaughter: Because I want to become a chef someday, so I'm always studying food!",
+
+    "Father: Hey, why are you always thinking about food?\n\nDaughter: Because I want you to buy me some sweets, so I keep bringing up food!"
+  ]
+},
+
+
+
+
 
 
 
