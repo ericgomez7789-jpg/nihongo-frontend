@@ -1339,6 +1339,48 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar28",
+
+  audio: "audio/spanish/aparejar28.wav",
+
+  choices: [
+    "The thunder rumbled across the sky.",
+    "The thunder echoed through the mountains.",
+    "A loud thunderclap shook the entire valley.",
+    "The thunder continued rumbling throughout the night."
+  ],
+
+  answer:
+    "The thunder rumbled across the sky.",
+
+  fun: [
+    {
+      es: "El trueno",
+      en: "The thunder"
+    },
+
+    {
+      es: "retumbó",
+      en: "rumbled"
+    },
+
+    {
+      es: "por el cielo",
+      en: "across the sky"
+    }
+  ],
+
+  chunks: [
+    "El trueno",
+    "retumbó",
+    "por el cielo"
+  ]
+},
+
+
+
+
 
 
 
