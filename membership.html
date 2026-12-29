@@ -1,11 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <title>Membership – Nihongo App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Membership – Tori's Method</title>
+
   <link rel="stylesheet" href="logo.css">
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       background: #000;
       color: #fff;
@@ -16,15 +24,22 @@
 
     .screen {
       min-height: 100vh;
-      padding: 40px;
+      padding: 40px 20px 60px;
       background: #000;
       color: #fff;
     }
 
     .title {
       font-size: 32px;
-      margin-bottom: 30px;
+      margin-bottom: 20px;
       text-align: center;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #bbb;
+      margin-bottom: 30px;
+      line-height: 1.6;
     }
 
     .plan {
@@ -37,6 +52,10 @@
       transition: border 0.3s ease;
     }
 
+    .plan:hover {
+      border-color: #666;
+    }
+
     .plan h2 {
       margin-top: 0;
       font-size: 24px;
@@ -47,6 +66,11 @@
       font-weight: bold;
       margin: 10px 0;
       color: #4caf50;
+    }
+
+    .plan p {
+      color: #ccc;
+      line-height: 1.6;
     }
 
     .subscribeBtn {
@@ -62,20 +86,40 @@
       transition: background 0.2s ease;
     }
 
-    .subscribeBtn:hover {
+    .subscribeBtn:hover:not(:disabled) {
       background: #333;
     }
 
+    .subscribeBtn:focus-visible,
+    a:focus-visible {
+      outline: 2px solid #7fd1ff;
+      outline-offset: 3px;
+    }
+
+    .subscribeBtn:disabled,
     .subscribeBtn.disabled {
       background: #333;
       border-color: #555;
-      color: #777;
-      cursor: default;
+      color: #999;
+      cursor: not-allowed;
+    }
+
+    .status-message {
+      max-width: 480px;
+      margin: 20px auto;
+      text-align: center;
+      color: #7fd1ff;
+      line-height: 1.6;
+      min-height: 24px;
+    }
+
+    .status-message.error {
+      color: #ff8585;
     }
 
     .back-link {
       text-align: center;
-      margin-top: 20px;
+      margin-top: 30px;
     }
 
     .back-link a {
@@ -83,163 +127,582 @@
       text-decoration: none;
       font-size: 16px;
     }
+
+    .back-link a:hover {
+      text-decoration: underline;
+    }
+
+    .membership-note {
+      max-width: 480px;
+      margin: 30px auto;
+      color: #aaa;
+      font-size: 14px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    @media (max-width: 480px) {
+      .screen {
+        padding: 25px 15px 50px;
+      }
+
+      .title {
+        font-size: 28px;
+      }
+
+      .plan {
+        padding: 18px;
+      }
+    }
   </style>
 </head>
 
 <body>
 
-<div id="header-logo">
-  <img src="audio/logo/toris_logo.png" alt="App Logo">
-</div>
-
-<div class="screen">
-  <h1 class="title">Membership</h1>
-
-  <p style="text-align:center; color:#bbb; margin-bottom:30px;">
-    Choose a plan to unlock all levels.
-  </p>
-
-  <div class="plan" id="basic-monthly-card">
-    <h2>Basic</h2>
-    <div class="price">$7.99 / month</div>
-    <p>Unlocks Levels 4–8</p>
-    <button
-      class="subscribeBtn"
-      id="btn-basic-monthly"
-      data-plan="basic-monthly"
+  <!-- HEADER LOGO -->
+  <div id="header-logo">
+    <img
+      src="audio/logo/toris_logo.png"
+      alt="Tori's Method Logo"
     >
-      Continue to Checkout
-    </button>
   </div>
 
-  <div class="plan" id="premium-monthly-card">
-    <h2>Premium</h2>
-    <div class="price">$14.99 / month</div>
-    <p>Unlocks ALL Levels (4–12)</p>
-    <button
-      class="subscribeBtn"
-      id="btn-premium-monthly"
-      data-plan="premium-monthly"
-    >
-      Continue to Checkout
-    </button>
-  </div>
+  <!-- MEMBERSHIP SCREEN -->
+  <main class="screen">
 
-  <div class="plan" id="basic-yearly-card">
-    <h2>Basic Yearly</h2>
-    <div class="price">$79.99 / year</div>
-    <p>Unlocks Levels 4–8</p>
-    <button
-      class="subscribeBtn"
-      id="btn-basic-yearly"
-      data-plan="basic-yearly"
-    >
-      Continue to Checkout
-    </button>
-  </div>
+    <h1 class="title">Tori's Method Membership</h1>
 
-  <div class="plan" id="premium-yearly-card">
-    <h2>Premium Yearly</h2>
-    <div class="price">$149.99 / year</div>
-    <p>Unlocks ALL Levels (4–12)</p>
-    <button
-      class="subscribeBtn"
-      id="btn-premium-yearly"
-      data-plan="premium-yearly"
-    >
-      Continue to Checkout
-    </button>
-  </div>
+    <p class="subtitle">
+      Choose a membership plan to unlock additional
+      Japanese learning levels.
+    </p>
 
-  <div class="plan" id="lifetime-card">
-    <h2>Lifetime Access</h2>
-    <div class="price">$199.99 one-time</div>
-    <p>Unlocks ALL Levels + all future languages</p>
-    <button
-      class="subscribeBtn"
-      id="btn-lifetime"
-      data-plan="lifetime"
-    >
-      Continue to Checkout
-    </button>
-  </div>
+    <p
+      id="membershipStatus"
+      class="status-message"
+      role="status"
+      aria-live="polite"
+    ></p>
 
-  <div class="back-link">
-    <a href="index.html">← Back to Nihongo App</a>
-  </div>
-</div>
+    <!-- BASIC MONTHLY -->
+    <section class="plan" id="basic-monthly-card">
 
-<!-- Load Supabase FIRST -->
-<script type="module" src="app.js"></script>
+      <h2>Basic</h2>
 
-<!-- Membership Logic -->
-<script type="module">
-  const sb = window.sb;
+      <div class="price">
+        $7.99 / month
+      </div>
 
-  async function bootMembership() {
-  try {
-    const {
-      data: { session },
-      error: sessionError
-    } = await sb.auth.getSession();
+      <p>
+        Unlocks Levels 4–8.
+      </p>
 
-    if (sessionError) {
-      console.error("Session error:", sessionError);
-      return;
+      <button
+        type="button"
+        class="subscribeBtn"
+        id="btn-basic-monthly"
+        data-plan="basic-monthly"
+      >
+        Continue to Checkout
+      </button>
+
+    </section>
+
+    <!-- PREMIUM MONTHLY -->
+    <section class="plan" id="premium-monthly-card">
+
+      <h2>Premium</h2>
+
+      <div class="price">
+        $14.99 / month
+      </div>
+
+      <p>
+        Unlocks all paid levels, 4–12.
+      </p>
+
+      <button
+        type="button"
+        class="subscribeBtn"
+        id="btn-premium-monthly"
+        data-plan="premium-monthly"
+      >
+        Continue to Checkout
+      </button>
+
+    </section>
+
+    <!-- BASIC YEARLY -->
+    <section class="plan" id="basic-yearly-card">
+
+      <h2>Basic Yearly</h2>
+
+      <div class="price">
+        $79.99 / year
+      </div>
+
+      <p>
+        Unlocks Levels 4–8.
+      </p>
+
+      <button
+        type="button"
+        class="subscribeBtn"
+        id="btn-basic-yearly"
+        data-plan="basic-yearly"
+      >
+        Continue to Checkout
+      </button>
+
+    </section>
+
+    <!-- PREMIUM YEARLY -->
+    <section class="plan" id="premium-yearly-card">
+
+      <h2>Premium Yearly</h2>
+
+      <div class="price">
+        $149.99 / year
+      </div>
+
+      <p>
+        Unlocks all paid levels, 4–12.
+      </p>
+
+      <button
+        type="button"
+        class="subscribeBtn"
+        id="btn-premium-yearly"
+        data-plan="premium-yearly"
+      >
+        Continue to Checkout
+      </button>
+
+    </section>
+
+    <!-- LIFETIME ACCESS -->
+    <section class="plan" id="lifetime-card">
+
+      <h2>Lifetime Access</h2>
+
+      <div class="price">
+        $199.99 one-time
+      </div>
+
+      <p>
+        Unlocks all levels and future languages.
+      </p>
+
+      <button
+        type="button"
+        class="subscribeBtn disabled"
+        id="btn-lifetime"
+        data-plan="lifetime"
+        disabled
+      >
+        Coming Soon
+      </button>
+
+    </section>
+
+    <p class="membership-note">
+      Levels 0–3 are free.
+      Basic members receive Levels 4–8.
+      Premium members receive Levels 4–12.
+      Authorized testers retain their existing access.
+    </p>
+
+    <div class="back-link">
+      <a href="japanese_home.html">
+        ← Back to Japanese Homepage
+      </a>
+    </div>
+
+  </main>
+
+  <!-- EXISTING SUPABASE INITIALIZATION -->
+  <script type="module" src="app.js"></script>
+
+  <!-- MEMBERSHIP LOGIC -->
+  <script type="module">
+
+    const BACKEND_URL =
+      "https://nihongo-backend-jlm3.onrender.com";
+
+    const CHECKOUT_ROUTES = {
+      "basic-monthly":
+        "/create-checkout-session-basic",
+
+      "premium-monthly":
+        "/create-checkout-session-premium",
+
+      "basic-yearly":
+        "/create-checkout-session-basic-yearly",
+
+      "premium-yearly":
+        "/create-checkout-session-premium-yearly"
+    };
+
+    const statusElement =
+      document.getElementById("membershipStatus");
+
+    const buttons = Array.from(
+      document.querySelectorAll(".subscribeBtn")
+    );
+
+    const lifetimeButton =
+      document.getElementById("btn-lifetime");
+
+    let checkoutInProgress = false;
+
+    // --------------------------------------------------
+    // STATUS MESSAGE
+    // --------------------------------------------------
+
+    function showStatus(message, isError = false) {
+      statusElement.textContent = message;
+
+      statusElement.classList.toggle(
+        "error",
+        isError
+      );
     }
 
-    if (!session) {
-      console.log("No active session");
-      return;
-    }
+    // --------------------------------------------------
+    // WAIT FOR SUPABASE
+    // --------------------------------------------------
 
-    const user = session.user;
+    async function getSupabase() {
 
-    const { data: profile, error } = await sb
-      .from("profiles")
-      .select("*")
-      .eq("id", user.id)
-      .maybeSingle();
+      for (let attempt = 0; attempt < 30; attempt++) {
 
-    if (error) {
-      console.error("Membership profile fetch error:", error);
-      return;
-    }
-
-    if (profile?.membership_status === "active") {
-      const currentPlan = profile.membership_plan;
-
-      document.querySelectorAll(".subscribeBtn").forEach(btn => {
-        if (btn.dataset.plan === currentPlan) {
-          btn.classList.add("disabled");
-          btn.textContent = "Already Subscribed";
-          btn.disabled = true;
+        if (window.sb) {
+          return window.sb;
         }
+
+        await new Promise(resolve =>
+          setTimeout(resolve, 100)
+        );
+      }
+
+      throw new Error(
+        "Unable to initialize Supabase."
+      );
+    }
+
+    // --------------------------------------------------
+    // BUTTON MANAGEMENT
+    // --------------------------------------------------
+
+    function disableButton(button, message) {
+
+      button.disabled = true;
+
+      button.dataset.locked = "true";
+
+      button.classList.add("disabled");
+
+      button.textContent = message;
+    }
+
+    function setCheckoutBusy(busy) {
+
+      checkoutInProgress = busy;
+
+      buttons.forEach(button => {
+
+        if (button.dataset.locked === "true") {
+          return;
+        }
+
+        button.disabled = busy;
+
+        button.textContent = busy
+          ? "Preparing Checkout..."
+          : "Continue to Checkout";
       });
     }
 
-    document.getElementById("btn-basic-monthly").onclick =
-      () => window.location.href = "checkout-basic.html";
+    // --------------------------------------------------
+    // START STRIPE CHECKOUT
+    // --------------------------------------------------
 
-    document.getElementById("btn-premium-monthly").onclick =
-      () => window.location.href = "checkout-premium-monthly.html";
+    async function startCheckout(plan) {
 
-    document.getElementById("btn-basic-yearly").onclick =
-      () => window.location.href = "checkout-basic-yearly.html";
+      if (checkoutInProgress) {
+        return;
+      }
 
-    document.getElementById("btn-premium-yearly").onclick =
-      () => window.location.href = "checkout-premium-yearly.html";
+      const route = CHECKOUT_ROUTES[plan];
 
-    document.getElementById("btn-lifetime").onclick =
-      () => window.location.href = "checkout-lifetime.html";
+      if (!route) {
+        showStatus(
+          "This membership option is not yet available.",
+          true
+        );
+        return;
+      }
 
-  } catch (err) {
-    console.error("bootMembership failed:", err);
-  }
-}
+      try {
 
-bootMembership();
-</script>
+        setCheckoutBusy(true);
+
+        showStatus("Verifying your account...");
+
+        const sb = await getSupabase();
+
+        const {
+          data: { session },
+          error: sessionError
+        } = await sb.auth.getSession();
+
+        if (sessionError) {
+          throw sessionError;
+        }
+
+        if (!session?.access_token) {
+
+          showStatus(
+            "Please log in before purchasing a membership."
+          );
+
+          window.location.href = "blog-podcast.html";
+
+          return;
+        }
+
+        showStatus(
+          "Connecting to secure Stripe checkout..."
+        );
+
+        const response = await fetch(
+          `${BACKEND_URL}${route}`,
+          {
+            method: "POST",
+
+            headers: {
+              "Content-Type": "application/json",
+
+              "Authorization":
+                `Bearer ${session.access_token}`
+            },
+
+            body: JSON.stringify({})
+          }
+        );
+
+        let result;
+
+        try {
+          result = await response.json();
+        } catch {
+          throw new Error(
+            "Invalid response from checkout server."
+          );
+        }
+
+        if (!response.ok) {
+          throw new Error(
+            result.error ||
+            "Unable to start checkout."
+          );
+        }
+
+        if (!result.url) {
+          throw new Error(
+            "Stripe checkout URL was not returned."
+          );
+        }
+
+        window.location.assign(result.url);
+
+      } catch (error) {
+
+        console.error(
+          "Membership checkout error:",
+          error.message
+        );
+
+        showStatus(
+          error.message ||
+          "Checkout could not be started.",
+          true
+        );
+
+        setCheckoutBusy(false);
+      }
+    }
+
+    // --------------------------------------------------
+    // CHECK EXISTING MEMBERSHIP
+    // --------------------------------------------------
+
+    async function bootMembership() {
+
+      try {
+
+        const sb = await getSupabase();
+
+        const {
+          data: { session },
+          error: sessionError
+        } = await sb.auth.getSession();
+
+        if (sessionError) {
+          throw sessionError;
+        }
+
+        if (!session) {
+
+          showStatus(
+            "Browse membership plans below. Log in to subscribe."
+          );
+
+          return;
+        }
+
+        const user = session.user;
+
+        const {
+          data: profile,
+          error: profileError
+        } = await sb
+          .from("profiles")
+          .select(
+            "membership_status, membership_plan"
+          )
+          .eq("id", user.id)
+          .maybeSingle();
+
+        if (profileError) {
+          console.error(
+            "Membership profile error:",
+            profileError
+          );
+
+          showStatus(
+            "Unable to verify your current membership.",
+            true
+          );
+
+          return;
+        }
+
+        if (!profile) {
+
+          showStatus(
+            "Your account is logged in. A membership profile may need to be created."
+          );
+
+          return;
+        }
+
+        if (profile.membership_status !== "active") {
+
+          showStatus(
+            "Choose a membership plan below."
+          );
+
+          return;
+        }
+
+        const currentPlan =
+          profile.membership_plan;
+
+        // TESTER OR LIFETIME MEMBERSHIP
+        if (
+          currentPlan === "tester" ||
+          currentPlan === "lifetime"
+        ) {
+
+          showStatus(
+            "Your account already has full membership access."
+          );
+
+          buttons.forEach(button => {
+            disableButton(
+              button,
+              "Access Already Granted"
+            );
+          });
+
+          return;
+        }
+
+        // EXISTING PAID MEMBERSHIP
+        const currentButton =
+          buttons.find(
+            button =>
+              button.dataset.plan === currentPlan
+          );
+
+        if (currentButton) {
+
+          disableButton(
+            currentButton,
+            "Already Subscribed"
+          );
+
+          showStatus(
+            "Your current membership is active."
+          );
+        }
+
+      } catch (error) {
+
+        console.error(
+          "Membership initialization failed:",
+          error
+        );
+
+        showStatus(
+          "Unable to verify membership information.",
+          true
+        );
+      }
+    }
+
+    // --------------------------------------------------
+    // ATTACH CHECKOUT HANDLERS
+    // --------------------------------------------------
+
+    buttons.forEach(button => {
+
+      const plan = button.dataset.plan;
+
+      if (plan === "lifetime") {
+        return;
+      }
+
+      button.addEventListener("click", () => {
+
+        if (button.disabled) {
+          return;
+        }
+
+        startCheckout(plan);
+      });
+    });
+
+    // --------------------------------------------------
+    // LIFETIME ACCESS
+    // --------------------------------------------------
+
+    if (lifetimeButton) {
+
+      disableButton(
+        lifetimeButton,
+        "Coming Soon"
+      );
+    }
+
+    // --------------------------------------------------
+    // INITIALIZE
+    // --------------------------------------------------
+
+    bootMembership();
+
+  </script>
 
 </body>
 </html>
