@@ -1382,6 +1382,45 @@ const aparejarSentences = [
 
 
 
+{
+  id: "aparejar29",
+
+  audio: "audio/spanish/aparejar29.wav",
+
+  choices: [
+    "Are you ready to study?",
+    "Are you ready to go to school?",
+    "Do you want to study today?",
+    "Are you prepared for the exam?"
+  ],
+
+  answer:
+    "Are you ready to study?",
+
+  fun: [
+    {
+      es: "¿Estás",
+      en: "Are you"
+    },
+
+    {
+      es: "listo",
+      en: "ready"
+    },
+
+    {
+      es: "para estudiar?",
+      en: "to study?"
+    }
+  ],
+
+  chunks: [
+    "¿Estás",
+    "listo",
+    "para estudiar?"
+  ]
+},
+
 
 
 
